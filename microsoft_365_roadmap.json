@@ -100069,61 +100069,6 @@
     },
     {
         "created": "2025-12-03T00:15:38",
-        "description": "New enforcement to block access from unauthorized Microsoft 365 tenants directly in Microsoft Edge for Business, helping organizations maintain strict compliance and prevent data leakage across tenant boundaries.",
-        "id": 536580,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Edge"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Edge"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Edge: v.144 - Tenant Restrictions v2 (TRv2)"
-    },
-    {
-        "created": "2025-12-03T00:15:38",
         "description": "Users can view and respond to activity across multiple tenants without switching accounts. You can triage notifications, reply to chats, and pin tenants to the left rail for quick access.\n\n",
         "id": 534490,
         "locale": null,
@@ -101048,61 +100993,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Use Copilot to Share with Summary for OneDrive files in Windows"
-    },
-    {
-        "created": "2025-11-25T00:15:23",
-        "description": "We're enhancing Activity Explorer to provide greater visibility into sensitive data flagged in Exchange Online. Previously, only the message body was viewable, which limited insight into flagged content. With this update, admins will be able to preview email attachments directly within Activity Explorer\u2014without needing to download the email.",
-        "id": 527834,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "December CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Information Protection-Email attachment Preview in Activity Explorer"
     },
     {
         "created": "2025-11-25T00:15:23",
@@ -103466,55 +103356,6 @@
     },
     {
         "created": "2025-11-14T01:15:08",
-        "description": "Microsoft Edge, on Windows systems without a physical GPU, will use the Windows Advanced Rasterization Platform (WARP) rasterizer for WebGL workloads. Prior versions use SwiftShader. This scenario is most common associated with headless environments and virtual machines. On non-Windows platforms, a physical GPU will be required for WebGL moving forward. ",
-        "id": 527833,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": "https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fwindows%2Fwin32%2Fdirect3darticles%2Fdirectx-warp&data=05%7C02%7Cv-zbeg%40microsoft.com%7Cf203f7982a30414cb90a08de1e5e8d5d%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638981588692598882%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=bK82pFEbE%2BVGvJO%2FbPYUuc8OmyOrOLCY2bhdmks936Q%3D&reserved=0",
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Edge"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Edge"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Edge: v.144 - New WebGL software backend"
-    },
-    {
-        "created": "2025-11-14T01:15:08",
         "description": "If you have enabled Show declined events in New Outlook, you can choose to hide declined events in your Outlook iOS or Android app. Go to Settings > Calendar > Hide Declined Events. This will filter out declined events from your mobile calendar, while keeping those events visible in New Outlook.",
         "id": 526795,
         "locale": null,
@@ -104314,61 +104155,6 @@
     },
     {
         "created": "2025-11-08T00:00:04",
-        "description": "Users will be able to update their storyline cover photo from Teams for iOS. This is already currently supported on Teams for Android or Windows, Mac, on the web.",
-        "id": 526783,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "iOS"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "iOS"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                },
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Update storyline cover photos in Teams for iOS."
-    },
-    {
-        "created": "2025-11-08T00:00:04",
         "description": "<p>Effortless authentication, unified through OAuth \u2014 empowering Connector Admins to connect in just a few clicks. #copilotcontrolsystem</p>",
         "id": 502530,
         "locale": null,
@@ -105130,55 +104916,6 @@
             ]
         },
         "title": "Microsoft Purview compliance portal: Purview in Microsoft Admin Center"
-    },
-    {
-        "created": "2025-11-04T00:00:10",
-        "description": "Users can now preview PDFs directly in the Outlook for Android app.",
-        "id": 520386,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Android"
-            },
-            {
-                "tagName": "Outlook"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Android"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Outlook"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Outlook: Outlook for Android supports PDF attachment preview"
     },
     {
         "created": "2025-11-04T00:00:10",
@@ -106464,55 +106201,6 @@
     },
     {
         "created": "2025-10-29T23:00:59",
-        "description": "When users fill in an Address on a form, they will be prompted to choose whether to save it for future Autofill suggestions. This enhancement ensures Autofill data is saved intentionally by users and reduces unwanted entries as part of their Autofill suggestion.",
-        "id": 522537,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Edge"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Edge"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Edge: v.144 - Improved Autofill experience in Microsoft Edge"
-    },
-    {
-        "created": "2025-10-29T23:00:59",
         "description": "Admins can now configure policies for Edge for Business across macOS, iOS, and Android devices on top of their existing Windows configurations in the Edge management service.",
         "id": 522536,
         "locale": null,
@@ -107212,61 +106900,6 @@
             ]
         },
         "title": "Outlook: Support for Storing S/MIME Certificates in Contacts in New Outlook"
-    },
-    {
-        "created": "2025-10-24T22:00:49",
-        "description": "Introduces enhanced controls in Content Explorer\u2019s UI, enabling scoped visibility and filtering of SIT and label data. This will help with content discoverability and governance.",
-        "id": 518224,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Information Protection-Content Explorer \u2013 Enhanced Tag (SIT, Labels) Filter at UI Layer"
     },
     {
         "created": "2025-10-24T22:00:49",
@@ -108845,67 +108478,6 @@
             ]
         },
         "title": "Microsoft Purview: Data Security Investigations \u2013 Introduction of both in-product cost estimator and transparency report"
-    },
-    {
-        "created": "2025-10-22T23:15:17",
-        "description": "Introducing a capability to Purview compliance admins via a Data Lifecycle Management to bypass retention hold or legal holds to delete content on OneDrive or SharePoint Online such as Teams meeting transcripts and/or recordings earlier than the hold durations to comply with emerging compliance requirements. Leveraging Simulation, authoring approvals, Audit and disposition reviews to set-up and enforce defensible policies.",
-        "id": 518223,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Data Lifecycle Management-Introduction of secure workflow to bypass retention holds and delete Teams transcripts and/or Teams recordings"
     },
     {
         "created": "2025-10-22T23:15:17",
@@ -120025,55 +119597,6 @@
         "title": "Viva Glint - Action Taking Report (Public Preview)"
     },
     {
-        "created": "2025-07-24T23:15:15",
-        "description": "Beginning with this feature release, Focus Areas will be associated with survey cycles and goal periods will be retired. Users will be able to select the same Focus Area across multiple cycles. The Focus Area Overview report will be filterable to groups of interest (e.g. managers only). Draft/deleted Focus Areas will no longer be included in Focus Area calculations. ",
-        "id": 498922,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Focus Area simplification and enhancements"
-    },
-    {
         "created": "2025-07-23T23:00:18",
         "description": "New Outlook for Windows will now support ability to show customizable oversharing dialog for Data Loss Prevention. The support will be to configure custom title, body, business justifications, and dynamic variables/tokens for matched recipients, attachment names, and labels. #newoutlookforwindows",
         "id": 498921,
@@ -120239,61 +119762,6 @@
             "releasePhase": [
                 {
                     "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Purview Compliance Portal: Information Protection - Admin unit scoping in Content Explorer and Data Explorer"
-    },
-    {
-        "created": "2025-07-23T23:00:18",
-        "description": "This feature introduces Admin Unit scoping to both Content Explorer and Data Explorer, enabling more granular visibility and control over M365 data. It ensures that data exploration respects organizational boundaries defined by Admin Units, enhancing compliance and governance.",
-        "id": 498915,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "October CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
                 }
             ]
         },
@@ -125010,73 +124478,6 @@
             ]
         },
         "title": "Microsoft Teams: Line key configuration on Teams Phone devices from Teams Admin Center (TAC)"
-    },
-    {
-        "created": "2025-05-21T23:15:06",
-        "description": "This report, under Data access governance within SharePoint admin center, provides SharePoint admin with a list of sites where the given user has direct and indirect permissions at a site/lib/folder/file level",
-        "id": 492621,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "SharePoint"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "SharePoint"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "SharePoint: Permissions report for a given user - SharePoint admin center"
     },
     {
         "created": "2025-05-21T23:15:06",
@@ -138889,61 +138290,6 @@
             ]
         },
         "title": "Microsoft Intune: On demand remediations - single device"
-    },
-    {
-        "created": "2024-09-30T23:30:14",
-        "description": "In new Outlook for Windows, the People Hub offers a streamlined contacts interface with a single view of each person, automatically linking duplicates and enriching them with organizational profiles. #newoutlookforwindows",
-        "id": 413114,
-        "locale": null,
-        "modified": "2026-01-28T00:00:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "July CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Outlook"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Outlook"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
-                }
-            ]
-        },
-        "title": "Outlook: People Hub improvements in new Outlook for Windows"
     },
     {
         "created": "2024-10-29T23:15:28",
