@@ -22680,6 +22680,13 @@
     "platform": "linux"
   },
   {
+    "name": "Microsoft Defender ATP/libmnl-1.0.5/Linux/libmnl-1.0.5.zip",
+    "product": "Microsoft Defender ATP",
+    "release": "libmnl-1.0.5",
+    "dependency": "libmnl-1.0.5",
+    "platform": "Linux"
+  },
+  {
     "name": "Microsoft Defender ATP/libsecomp-2.5.1/Linux/Microsoft Defender ATP_Linux_seccomp_libsecomp-2.5.1.zip",
     "product": "Microsoft Defender ATP",
     "release": "libsecomp-2.5.1",
