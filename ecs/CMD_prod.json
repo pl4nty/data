@@ -475,7 +475,7 @@
         "EnableDictBasedDesiredQuotaRules": true,
         "EnableDifferentEventType": true,
         "EnableDirectLaunchUrl": true,
-        "EnableDirectStream": false,
+        "EnableDirectStreamInWDS": false,
         "EnableDisconnectedAtColumnForReserve": true,
         "EnableDiskControllerTypeForImageDefinition": true,
         "EnableDiskControllerTypeStrategy": true,

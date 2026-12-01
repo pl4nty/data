@@ -190,6 +190,7 @@
         "DisableCdpDelegatedRoleAssignmentOnPolicyAssignment": true,
         "DisableCloudPcEncryptionTypePreviewTag": false,
         "DisableDRManagementRegionWorkflow": false,
+        "DisableFlsCitrixMutiCheckout": true,
         "DisableLegacyCollectionRemoveUserSync": false,
         "DisableLegacyCollectionUserSync": false,
         "DisableSettingsUXCriticalRestartsAndRestartPrompts": true,
@@ -664,12 +665,13 @@
         "EnableDifferentEventType": true,
         "EnableDirectCollectionFanOut": true,
         "EnableDirectLaunchUrl": true,
-        "EnableDirectStream": false,
+        "EnableDirectStream": true,
         "EnableDirectStreamActions": true,
         "EnableDirectStreamCapacityAllocation": true,
         "EnableDirectStreamForGpuProvision": true,
         "EnableDirectStreamForGpuProvisionByDefault": false,
         "EnableDirectStreamGpuDriverCseInstallation": false,
+        "EnableDirectStreamInWDS": false,
         "EnableDirectStreamTurnOffSetting": true,
         "EnableDisasterRecoveryReport": true,
         "EnableDisasterRecoveryReportRealDataUX": true,
@@ -1959,6 +1961,7 @@
         "EnableAzureBlobCache": true,
         "EnableFlightGroupTest": true,
         "EnableSettingsUXBrandingV2": true,
+        "EnableSettingsUXCloudPCConfigurationsTargeting": true,
         "EnableWCXTestSentinel": true
     }
 }

@@ -3028,24 +3028,6 @@
                     "IsEnabled": true
                 }
             ],
-            "meetingAgendaSkill_TranscriptAgenda": [
-                {
-                    "Flight": "AS.enableAgendaSkillTranscriptAgendaDetection",
-                    "IsEnabled": true
-                },
-                {
-                    "Flight": "AS.enableTeamsMeetingAgendaSkillTelemetryWrapper",
-                    "IsEnabled": true
-                },
-                {
-                    "Flight": "AS.enableTranscriptPostProcessing",
-                    "IsEnabled": true
-                },
-                {
-                    "Flight": "AS.enableInMeetingCombinedPromptV4",
-                    "IsEnabled": true
-                }
-            ],
             "meetingAgendaSkill_goalToAgenda": [
                 {
                     "Flight": "AS.postGoalAsAgenda",

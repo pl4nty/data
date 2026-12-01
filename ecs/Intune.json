@@ -489,6 +489,7 @@
             "EgatEgpaConsolidationBGTask": true,
             "EnableAERequiredLOBAppMetadataCreationAndProcessing": true,
             "EnableAndroidAospReferencedApp": true,
+            "EnableCreateCeAppConfig": true,
             "EnableEamEvergreenGraph": true,
             "EnableFnlCacheService": true,
             "EnableRHAppDeactivation": true,
@@ -895,6 +896,7 @@
     },
     "SVC_Monolith_Enrollment": {
         "FlightingV2": {
+            "AllowWindowsServerEnrollment": true,
             "DisableAIAUrlRetrieval": true,
             "EnableAttestationSessionCache": true,
             "EnableEccAikAttestation": true,
@@ -1132,6 +1134,7 @@
             "EnableAndroidWpAdminOptIn": true,
             "EnableAndroidWpMigrationPolicy": true,
             "EnableAndroidWpMigrationReport": true,
+            "EnableCloudExtensionLocalActions": true,
             "EnableCredentialProviderPolicyAE": true,
             "EnableCredentialProviderPolicyBYOD": true,
             "EnableGrantMobileThreatDefensePartnerRole": true,
@@ -1235,7 +1238,8 @@
         "FlightingV2": {
             "EnableDMTForAndroid": true,
             "EnableDeploymentPlans": true,
-            "EnableMAASupportForDP": true
+            "EnableMAASupportForDP": true,
+            "IsWindowsServerSKUValuesAllowed": true
         }
     },
     "UX_MAM": {
@@ -1303,6 +1307,7 @@
             "EnableWin32CatalogAppsForDpp": true,
             "EnableWin32CatalogAppsForEsp": true,
             "EnableWindowsRestore": true,
+            "EnableWindowsServerEnrollmentRestriction": true,
             "EnrollmentFailureReportUserNotLicensedFilter": true,
             "EnrollmentUserAbandonmentBladeDeprecation": true,
             "ExplorerProactiveRemediations": true,
