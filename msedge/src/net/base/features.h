@@ -233,13 +233,12 @@ NET_EXPORT BASE_DECLARE_FEATURE(kRendererAccessibleHttpCache);
 NET_EXPORT BASE_DECLARE_FEATURE_PARAM(bool,
                                       kRendererAccessibleHttpCacheWalMode);
 
-// If the `kUseAlternativePortForGloballyReachableCheck` flag is enabled, the
-// globally reachable check will use the port number specified by
-// `kAlternativePortForGloballyReachableCheck` flag. Otherwise, the globally
-// reachable check will use 443 port.
-NET_EXPORT extern const base::FeatureParam<int>
-    kAlternativePortForGloballyReachableCheck;
-NET_EXPORT BASE_DECLARE_FEATURE(kUseAlternativePortForGloballyReachableCheck);
+// If enabled, the browser's own User-Agent is carried separately from
+// script-supplied request headers, so that it stays CORS-exempt and is used
+// for CORS preflights. This is a prerequisite for letting scripts set the
+// User-Agent request header, which `net::HttpUtil::IsSafeHeader()` still
+// forbids. See crbug.com/40450316.
+NET_EXPORT BASE_DECLARE_FEATURE(kAllowUserAgentHeaderFromScript);
 
 // If enabled, overrides IPv6 reachability probe results based on the system's
 // IP addresses.
@@ -384,28 +383,6 @@ NET_EXPORT BASE_DECLARE_FEATURE(kShortLaxAllowUnsafeThreshold);
 // This only has an effect if the cookie defaults to SameSite=Lax.
 NET_EXPORT BASE_DECLARE_FEATURE(kSameSiteDefaultChecksMethodRigorously);
 
-// Enables a timeout on individual TCP connect attempts, based on
-// the parameter values.
-NET_EXPORT BASE_DECLARE_FEATURE(kTimeoutTcpConnectAttempt);
-
-// FeatureParams associated with kTimeoutTcpConnectAttempt.
-
-// When there is an estimated RTT available, the experimental TCP connect
-// attempt timeout is calculated as:
-//
-//  clamp(kTimeoutTcpConnectAttemptMin,
-//        kTimeoutTcpConnectAttemptMax,
-//        <Estimated RTT> * kTimeoutTcpConnectAttemptRTTMultiplier);
-//
-// Otherwise the TCP connect attempt timeout is set to
-// kTimeoutTcpConnectAttemptMax.
-NET_EXPORT extern const base::FeatureParam<double>
-    kTimeoutTcpConnectAttemptRTTMultiplier;
-NET_EXPORT extern const base::FeatureParam<base::TimeDelta>
-    kTimeoutTcpConnectAttemptMin;
-NET_EXPORT extern const base::FeatureParam<base::TimeDelta>
-    kTimeoutTcpConnectAttemptMax;
-
 // When this feature is enabled, redirected requests will be considered
 // cross-site for the purpose of SameSite cookies if any redirect hop was
 // cross-site to the target URL, even if the original initiator of the
@@ -454,6 +431,11 @@ NET_EXPORT BASE_DECLARE_FEATURE(kTcpPortReuseMetricsWin);
 // handler to be notified of completed reads and writes, instead of an event.
 NET_EXPORT BASE_DECLARE_FEATURE(kTcpSocketIoCompletionPortWin);
 
+// Runs all SSPI calls one at a time on one shared thread, off the network
+// thread (crbug.com/584383272). When disabled, each handler has its own
+// sequence.
+NET_EXPORT BASE_DECLARE_FEATURE(kSerializeSspiCalls);
+
 // Whether to defer the initial connection type computation from the
 // NetworkChangeNotifierWin constructor to an async call in
 // WatchForAddressChange(), avoiding a synchronous cross-process call that can
@@ -501,6 +483,11 @@ NET_EXPORT BASE_DECLARE_FEATURE_PARAM(
 NET_EXPORT BASE_DECLARE_FEATURE_PARAM(
     bool,
     kAsyncDnsQuicJobKeepHostResolverJobAliveForCache);
+// Whether QuicSessionPool::AsyncDnsJob fails immediately without attempting
+// remaining resolved candidates when a connection attempt fails with
+// ERR_NETWORK_CHANGED or ERR_INTERNET_DISCONNECTED.
+NET_EXPORT BASE_DECLARE_FEATURE_PARAM(bool,
+                                      kAsyncDnsQuicJobAbortOnNetworkChange);
 
 // Makes the QUIC slow timer delay configurable.
 // How long to wait before starting a second connection attempt
@@ -1254,6 +1241,14 @@ NET_EXPORT BASE_DECLARE_FEATURE(kValidateNegotiateTargetPrincipalHost);
 // while one that passes has delegation clamped to what it allows. Disabling it
 // skips validation altogether.
 NET_EXPORT BASE_DECLARE_FEATURE(kValidateNegotiateCnameAllowlist);
+
+// When enabled, `QuicSessionPool` does not trust persisted `supports_quic`
+// state across restarts and resets `has_quic_ever_worked_on_current_network_`
+// across default-network and IP-address changes, so QUIC races immediately
+// with TCP (0ms main-job delay) and disables 0-RTT until a QUIC handshake
+// succeeds on the current network.
+NET_EXPORT BASE_DECLARE_FEATURE(kAssumeQuicBrokenUntilVerifiedOnCurrentNetwork);
+
 }  // namespace net::features
 
 #endif  // NET_BASE_FEATURES_H_

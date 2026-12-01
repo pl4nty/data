@@ -1,8 +1,8 @@
 [
   {
     "name": "abseil-cpp",
-    "size": 2180014,
-    "file_count": 188
+    "size": 2219185,
+    "file_count": 190
   },
   {
     "name": "android_build_tools",
@@ -11,7 +11,7 @@
   },
   {
     "name": "android_deps",
-    "size": 1191421,
+    "size": 1192160,
     "file_count": 48
   },
   {
@@ -66,8 +66,8 @@
   },
   {
     "name": "argon2",
-    "size": 3363500,
-    "file_count": 96
+    "size": 13724,
+    "file_count": 3
   },
   {
     "name": "axe-core",
@@ -76,17 +76,17 @@
   },
   {
     "name": "blink",
-    "size": 34471737,
-    "file_count": 4096
+    "size": 34541332,
+    "file_count": 4102
   },
   {
     "name": "boringssl",
-    "size": 81966,
+    "size": 82166,
     "file_count": 15
   },
   {
     "name": "breakpad",
-    "size": 18027035,
+    "size": 18031047,
     "file_count": 1010
   },
   {
@@ -106,8 +106,8 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 76185,
-    "file_count": 11
+    "size": 96153,
+    "file_count": 15
   },
   {
     "name": "cld_3",
@@ -136,23 +136,23 @@
   },
   {
     "name": "cpython3",
-    "size": 73918945,
-    "file_count": 4458
+    "size": 78313440,
+    "file_count": 4633
   },
   {
     "name": "crabbyavif",
-    "size": 54457,
+    "size": 54684,
     "file_count": 5
   },
   {
     "name": "crashpad",
-    "size": 158351,
-    "file_count": 28
+    "size": 159192,
+    "file_count": 30
   },
   {
     "name": "dawn",
-    "size": 128339453,
-    "file_count": 19379
+    "size": 128397256,
+    "file_count": 19388
   },
   {
     "name": "dbus",
@@ -206,8 +206,8 @@
   },
   {
     "name": "eigen3",
-    "size": 25043830,
-    "file_count": 2490
+    "size": 25353557,
+    "file_count": 2496
   },
   {
     "name": "entity_extraction",
@@ -241,7 +241,7 @@
   },
   {
     "name": "ffmpeg",
-    "size": 101838298,
+    "size": 101839615,
     "file_count": 11916
   },
   {
@@ -271,13 +271,13 @@
   },
   {
     "name": "glib",
-    "size": 53609510,
+    "size": 53609533,
     "file_count": 2421
   },
   {
     "name": "glslang",
-    "size": 47194929,
-    "file_count": 3909
+    "size": 47203490,
+    "file_count": 3911
   },
   {
     "name": "googletest",
@@ -376,7 +376,7 @@
   },
   {
     "name": "jni_zero",
-    "size": 30341,
+    "size": 30367,
     "file_count": 2
   },
   {
@@ -391,12 +391,12 @@
   },
   {
     "name": "lens_server_proto",
-    "size": 74908,
+    "size": 75190,
     "file_count": 47
   },
   {
     "name": "libbrlapi",
-    "size": 166221,
+    "size": 166251,
     "file_count": 12
   },
   {
@@ -486,13 +486,13 @@
   },
   {
     "name": "litert",
-    "size": 125743,
-    "file_count": 38
+    "size": 116368,
+    "file_count": 35
   },
   {
     "name": "llvm-build",
-    "size": 418488605,
-    "file_count": 382
+    "size": 419663645,
+    "file_count": 383
   },
   {
     "name": "logilab",
@@ -521,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19549675,
+    "size": 19652075,
     "file_count": 19
   },
   {
@@ -536,8 +536,8 @@
   },
   {
     "name": "mutter",
-    "size": 28281840,
-    "file_count": 2147
+    "size": 28285649,
+    "file_count": 2148
   },
   {
     "name": "nasm",
@@ -606,12 +606,12 @@
   },
   {
     "name": "pefile_py3",
-    "size": 254018,
-    "file_count": 10
+    "size": 516311,
+    "file_count": 16
   },
   {
     "name": "perfetto",
-    "size": 4958722,
+    "size": 4934978,
     "file_count": 649
   },
   {
@@ -621,8 +621,8 @@
   },
   {
     "name": "pffft",
-    "size": 259774,
-    "file_count": 24
+    "size": 22901,
+    "file_count": 3
   },
   {
     "name": "private_membership",
@@ -676,8 +676,8 @@
   },
   {
     "name": "screen-ai",
-    "size": 5424050,
-    "file_count": 83
+    "size": 5424748,
+    "file_count": 84
   },
   {
     "name": "securemessage",
@@ -696,8 +696,8 @@
   },
   {
     "name": "skia",
-    "size": 3493421,
-    "file_count": 1223
+    "size": 3493234,
+    "file_count": 1222
   },
   {
     "name": "speech-dispatcher",
@@ -711,7 +711,7 @@
   },
   {
     "name": "spirv-headers",
-    "size": 558136,
+    "size": 560947,
     "file_count": 15
   },
   {
@@ -741,8 +741,8 @@
   },
   {
     "name": "tflite",
-    "size": 2000743,
-    "file_count": 568
+    "size": 1984761,
+    "file_count": 563
   },
   {
     "name": "tflite_support",
@@ -771,7 +771,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 37516540,
+    "size": 39626590,
     "file_count": 53
   },
   {
@@ -786,7 +786,7 @@
   },
   {
     "name": "vulkan-headers",
-    "size": 1537513,
+    "size": 1538556,
     "file_count": 23
   },
   {
@@ -796,12 +796,12 @@
   },
   {
     "name": "vulkan-utility-libraries",
-    "size": 2825071,
+    "size": 2827940,
     "file_count": 11
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8131414,
+    "size": 8126341,
     "file_count": 214
   },
   {
@@ -861,7 +861,7 @@
   },
   {
     "name": "zstd",
-    "size": 325306,
-    "file_count": 48
+    "size": 608848,
+    "file_count": 65
   }
 ]

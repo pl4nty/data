@@ -51,6 +51,7 @@ struct LOGICALLY_CONST EdgeRuntimeFeature;
 struct LOGICALLY_CONST EdgeFirstRunFeature;
 struct LOGICALLY_CONST EdgeCopilotFeature;
 struct LOGICALLY_CONST EdgeFeatureWithHoldout;
+struct LOGICALLY_CONST EdgeRuntimeFeatureWithHoldout;
 struct LOGICALLY_CONST EdgeFirstRunFeatureWithHoldout;
 
 namespace internal {
@@ -164,20 +165,9 @@ class LOGICALLY_CONST EdgeFeature : public Feature {
   //    wrappers with a coincidental state offset.
   static EdgeFeatureTraits GetTraits(const Feature& feature,
                                      void* tagged_state) {
-    // `EdgeFeature` is non-standard-layout (both `Feature` and `EdgeFeature`
-    // declare non-static members). TODO(crbug.com/40285259): Remove this
-    // `#pragma` once upstream also adds `-Wno-invalid-offsetof` to
-    // `cflags_objcc` (`.mm` builds) in `build/config/compiler/BUILD.gn`.
-#if defined(__clang__) || defined(__GNUC__)
-#pragma GCC diagnostic push
-#pragma GCC diagnostic ignored "-Winvalid-offsetof"
-#endif
     static constexpr uintptr_t kHeaderOffset = offsetof(EdgeFeature, header_);
     static constexpr uintptr_t kStateOffset =
         offsetof(EdgeFeature, edge_state_);
-#if defined(__clang__) || defined(__GNUC__)
-#pragma GCC diagnostic pop
-#endif
 
     // Ensures `header_` sits in the mapped memory between `Feature` and
     // `edge_state_` and keeps `kStateOffset` distinct from `DynamicFeature`.
@@ -222,13 +212,13 @@ class LOGICALLY_CONST EdgeFeature : public Feature {
   constexpr EdgeFeature(const char* feature_name,
                         FeatureState feature_default_state,
                         EdgeFeatureTraits traits,
-                        FeatureMacroHandshake handshake)
+                        FeatureMacroHandshake handshake,
+                        bool is_runtime_mutable = false)
       : Feature(feature_name,
                 TagEdgeFeatureStateStorage(feature_default_state, edge_state_),
                 handshake),
         header_{.cookie = kEdgeHeaderCookie, .traits = traits},
-        edge_state_{
-            MakeFeatureStateCacheInitialValue(/*is_runtime_mutable=*/false)} {
+        edge_state_{MakeFeatureStateCacheInitialValue(is_runtime_mutable)} {
     ValidateEdgeFeatureKind(traits.kind);
     ValidateEdgeCopilotAppType(traits.copilot_app_type);
   }
@@ -254,6 +244,7 @@ class LOGICALLY_CONST EdgeFeatureWithHoldoutBase : public EdgeFeature {
 
  private:
   friend struct base::EdgeFeatureWithHoldout;
+  friend struct base::EdgeRuntimeFeatureWithHoldout;
   friend struct base::EdgeFirstRunFeatureWithHoldout;
 
   constexpr EdgeFeatureWithHoldoutBase(const char* feature_name,
@@ -339,6 +330,7 @@ inline const Feature* GetEdgeFeatureHoldout(const Feature& feature) {
 // - EdgeFirstRunFeature: first-run session trial handling.
 // - EdgeCopilotFeature: features restricted to selected Copilot app processes.
 // - EdgeFeatureWithHoldout: ordinary features gated by a group holdout.
+// - EdgeRuntimeFeatureWithHoldout: runtime features gated by a group holdout.
 // - EdgeFirstRunFeatureWithHoldout: first-run features with a group holdout.
 // - EdgeTriggerFeature: experiment trigger recording; disabled by default.
 //
@@ -369,10 +361,22 @@ struct LOGICALLY_CONST EdgeCopilotFeature final : internal::EdgeFeature {
                                FeatureState feature_default_state,
                                CopilotAppType feature_copilot_app_type,
                                internal::FeatureMacroHandshake handshake)
+      : EdgeCopilotFeature(feature_name,
+                           feature_default_state,
+                           feature_copilot_app_type,
+                           /*is_runtime_mutable=*/false,
+                           handshake) {}
+
+  constexpr EdgeCopilotFeature(const char* feature_name,
+                               FeatureState feature_default_state,
+                               CopilotAppType feature_copilot_app_type,
+                               bool is_runtime_mutable,
+                               internal::FeatureMacroHandshake handshake)
       : EdgeFeature(feature_name,
                     feature_default_state,
                     {.copilot_app_type = feature_copilot_app_type},
-                    handshake) {
+                    handshake,
+                    is_runtime_mutable) {
     if (feature_copilot_app_type == CopilotAppType::kNone) {
       LOG(FATAL) << "BASE_COPILOT_FEATURE requires a non-kNone CopilotAppType.";
     }
@@ -388,6 +392,20 @@ struct LOGICALLY_CONST EdgeFeatureWithHoldout final
       : EdgeFeatureWithHoldoutBase(feature_name,
                                    feature_default_state,
                                    EdgeFeatureKind::kNormal,
+                                   holdout_feature,
+                                   handshake) {}
+};
+
+struct LOGICALLY_CONST EdgeRuntimeFeatureWithHoldout final
+    : internal::EdgeFeatureWithHoldoutBase {
+  constexpr EdgeRuntimeFeatureWithHoldout(
+      const char* feature_name,
+      FeatureState feature_default_state,
+      const Feature* holdout_feature,
+      internal::FeatureMacroHandshake handshake)
+      : EdgeFeatureWithHoldoutBase(feature_name,
+                                   feature_default_state,
+                                   EdgeFeatureKind::kRuntime,
                                    holdout_feature,
                                    handshake) {}
 };
@@ -570,6 +588,24 @@ class DynamicFeature final : public Feature {
                                     BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
                                     default_state, copilot_app_type)
 
+// Defines a Copilot feature restricted to `base::CopilotAppType::kUnifiedOnly`
+// whose state may be mutated at runtime via
+// `FeatureList::EnableRuntimeMutability`. Do not use this macro in header
+// files.
+#define BASE_COPILOT_RUNTIME_MUTABLE_FEATURE(feature, default_state,         \
+                                             copilot_app_type)               \
+  BASE_EDGE_FEATURE_INTERNAL_DEFINE(                                         \
+      EdgeCopilotFeature, feature, BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
+      default_state,                                                         \
+      []() {                                                                 \
+        static_assert(                                                       \
+            (copilot_app_type) == base::CopilotAppType::kUnifiedOnly,        \
+            "BASE_COPILOT_RUNTIME_MUTABLE_FEATURE requires "                 \
+            "base::CopilotAppType::kUnifiedOnly");                           \
+        return copilot_app_type;                                             \
+      }(),                                                                   \
+      /*is_runtime_mutable=*/true)
+
 // The only difference in behavior of runtime features vs features is that
 // runtime features will not cache the state of the feature on the first
 // IsEnabled() call. Not caching the state makes the IsEnabled() call more
@@ -617,6 +653,23 @@ class DynamicFeature final : public Feature {
   BASE_FEATURE_INTERNAL_GET_FEATURE_MACRO(               \
       __VA_ARGS__, BASE_RUNTIME_FEATURE_INTERNAL_3_ARGS, \
       BASE_RUNTIME_FEATURE_INTERNAL_2_ARGS)(__VA_ARGS__)
+
+// Like BASE_DECLARE_RUNTIME_FEATURE, but gated by a group holdout with the
+// same enablement and trigger semantics as BASE_DECLARE_FEATURE_WITH_HOLDOUT.
+//
+//   BASE_DECLARE_RUNTIME_FEATURE_WITH_HOLDOUT(kMyFeature);
+#define BASE_DECLARE_RUNTIME_FEATURE_WITH_HOLDOUT(feature) \
+  extern constinit const base::EdgeRuntimeFeatureWithHoldout feature
+
+// Defines a runtime feature with a name derived from its C++ identifier.
+// Define features in source files, not headers.
+//
+//   BASE_RUNTIME_FEATURE_WITH_HOLDOUT(kMyFeature,
+//       base::FEATURE_DISABLED_BY_DEFAULT, &kHoldoutFeature);
+#define BASE_RUNTIME_FEATURE_WITH_HOLDOUT(feature, default_state, holdout)    \
+  BASE_EDGE_FEATURE_INTERNAL_DEFINE(EdgeRuntimeFeatureWithHoldout, feature,   \
+                                    BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
+                                    default_state, holdout)
 
 // The first run features are non-runtime features, which are expected to
 // participate in the first run session trials. The trials for the first run
