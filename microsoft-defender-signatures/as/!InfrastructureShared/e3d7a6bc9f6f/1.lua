@@ -11,7 +11,7 @@ local l_0_1 = mp.GetProcessCommandLine(l_0_0)
 if l_0_1 == nil then
   return mp.CLEAN
 end
-local l_0_2 = l_0_1:match(" [%w._%+%-]+@([%w%.%-]+%.[%a]+)")
+local l_0_2 = l_0_1:match(" [%w._%+%-]+@([%w%.%-]+%.[%a][%a]+)")
 if l_0_2 == nil then
   return mp.CLEAN
 end

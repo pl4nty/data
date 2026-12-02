@@ -39,6 +39,7 @@ local l_0_6 = {
   lol = true,
   sbs = true,
   shop = true,
+  store = true,
   buzz = true,
   mom = true,
   stream = true,
@@ -59,7 +60,8 @@ local l_0_6 = {
   help = true,
   rocks = true,
   wtf = true,
-  zw = true
+  zw = true,
+  rip = true
 }
 
 local function l_0_7(l_1_0, l_1_1)

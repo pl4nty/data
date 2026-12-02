@@ -72,6 +72,9 @@ end
 if l_0_0 == nil then
   return mp.CLEAN
 end
+if string.find(l_0_0, "grep --color=auto -e ^patch_", 1, true) ~= nil then
+  return mp.CLEAN
+end
 local l_0_4 = 0
 local l_0_5 = {
   "mdatp",

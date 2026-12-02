@@ -82,6 +82,7 @@ local l_0_10 = {
   lol = true,
   sbs = true,
   shop = true,
+  store = true,
   buzz = true,
   xyz = true,
   stream = true,
@@ -102,7 +103,9 @@ local l_0_10 = {
   help = true,
   rocks = true,
   wtf = true,
-  zw = true
+  zw = true,
+  rip = true,
+  mom = true
 }
 
 local function l_0_11(l_5_0)

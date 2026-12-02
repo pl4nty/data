@@ -117,27 +117,25 @@ if mp.get_contextdata(mp.CONTEXT_DATA_SCANREASON) == mp.SCANREASON_ONOPEN then
     return mp.CLEAN
   end
   l_0_10 = string.lower(l_0_10)
-  if versioning.IsSampled(80000, false, false, false) == true then
-    if l_0_10 == "opencode.exe" then
-      return mp.CLEAN
-    end
-    local l_0_11 = mp.get_contextdata(mp.CONTEXT_DATA_PROCESS_PPID)
-    if l_0_11 ~= nil and l_0_11 ~= "" then
-      for l_0_12 = 0, 10 do
-        if MpCommon.DoesProcessHaveAttribute(l_0_11, "AIDiscovery:Agent") then
-          return mp.CLEAN
-        end
-        if l_0_12 == 10 then
-          break
-        end
-        local l_0_13 = mp.GetParentProcInfo(l_0_11)
-        if l_0_13 == nil or l_0_13.ppid == nil or l_0_13.ppid == "" then
-          break
-        end
-        l_0_11 = l_0_13.ppid
-        if l_0_13.image_path ~= nil and string.find(string.lower(l_0_13.image_path), "\\opencode%.exe$") ~= nil then
-          return mp.CLEAN
-        end
+  if l_0_10 == "opencode.exe" then
+    return mp.CLEAN
+  end
+  local l_0_11 = mp.get_contextdata(mp.CONTEXT_DATA_PROCESS_PPID)
+  if l_0_11 ~= nil and l_0_11 ~= "" then
+    for l_0_12 = 0, 10 do
+      if MpCommon.DoesProcessHaveAttribute(l_0_11, "AIDiscovery:Agent") then
+        return mp.CLEAN
+      end
+      if l_0_12 == 10 then
+        break
+      end
+      local l_0_13 = mp.GetParentProcInfo(l_0_11)
+      if l_0_13 == nil or l_0_13.ppid == nil or l_0_13.ppid == "" then
+        break
+      end
+      l_0_11 = l_0_13.ppid
+      if l_0_13.image_path ~= nil and string.find(string.lower(l_0_13.image_path), "\\opencode%.exe$") ~= nil then
+        return mp.CLEAN
       end
     end
   end
