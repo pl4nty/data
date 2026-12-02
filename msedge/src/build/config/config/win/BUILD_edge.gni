@@ -7,10 +7,10 @@ template("edge_overlay_config_win_compiler") {
   config(target_name) {
     forward_variables_from(invoker, "*", [])
 
-    # Debug component builds with full symbols (symbol_level=2) can generate
-    # PDBs that exceed the 8 GiB limit of the default 8192-byte page size.
-    # Override to use 16384 (16 GiB cap).
-    if (is_debug && is_component_build && symbol_level == 2) {
+    # Debug component builds with full symbols or on x64/ARM64 can generate PDBs
+    # that exceed 8 GiB, so use 16384-byte pages (16 GiB cap).
+    if (is_debug && is_component_build &&
+        (symbol_level == 2 || current_cpu == "arm64" || current_cpu == "x64")) {
       ldflags -= [ "/pdbpagesize:8192" ]
       ldflags += [ "/pdbpagesize:16384" ]
     }

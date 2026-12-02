@@ -56,6 +56,9 @@ $../../
 -testing/
 
 # --- Edge-authored paths without an "edge" component ---
++chrome/browser/copilot_app/telemetry/auth_request_sources.h
++chrome/browser/copilot_app/telemetry/native_auth_event_names.h
++chrome/browser/copilot_app/telemetry/native_auth_event_names.cc
 +chrome/installer/copilot_app/
 
 # --- Default deny (substring layer) ---

@@ -2,8 +2,6 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#if !defined(COMPONENT_BUILD)
-
 #include <Windows.h>
 
 #include <delayimp.h>
@@ -57,5 +55,3 @@ extern "C" const PfnDliHook __pfnDliNotifyHook2 = ElfDelayLoadNotifyHook;
 
 // Set the failure hook for this binary, to be called on delayload failures.
 extern "C" const PfnDliHook __pfnDliFailureHook2 = ElfDelayLoadFailureHook;
-
-#endif

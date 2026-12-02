@@ -296,10 +296,6 @@ inline EdgeFeatureTraits GetEdgeFeatureTraits(const Feature& feature) {
   return internal::EdgeFeature::GetTraits(feature, feature.tagged_state);
 }
 
-inline bool HasEdgeFeatureMetadata(const Feature& feature) {
-  return GetEdgeFeatureTraits(feature) != EdgeFeatureTraits();
-}
-
 inline bool IsEdgeFeatureOfKind(const Feature& feature, EdgeFeatureKind kind) {
   return GetEdgeFeatureTraits(feature).kind == kind;
 }
@@ -606,12 +602,17 @@ class DynamicFeature final : public Feature {
       }(),                                                                   \
       /*is_runtime_mutable=*/true)
 
-// The only difference in behavior of runtime features vs features is that
-// runtime features will not cache the state of the feature on the first
-// IsEnabled() call. Not caching the state makes the IsEnabled() call more
-// expensive, so only features that can change their state without browser
-// restart and are expected to participate in a runtime trials should be
+// Runtime features bypass `FeatureList::IsEnabled()` state caching and
+// `BASE_FEATURE_PARAM` / `BASE_FEATURE_ENUM_PARAM` static value caching so
+// state and parameter updates take effect without a browser restart. Bypassing
+// these caches makes lookups more expensive, so only features expected to
+// participate in runtime trials (e.g., ECS kill switches or CFRs) should be
 // declared as runtime features.
+//
+// Always use `BASE_RUNTIME_FEATURE` (or `BASE_RUNTIME_FEATURE_WITH_HOLDOUT`)
+// for Edge/ECS runtime-controlled features across browser and child processes.
+// Do NOT use upstream's `BASE_RUNTIME_MUTABLE_FEATURE`, which is restricted to
+// Chromium Finch `RuntimeFieldTrialOverrides` on the browser main sequence.
 
 // Provides a forward declaration for `kFeature` in a header file, e.g.
 //
