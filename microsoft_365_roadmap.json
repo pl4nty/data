@@ -1,10 +1,193 @@
 [
     {
-        "created": "2026-11-30T23:56:15",
-        "description": "<p>Meeting recordings and notes now automatically inherit your meeting\u2019s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward consistently. This also ensures that Copilot and agent responses based on transcripts accurately reflect the meeting\u2019s sensitivity, keeping confidential content protected end to end.</p>",
-        "id": 582254,
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>You can now use custom templates in Planner through shared and private channels in Microsoft Teams. This will let you create and publish a new template or reuse an existing template published to the channel.</p>",
+        "id": 582255,
         "locale": null,
-        "modified": "2026-11-30T23:56:15",
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "January CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "Planner"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                },
+                {
+                    "tagName": "Planner"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Planner: Custom templates in shared and private channels in Microsoft Teams"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365.</p>",
+        "id": 582253,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Filter by keyword in Planner now searches beyond task titles. Find tasks by task fields such as Labels, Bucket, Dates, Priority and custom fields, plus Notes, Checklists and Attachments. Matches are highlighted. Also available in My Day and My Tasks.</p>",
+        "id": 582252,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Planner"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Planner"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Planner: Search tasks by keyword across task fields, notes, checklists and attachments"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is presenting each screen, and layouts are optimized for rooms with one or two displays. This feature is available with Teams Rooms Pro.</p>",
+        "id": 582103,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "",
@@ -14,6 +197,1066 @@
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
             },
+            {
+                "tagName": "Android"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Android"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Advanced product search prepares and publishes product data for search in Microsoft Dynamics 365 Commerce. It combines product, variant, channel, and attribute relationships in headquarters to simplify search publishing. Administrators turn on the pipeline for selected legal entities and manage its synchronization and background processing.</p>\n<p>This enables faster product publishing and ensures seamless product search experience across all your channels.</p>\n<p>This contains significant performance improvements in the product updates flow from Commerce HQ to Azure Search index. This means your in-store teams and customers can see fresher, more consistent search results across channels\u2014whether they\u2019re shopping online or working with store associates. With less delay between product updates and search availability, you can create a smoother shopping experience and reduce the risk of missed sales opportunities.</p>",
+        "id": 582071,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "November CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Supply Chain Management"
+            },
+            {
+                "tagName": "Dynamics 365 Commerce"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Supply Chain Management"
+                },
+                {
+                    "tagName": "Dynamics 365 Commerce"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Commerce: Advanced product search"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization.</p>",
+        "id": 582069,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft 365 app"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft 365 app"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project\u2019s context and outputs to inform chat responses in the workspace, without copying those files.</p>",
+        "id": 582068,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft 365 app"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft 365 app"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>We're expanding the <strong>Invoke LLM</strong> action in Power Automate for desktop, enabling makers to incorporate AI-powered reasoning, content processing, and tool-based capabilities into their desktop flows.<br>\nMakers can connect to their preferred AI models, submit natural language prompts, process files, and use model-generated responses in subsequent automation steps. This enables organizations to combine AI-powered intelligence with traditional desktop automation.</p>\n<p><strong>What's new</strong></p>\n<ul>\n<li><strong>Bring your own model:</strong> Connect to models available through Microsoft Foundry or compatible OpenAI API endpoints. Choose models hosted in the cloud, on-premises, or locally on compatible devices.</li>\n<li><strong>Natural language prompting:</strong> Send instructions to the selected model to perform tasks such as interpreting information, classifying content, summarizing text, or generating responses.</li>\n<li><strong>File processing:</strong> Attach files to prompts for AI-powered document processing, information extraction, summarization, and OCR, depending on the selected model's capabilities.</li>\n<li><strong>Extend AI capabilities with tools:</strong> When using Microsoft Foundry, enable the model to access tools exposed through MCP servers available in Power Platform, including Work IQ. This allows models to retrieve information and interact with supported services as part of their execution.</li>\n<li><strong>Integration with desktop flows:</strong> Use model-generated responses in subsequent Power Automate for desktop actions, combining AI-powered processing with deterministic automation steps.</li>\n</ul>\n<p><strong>Supported models and requirements</strong><br>\nInvoke LLM supports models available through Microsoft Foundry and compatible OpenAI API endpoints. Customers configure their preferred model provider, connection, and model.<br>\nFile processing and tool-calling capabilities depend on the selected model and provider.</p>\n<p><strong>Data handling:</strong> Prompts and attached files are sent to the configured model endpoint. Customers should ensure their deployment meets their organization's security and data-handling requirements</p>",
+        "id": 582057,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "January CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Power Automate"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Power Automate"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Power Automate: Invoke LLM with expanded model and tool support in desktop flows"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp.</p>\n<p>Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content.</p>",
+        "id": 582054,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Mac"
+            },
+            {
+                "tagName": "Microsoft Clipchamp"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Mac"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Clipchamp"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Run and steer the financial close in Dynamics 365 Finance from one workspace, with a live view of close progress, risk by legal entity, task dependencies and blockers. Turn your existing close checklist into a period plan, choose which tasks are completed manually or by AI agents, and keep finance in control with role-based visibility and results you can review.</p>",
+        "id": 581966,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "April CY2027",
+        "publicPreviewDate": "March CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Finance"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Finance"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Finance: Financial Close Center"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p><strong>What's changing:</strong> Power Pages sites now appear in Monitor in the Power Platform admin center. Admins can track site health in the same place they already monitor apps, flows and agents. Each site shows three daily metrics with 30 days of history:</p>\n<ol>\n<li>Session count</li>\n<li>Average session duration</li>\n<li>Page load time (P75)</li>\n</ol>\n<p><strong>How this affects your organization:</strong><br>\nIT and Operations teams can view operational health metrics for Power Pages sites in one list, showing site type, environment, the three metrics and when the data was last refreshed.</p>\n<p>Selecting a site shows 30-day charts for each metric. This helps admins connect a change, such as a new deployment, to a rise in errors or slower page loads.<br>\nNothing is required to turn this on other than enabling tenant level analytics.</p>\n<p>Alerts and recommendations for Power Pages are planned for a later release.</p>\n<p><strong>What you can do to prepare:</strong><br>\nIn the Power Platform admin center, open Monitor and select Power Pages to review site health across your tenant.</p>",
+        "id": 581786,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "December CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Power Platform governance and administration"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Power Platform governance and administration"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Power Platform governance and administration: Operational health metrics for Power Pages sites in Power Platform Monitor"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p><strong>What's changing:</strong><br>\nMonitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You can edit the Data review period on an alert rule once it has been set. The rule is checked against hourly data and can fire each hour that its threshold is crossed. Admins can also switch the metric chart to an hourly view to see what happened over the last 24 hours. For example, if the success rate of an approval flow drops during the morning peak, admins hear about it within hours instead of the next day.</p>\n<p><strong>How this affects your organization:</strong></p>\n<p>Metrics and products supported in the Power Platform admin center:</p>\n<ol>\n<li>Canvas and code apps: time to interactive, app open success rate, data request latency and data request success rate</li>\n<li>Model-driven apps: app open success rate</li>\n<li>Cloud flows: success rate</li>\n<li>Copilot Studio agents: agent session success rate</li>\n</ol>\n<p>Metrics and products supported in the Microsoft 365 admin center:</p>\n<ol>\n<li>Copilot Managed Runtime apps: time to interactive, app open success rate, data request latency, data request success rate and app session count</li>\n</ol>\n<p>Limits: Low-latency rules apply to one resource each, with one hourly rule per resource per metric. In each experience, every tenant has up to 10 hourly rules. Hourly rules that are turned off still count toward the limit.</p>\n<p>These alert rules are not real time. Rules are checked hourly once data is available.</p>\n<p><strong>What you can do to prepare:</strong></p>\n<p>Pick the few resources where finding a problem the same day matters most.</p>\n<p>To create a rule for Power Platform assets, open Monitor in the Power Platform admin center, select a resource and choose + New alert rule. Pick a metric marked with the clock icon and set the Data review period to 1 hour.</p>\n<p>To create a rule for Copilot Managed Runtime apps, go to the Microsoft 365 admin center, click on Apps in the left navigation, then all Apps. Select your desired app from the list, click on \"Monitor\" in the resource pane, and then + New alert rule. Pick a metric and set Data review period to 1 hour.</p>\n<p>Learn more:<br>\nPower Platform: https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts</p>\n<p>Copilot Managed Runtime apps: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/visibility-monitoring?view=o365-worldwide</p>",
+        "id": 581785,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "November CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Power Platform governance and administration"
+            },
+            {
+                "tagName": "Microsoft 365 admin center"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Power Platform governance and administration"
+                },
+                {
+                    "tagName": "Microsoft 365 admin center"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p><strong>What's changing:</strong> Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for selected resources in OpenTelemetry (OTLP JSON) format. Admins can store the data in a location they manage and use it to:</p>\n<ol>\n<li>Keep history beyond Monitor's 30-day window</li>\n<li>Share insights with operations colleagues who don't have access to Monitor</li>\n<li>Combine Monitor data with other operational data in OpenTelemetry-compatible tools such as Datadog or Splunk</li>\n</ol>\n<p><strong>How this affects your organization:</strong><br>\nSupported resources: Power Apps (canvas, model-driven and code apps), Power Automate (cloud and desktop flows) and Copilot Studio agents and Copilot Managed Runtime apps.<br>\nWhat each request covers: one environment, resource type, and 1\u201310 resource IDs. Dates must be at least one day old and within the last 30 days.<br>\nWhat isn't included: Exports contain daily totals only, with no hourly, real-time or current-day data. Logs, recommendation text and triggered-alert records aren't included.<br>\nWho can export: Only tenant admins during the preview. Environment admins will be supported in a future release<br>\nWhat admins manage: Exports don't schedule themselves or deliver data anywhere. Your organization controls storage, scheduling, ingestion, retention and access to exported copies.</p>\n<p><strong>What you can do to prepare:</strong></p>\n<ol>\n<li>Turn on tenant-level analytics in the Power Platform admin center so that Monitor metrics are available.</li>\n<li>Decide where exported data will be stored, who can access it and how long it's kept.</li>\n<li>List the resource IDs you want to export and set up a regular export schedule.</li>\n</ol>",
+        "id": 581784,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "November CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Power Platform governance and administration"
+            },
+            {
+                "tagName": "Microsoft 365 admin center"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Power Platform governance and administration"
+                },
+                {
+                    "tagName": "Microsoft 365 admin center"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>This feature provides an EFSTA/EFR fiscal integration sample for implementation partners and developers connecting Store Commerce transactions to the Czech Republic's EET 2.0 electronic sales reporting model.</p>\n<p>The sample uses EFSTA's unified integration interfaces to prepare supported retail transaction information and process registration results within the Dynamics 365 Commerce fiscal integration framework. EFSTA EFR handles communication with the tax authority, including message signing and resubmission.</p>\n<p>The sample is intended as a starting point for a configured retail implementation, rather than a turnkey country localization.</p>",
+        "id": 581781,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "January CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Android"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Commerce"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Android"
+                },
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Commerce"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Commerce: Czech Republic EET 2.0 fiscal integration"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p><strong>What's changing:</strong> Power Platform Monitor alerts no longer have to reach your team only by email. A new \"When an alert fires\" trigger in the Power Platform for Admins V2 connector lets tenant admins build a Power Automate cloud flow that runs whenever an opted-in Monitor alert fires. The flow can send the alert details to any destination that has a connector. For example, it can post to a Microsoft Teams channel, send an SMS or create a work item. This way alerts reach the tools your team already uses.</p>\n<p><strong>How this affects your organization:</strong> Tenant admins can send a Monitor alert notification to a Teams channel, as a text message, or create a tracked work item with the triggered alert details already filled in. One flow can do several of these actions from the same alert.</p>\n<p><strong>What you can do to prepare:</strong><br>\nDecide where your team should respond to each type of alert.<br>\nIn Power Automate, create a cloud flow that uses the new trigger in the Power Platform for Admins V2 connector, then add the connector actions for your destinations.</p>\n<p>Learn more: https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts#route-alert-notifications-to-any-connector-backed-destination-preview</p>",
+        "id": 581767,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": "https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts#route-alert-notifications-to-any-connector-backed-destination-preview",
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "November CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Power Platform governance and administration"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Power Platform governance and administration"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Power Platform governance and administration: Route Monitor alert notifications to any connector backed destination"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Viva Engage is introducing support for inline images in discussion posts, making it easier to create rich, visually engaging conversations. Users will be able to insert images directly within the body of a post, alongside text, rather than having images appear only as attachments at the bottom.</p>",
+        "id": 581740,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Viva"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Viva"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Viva: Inline images in discussion posts"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your event ends, go back to its details in the Events app to create and publish highlights.</p>",
+        "id": 581727,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Teams: Share key moments from your large events with Event Highlights"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player.</p>",
+        "id": 580874,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Clipchamp"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Clipchamp"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Enhanced Addresses and Brands and Interests enrichments are now generally available in Dynamics 365 Customer Insights - Data. Enhanced Addresses helps improve the accuracy and completeness of customer address information, while Brands and Interests enriches customer profiles with insights into brand affinities and consumer interests. Together, these capabilities provide a richer understanding of customers to support segmentation and personalized engagement.</p>",
+        "id": 580486,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "Launched",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Customer Insights - Data"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Customer Insights - Data"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Customer Insights - Data: Enhanced Addresses and Brands and Interests enrichments"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Administrators can configure which tables and columns are visible to users when creating segments in Dynamics 365 Customer Insights - Data. By hiding irrelevant or unnecessary data, administrators can provide a more focused segmentation experience without removing the underlying data from the system.</p>\n<p>The Tables page in Customer Insights - Data allows you to select tables and use the \"Hide selected tables in insights\" to hide the table from the segment buildler. Similarly, you can click a table, select Columns, and choose specific columns in the table to show/hide from your marketing teams.</p>",
+        "id": 580484,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "Launched",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Customer Insights - Data"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Customer Insights - Data"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Customer Insights - Data: Simplify segment creation for marketers by hiding unwanted tables and columns"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>In construction, engineering, infrastructure, and facilities management, customers often withhold a percentage of each invoice, called retention or retainage, until the work is certified complete. Until now, Project Operations billed the full value of delivered work, so teams tracked retention outside the system.</p>\n<p>With AR retention, you can:</p>\n<p>Set a retention percentage on the project contract, a contract line, or a milestone. The most specific setting applies, so you can match what you negotiated with the customer.<br>\nWithhold retention when you invoice. For time and material and fixed-price work, the retention amount is deducted when the invoice is created. The invoice shows the gross amount, the retention withheld, and the net amount due now.<br>\nTrack and release held retention. Withheld amounts stay visible as held retention. When the customer certifies the work, release all held retention for a contract or contract line in one step, or select specific amounts, to create a retention release invoice.</p>\n<p>Tax is charged on the full amount on the original invoice, so the release invoice doesn't charge tax again. A change to the retention percentage applies to future invoices only. Retention doesn't apply to subscription billing, customer advances, or non-chargeable transactions.</p>\n<p>The feature is off by default, and an administrator turns it on.</p>",
+        "id": 579964,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2027",
+        "publicPreviewDate": "April CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Project Operations"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Project Operations"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Project Operations: Withhold and release retention on project invoices"
+    },
+    {
+        "created": "2026-12-01T23:59:32",
+        "description": "<p>Customers who are using both Dynamics 365 Contact Center and Microsoft Teams often find their representatives getting interrupted by an incoming voice conversation from other tool while they are in active conversation on one tool. Microsoft Teams presence sync will enable admins to sync the presence status between the two tools to prevent any such interruptions.</p>",
+        "id": 577886,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "November CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Contact Center"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Contact Center"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Contact Center: Microsoft Teams presence sync"
+    },
+    {
+        "created": "2026-11-30T23:56:15",
+        "description": "<p>Meeting recordings and notes now automatically inherit your meeting\u2019s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward consistently. This also ensures that Copilot and agent responses based on transcripts accurately reflect the meeting\u2019s sensitivity, keeping confidential content protected end to end.</p>",
+        "id": 582254,
+        "locale": null,
+        "modified": "2026-12-01T23:59:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
             {
                 "tagName": "GCC"
             },
@@ -36,6 +1279,9 @@
                 "tagName": "Mac"
             },
             {
+                "tagName": "Web"
+            },
+            {
                 "tagName": "Microsoft Teams"
             },
             {
@@ -44,9 +1290,6 @@
         ],
         "tagsContainer": {
             "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
                 {
                     "tagName": "GCC"
                 },
@@ -69,6 +1312,9 @@
                 },
                 {
                     "tagName": "Mac"
+                },
+                {
+                    "tagName": "Web"
                 }
             ],
             "products": [
@@ -1189,7 +2435,7 @@
         "description": "<p>Make presentations easier to see from anywhere in the room, even when you're not in a Teams meeting. On Microsoft Teams Rooms on Android with dual displays, content you share through an HDMI connection can now appear on both screens at once. You can start or stop showing your content on both screens from the room controls. Admins can use settings to manage how this works in their rooms.</p>",
         "id": 582052,
         "locale": null,
-        "modified": "2026-11-25T00:10:31",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "",
@@ -1231,7 +2477,7 @@
                 }
             ]
         },
-        "title": "Microsoft Teams: Show your shared content on both room displays"
+        "title": "Microsoft Teams: Share HDMI content on both room displays outside of meetings"
     },
     {
         "created": "2026-11-25T00:10:31",
@@ -2008,7 +3254,7 @@
         "description": "<p>We\u2019re enhancing the on-device admin settings experience for Teams Rooms on Android by improving information structure, organization and navigation. These updates make it easier for admins to find, understand, and adjust device settings directly from the console, improving overall usability and efficiency in room management.</p>",
         "id": 581965,
         "locale": null,
-        "modified": "2026-11-24T00:13:11",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "",
@@ -2017,6 +3263,15 @@
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
             },
             {
                 "tagName": "Android"
@@ -2032,6 +3287,15 @@
             "cloudInstances": [
                 {
                     "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
                 }
             ],
             "platforms": [
@@ -25293,9 +26557,9 @@
         "description": "<p>Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.</p>",
         "id": 570651,
         "locale": null,
-        "modified": "2026-10-19T23:15:15",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "September CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -39947,10 +41211,10 @@
         "description": "<p>Keep collaboration moving without disrupting the main discussion. Start and continue one-to-one or small-group conversations directly from a meeting to ask questions, coordinate next steps, share information, and collaborate in parallel while staying engaged in the conversation, reducing context switching and helping teams stay focused and productive.</p>",
         "id": 573156,
         "locale": null,
-        "modified": "2026-10-29T23:01:00",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2026",
-        "publicPreviewDate": "",
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -39988,7 +41252,7 @@
                 "tagName": "General Availability"
             },
             {
-                "tagName": "Targeted Release"
+                "tagName": "Preview"
             }
         ],
         "tagsContainer": {
@@ -40033,7 +41297,7 @@
                     "tagName": "General Availability"
                 },
                 {
-                    "tagName": "Targeted Release"
+                    "tagName": "Preview"
                 }
             ]
         },
@@ -44468,10 +45732,10 @@
         "description": "<p>With this feature, users get an out-of-the-box solution for translation services, so they don't need to bring their own web resources. Service representatives get updated feature usage with more configurations. They can tailor their conversations more accurately based on their existing skills and preferences. The feature is transparent yet modernized with new settings, making conversations easier to consume in a language of the representative's choice.</p>",
         "id": 573245,
         "locale": null,
-        "modified": "2026-10-14T23:01:02",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
-        "publicPreviewDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -48970,12 +50234,12 @@
         "description": "<p>Get answers without leaving search. As you type in the Teams search bar, you'll see an option to ask Copilot alongside search results. You can also select Ask Copilot from the search results page to turn your query into a Copilot conversation, helping you quickly find information, get answers, and ask follow-up questions in context.</p>",
         "id": 571299,
         "locale": null,
-        "modified": "2026-11-04T00:02:09",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -49227,9 +50491,9 @@
         "description": "<p>The Unified Classification Management Experience unifies every classifier in Microsoft Purview\u2014Sensitive Information Types (SITs), Exact Data Match (EDM), fingerprint SITs, and trainable classifiers\u2014into one place to discover, create, validate, and manage classifiers.</p>",
         "id": 570844,
         "locale": null,
-        "modified": "2026-10-30T22:08:34",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -50014,12 +51278,12 @@
         "description": "<p>Teams admins can access utilization analytics for Teams bookable desks on Teams Pro Management portal, similar to analytics provided for meeting rooms on the portal today. For utilization analytics to be enabled, a desk needs to have one or more peripheral device associated, and the desk needs to be licensed with Teams Shared Space license or Teams Shared Space - Single Space license.</p>",
         "id": 570648,
         "locale": null,
-        "modified": "2026-10-28T23:04:31",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -51668,12 +52932,12 @@
         "description": "<p>Copilot Chat will soon be available across chats, channels, calls, and meetings, helping users stay informed and catch up quickly.</p>",
         "id": 569214,
         "locale": null,
-        "modified": "2026-10-27T23:05:02",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "GCC"
@@ -53333,12 +54597,12 @@
         "description": "<p>With breakout room support, Teams Rooms on Android can be added to a breakout room and moved in and out of the main room making it easy for breakout session coordination.</p>",
         "id": 569447,
         "locale": null,
-        "modified": "2026-11-04T00:02:09",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -72227,9 +73491,9 @@
         "description": "<p>Data Lifecycle Management allows compliance admins to retain, review and delete content in M365 workloads.\u202fDeletion\u202fof content to adhere to compliance requirements, admins can set up Retention policies or labels.\u202fTo\u202fhelp\u202fprevent inadvertent data loss, M365 retention labels policies and M365 retention policies\u202fdo\u202fnot\u202fhard\u202fdelete content\u202fimmediately and keeps the data in Recycle Bins for\u202f93 days\u202ffor ODSP.\u202fHard delete\u202fitself is a very costly process as it\u202fopens\u202fMicrosoft to heavy legal implications in case of any data loss incident that may occur due to a misconfigured policy or regression.\u202fPriority Cleanup feature allows users to bypass retention,\u202fand eDiscovery holds to help customers comply to changing legal/compliance requirements\u202for manage data spillage\u202fscenarios.\u202fThis feature requires the ability\u202fto hard\u202fdelete specific files from the scoped locations.\u202f Ability to select hard delete configuration for a Priority cleanup policy for OneDrive and SharePoint content and skip recycle bins.</p>",
         "id": 561034,
         "locale": null,
-        "modified": "2026-11-24T00:13:11",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "March CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -83538,9 +84802,9 @@
         "description": "<p>Data Lifecycle Management allows compliance admins to retain, review and delete content in M365 workloads.\u202fDeletion\u202fof content to adhere to compliance requirements, admins can set up Retention policies or labels.\u202fTo\u202fhelp\u202fprevent inadvertent data loss, M365 retention labels policies and M365 retention policies\u202fdo\u202fnot\u202fhard\u202fdelete content\u202fimmediately and keeps the data in Recycle Bins for\u202f93 days\u202ffor ODSP.\u202fHard delete\u202fitself is a very costly process as it\u202fopens\u202fMicrosoft to heavy legal implications in case of any data loss incident that may occur due to a misconfigured policy or regression.\u202fPriority Cleanup feature allows users to bypass retention,\u202fand eDiscovery holds to help customers comply to changing legal/compliance requirements\u202for manage data spillage\u202fscenarios.\u202fThis feature requires the ability\u202fto hard\u202fdelete specific files from the scoped locations.\u202f Ability to select hard delete configuration for a Priority cleanup policy for OneDrive and SharePoint content and skip recycle bins.</p>",
         "id": 558343,
         "locale": null,
-        "modified": "2026-11-24T00:13:11",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "August CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -100345,73 +101609,6 @@
     },
     {
         "created": "2025-12-04T00:00:38",
-        "description": "IT admins can customize the message and privacy link used to notify implicitly or gain explicit consent from meeting participants for the use of recording, transcription during the meeting.",
-        "id": 536570,
-        "locale": null,
-        "modified": "2026-01-30T23:15:49",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Mac"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: Ability for IT admins to customize the user notification strings for recording and transcription "
-    },
-    {
-        "created": "2025-12-04T00:00:38",
         "description": "This feature provides additional languages support for AI generated audio overview of top 10 news items in the Viva Connections news reader experience. Additionally, if the SharePoint Knowledge Agent is available in a site, site pages and news posts will now have the AI audio summary experience.",
         "id": 535423,
         "locale": null,
@@ -106803,10 +108000,10 @@
         "description": "<p>The sharing panel in today\u2019s meetings is the default place for content discoverability and sharing.  New sharing panel UI is crafted with intent of modernising and simplifying default tasks such as window sharing, but also for easier discovery of sharing options and more discoverable file sharing.</p>",
         "id": 502520,
         "locale": null,
-        "modified": "2026-11-12T01:50:56",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
-        "publicPreviewDate": "",
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -106835,7 +108032,7 @@
                 "tagName": "General Availability"
             },
             {
-                "tagName": "Targeted Release"
+                "tagName": "Preview"
             }
         ],
         "tagsContainer": {
@@ -106871,7 +108068,7 @@
                     "tagName": "General Availability"
                 },
                 {
-                    "tagName": "Targeted Release"
+                    "tagName": "Preview"
                 }
             ]
         },
@@ -123016,55 +124213,6 @@
         "title": "Microsoft Copilot (Microsoft 365): Access Copilot Chat in your Microsoft 365 apps"
     },
     {
-        "created": "2025-06-13T22:15:41",
-        "description": "When a Teams Rooms on Windows is invited as a meeting presenter, the front-of-room display defaults to the attendee view. Presenters always have full control from the console, including green room and off-stage management, and can switch the front-of-room display to presenter view without impacting attendees. Available in Teams Rooms Pro.",
-        "id": 496368,
-        "locale": null,
-        "modified": "2026-01-30T23:15:49",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Teams and Surface Devices"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Teams and Surface Devices"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: Front-of-room view control for Town Hall and Webinar in Teams Rooms on Windows"
-    },
-    {
         "created": "2025-06-10T23:00:26",
         "description": "We are adding more functionality to offline mode in the new Outlook for Windows. You will now be able to add attachments while drafting your email without an internet connection. #newoutlookforwindows",
         "id": 496371,
@@ -131253,61 +132401,6 @@
         "title": "Microsoft Viva: Viva Learning - Ingestion logs in Viva Learning for SAP SuccessFactors"
     },
     {
-        "created": "2025-03-04T23:15:18",
-        "description": "Designer is now part of Copilot. Copilot Suggestions now brings you familiar Designer slide layout and presentation template suggestions in a vertical gallery, along with new capabilities.",
-        "id": 483882,
-        "locale": null,
-        "modified": "2026-01-30T20:30:28",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "April CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "PowerPoint"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                },
-                {
-                    "tagName": "PowerPoint"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "PowerPoint: Designer is now part of Copilot, enhanced with new template and slide Suggestions."
-    },
-    {
         "created": "2025-03-03T21:30:03",
         "description": "SharePoint agents' usage statistics would be aggregated across all SharePoint sites and available for the tenant admin persona.",
         "id": 480729,
@@ -135918,9 +137011,9 @@
         "description": "<p>This creates the ability to apply Retention to each SharePoint or OneDrive item based on when it was last accessed by a user. #copilotcontrolsystem</p>",
         "id": 472030,
         "locale": null,
-        "modified": "2026-10-13T23:01:05",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicDisclosureAvailabilityDate": "March CY2027",
         "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -136967,55 +138060,6 @@
             ]
         },
         "title": "Outlook: Prioritize my inbox by Copilot"
-    },
-    {
-        "created": "2024-12-02T19:15:05",
-        "description": "Enable the remediation of incompatible formulas and file links in formulas in Excel files after migration from other cloud platforms to Microsoft 365.",
-        "id": 470436,
-        "locale": null,
-        "modified": "2026-01-30T23:15:49",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Excel"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Excel"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Excel: Post-migration Excel remediation"
     },
     {
         "created": "2024-11-06T00:30:44",
@@ -139029,9 +140073,9 @@
         "description": "<div>Introducing the ability to define how long content captured by a Communication Compliance policy is retained. Microsoft Purview Communication Compliance provides the tools to help organizations detect regulatory compliance violations (e.g. SEC or FINRA), such as sensitive or confidential information, harassing or threatening language, and sharing of adult content. Built with privacy by design, usernames are pseudonymized by default, role-based access controls are built in, investigators are opted in by an admin, and audit logs are in place to help ensure user-level privacy. </div>",
         "id": 68688,
         "locale": null,
-        "modified": "2026-11-30T23:56:15",
+        "modified": "2026-12-01T23:59:32",
         "moreInfoLink": "https://docs.microsoft.com/en-us/microsoft-365/compliance/communication-compliance?view=o365-worldwide",
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",

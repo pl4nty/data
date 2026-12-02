@@ -1406,6 +1406,7 @@
             "EnableLiftTrigger": true,
             "EnableLocalizedAskFacilitator": true,
             "EnableLocalizedSuggestions": true,
+            "EnableMeetingEndEphemeralTranscript": true,
             "EnableMeetingQnaAdaptiveCardOnBotDialog": true,
             "EnableMeetingStateCheckFromCallConversationData": true,
             "EnableMeetingStateInitiatorValidation": true,
@@ -1433,6 +1434,7 @@
             "EnableStripUserQueryInClientMessage": true,
             "EnableSuppressTypingAfterSyntheticStep": true,
             "EnableTaskManagementOpenNotes": true,
+            "EnableTerminalTypingLifecycle": true,
             "EnableTrackingActiveCallRoster": true,
             "EnableUpdateThinkingOnError": true,
             "EnableUsingBotNameFromContext": true,
@@ -1561,20 +1563,6 @@
             "DynamicSkills": [
                 {
                     "Flight": "Microsoft.Teams.Augloop.GroupCopilot.enableDynamicSkillLoading",
-                    "IsEnabled": true
-                }
-            ],
-            "EOMTaskQualityEvals": [
-                {
-                    "Flight": "EnableEomTaskQualityEval",
-                    "IsEnabled": true
-                },
-                {
-                    "Flight": "EnableLiveNotesMeetingEndCapture",
-                    "IsEnabled": true
-                },
-                {
-                    "Flight": "EnableEomEvalV2",
                     "IsEnabled": true
                 }
             ],
@@ -2954,12 +2942,6 @@
                     "IsEnabled": true
                 }
             ],
-            "WeightedEOMScore": [
-                {
-                    "Flight": "UseWeightedEomScoring",
-                    "IsEnabled": false
-                }
-            ],
             "enableImageUnderstanding": [
                 {
                     "Flight": "enableImageUnderstanding",
@@ -2975,6 +2957,12 @@
             "enableLegacyPerOdslForwarding": [
                 {
                     "Flight": "TMC.enableLegacyPerOdslForwarding",
+                    "IsEnabled": true
+                }
+            ],
+            "enableMeetingEndEphemeralTranscript": [
+                {
+                    "Flight": "UPF.enableMeetingEndEphemeralTranscript",
                     "IsEnabled": true
                 }
             ],

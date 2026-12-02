@@ -60,6 +60,9 @@
                 "id": "Pixcraft.vscode-tjml"
             }
         },
+        "AndersLaublaubplusco.SitecoreHelixVisualStudioTemplates": {
+            "disallowInstall": true
+        },
         "AndrewBeletskiy.sort-css-rules": {
             "disallowInstall": true,
             "extension": {
@@ -337,7 +340,17 @@
                 "id": "ms-vscode.vscode-speech"
             }
         },
+        "GitlabBuddy.gb-vs": {
+            "disallowInstall": true
+        },
         "Greptile.greptile-vscode": true,
+        "HZC.KostalCodeProjectDevelopmentPlatform": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "KCDP",
+                "id": "Kcodedevelopment.KostalCodeDevelopmentPlatform"
+            }
+        },
         "HaaLeo.vscode-stylint": {
             "disallowInstall": true,
             "extension": {
@@ -346,6 +359,9 @@
             }
         },
         "HookyQR.beautify": true,
+        "HoussemSlimani.Snowflake-syntax-highlight": {
+            "disallowInstall": true
+        },
         "HuggingFace.huggingface-vscode": true,
         "IBM.XMLLanguageSupport": {
             "disallowInstall": true,
@@ -885,6 +901,9 @@
             }
         },
         "WhenSunset.chatgpt-china": true,
+        "WonkyStudio.hackatime": {
+            "disallowInstall": true
+        },
         "X4CodeComplete.x4codecomplete": {
             "disallowInstall": true,
             "extension": {
@@ -1188,6 +1207,9 @@
                 "id": "brano.bikkuri-theme"
             }
         },
+        "breberaf.snowflake": {
+            "disallowInstall": true
+        },
         "buhlerplctools.gcpro-macro-language": {
             "disallowInstall": true,
             "extension": {
@@ -1422,6 +1444,13 @@
             }
         },
         "edge-security.osconfig": true,
+        "edgemodders.reddeck": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "EDGEdeck",
+                "id": "edgemodders.edgedeck"
+            }
+        },
         "efbenson.scad": {
             "disallowInstall": true,
             "extension": {
@@ -1514,6 +1543,9 @@
                 "displayName": "OpenTofu (official)",
                 "id": "OpenTofu.vscode-opentofu"
             }
+        },
+        "garytyler.darcula-pycharm": {
+            "disallowInstall": true
         },
         "gencay.vscode-chatgpt": {
             "disallowInstall": true,
@@ -1664,6 +1696,13 @@
             "extension": {
                 "displayName": "Devolutions PowerShell Universal",
                 "id": "devolutionsinc.devolutions-powershell-universal"
+            }
+        },
+        "itemcoder.iextlibraries": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "Storm Parity",
+                "id": "itemcoder.storm-parity"
             }
         },
         "itmcdev.db-extension-pack": true,
@@ -1885,11 +1924,28 @@
         "logerfo.cd-repo": true,
         "lone17.lone-vscode-pets": true,
         "lonefy.vscode-JS-CSS-HTML-formatter": true,
+        "lucono.karma-test-explorer": {
+            "disallowInstall": true
+        },
         "lvjiaxuan.eslint-disable": {
             "disallowInstall": true,
             "extension": {
                 "displayName": "ESLint Disable",
                 "id": "lvjiaxuan.vscode-eslint-disable"
+            }
+        },
+        "macdara.clear-resume": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "cornerman",
+                "id": "macdara.cornerman"
+            }
+        },
+        "macdara.session-compass": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "Questlog",
+                "id": "macdara.questlog"
             }
         },
         "magneet.talkgrammar": {
@@ -2077,6 +2133,13 @@
             "extension": {
                 "displayName": "GitHub Copilot upgrade",
                 "id": "ms-dotnettools.upgrade-agent"
+            }
+        },
+        "ms-dotnettools.vscode-dotnet-pack": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "C#",
+                "id": "ms-dotnettools.csharp"
             }
         },
         "ms-dotnettools.vscodeintellicode-csharp": {
@@ -2292,6 +2355,9 @@
                 "id": "iarsystems.iar-build"
             }
         },
+        "ppgee.gitlab-mr-notice-vscode": {
+            "disallowInstall": true
+        },
         "prettier.prettier-vscode": {
             "disallowInstall": true,
             "extension": {
@@ -2390,6 +2456,13 @@
         "robole.markdown-shortcuts": true,
         "robole.marky-dynamic": true,
         "robole.marky-markdown": true,
+        "roychemo.claude-multi-account": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "Billable: Claude Code accounts and cost per client",
+                "id": "roychemo.billable"
+            }
+        },
         "rstack.rslint": {
             "disallowInstall": true,
             "extension": {
@@ -2708,6 +2781,9 @@
         "vknabel.vscode-lithia": true,
         "vknabel.vscode-swiftformat": true,
         "vknabel.vscode-swiftlint": true,
+        "vsciot-vscode.azure-iot-edge": {
+            "disallowInstall": true
+        },
         "vsciot-vscode.azure-iot-tools": true,
         "vsciot-vscode.vscode-arduino": true,
         "vsciot-vscode.vscode-iot-device-cube": true,
@@ -2774,6 +2850,13 @@
             "extension": {
                 "displayName": "Cucumber feature JSON formatter",
                 "id": "XavierLeTohic.cucumber-feature-json-formatter"
+            }
+        },
+        "xnervwang.claude-code-extras": {
+            "disallowInstall": true,
+            "extension": {
+                "displayName": "Claude Code Plus",
+                "id": "xnervwang.claude-code-plus"
             }
         },
         "xulbux.theme-xulbux-neon-pro": {
