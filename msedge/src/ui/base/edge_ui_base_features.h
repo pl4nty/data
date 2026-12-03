@@ -310,7 +310,6 @@ COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FEATURE(kVisualRejuvMenuFontSize);
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FEATURE(kVisualRejuvVerticalTabs);
-COMPONENT_EXPORT(UI_BASE_FEATURES) BASE_DECLARE_FEATURE(kVisualRejuvRounding);
 // If activated, infobar will not split SidePane and toolbar. It will stay above
 // content. Also removes the separator line between sidebar and toolbar.
 COMPONENT_EXPORT(UI_BASE_FEATURES) BASE_DECLARE_FEATURE(kVisualRejuvSidePane);
@@ -332,6 +331,9 @@ COMPONENT_EXPORT(UI_BASE_FEATURES)
 extern const base::FeatureParam<bool> kSemanticNonColorTokensForP2Surfaces;
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 extern bool IsSemanticNonColorTokensForP2SurfacesEnabled();
+
+COMPONENT_EXPORT(UI_BASE_FEATURES)
+BASE_DECLARE_FEATURE(kOpacityAwareBubbleShadowBounds);
 
 // Enum for MAI design system theme configuration
 enum class SemanticTheme : int {

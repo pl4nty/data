@@ -150367,6 +150367,104 @@
     "platform": "Windows x86"
   },
   {
+    "name": "Microsoft Edge/160.0.4438.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4438.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4438.0-canary/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4438.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4439.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4439.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4439.0-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4439.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4439.0-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4439.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4439.0-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4439.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4439.0-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4439.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4439.0-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4439.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4440.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4440.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4440.0-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4440.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4440.0-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4440.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4440.0-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4440.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4440.0-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4440.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4440.0-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4440.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "74.1.96.24",
@@ -201992,6 +202090,20 @@
     "platform": null
   },
   {
+    "name": "Partner Center/2026.12.02.1/MuPDF-1.24.10-source.zip",
+    "product": "Partner Center",
+    "release": "2026.12.02.1",
+    "dependency": "MuPDF-1.24.10-source",
+    "platform": null
+  },
+  {
+    "name": "Partner Center/2026.12.02.1/PyMuPDF-1.24.13-source.zip",
+    "product": "Partner Center",
+    "release": "2026.12.02.1",
+    "dependency": "PyMuPDF-1.24.13-source",
+    "platform": null
+  },
+  {
     "name": "Pdf Previewer Lib/1.0/pdfium.zip",
     "product": "Pdf Previewer Lib",
     "release": "1.0",
@@ -202058,6 +202170,20 @@
     "name": "Power Automate/2.72/Third Party Notices.txt",
     "product": "Power Automate",
     "release": "2.72",
+    "dependency": "Third Party Notices",
+    "platform": null
+  },
+  {
+    "name": "Power Automate/2.75/FFmpeg-8.1.2.zip",
+    "product": "Power Automate",
+    "release": "2.75",
+    "dependency": "FFmpeg-8.1.2",
+    "platform": null
+  },
+  {
+    "name": "Power Automate/2.75/Third Party Notices.txt",
+    "product": "Power Automate",
+    "release": "2.75",
     "dependency": "Third Party Notices",
     "platform": null
   },

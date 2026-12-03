@@ -76,12 +76,12 @@
   },
   {
     "name": "blink",
-    "size": 34549400,
-    "file_count": 4102
+    "size": 34579255,
+    "file_count": 4103
   },
   {
     "name": "boringssl",
-    "size": 82166,
+    "size": 82424,
     "file_count": 15
   },
   {
@@ -151,7 +151,7 @@
   },
   {
     "name": "dawn",
-    "size": 128397752,
+    "size": 128464173,
     "file_count": 19388
   },
   {
@@ -161,7 +161,7 @@
   },
   {
     "name": "depot_tools",
-    "size": 5515256,
+    "size": 5518309,
     "file_count": 64
   },
   {
@@ -241,8 +241,8 @@
   },
   {
     "name": "ffmpeg",
-    "size": 101839615,
-    "file_count": 11916
+    "size": 101818439,
+    "file_count": 11907
   },
   {
     "name": "flac",
@@ -316,7 +316,7 @@
   },
   {
     "name": "hunspell",
-    "size": 3929587,
+    "size": 3929623,
     "file_count": 87
   },
   {
@@ -376,7 +376,7 @@
   },
   {
     "name": "jni_zero",
-    "size": 30367,
+    "size": 30554,
     "file_count": 2
   },
   {
@@ -391,7 +391,7 @@
   },
   {
     "name": "lens_server_proto",
-    "size": 75190,
+    "size": 75618,
     "file_count": 47
   },
   {
@@ -401,8 +401,8 @@
   },
   {
     "name": "libc++",
-    "size": 12994505,
-    "file_count": 1848
+    "size": 12884037,
+    "file_count": 1829
   },
   {
     "name": "libc++abi",
@@ -486,8 +486,8 @@
   },
   {
     "name": "litert",
-    "size": 116368,
-    "file_count": 35
+    "size": 137668,
+    "file_count": 42
   },
   {
     "name": "llvm-build",
@@ -521,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19652075,
+    "size": 19653611,
     "file_count": 19
   },
   {
@@ -600,18 +600,13 @@
     "file_count": 158
   },
   {
-    "name": "opus",
-    "size": 141487,
-    "file_count": 7
-  },
-  {
     "name": "pefile_py3",
     "size": 516311,
     "file_count": 16
   },
   {
     "name": "perfetto",
-    "size": 4935305,
+    "size": 4942156,
     "file_count": 649
   },
   {
@@ -696,8 +691,8 @@
   },
   {
     "name": "skia",
-    "size": 3493234,
-    "file_count": 1222
+    "size": 3495335,
+    "file_count": 1218
   },
   {
     "name": "speech-dispatcher",
@@ -741,8 +736,8 @@
   },
   {
     "name": "tflite",
-    "size": 1984761,
-    "file_count": 563
+    "size": 2005227,
+    "file_count": 569
   },
   {
     "name": "tflite_support",
@@ -771,7 +766,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 39629418,
+    "size": 39630572,
     "file_count": 53
   },
   {
@@ -801,7 +796,7 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8127701,
+    "size": 8091042,
     "file_count": 214
   },
   {
