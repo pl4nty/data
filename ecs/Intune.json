@@ -650,6 +650,7 @@
             "AzMonBGServiceFSICoreEnabled": true,
             "BatchAzMonBGServiceFSICoreEnabled": true,
             "DeviceConfigurationPolicyStatusSummary": true,
+            "EnableManagedVnetADFJob": "[\"ALL\"]",
             "ExportReportKustoFailureClassificationEnabled": true,
             "ExportReportQueryFanoutEnabled": true,
             "HardwareConfigLogging": true,
@@ -1290,6 +1291,7 @@
     },
     "UX_TenantSetup": {
         "FlightingV2": {
+            "APv2EnableAssociatedDeviceCustomName": true,
             "AllowOOBEUpdatesUX": true,
             "EnableADEScopeTagBypass": true,
             "EnableAllowOOBEUpdatesUX": true,

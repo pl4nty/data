@@ -261,6 +261,7 @@
         "EnableLlmProxyEnterpriseUsage": true,
         "EnableLlmProxyForConsumerUsers": true,
         "EnableLlmProxyGeographyAuthorization": true,
+        "EnableLlmProxyGeographyFallback": true,
         "EnableLlmProxyModelProviderFiltering": true,
         "EnableLlmProxyToolCallBuckets": true,
         "EnablePassportForLlmApi": true,
@@ -913,10 +914,13 @@
                 "runtime_id": "gpt-6-astra"
             }
         ],
-        "PurviewContentFilteringTimeoutMilliseconds": 1500,
-        "PurviewInheritanceTimeoutMilliseconds": 2000,
-        "PurviewProcessContentTimeoutMilliseconds": 1500,
-        "PurviewProtectionScopesTimeoutMilliseconds": 2000,
+        "PurviewContentFilteringTimeoutMilliseconds": 5000,
+        "PurviewInheritanceTimeoutMilliseconds": 30000,
+        "PurviewProcessContentLargeTimeoutMilliseconds": 30000,
+        "PurviewProcessContentMediumTimeoutMilliseconds": 30000,
+        "PurviewProcessContentSmallTimeoutMilliseconds": 5000,
+        "PurviewProcessContentTimeoutMilliseconds": 5000,
+        "PurviewProtectionScopesTimeoutMilliseconds": 5000,
         "ScenarioIdMappings": [
             {
                 "appId": "c0ab8ce9-e9a0-42e7-b064-33d422df41f1",

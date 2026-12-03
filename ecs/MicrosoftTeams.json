@@ -453,6 +453,7 @@
                 "enableFreemiumCapabilityStatusChecking": true,
                 "enableFreemiumCheckingForNonFreeLicense": false,
                 "enableFreemiumLicenseExtension": false,
+                "enableGuestRecapHomeLicenseCheck": false,
                 "enableIWTrialLicense": true,
                 "enableLFTStoreProviderEligibilityWithSettingsStore": true,
                 "enableLeftoverApiMigrationToMsGraph": true,
@@ -6880,6 +6881,35 @@
                         "295df943-90ea-4ad2-951d-69ee21a0fa6c",
                         "1356550a-e4dc-4d45-8d16-1d878b52a7fb",
                         "e17ccf2e-de34-4c72-aba9-4282eb2811f6"
+                    ]
+                },
+                {
+                    "Reason": "Pause Teams app PROD version 1449/1.0.94.2026381202 for all ipphones and lcp",
+                    "StartDate": "2026-12-02",
+                    "UpdateIds": [
+                        "60cf8bd5-e7c8-4c82-8854-1f626240e6bb",
+                        "f6158438-698c-42d4-8fc8-240bfe097a24",
+                        "fc0e8788-7443-48bc-a7e9-ef4f9167316e",
+                        "9feb5d91-2c92-4471-acb8-c5b315bc12f6",
+                        "0f6e8874-bb31-48de-aecc-85417d1f66e3",
+                        "9ff2e136-9c70-439c-85a4-1aae30713c9c",
+                        "e52cef1f-bd7b-47dc-955e-3e34010efee9",
+                        "58c3658a-c12d-43f8-969c-4fba896b825e",
+                        "d4a8f9ee-ee0c-47fb-bc75-433b9a92cb8c",
+                        "16025534-c118-4b5b-a82f-7e6a41279486",
+                        "48a2247a-d8f2-4fa7-8194-f931721e5e10",
+                        "d506a272-a8fa-438a-8a0d-b1ce2a7a8902",
+                        "e94b580f-4f18-40ca-9738-74cedd0fc417",
+                        "7e2d96d3-9683-492c-8819-f9ee4da34e56",
+                        "b0bf7b14-5df7-40c3-84fc-ce47bde50ba1",
+                        "5dd66efe-16c1-423b-acb9-a588a2b3091f",
+                        "782b639e-2d70-452e-9dc2-8e783decc7b1",
+                        "df447352-7bc3-4232-9290-454272f1dd2e",
+                        "e44e05c8-8664-44ac-89f3-7eebdff2905a",
+                        "9d05c4e4-84f5-4067-8c1f-c57e4500796b",
+                        "87360ca9-d85f-45ac-a80c-cc8ded81a83f",
+                        "ecb31953-eb27-4a36-b617-17bc48bab6d6",
+                        "40e99777-c538-4a27-9c0c-8cca29d6c2fc"
                     ]
                 }
             ]
