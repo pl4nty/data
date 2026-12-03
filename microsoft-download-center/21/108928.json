@@ -1,0 +1,59 @@
+{
+    "error": "",
+    "downloadTitle": "PIX 2612.02",
+    "downloadDescription": "PIX 2612.02",
+    "downloadFile": [
+        {
+            "isPrimary": "True",
+            "name": "PIX-2612.02-Installer-ARM64.exe",
+            "url": "https://download.microsoft.com/download/d0c31be7-1fad-4c0c-965f-31b10becda44/PIX-2612.02-Installer-ARM64.exe",
+            "size": "186748976",
+            "version": "PIX 2612.02",
+            "datePublished": "12/2/2026 4:41:51 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "PIX-2612.02-Installer-x64.exe",
+            "url": "https://download.microsoft.com/download/d0c31be7-1fad-4c0c-965f-31b10becda44/PIX-2612.02-Installer-x64.exe",
+            "size": "474012016",
+            "version": "PIX 2612.02",
+            "datePublished": "12/2/2026 4:41:51 PM"
+        }
+    ],
+    "localeDropdown": [
+        {
+            "cultureCode": "en-us",
+            "name": "English"
+        }
+    ],
+    "detailsSection": "PIX 2612.02",
+    "detailsSection_kbArticles": {
+        "link": "http://support.microsoft.com/kb/",
+        "name": ""
+    },
+    "detailsSection_securityBulletins": {
+        "link": "http://technet.microsoft.com/en-us/security/Bulletin/",
+        "name": ""
+    },
+    "detailsSection_file_version": "PIX 2612.02",
+    "detailsSection_file_name": [
+        "PIX-2612.02-Installer-ARM64.exe",
+        "PIX-2612.02-Installer-x64.exe"
+    ],
+    "detailsSection_file_size": [
+        "178.1 MB",
+        "452.1 MB"
+    ],
+    "detailsSection_file_date": "12/2/2026",
+    "systemRequirementsSection": "Windows 10 or 11",
+    "systemRequirementsSection_supportedOS": [
+        "Windows 10",
+        "Windows 11"
+    ],
+    "installInstructionSection": "Download and run the installer, then follow its instructions.",
+    "relatedResourcesSection": [],
+    "locale": "en-us",
+    "detailsId": "108928",
+    "downloadPreload": true,
+    "enableMorayDropdown": false
+}
