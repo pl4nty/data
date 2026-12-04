@@ -149618,6 +149618,48 @@
     "platform": "Android arm64"
   },
   {
+    "name": "Microsoft Edge/159.0.4402.43-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.43-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.43-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.43-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.43-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.43-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.43-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.43-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.43-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.43-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.43-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.43-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
     "name": "Microsoft Edge/159.0.4402.5-NA/iOS arm64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "159.0.4402.5-NA",
@@ -150666,6 +150708,27 @@
     "release": "160.0.4442.0-NA",
     "dependency": "chromium",
     "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4442.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4442.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4442.0-canary/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4442.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
   },
   {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
@@ -197008,6 +197071,27 @@
     "platform": "macOS"
   },
   {
+    "name": "Microsoft Electron/43.9.1@480f4fff/Linux/microsoft-electron-v43.9.1-480f4fff6d84874a5eb068f3def10baa2bcf9cf9-linux.tgz",
+    "product": "Microsoft Electron",
+    "release": "43.9.1@480f4fff",
+    "dependency": "microsoft-electron-v43.9.1-480f4fff6d84874a5eb068f3def10baa2bcf9cf9-linux",
+    "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/43.9.1@480f4fff/Windows/microsoft-electron-v43.9.1-480f4fff6d84874a5eb068f3def10baa2bcf9cf9-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "43.9.1@480f4fff",
+    "dependency": "microsoft-electron-v43.9.1-480f4fff6d84874a5eb068f3def10baa2bcf9cf9-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/43.9.1@480f4fff/macOS/microsoft-electron-v43.9.1-480f4fff6d84874a5eb068f3def10baa2bcf9cf9-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "43.9.1@480f4fff",
+    "dependency": "microsoft-electron-v43.9.1-480f4fff6d84874a5eb068f3def10baa2bcf9cf9-mac",
+    "platform": "macOS"
+  },
+  {
     "name": "Microsoft Electron/44.0.0@5439f381/Linux/microsoft-electron-v44.0.0-5439f3815a7e516a227ec279d2c91e82a4a55fd2-linux.tgz",
     "product": "Microsoft Electron",
     "release": "44.0.0@5439f381",
@@ -197572,6 +197656,27 @@
     "product": "Microsoft Electron",
     "release": "45.6.0@6d20447e",
     "dependency": "microsoft-electron-v45.6.0-6d20447e2baf86e938926077538b495f72a55819-mac",
+    "platform": "macOS"
+  },
+  {
+    "name": "Microsoft Electron/45.6.1@a0c252ee/Linux/microsoft-electron-v45.6.1-a0c252eecaddf854380a72082ff2775057ca420e-linux.tgz",
+    "product": "Microsoft Electron",
+    "release": "45.6.1@a0c252ee",
+    "dependency": "microsoft-electron-v45.6.1-a0c252eecaddf854380a72082ff2775057ca420e-linux",
+    "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/45.6.1@a0c252ee/Windows/microsoft-electron-v45.6.1-a0c252eecaddf854380a72082ff2775057ca420e-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "45.6.1@a0c252ee",
+    "dependency": "microsoft-electron-v45.6.1-a0c252eecaddf854380a72082ff2775057ca420e-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/45.6.1@a0c252ee/macOS/microsoft-electron-v45.6.1-a0c252eecaddf854380a72082ff2775057ca420e-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "45.6.1@a0c252ee",
+    "dependency": "microsoft-electron-v45.6.1-a0c252eecaddf854380a72082ff2775057ca420e-mac",
     "platform": "macOS"
   },
   {
@@ -280308,6 +280413,34 @@
     "platform": "linux-arm64"
   },
   {
+    "name": "cirrus-otel-collector/0.166.1/linux-amd64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "cirrus-otel-collector/0.166.1/linux-amd64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "cirrus-otel-collector/0.166.1/linux-arm64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "cirrus-otel-collector/0.166.1/linux-arm64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-arm64"
+  },
+  {
     "name": "com.ibm.wala.util/1.5.7/1.5.7.zip",
     "product": "com.ibm.wala.util",
     "release": "1.5.7",
@@ -286135,6 +286268,174 @@
     "name": "opentelemetry-collector-internal/0.166.0/linux-arm64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
     "product": "opentelemetry-collector-internal",
     "release": "0.166.0",
+    "dependency": "github.com_hashicorp_serf_coordinate_v0.10.4",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_consul_api_v1.34.5.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_consul_api_v1.34.5",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_errwrap_v1.1.0.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-cleanhttp_v0.5.2",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_go-immutable-radix_v1.3.1.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-immutable-radix_v1.3.1",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_go-multierror_v1.1.1.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-multierror_v1.1.1",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_go-retryablehttp_v0.7.8.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-retryablehttp_v0.7.8",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_go-rootcerts_v1.0.2.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-rootcerts_v1.0.2",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_golang-lru_simplelru_v1.0.2.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_simplelru_v1.0.2",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-amd64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_serf_coordinate_v0.10.4",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_consul_api_v1.34.5.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_consul_api_v1.34.5",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_errwrap_v1.1.0.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-cleanhttp_v0.5.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_go-immutable-radix_v1.3.1.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-immutable-radix_v1.3.1",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_go-multierror_v1.1.1.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-multierror_v1.1.1",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_go-retryablehttp_v0.7.8.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-retryablehttp_v0.7.8",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_go-rootcerts_v1.0.2.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-rootcerts_v1.0.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_golang-lru_simplelru_v1.0.2.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_simplelru_v1.0.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.166.1/linux-arm64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.166.1",
     "dependency": "github.com_hashicorp_serf_coordinate_v0.10.4",
     "platform": "linux-arm64"
   },
@@ -292904,6 +293205,174 @@
     "name": "otelcol-acsa/0.166.0/linux-arm64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
     "product": "otelcol-acsa",
     "release": "0.166.0",
+    "dependency": "github.com_hashicorp_serf_coordinate_v0.10.4",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_consul_api_v1.34.5.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_consul_api_v1.34.5",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_errwrap_v1.1.0.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-cleanhttp_v0.5.2",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_go-immutable-radix_v1.3.1.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-immutable-radix_v1.3.1",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_go-multierror_v1.1.1.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-multierror_v1.1.1",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_go-retryablehttp_v0.7.8.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-retryablehttp_v0.7.8",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_go-rootcerts_v1.0.2.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-rootcerts_v1.0.2",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_golang-lru_v1.0.2.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v1.0.2",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-amd64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_serf_coordinate_v0.10.4",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_consul_api_v1.34.5.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_consul_api_v1.34.5",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_errwrap_v1.1.0.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-cleanhttp_v0.5.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_go-immutable-radix_v1.3.1.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-immutable-radix_v1.3.1",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_go-multierror_v1.1.1.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-multierror_v1.1.1",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_go-retryablehttp_v0.7.8.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-retryablehttp_v0.7.8",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_go-rootcerts_v1.0.2.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-rootcerts_v1.0.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_golang-lru_v1.0.2.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v1.0.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
+    "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20261016150620-df630b26e78a",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.166.1/linux-arm64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
+    "product": "otelcol-acsa",
+    "release": "0.166.1",
     "dependency": "github.com_hashicorp_serf_coordinate_v0.10.4",
     "platform": "linux-arm64"
   },
