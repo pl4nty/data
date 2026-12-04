@@ -1377,7 +1377,6 @@
             "EnableAdaptiveCardOnBotDialog": true,
             "EnableAdaptiveCardOnNotificationCallback": true,
             "EnableAgendaAdaptiveCardOnBotDialog": true,
-            "EnableAgentBiResponseTriggerAttribution": false,
             "EnableAsyncVisualInsightsArtifactStorage": true,
             "EnableAuditEventForProactiveMessages": true,
             "EnableAuthzCheckForConversationData": true,
@@ -2449,6 +2448,11 @@
                 }
             ],
             "Orchestrator": [
+                {
+                    "Flight": "ChannelAgent.MaxSkillRegistryCapacity",
+                    "IsEnabled": true,
+                    "Value": "256"
+                },
                 {
                     "Flight": "enableOrchestratorModelConfigInResponse",
                     "IsEnabled": false

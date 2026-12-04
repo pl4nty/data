@@ -1162,7 +1162,8 @@
             "ExplorerAppDeploymentOverview": true,
             "ExplorerAppFailedCount": true,
             "ExplorerMobileAppStatusDetails": true,
-            "ExplorerVppLicensesStatus": true
+            "ExplorerVppLicensesStatus": true,
+            "IosDdmAvail": true
         }
     },
     "UX_CloudPki": {

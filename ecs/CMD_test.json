@@ -1731,6 +1731,8 @@
         "RDAgentBootLoaderStoppedSnapshotHealth": true,
         "RMSAlwaysTurnOnPaging": true,
         "RMSCarryNewPolicyIdForReprovisionEvent": true,
+        "RMSEnableCoLocatedDesiredStateUpdateScan": true,
+        "RMSEnableCoLocatedDesiredStateUpdates": true,
         "RMSEnableConcernKeyedDesiredStateToken": true,
         "RMSEnableOboResizeLicenseViaGraph": true,
         "RMSEnablePartnerDataInListCloudPCs": true,

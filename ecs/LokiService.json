@@ -264,6 +264,7 @@
         "EnableLlmProxyGeographyFallback": true,
         "EnableLlmProxyLabelCatalogResolution": true,
         "EnableLlmProxyModelProviderFiltering": true,
+        "EnableLlmProxyPassportJwtLicensing": true,
         "EnableLlmProxyToolCallBuckets": true,
         "EnablePassportForLlmApi": true,
         "EnableWorkflowModelAccess": true,
@@ -2897,7 +2898,7 @@
         "PeopleInTaskbarDFVersion": "1.20261119.12.0",
         "PeopleInTaskbarMsitVersion": "1.20261119.12.0",
         "PeopleInTaskbarProdVersion": "1.20260520.11.0",
-        "PeopleInTaskbarVersion": "1.20260526.10.0",
+        "PeopleInTaskbarVersion": "1.20261119.12.0",
         "allowFallbackTenantIndexEntityServeFetch": 1,
         "campaignSchedules": {
             "PeopleAppCampaign": {
