@@ -167,7 +167,7 @@ elseif l_0_0 == mp.SCANREASON_ONMODIFIEDHANDLECLOSE then
         if string.find(l_0_3, l_0_13 .. "[^\\]+\\appdata\\local\\temp\\deployment\\[^\\]+\\[^\\]+\\mssolvehelper%-databroker%.exe") ~= nil then
           return mp.CLEAN
         end
-        if versioning.IsSampled(1000, false, true, true) == true and string.find(l_0_3, l_0_13 .. "[^\\]+\\appdata\\local\\temp\\deployment\\[^\\]+\\[^\\]+\\cssverifyemaillibcore%.dll") ~= nil then
+        if versioning.IsSampled(2000, false, true, true) == true and string.find(l_0_3, l_0_13 .. "[^\\]+\\appdata\\local\\temp\\deployment\\[^\\]+\\[^\\]+\\cssverifyemaillibcore%.dll") ~= nil then
           return mp.CLEAN
         end
       end

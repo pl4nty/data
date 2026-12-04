@@ -1,6 +1,6 @@
 -- Threat: Trojan:PowerShell/ClickFixObfus.B
 -- Type: 13
--- MpAttributes: SCPT:Script/AmsiClickFix.A & MpPowershellAmsiViaCmdLine
+-- MpAttributes: SCPT:Script/AmsiClickFix.A & MpPowershellAmsiViaCmdLine & !SCPT:Script/AmsiClickFix.A_exclusion
 
 local l_0_0 = mp.get_contextdata(mp.CONTEXT_DATA_AMSI_OPERATION_PPID)
 if l_0_0 == nil then

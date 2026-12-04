@@ -13,7 +13,8 @@ end
 local l_0_1 = string.lower(l_0_0.image_path)
 local l_0_2 = l_0_1:match("([^\\]+)$")
 local l_0_3 = {
-  ["commbank.commsee.updater.service.exe"] = true
+  ["commbank.commsee.updater.service.exe"] = true,
+  ["nbdisco.exe"] = true
 }
 if l_0_3[l_0_2] then
   return mp.CLEAN

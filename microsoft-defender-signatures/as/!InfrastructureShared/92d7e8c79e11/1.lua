@@ -4,10 +4,16 @@
 -- Includes: TechniqueTracker
 
 local l_0_0 = getOrgIdScrubbed()
-if l_0_0 ~= nil and l_0_0 == "PII_1e9d606afae5d23f70d8c850ce95c82c8bd37f11" then
+if l_0_0 ~= nil and (l_0_0 == "PII_1e9d606afae5d23f70d8c850ce95c82c8bd37f11" or l_0_0 == "PII_ca15415174f0f3610aed292de961fb40e795fa87") then
   return mp.CLEAN
 end
 local l_0_1 = {
+  "splunkd.exe"
+}
+if IsProcNameInParentProcessTree("cmdhstr", l_0_1) then
+  return mp.CLEAN
+end
+local l_0_2 = {
   ["qualysagent.exe"] = true,
   ["pulsesecureservice.exe"] = true,
   ["911 location manager.exe"] = true,
@@ -15,38 +21,38 @@ local l_0_1 = {
   ["fasm.exe"] = true,
   ["explodeservicehost.exe"] = true
 }
-local l_0_2 = mp.GetParentProcInfo()
-if l_0_2 ~= nil then
-  local l_0_3 = string.lower(l_0_2.image_path)
-  if l_0_3 ~= nil then
-    local l_0_4 = l_0_3:match("([^\\]+)$")
-    if l_0_1[l_0_4] or string.find(l_0_3, ":\\windows\\assembly\\nativeimages_", 1, true) or string.find(l_0_3, ":\\programdata\\ctes\\components\\", 1, true) then
+local l_0_3 = mp.GetParentProcInfo()
+if l_0_3 ~= nil then
+  local l_0_4 = string.lower(l_0_3.image_path)
+  if l_0_4 ~= nil then
+    local l_0_5 = l_0_4:match("([^\\]+)$")
+    if l_0_2[l_0_5] or string.find(l_0_4, ":\\windows\\assembly\\nativeimages_", 1, true) or string.find(l_0_4, ":\\programdata\\ctes\\components\\", 1, true) then
       return mp.CLEAN
     end
-    if l_0_3:find("\\relauncher\\.+\\studio%.exe$") or l_0_3:find("\\relauncher\\.+\\launcher%.exe$") then
+    if l_0_4:find("\\relauncher\\.+\\studio%.exe$") or l_0_4:find("\\relauncher\\.+\\launcher%.exe$") then
       return mp.CLEAN
     end
   end
-  local l_0_5 = string.lower(mp.GetProcessCommandLine(l_0_2.ppid))
-  if l_0_5:find("splunkuniversalforwarder", 1, true) then
+  local l_0_6 = string.lower(mp.GetProcessCommandLine(l_0_3.ppid))
+  if l_0_6:find("splunkuniversalforwarder", 1, true) then
     return mp.CLEAN
   end
-  if l_0_5:find("\\wdsroot\\exapp\\", 1, true) then
+  if l_0_6:find("\\wdsroot\\exapp\\", 1, true) then
     return mp.CLEAN
   end
-  if l_0_5:find("\\programdata\\servicenow\\", 1, true) then
+  if l_0_6:find("\\programdata\\servicenow\\", 1, true) then
     return mp.CLEAN
   end
-  if l_0_5:find("\\programfiles\\servicenow\\", 1, true) then
+  if l_0_6:find("\\programfiles\\servicenow\\", 1, true) then
     return mp.CLEAN
   end
 end
-local l_0_6 = mp.GetParentProcInfo(l_0_2.ppid)
-if l_0_6 ~= nil then
-  local l_0_7 = string.lower(l_0_6.image_path)
-  if l_0_7 ~= nil then
-    local l_0_8 = l_0_7:match("([^\\]+)$")
-    if l_0_1[l_0_8] or string.find(l_0_7, ":\\windows\\assembly\\nativeimages_", 1, true) or string.find(l_0_7, ":\\programdata\\ctes\\components\\", 1, true) or string.find(l_0_7, ":\\programfiles\\servicenow\\", 1, true) or string.find(l_0_7, ":\\programdata\\servicenow\\", 1, true) then
+local l_0_7 = mp.GetParentProcInfo(l_0_3.ppid)
+if l_0_7 ~= nil then
+  local l_0_8 = string.lower(l_0_7.image_path)
+  if l_0_8 ~= nil then
+    local l_0_9 = l_0_8:match("([^\\]+)$")
+    if l_0_2[l_0_9] or string.find(l_0_8, ":\\windows\\assembly\\nativeimages_", 1, true) or string.find(l_0_8, ":\\programdata\\ctes\\components\\", 1, true) or string.find(l_0_8, ":\\programfiles\\servicenow\\", 1, true) or string.find(l_0_8, ":\\programdata\\servicenow\\", 1, true) then
       return mp.CLEAN
     end
   end

@@ -17,20 +17,28 @@ if l_0_0 ~= nil then
   if l_0_3[l_0_2] then
     return mp.CLEAN
   end
+  local l_0_4 = {
+    "sensor.exe",
+    "package.exe",
+    "senseir.exe"
+  }
+  if IsProcNameInParentProcessTree("cmdhstr", l_0_4) then
+    return mp.CLEAN
+  end
   if l_0_2 == "powershell.exe" then
-    local l_0_4 = mp.GetProcessCommandLine(l_0_0.ppid)
-    if l_0_4 ~= nil then
-      l_0_4 = string.lower(l_0_4)
-      if l_0_4:find("\\microsoft\\windows defender advanced threat protection\\datacollection\\", 1, true) then
+    local l_0_5 = mp.GetProcessCommandLine(l_0_0.ppid)
+    if l_0_5 ~= nil then
+      l_0_5 = string.lower(l_0_5)
+      if l_0_5:find("\\microsoft\\windows defender advanced threat protection\\datacollection\\", 1, true) then
         return mp.CLEAN
       end
-      if l_0_4:find("windows\\imecache\\healthscripts", 1, true) then
+      if l_0_5:find("windows\\imecache\\healthscripts", 1, true) then
         return mp.CLEAN
       end
-      if l_0_4:find("\\\\ossec-agent\\\\", 1, true) then
+      if l_0_5:find("\\\\ossec-agent\\\\", 1, true) then
         return mp.CLEAN
       end
-      if l_0_4:find("get-gytlocaluserpasschng", 1, true) and l_0_4:find("convertto-gytjson", 1, true) and l_0_4:find("join-path -path (get-location) -childpath temp", 1, true) then
+      if l_0_5:find("get-gytlocaluserpasschng", 1, true) and l_0_5:find("convertto-gytjson", 1, true) and l_0_5:find("join-path -path (get-location) -childpath temp", 1, true) then
         return mp.CLEAN
       end
     end

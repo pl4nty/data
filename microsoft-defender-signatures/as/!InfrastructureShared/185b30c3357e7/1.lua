@@ -32,6 +32,9 @@ local l_0_6 = ExtractPartsFromUri(l_0_4)
 if type(l_0_6) ~= "table" or type(l_0_6.host) ~= "string" or l_0_6.scheme ~= "http" and l_0_6.scheme ~= "https" then
   return mp.CLEAN
 end
+if contains(l_0_6.host, "qkqk.stream") then
+  return mp.CLEAN
+end
 local l_0_7 = string.gsub(l_0_6.host, "%.$", "")
 if not string.match(l_0_7, "^[%w%.%-]+$") then
   return mp.CLEAN
@@ -63,4 +66,6 @@ local l_0_10, l_0_11 = mp.CheckUrl(l_0_0.utf8p1)
 if l_0_10 == 1 and l_0_11 == 1 then
   return mp.CLEAN
 end
+bm.add_related_string("clip_cmd", tostring(l_0_5), bm.RelatedStringBMReport)
+bm.add_related_string("source_url", tostring(l_0_4), bm.RelatedStringBMReport)
 return mp.INFECTED

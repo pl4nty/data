@@ -1,0 +1,52 @@
+-- Threat: !InfrastructureShared
+-- Name: 63d73e32909c
+-- Type: 21
+
+local l_0_0 = mp.GetScannedPPID()
+if type(l_0_0) ~= "string" or l_0_0 == "" then
+  return mp.CLEAN
+end
+local l_0_1 = mp.GetProcessCommandLine(l_0_0)
+if type(l_0_1) ~= "string" or #l_0_1 < 12 then
+  return mp.CLEAN
+end
+local l_0_2 = string.lower(l_0_1)
+local l_0_3 = "(?i)(^|[^a-z0-9_])((artx|artex)(_?i)?[0-9]{2,}[a-z0-9_-]*|(artx|artex)_[0-9a-f]{6,}\\.b64|pm_i[0-9]{3,}_[a-z0-9_]+|i[0-9]{3,}_(scan|probe|cmd|gp|ldr|enc|loader|dump|drop)([^a-z0-9]|$))"
+if not MpCommon.StringRegExpSearch(l_0_3, l_0_2) then
+  return mp.CLEAN
+end
+local l_0_4 = {
+  ["w3wp.exe"] = true,
+  ["sqlservr.exe"] = true,
+  ["sqlagent.exe"] = true,
+  ["java.exe"] = true,
+  ["javaw.exe"] = true,
+  ["tomcat.exe"] = true,
+  ["tomcat8.exe"] = true,
+  ["tomcat9.exe"] = true,
+  ["tomcat10.exe"] = true,
+  ["php-cgi.exe"] = true,
+  ["php.exe"] = true,
+  ["httpd.exe"] = true,
+  ["postgres.exe"] = true,
+  ["nginx.exe"] = true,
+  ["mt5access64.exe"] = true,
+  ["mtdcsrv.exe"] = true,
+  ["sapwebdisp.exe"] = true
+}
+local l_0_5 = l_0_0
+for l_0_6 = 1, 4 do
+  local l_0_7 = mp.GetParentProcInfo(l_0_5)
+  if l_0_7 == nil or l_0_7.image_path == nil then
+    break
+  end
+  local l_0_8 = string.match(string.lower(l_0_7.image_path), "([^\\]+)$")
+  if l_0_8 ~= nil and l_0_4[l_0_8] then
+    return mp.INFECTED
+  end
+  if l_0_7.ppid == nil then
+    break
+  end
+  l_0_5 = l_0_7.ppid
+end
+return mp.CLEAN

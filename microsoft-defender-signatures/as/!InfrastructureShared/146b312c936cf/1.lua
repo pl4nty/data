@@ -26,8 +26,19 @@ local function l_0_0(l_1_0, l_1_1)
     if l_1_6:find("^chmod %+x " .. l_1_4 .. "tmp%." .. l_1_3 .. "$") then
       return true
     end
-  elseif l_1_0:find("/[Pp]ython[%d%.]*$") and l_1_1:find(" %-I " .. l_1_5 .. " %-%-pkg%-version [%d%.]+$") then
-    return true
+    if l_1_6:find("^chmod %-R go%-rwx /Library/%.rpcnet ") and l_1_6:find(" /Library/LaunchDaemons/com%.absolute%.rpcnet%.plist") then
+      return true
+    end
+    if l_1_6:find("^chmod %-h %d+ /Library/Caches/com%.adobe%.acrobat%.updater/adobe%." .. l_1_2 .. "%.noindex/") then
+      return true
+    end
+  elseif l_1_0:find("/[Pp]ython[%d%.]*$") then
+    if l_1_1:find(" %-I " .. l_1_5 .. " %-%-pkg%-version [%d%.]+$") then
+      return true
+    end
+    if l_1_1:find("^/Library/MonitoringClient/python3 /Library/MonitoringClient/Client/beacon %-%-once$") then
+      return true
+    end
   end
   return false
 end

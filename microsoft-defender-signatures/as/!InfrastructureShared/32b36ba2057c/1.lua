@@ -42,7 +42,7 @@ if this_sigattrlog[1].matched and not isnull(this_sigattrlog[1].utf8p2) then
         data = l_0_5
       }, false, 3000, false)
     end
-    local l_0_7 = 6
+    local l_0_7 = 26
     if l_0_1.DelayedTriggerCount and l_0_7 > l_0_1.DelayedTriggerCount then
       bm.trigger_sig_delayed("RemoteGenericRansomwareDelay:Type2", l_0_5, 570000)
     end

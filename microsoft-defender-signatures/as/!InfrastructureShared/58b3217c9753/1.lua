@@ -31,4 +31,5 @@ local l_0_4 = {
 if not contains(l_0_3, l_0_4) then
   return mp.CLEAN
 end
+bm.add_related_string("clip_cmd", tostring(l_0_3), bm.RelatedStringBMReport)
 return mp.INFECTED
