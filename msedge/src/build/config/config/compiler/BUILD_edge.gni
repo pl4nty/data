@@ -65,7 +65,6 @@ template("edge_overlay_config_treat_warnings_as_errors") {
 template("edge_overlay_config_default_warnings") {
   config(target_name) {
     forward_variables_from(invoker, "*", [])
-    # Edge overlays:
   }
 }
 

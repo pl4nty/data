@@ -76,12 +76,12 @@
   },
   {
     "name": "blink",
-    "size": 34579255,
-    "file_count": 4103
+    "size": 34627354,
+    "file_count": 4105
   },
   {
     "name": "boringssl",
-    "size": 82424,
+    "size": 82166,
     "file_count": 15
   },
   {
@@ -106,7 +106,7 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 96153,
+    "size": 97300,
     "file_count": 15
   },
   {
@@ -151,8 +151,8 @@
   },
   {
     "name": "dawn",
-    "size": 128464173,
-    "file_count": 19388
+    "size": 128479217,
+    "file_count": 19389
   },
   {
     "name": "dbus",
@@ -271,13 +271,13 @@
   },
   {
     "name": "glib",
-    "size": 53609533,
+    "size": 53690395,
     "file_count": 2421
   },
   {
     "name": "glslang",
-    "size": 47203490,
-    "file_count": 3911
+    "size": 47224779,
+    "file_count": 3925
   },
   {
     "name": "googletest",
@@ -306,8 +306,8 @@
   },
   {
     "name": "harfbuzz",
-    "size": 326906,
-    "file_count": 33
+    "size": 378836,
+    "file_count": 34
   },
   {
     "name": "highway",
@@ -401,7 +401,7 @@
   },
   {
     "name": "libc++",
-    "size": 12884037,
+    "size": 12807375,
     "file_count": 1829
   },
   {
@@ -491,8 +491,8 @@
   },
   {
     "name": "llvm-build",
-    "size": 419663645,
-    "file_count": 383
+    "size": 409425695,
+    "file_count": 386
   },
   {
     "name": "logilab",
@@ -521,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19653611,
+    "size": 19632107,
     "file_count": 19
   },
   {
@@ -661,8 +661,8 @@
   },
   {
     "name": "rust",
-    "size": 3578698,
-    "file_count": 409
+    "size": 3741700,
+    "file_count": 412
   },
   {
     "name": "rust-toolchain",
@@ -706,12 +706,12 @@
   },
   {
     "name": "spirv-headers",
-    "size": 560947,
+    "size": 566305,
     "file_count": 15
   },
   {
     "name": "spirv-tools",
-    "size": 205612,
+    "size": 205684,
     "file_count": 11
   },
   {
@@ -766,7 +766,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 39630572,
+    "size": 39625122,
     "file_count": 53
   },
   {
@@ -796,7 +796,7 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8091042,
+    "size": 8091491,
     "file_count": 214
   },
   {
@@ -856,7 +856,7 @@
   },
   {
     "name": "zstd",
-    "size": 608848,
+    "size": 629244,
     "file_count": 65
   }
 ]
