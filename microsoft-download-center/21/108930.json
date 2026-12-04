@@ -1,0 +1,164 @@
+{
+    "error": "",
+    "downloadTitle": "Microsoft Dynamics 365 Server, v9.1 (on-premises) Update 1.51",
+    "downloadDescription": "Dynamics 365 Server, v9.1 (on-premises) Update 1.51",
+    "downloadFile": [
+        {
+            "isPrimary": "True",
+            "name": "CRM9.1-Server-KB5135327-ENU-amd64.exe",
+            "url": "https://download.microsoft.com/download/57f42fc5-bdf7-4be7-898f-17b7ab8522ba/CRM9.1-Server-KB5135327-ENU-amd64.exe",
+            "size": "1246234344",
+            "version": "9.1.0051.0043",
+            "datePublished": "12/3/2026 5:36:42 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "CRM9.1-Srs-KB5135327-ENU-amd64.exe",
+            "url": "https://download.microsoft.com/download/57f42fc5-bdf7-4be7-898f-17b7ab8522ba/CRM9.1-Srs-KB5135327-ENU-amd64.exe",
+            "size": "83683712",
+            "version": "9.1.0051.0043",
+            "datePublished": "12/3/2026 5:36:42 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "CRM9.1-Tools-KB5135327-ENU-amd64.exe",
+            "url": "https://download.microsoft.com/download/57f42fc5-bdf7-4be7-898f-17b7ab8522ba/CRM9.1-Tools-KB5135327-ENU-amd64.exe",
+            "size": "4481232",
+            "version": "9.1.0051.0043",
+            "datePublished": "12/3/2026 5:36:42 PM"
+        }
+    ],
+    "localeDropdown": [
+        {
+            "cultureCode": "zh-hk",
+            "name": "Chinese (Hong Kong SAR)"
+        },
+        {
+            "cultureCode": "zh-cn",
+            "name": "Chinese (Simplified)"
+        },
+        {
+            "cultureCode": "zh-tw",
+            "name": "Chinese (Traditional)"
+        },
+        {
+            "cultureCode": "cs-cz",
+            "name": "Czech"
+        },
+        {
+            "cultureCode": "da-dk",
+            "name": "Danish"
+        },
+        {
+            "cultureCode": "de-de",
+            "name": "German"
+        },
+        {
+            "cultureCode": "el-gr",
+            "name": "Greek"
+        },
+        {
+            "cultureCode": "en-us",
+            "name": "English"
+        },
+        {
+            "cultureCode": "es-es",
+            "name": "Spanish"
+        },
+        {
+            "cultureCode": "fi-fi",
+            "name": "Finnish"
+        },
+        {
+            "cultureCode": "fr-fr",
+            "name": "French"
+        },
+        {
+            "cultureCode": "he-il",
+            "name": "Hebrew"
+        },
+        {
+            "cultureCode": "hu-hu",
+            "name": "Hungarian"
+        },
+        {
+            "cultureCode": "it-it",
+            "name": "Italian"
+        },
+        {
+            "cultureCode": "ja-jp",
+            "name": "Japanese"
+        },
+        {
+            "cultureCode": "ko-kr",
+            "name": "Korean"
+        },
+        {
+            "cultureCode": "nl-nl",
+            "name": "Dutch"
+        },
+        {
+            "cultureCode": "nb-no",
+            "name": "Norwegian (Bokm\u00e5l)"
+        },
+        {
+            "cultureCode": "pl-pl",
+            "name": "Polish"
+        },
+        {
+            "cultureCode": "pt-br",
+            "name": "Portuguese (Brazil)"
+        },
+        {
+            "cultureCode": "pt-pt",
+            "name": "Portuguese (Portugal)"
+        },
+        {
+            "cultureCode": "ru-ru",
+            "name": "Russian"
+        },
+        {
+            "cultureCode": "ar-sa",
+            "name": "Arabic"
+        },
+        {
+            "cultureCode": "sv-se",
+            "name": "Swedish"
+        },
+        {
+            "cultureCode": "tr-tr",
+            "name": "Turkish"
+        }
+    ],
+    "detailsSection": "Microsoft has released Update 1.51 for Dynamics 365 Server, v9.1 (on-premises) and Dynamics 365 Reporting Extensions, v9.1 (on-premises). It includes performance enhancements that are packaged together for easy deployment. <br /> <br />\r\n\r\n For more information about this release, see Microsoft Knowledge Base article 3142345: <br /> <br /><a href=\"https://support.microsoft.com/help/3142345\">Service Update 1.51 for Microsoft Dynamics 365 Server, v9.1</a>",
+    "detailsSection_kbArticles": {
+        "link": "http://support.microsoft.com/kb/KB5135327",
+        "name": "KB5135327"
+    },
+    "detailsSection_securityBulletins": {
+        "link": "http://technet.microsoft.com/en-us/security/Bulletin/",
+        "name": ""
+    },
+    "detailsSection_file_version": "9.1.0051.0043",
+    "detailsSection_file_name": [
+        "CRM9.1-Server-KB5135327-ENU-amd64.exe",
+        "CRM9.1-Srs-KB5135327-ENU-amd64.exe",
+        "CRM9.1-Tools-KB5135327-ENU-amd64.exe"
+    ],
+    "detailsSection_file_size": [
+        "1.2 GB",
+        "79.8 MB",
+        "4.3 MB"
+    ],
+    "detailsSection_file_date": "12/3/2026",
+    "systemRequirementsSection": "This update must be installed on a computer that is running Dynamics 365 Server, v9.1 (on-premises), or Dynamics 365 Reporting Extensions, v9.1 (on-premises).",
+    "systemRequirementsSection_supportedOS": [
+        "Windows Server 2016"
+    ],
+    "installInstructionSection": "To install this update, do one of the following:\r\n      <ol>\r\n        <li>\r\n          Select <b>Download</b>, select the update(s) you want, and then select <b>Next</b>.\r\n        </li>\r\n        <li>\r\n          To start the installation immediately, select <b>Run</b>.\r\n        </li>\r\n        <li>\r\n          To save the update to your computer for installation later, select <b>Save</b>.\r\n        </li>\r\n        <li>\r\n          To cancel the download, select <b>Cancel</b>.\r\n        </li>\r\n      </ol>",
+    "relatedResourcesSection": [],
+    "locale": "en-us",
+    "detailsId": "108930",
+    "downloadPreload": true,
+    "enableMorayDropdown": false
+}
