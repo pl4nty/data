@@ -262,6 +262,7 @@
         "EnableLlmProxyForConsumerUsers": true,
         "EnableLlmProxyGeographyAuthorization": true,
         "EnableLlmProxyGeographyFallback": true,
+        "EnableLlmProxyLabelCatalogResolution": true,
         "EnableLlmProxyModelProviderFiltering": true,
         "EnableLlmProxyToolCallBuckets": true,
         "EnablePassportForLlmApi": true,
@@ -620,7 +621,10 @@
             "enabled": true,
             "integratedApplicationName": "Copilot-Code",
             "maxBatchItems": 10,
-            "timeoutMilliseconds": 3000
+            "timeoutMilliseconds": 5000
+        },
+        "LlmProxyInferenceSourcePolicy_CodeTab": {
+            "enabled": false
         },
         "LlmProxyInferenceSourcePolicy_GithubCopilotApp": {
             "enabled": false
@@ -633,7 +637,7 @@
             "enabled": true,
             "integratedApplicationName": "VisualStudio",
             "maxBatchItems": 10,
-            "timeoutMilliseconds": 3000
+            "timeoutMilliseconds": 5000
         },
         "LlmProxyInferenceSourcePolicy_VisualStudioCode": {
             "enabled": false
@@ -916,8 +920,8 @@
         ],
         "PurviewContentFilteringTimeoutMilliseconds": 5000,
         "PurviewInheritanceTimeoutMilliseconds": 30000,
-        "PurviewProcessContentLargeTimeoutMilliseconds": 30000,
-        "PurviewProcessContentMediumTimeoutMilliseconds": 30000,
+        "PurviewProcessContentLargeTimeoutMilliseconds": 100000,
+        "PurviewProcessContentMediumTimeoutMilliseconds": 100000,
         "PurviewProcessContentSmallTimeoutMilliseconds": 5000,
         "PurviewProcessContentTimeoutMilliseconds": 5000,
         "PurviewProtectionScopesTimeoutMilliseconds": 5000,
@@ -1047,7 +1051,7 @@
         "LpcForceIntegratedLogger": false,
         "LpcTopicsEnabled": false,
         "LpcV1Version": "1.20250505.3.0",
-        "LpcVersion": "1.20261116.3.0",
+        "LpcVersion": "1.20261122.13.0",
         "MacGroupAdditionalPanels": false,
         "MagnificentHeader": false,
         "NavigateToTopicsEVEnabled": false,

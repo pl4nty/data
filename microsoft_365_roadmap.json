@@ -1,5 +1,805 @@
 [
     {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your calendar.</p>",
+        "id": 582705,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "iOS"
+            },
+            {
+                "tagName": "Outlook"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "iOS"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Outlook"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Outlook: Calendar Lock Screen Widget for iOS"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3\u20134 key points based on related emails, documents and chats you can access. If you want more detail, you can continue the conversation in chat.</p>",
+        "id": 582703,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": "https://support.microsoft.com/en-us/outlook/prepare-for-your-meeting-with-copilot",
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "Android"
+            },
+            {
+                "tagName": "iOS"
+            },
+            {
+                "tagName": "Mac"
+            },
+            {
+                "tagName": "Outlook"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Android"
+                },
+                {
+                    "tagName": "iOS"
+                },
+                {
+                    "tagName": "Mac"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Outlook"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Outlook: Prepare with Copilot from a Meeting Invitation"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent.</p>",
+        "id": 582702,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "December CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Purview"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Purview"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Microsoft Edge is introducing a new troubleshooting experience in Settings. Enterprise users signed into Edge with a personal Microsoft Account (MSA) can describe an issue and, with their consent, Edge can use relevant browser diagnostic and settings information to identify potential causes and suggest next steps. Admins can control availability to this feature using the PreventDataCollectionForResolvingBrowsingIssues policy.</p>",
+        "id": 582586,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Edge"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Edge"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Edge: \u201cFix an issue\u201d experience in Edge Settings"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Outlook for iOS and Android will support custom MailTips configured by your organization in Exchange Online. These messages provide users with additional information about recipients while composing an email, helping them make informed decisions before sending.</p>",
+        "id": 582585,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
+            },
+            {
+                "tagName": "Android"
+            },
+            {
+                "tagName": "iOS"
+            },
+            {
+                "tagName": "Outlook"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Android"
+                },
+                {
+                    "tagName": "iOS"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Outlook"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Outlook: Custom MailTips"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>This enhancement improves subcontract reversal processing in Project Operations integrated with Finance. When a subcontract-related project actual is reversed, the system handles the associated subcontract receipt and product receipt based on their current processing status. This includes removing or correcting receipt information when applicable and preventing downstream receipt or invoice processing when the underlying project actual has been reversed. The enhancement also introduces validations for scenarios where related product receipts or vendor invoices have already been processed.</p>",
+        "id": 582584,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Project Operations"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Project Operations"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Project Operations: Subcontract PO enhancement - Reversals "
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<h3>Overview</h3>\n<p>This feature enables project managers and resource managers to easily extend or shorten existing resource bookings when project timelines change.</p>\n<p>The system automatically adjusts booked hours for the updated date range, considering the resource's working calendar, availability, and booking allocation method.</p>\n<h3>How to Use the Feature</h3>\n<ol>\n<li>Navigate to <strong>Projects &gt; Team</strong> and select one or more project team members.</li>\n<li>Select <strong>Extend  or Shorten Bookings</strong>.</li>\n<li>Specify the updated booking dates.</li>\n<li>For extensions, select the preferred <strong>Booking Method</strong> to determine how additional hours are distributed.</li>\n<li>Review the updated booking distribution, including:\n<ul>\n<li><strong>Current:</strong> Existing booked hours.</li>\n<li><strong>Cancelled:</strong> Hours removed when shortening bookings.</li>\n<li><strong>Extended:</strong> Additional hours allocated when extending bookings.</li>\n</ul>\n</li>\n</ol>\n<p><strong>Note:</strong> Cancelled hours are read-only. The booking method applies only to extensions.</p>",
+        "id": 582576,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "September CY2027",
+        "publicPreviewDate": "February CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Project Operations"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Project Operations"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Project Operations: Shorten or extend bookings for project team members"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<h3>Overview</h3>\n<p>This feature enables project managers and resource managers to increase or decrease the booked hours of project team members (keeping booking dates unchanged) directly from the Team tab of a project.</p>\n<p>Users can specify a new total duration, choose how hours should be redistributed, and preview the impact before applying changes.</p>\n<h3>How to Use the Feature</h3>\n<ol>\n<li>Navigate to <strong>Projects &gt; Team</strong> and select a project team member.</li>\n<li>Select <strong>Update Duration</strong> to view the existing booked hours.</li>\n<li>Enter the new total duration and choose a distribution method:\n<ul>\n<li><strong>Proportional:</strong> Increase or decrease hours proportionally across existing bookings.</li>\n<li><strong>Front-load:</strong> Allocate additional hours to earlier available dates.</li>\n<li><strong>Evenly Distribute:</strong> Spread additional hours evenly across available dates.</li>\n</ul>\n</li>\n<li>Review the updated weekly/monthly distribution and any overallocation warnings.</li>\n<li>Select <strong>Apply</strong> to update the bookings.</li>\n</ol>\n<p><strong>Note:</strong> Decreasing hours supports proportional redistribution only.</p>",
+        "id": 582575,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "September CY2027",
+        "publicPreviewDate": "February CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Project Operations"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Project Operations"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Project Operations: Update booking duration for project team members"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Conversation continuity for Digital Messaging \u2013 AI agent non-response timeout rules</p>\n<p>This feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness from an AI agent. If an AI agent fails to respond to the customer within the allocated time, Contact Center can send informational messages and then route the conversation to human support or end it.</p>\n<p><strong>What it covers:</strong> Supports Copilot Studio and custom AI agents on live chat and asynchronous messaging channels.</p>\n<p><strong>Configurable actions:</strong> Route to a target queue, release to workstream routing (with up to five context variables), or end the conversation. Each action can send an optional message to the customer, an informational message to the service representative, or both.</p>\n<p><strong>Configuration:</strong> It's a new trigger, \"AI agent non-response time,\" under Timeout rules in Copilot Service admin center.</p>",
+        "id": 582566,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "October CY2026",
+        "publicPreviewDate": "January CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Contact Center"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Contact Center"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot &amp; Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search. The condition can be combined with existing sensitivity label conditions.</p>",
+        "id": 582559,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "January CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Purview"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Purview"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Microsoft Edge can now translate webpages on your device. Users choose supported language pairs in Settings &gt; Languages and download the language models. For the selected pairs, webpage text and translated output stay on the device. Admins can manage this with the TranslateEnabled policy and the new TranslationAllowedTypes policy.</p>",
+        "id": 582260,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Edge"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Edge"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Edge: Private on-device translation for webpages"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Microsoft Edge will support Qualified Website Authentication Certificates (QWACs), allowing users to view verified organization identity information in Page Info for websites that successfully complete qualified certificate verification. This provides additional website identity information alongside existing HTTPS connection security.</p>",
+        "id": 582257,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Edge"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Edge"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Edge: Qualified website identity information"
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>See how the Quality Assurance Agent is performing across your contact center. Supervisors and admins get metrics such as the number of conversations evaluated, the average quality score, and the conversations that fall below the quality threshold and need attention. These insights help teams track quality over time and focus on the conversations that matter most.</p>",
+        "id": 580873,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Contact Center"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Contact Center"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Contact Center: View performance metrics from QAA and impact on business KPIs "
+    },
+    {
+        "created": "2026-12-04T00:17:04",
+        "description": "<p>Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization\u2014not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you\u2019ve already invested in and put it to work for your agents. And you always stay in control: review each suggestion, refine it as needed, and decide when to activate it. No suggested skill becomes active without your approval. Learning analyses Power Automate flows, business process flows in your apps, Dataverse plug-ins, and Dataverse schema to uncover business procedures and rules. This helps organizations accelerate skill creation and ground agents in how their business actually works, rather than relying on generic knowledge alone.</p>",
+        "id": 579976,
+        "locale": null,
+        "modified": "2026-12-04T00:17:04",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "November CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Power Apps"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "Work IQ"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Power Apps"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                },
+                {
+                    "tagName": "Work IQ"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system "
+    },
+    {
         "created": "2026-12-02T23:58:27",
         "description": "<p>Energy saver will have an icon in the toolbar when the feature is active. Users will be able to see when energy saver is active and have an option to temporarily off the feature.</p>",
         "id": 582587,
@@ -102,299 +902,6 @@
             ]
         },
         "title": "Dynamics 365 Customer Insights - Journeys: Understand account engagement in one view"
-    },
-    {
-        "created": "2026-12-02T23:58:27",
-        "description": "<p>Turn an account strategy into a people audience. Select accounts or account criteria and reach the associated contacts or leads in their account context.</p>\n<ul>\n<li>Start with selected accounts or account attributes, such as industry, size or region.</li>\n<li>Build a segment of associated contacts or leads.</li>\n<li>Use account-based templates to exclude accounts with open service cases or opportunities.</li>\n<li>Activate the audience in an account-aware journey, preserving the person\u2013account relationship.</li>\n</ul>",
-        "id": 582573,
-        "locale": null,
-        "modified": "2026-12-02T23:58:27",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "June CY2027",
-        "publicPreviewDate": "February CY2027",
-        "publicRoadmapStatus": "Include this month",
-        "status": "In development",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Dynamics 365 Customer Insights - Journeys"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Dynamics 365 Customer Insights - Journeys"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Dynamics 365 Customer Insights - Journeys: Turn your account strategy into a ready-to-engage audience"
-    },
-    {
-        "created": "2026-12-02T23:58:27",
-        "description": "<p>Create account-aware journeys that preserve the person-account relationship from targeting to follow-up, enabling personalized engagement and accurate attribution.</p>\n<ul>\n<li>Create account-aware journeys using segment or triggers that support channels, wait conditions, and attribute-based branching.</li>\n<li>Carry account context alongside the individual from targeting through supported journey steps.</li>\n<li>Optionally, restrict journey entry only to contacts associated with an account.</li>\n<li>Use that context to personalize messages and guide branching based on the relevant account context.</li>\n</ul>",
-        "id": 582572,
-        "locale": null,
-        "modified": "2026-12-02T23:58:27",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "June CY2027",
-        "publicPreviewDate": "February CY2027",
-        "publicRoadmapStatus": "Include this month",
-        "status": "In development",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Dynamics 365 Customer Insights - Journeys"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Dynamics 365 Customer Insights - Journeys"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Dynamics 365 Customer Insights - Journeys: Engage the right people and nurture target accounts with personalized journeys"
-    },
-    {
-        "created": "2026-12-02T23:58:27",
-        "description": "<p>Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys.</p>\n<ul>\n<li>Add confirmed contacts as members of a static Customer Insights - Journeys segment.</li>\n<li>Name the segment the way you defined it in your outreach brief.</li>\n<li>Stay in control: only the people you confirmed are added to the segment.</li>\n<li>Use the segment in a journey when you're ready in Cowork or in Customer Insights Journeys.</li>\n</ul>",
-        "id": 582571,
-        "locale": null,
-        "modified": "2026-12-02T23:58:27",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "June CY2027",
-        "publicPreviewDate": "February CY2027",
-        "publicRoadmapStatus": "Include this month",
-        "status": "In development",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "Dynamics 365 Customer Insights - Journeys"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                },
-                {
-                    "tagName": "Dynamics 365 Customer Insights - Journeys"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts"
-    },
-    {
-        "created": "2026-12-02T23:58:27",
-        "description": "<p>Reach the right decision-makers across every account. The Target Group skill in&nbsp;Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision.</p>\n<ul>\n<li><p>Share your outreach goal and receive suggested target group of contact for each account, based on their role&nbsp;and previous interactions.</p>\n</li>\n<li><p>Check the list of contact that were excluded, such as inactive contacts, and correct any role.</p>\n</li>\n<li><p>Validate the target group for this outreach before the segment is created.</p>\n</li>\n</ul>",
-        "id": 582570,
-        "locale": null,
-        "modified": "2026-12-02T23:58:27",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "June CY2027",
-        "publicPreviewDate": "February CY2027",
-        "publicRoadmapStatus": "Include this month",
-        "status": "In development",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "Dynamics 365 Customer Insights - Journeys"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                },
-                {
-                    "tagName": "Dynamics 365 Customer Insights - Journeys"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account"
-    },
-    {
-        "created": "2026-12-02T23:58:27",
-        "description": "<p>Turn an outreach prompt into a reviewed account list. The&nbsp;Account Context skill&nbsp;in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts&nbsp;to engage for your outreach.</p>\n<ul>\n<li><p>Describe your outreach goal and the accounts you want to reach in plain language.</p>\n</li>\n<li><p>Get a proposed account list from your Dynamics 365 Sales and Customer Service data.</p>\n</li>\n<li><p>Automatically spot and exclude accounts with an open service case or open opportunity before you engage.</p>\n</li>\n<li><p>Confirm your accounts and hand them to the Target Group skill to find the decision markers for each account.</p>\n</li>\n</ul>",
-        "id": 582569,
-        "locale": null,
-        "modified": "2026-12-02T23:58:27",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "June CY2027",
-        "publicPreviewDate": "February CY2027",
-        "publicRoadmapStatus": "Include this month",
-        "status": "In development",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "Dynamics 365 Customer Insights - Journeys"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                },
-                {
-                    "tagName": "Dynamics 365 Customer Insights - Journeys"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal\u00a0in Microsoft Copilot"
     },
     {
         "created": "2026-12-02T23:58:27",
@@ -4617,12 +5124,12 @@
         "description": "<p>Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their mic and camera to ask their question or speak during the event.</p>",
         "id": 581720,
         "locale": null,
-        "modified": "2026-11-25T00:10:31",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -5617,10 +6124,10 @@
         "description": "<p>Enable agents to listen for supported Work IQ events and respond as relevant changes occur.</p>",
         "id": 570867,
         "locale": null,
-        "modified": "2026-11-20T23:20:27",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
-        "publicPreviewDate": "November CY2026",
+        "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -7792,10 +8299,10 @@
         "description": "<p>Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.</p>",
         "id": 570671,
         "locale": null,
-        "modified": "2026-11-17T19:53:11",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
-        "publicPreviewDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -13502,10 +14009,10 @@
         "description": "<p>Enable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.</p>",
         "id": 570866,
         "locale": null,
-        "modified": "2026-11-06T23:04:41",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
-        "publicPreviewDate": "October CY2026",
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -27419,10 +27926,10 @@
         "description": "<p>Allow agents and agent flows to pause for human input or approval before continuing.</p>",
         "id": 570672,
         "locale": null,
-        "modified": "2026-10-19T23:15:15",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
-        "publicPreviewDate": "November CY2026",
+        "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -27541,10 +28048,10 @@
         "description": "<p>Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.</p>",
         "id": 570651,
         "locale": null,
-        "modified": "2026-12-01T23:59:32",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
-        "publicPreviewDate": "September CY2026",
+        "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -38540,10 +39047,10 @@
         "description": "<p>Enable A2A and MCP tasks to request missing information or authorization and then resume.</p>",
         "id": 570852,
         "locale": null,
-        "modified": "2026-10-13T23:01:05",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
-        "publicPreviewDate": "October CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -38601,10 +39108,10 @@
         "description": "<p>Enable durable long-running A2A and MCP tasks with progress tracking, later result retrieval, and cancellation.</p>",
         "id": 570851,
         "locale": null,
-        "modified": "2026-10-13T23:01:05",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
-        "publicPreviewDate": "October CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -38662,9 +39169,9 @@
         "description": "<p>Enable agents to retrieve relevant Microsoft 365 content and context through Work IQ.</p>",
         "id": 570673,
         "locale": null,
-        "modified": "2026-10-13T23:01:05",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -39205,9 +39712,9 @@
         "description": "<p>Enable agents to upload files and content to supported Microsoft 365 destinations.</p>",
         "id": 570850,
         "locale": null,
-        "modified": "2026-10-12T23:01:05",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -40518,12 +41025,12 @@
         "description": "<p>We're rolling out new capabilities for Copilot Notebook audio overview that make it easier to navigate longer content with topic-based episodes, new audio formats such as Critique and Debate, support enterprise information protection with sensitivity labels, and expand audio overview context to more content types.</p>",
         "id": 570966,
         "locale": null,
-        "modified": "2026-10-08T23:04:12",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -41164,7 +41671,7 @@
         "description": "<p>Quality evaluation now supports on-demand evaluations for case-like custom entities in public preview. Organizations can extend evaluation capabilities beyond the standard case entity to supported custom Dataverse entities that follow a case-like service workflow. This enables teams to evaluate additional business records using the quality evaluation framework, while giving admins flexibility to configure evaluation entry points for their custom scenarios.</p>",
         "id": 571301,
         "locale": null,
-        "modified": "2026-10-06T22:56:31",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
@@ -41216,10 +41723,10 @@
     },
     {
         "created": "2026-10-06T22:56:31",
-        "description": "<p>Technicians can create, update, and submit project-related expenses directly from a Work Order in Field Service web and mobile when the Field Service and Project Operations integration is enabled. Expenses remain connected to the related project and follow the standard Project Operations approval process, helping teams capture field costs with less context switching and better financial traceability.</p>",
+        "description": "<p>Technicians can create, update, and submit project-related expenses directly from a Work Order in Field Service web and mobile when the Field Service and Project Operations integration is enabled. Expenses remain connected to the related project and follow the standard Project Operations approval process, helping teams capture field costs with less context switching and better financial traceability.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>3.0.3606.9</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Field Service and Project Operations integration installed</td>\n</tr>\n</tbody>\n</table>",
         "id": 570856,
         "locale": null,
-        "modified": "2026-10-06T22:56:31",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -47381,10 +47888,10 @@
         "description": "<p>Enable Work IQ to invoke custom agents and agents that call supported third-party tools.</p>",
         "id": 570853,
         "locale": null,
-        "modified": "2026-09-29T23:05:21",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
-        "publicPreviewDate": "October CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -47726,10 +48233,10 @@
     },
     {
         "created": "2026-09-28T22:58:08",
-        "description": "<p>Organizations often use the same field teams for both customer work and internal operational work, such as maintenance, inspections, or asset-related activities that are not billed to an external customer. These scenarios still require scheduling, technician execution, and accurate tracking of the labor, materials, and other costs associated with the work.</p>\n<p>With this capability, Field Service Work Orders can be connected to a project that serves as the financial container for the work. Technicians continue to plan and execute through Field Service, while supported labor, material, expense, and other costs are captured against that project for centralized cost tracking.</p>\n<p>This gives organizations a consistent way to manage non-billable field work and understand its total cost without requiring a customer contract simply to connect the Work Order to a project.</p>",
+        "description": "<p>Organizations often use the same field teams for both customer work and internal operational work, such as maintenance, inspections, or asset-related activities that are not billed to an external customer. These scenarios still require scheduling, technician execution, and accurate tracking of the labor, materials, and other costs associated with the work.</p>\n<p>With this capability, Field Service Work Orders can be connected to a project that serves as the financial container for the work. Technicians continue to plan and execute through Field Service, while supported labor, material, expense, and other costs are captured against that project for centralized cost tracking.</p>\n<p>This gives organizations a consistent way to manage non-billable field work and understand its total cost without requiring a customer contract simply to connect the Work Order to a project.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>3.0.3606.9</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Field Service and Project Operations integration installed</td>\n</tr>\n</tbody>\n</table>",
         "id": 570857,
         "locale": null,
-        "modified": "2026-09-28T22:58:08",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -47885,10 +48392,10 @@
     },
     {
         "created": "2026-09-25T22:37:50",
-        "description": "<p>Field work does not always have a single payer. A customer may be responsible for the primary service while another party, such as a warranty provider, manufacturer, partner, or other eligible billing customer, is responsible for specific products or services performed during the same visit.</p>\n<p>This capability gives service teams more flexibility during execution by allowing the billing responsibility to be determined at the individual Work Order line level rather than just requiring every transaction on the Work Order to follow the same payer.</p>",
+        "description": "<p>Field work does not always have a single payer. A customer may be responsible for the primary service while another party, such as a warranty provider, manufacturer, partner, or other eligible billing customer, is responsible for specific products or services performed during the same visit.</p>\n<p>This capability gives service teams more flexibility during execution by allowing the billing responsibility to be determined at the individual Work Order line level rather than just requiring every transaction on the Work Order to follow the same payer.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>3.0.3606.9</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Field Service and Project Operations integration installed</td>\n</tr>\n</tbody>\n</table>",
         "id": 570862,
         "locale": null,
-        "modified": "2026-09-25T22:37:50",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -48568,10 +49075,10 @@
     },
     {
         "created": "2026-09-24T22:58:55",
-        "description": "<p>The new Work Order Cost Summary gives field teams a clearer view of how project-related work is performing by bringing estimated and actual costs, sales, and project task progress together in one place. Teams can quickly compare what was planned with what was actually delivered across products, services, and expenses.</p>\n<p>When the Work Order is associated with a Project Task, the summary also shows planned and completed task effort, allowing users to review financial performance and execution progress together.</p>\n<p>The summary recalculates automatically as the Work Order moves through key execution statuses, including Scheduled, In Progress, and Completed. Users can also select Refresh Totals at any time to recalculate the summary and review the latest Work Order and project values.</p>\n<p>By bringing Field Service execution data together with Project Operations financial and task information directly on the Work Order, teams can identify cost and execution variances earlier, make more informed decisions while work is in progress, and reduce the need to manually reconcile information across applications.</p>\n<p>This feature is available when the Field Service and Project Operations integration is enabled.</p>",
+        "description": "<p>The new Work Order Cost Summary gives field teams a clearer view of how project-related work is performing by bringing estimated and actual costs, sales, and project task progress together in one place. Teams can quickly compare what was planned with what was actually delivered across products, services, and expenses.</p>\n<p>When the Work Order is associated with a Project Task, the summary also shows planned and completed task effort, allowing users to review financial performance and execution progress together.</p>\n<p>The summary recalculates automatically as the Work Order moves through key execution statuses, including Scheduled, In Progress, and Completed. Users can also select Refresh Totals at any time to recalculate the summary and review the latest Work Order and project values.</p>\n<p>By bringing Field Service execution data together with Project Operations financial and task information directly on the Work Order, teams can identify cost and execution variances earlier, make more informed decisions while work is in progress, and reduce the need to manually reconcile information across applications.</p>\n<p>This feature is available when the Field Service and Project Operations integration is enabled.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>3.0.3606.9</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Field Service and Project Operations integration installed</td>\n</tr>\n</tbody>\n</table>",
         "id": 570859,
         "locale": null,
-        "modified": "2026-09-24T22:58:55",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -48617,10 +49124,10 @@
     },
     {
         "created": "2026-09-24T22:58:55",
-        "description": "<p>Field technicians often source parts from more than one warehouse. Limiting a technician to a single warehouse can make it harder to reflect how materials are actually sourced across field operations.</p>\n<p>With this capability, administrators can assign multiple warehouses to a Bookable Resource and designate a preferred/default warehouse for the applicable legal entity. When a technician records material consumption, the warehouse can be automatically populated based on the Work Order legal entity and the technician\u2019s configured default warehouse for that legal entity, while still allowing the technician to select another applicable warehouse when needed.</p>\n<p>This reduces manual selection for technicians, helps ensure materials are recorded against the correct warehouse and legal entity, and gives organizations more flexibility to reflect how inventory is actually managed across field operations.</p>\n<p>This capability is supported in the Integrated deployment type with Project Operations, where Field Service works with Finance and Supply Chain Management through Dual-write.</p>",
+        "description": "<p>Field technicians often source parts from more than one warehouse. Limiting a technician to a single warehouse can make it harder to reflect how materials are actually sourced across field operations.</p>\n<p>With this capability, administrators can assign multiple warehouses to a Bookable Resource and designate a preferred/default warehouse for the applicable legal entity. When a technician records material consumption, the warehouse can be automatically populated based on the Work Order legal entity and the technician\u2019s configured default warehouse for that legal entity, while still allowing the technician to select another applicable warehouse when needed.</p>\n<p>This reduces manual selection for technicians, helps ensure materials are recorded against the correct warehouse and legal entity, and gives organizations more flexibility to reflect how inventory is actually managed across field operations.</p>\n<p>This capability is supported in the Integrated deployment type with Project Operations, where Field Service works with Finance and Supply Chain Management through Dual-write.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>3.0.3606.9</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Field Service and Project Operations integration installed</td>\n</tr>\n</tbody>\n</table>",
         "id": 570858,
         "locale": null,
-        "modified": "2026-09-25T22:37:50",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -49403,10 +49910,10 @@
     },
     {
         "created": "2026-09-22T22:57:16",
-        "description": "<p>Organizations can now control how work order services contribute to project financials when using Dynamics 365 Field Service and Project Operations together. A new administrator-level setting lets organizations choose whether work order services flow as time or material transactions based on how they manage field execution and technician labor.</p>",
+        "description": "<p>Organizations can now control how work order services contribute to project financials when using Dynamics 365 Field Service and Project Operations together. A new administrator-level setting lets organizations choose whether work order services flow as time or material transactions based on how they manage field execution and technician labor.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>3.0.3606.9</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Field Service and Project Operations integration installed</td>\n</tr>\n</tbody>\n</table>",
         "id": 570861,
         "locale": null,
-        "modified": "2026-09-22T22:57:16",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -49607,7 +50114,7 @@
         "description": "<p>Criteria questions can now use knowledge sources to help evaluate customer interactions. This allows organizations to ground evaluation criteria in approved knowledge content, policies, or guidance so quality checks can better reflect expected handling standards. This preview capability is scoped to case and on-demand evaluations.</p>",
         "id": 571302,
         "locale": null,
-        "modified": "2026-09-21T23:04:49",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "September CY2026",
@@ -49668,7 +50175,7 @@
         "description": "<p>Quality managers can now inactivate evaluation records that should no longer contribute to scoring or reporting. Inactive evaluations are preserved for traceability but excluded from overall score calculations and analytics. This helps teams correct reporting outcomes when evaluations were created in error, used the wrong criteria, were duplicates, or should otherwise be removed from active quality results.</p>",
         "id": 571193,
         "locale": null,
-        "modified": "2026-09-21T23:04:49",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "September CY2026",
         "publicPreviewDate": "",
@@ -49723,7 +50230,7 @@
         "description": "<p>Criteria questions now support a Not Applicable answer option. When a question is marked as not applicable, it is excluded from scoring instead of negatively affecting the evaluation score. This helps ensure evaluations remain accurate when a specific criterion does not apply to the case, interaction, or business scenario being reviewed.</p>",
         "id": 571192,
         "locale": null,
-        "modified": "2026-09-21T23:04:49",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "September CY2026",
         "publicPreviewDate": "",
@@ -49778,7 +50285,7 @@
         "description": "<p>Evaluation details now include a scoring breakdown at the overall, section, and question level. Users can see how the final evaluation score was calculated, including how individual question outcomes contribute to section scores and the overall score. This improves transparency, helps quality teams validate results, and makes it easier to identify areas for coaching, calibration, and process improvement.</p>",
         "id": 571191,
         "locale": null,
-        "modified": "2026-09-21T23:04:49",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "September CY2026",
         "publicPreviewDate": "",
@@ -50556,10 +51063,10 @@
     },
     {
         "created": "2026-09-17T23:00:45",
-        "description": "<p>Rental organizations need to coordinate commercial rental activity, equipment availability, asset condition, and service execution across multiple teams and applications. Service needs can arise while equipment is in stock, in transit, at a customer site, or being returned, but those needs don\u2019t always require an immediate work order.</p>\n<p>This feature connects rental operations in Dynamics 365 Finance and Supply Chain Management with Dynamics 365 Field Service by introducing fleet items and work order requests for rental service scenarios. Field Service users can view relevant fleet, rental contract, location, movement, and asset information while service needs can be captured and reviewed before a work order is created.</p>\n<p>Work order requests provide a controlled intake and approval process, allowing teams to validate service needs before committing technicians, inventory, or scheduling resources. When approved, a request can create a Field Service work order while preserving the relevant fleet item, asset, and rental context as the work progresses.</p>\n<p>This connected experience gives rental, service, and operations teams better visibility and coordination across the rental service lifecycle while giving organizations greater control over when service work is initiated. The capability can be used with Field Service alone or with the combined Field Service and Project Operations solution.</p>",
+        "description": "<p>Rental organizations need to coordinate commercial rental activity, equipment availability, asset condition, and service execution across multiple teams and applications. Service needs can arise while equipment is in stock, in transit, at a customer site, or being returned, but those needs don\u2019t always require an immediate work order.</p>\n<p>This feature connects rental operations in Dynamics 365 Finance and Supply Chain Management with Dynamics 365 Field Service by introducing fleet items and work order requests for rental service scenarios. Field Service users can view relevant fleet, rental contract, location, movement, and asset information while service needs can be captured and reviewed before a work order is created.</p>\n<p>Work order requests provide a controlled intake and approval process, allowing teams to validate service needs before committing technicians, inventory, or scheduling resources. When approved, a request can create a Field Service work order while preserving the relevant fleet item, asset, and rental context as the work progresses.</p>\n<p>This connected experience gives rental, service, and operations teams better visibility and coordination across the rental service lifecycle while giving organizations greater control over when service work is initiated. The capability can be used with Field Service alone or with the combined Field Service and Project Operations solution.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>8.8.151.x</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Rental management in Dynamics 365 Supply Chain Management 10.0.50 or later</td>\n</tr>\n</tbody>\n</table>",
         "id": 571300,
         "locale": null,
-        "modified": "2026-09-17T23:00:45",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2027",
         "publicPreviewDate": "October CY2026",
@@ -50724,12 +51231,12 @@
         "description": "<p>Microsoft Teams is expanding admin controls for Weaponizable File Protection. Administrators will be able to customize which file types are blocked in Teams to align with their organization's security requirements or continue using the Microsoft-recommended default list. This added flexibility helps organizations tailor file protection policies while maintaining a secure collaboration environment.</p>",
         "id": 571298,
         "locale": null,
-        "modified": "2026-11-03T00:14:11",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -50873,10 +51380,10 @@
     },
     {
         "created": "2026-09-16T22:57:03",
-        "description": "<p>Keep project plans aligned with field execution by automatically completing a linked Project Task when its Work Order is completed.</p>\n<p>When project work is carried out through Field Service, the Work Order often represents the execution of a specific Project Task. With this capability, organizations can configure Work Order Types so that completing the Work Order also completes the associated Project Task.</p>",
+        "description": "<p>Keep project plans aligned with field execution by automatically completing a linked Project Task when its Work Order is completed.</p>\n<p>When project work is carried out through Field Service, the Work Order often represents the execution of a specific Project Task. With this capability, organizations can configure Work Order Types so that completing the Work Order also completes the associated Project Task.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>3.0.3606.9</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Field Service and Project Operations integration installed</td>\n</tr>\n</tbody>\n</table>",
         "id": 570860,
         "locale": null,
-        "modified": "2026-09-16T22:57:03",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -50925,7 +51432,7 @@
         "description": "<p>When the Field Service and Project Operations integration is enabled, material estimates created in a project plan can now create connected Work Order Products on the related Field Service work order. This allows project-planned materials to flow into Field Service without requiring project and field teams to recreate material lines, keeping both teams aligned on the same material plan.</p>\n<p>As before, Work Order Products can create material estimates when materials are added from Field Service during execution. Supported changes remain synchronized across the project task, work order, and material line, allowing material planning to begin from either Project Operations or Field Service while keeping planning and execution aligned.</p>",
         "id": 570855,
         "locale": null,
-        "modified": "2026-09-16T22:57:03",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
@@ -55730,67 +56237,6 @@
         "title": "Microsoft Copilot (Microsoft 365) Writing Blocks in M365 Copilot"
     },
     {
-        "created": "2026-08-20T22:38:45",
-        "description": "<p>Self-serve sync connectors enable users to securely connect their own external data sources, such as Jira and Confluence Cloud, to Microsoft 365 Copilot. Using their own credentials and permissions, users can synchronize content they already have access to, making it discoverable in Copilot Chat and Microsoft Search. Administrators maintain oversight through tenant-level controls, including staged rollout, visibility management, and connector disablement.</p>",
-        "id": 568788,
-        "locale": null,
-        "modified": "2026-11-19T21:32:07",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "September CY2026",
-        "publicPreviewDate": "August CY2026",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Self-serve sync connectors"
-    },
-    {
         "created": "2026-08-19T22:58:06",
         "description": "Microsoft Copilot Studio is enhancing the Evaluations experience to help makers better understand agent quality and behavior. New capabilities include richer evaluation explanations, agent reasoning traces, cited knowledge sources, evaluation run comparison, support for larger datasets, customizable test generation, and dataset generation from knowledge sources. These improvements help makers identify quality issues more quickly, understand why evaluations succeed or fail, compare results across runs, and create higher quality evaluation datasets with less manual effort. Additional validation and guidance will help makers resolve configuration issues before running evaluations.",
         "id": 569607,
@@ -58972,67 +59418,6 @@
             ]
         },
         "title": "Microsoft Teams: Additional health signals available for Teams Rooms on Android on Pro Management Portal"
-    },
-    {
-        "created": "2026-08-04T22:45:42",
-        "description": "<p>Copilot memory within Researcher brings forward relevant context from your past interactions\u2014helping ground insights, personalize outputs, and reduce repetitive setup as you explore complex topics. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
-        "id": 562996,
-        "locale": null,
-        "modified": "2026-11-26T00:16:54",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Mac"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Copilot memory in Researcher"
     },
     {
         "created": "2026-08-03T22:55:03",
@@ -74414,12 +74799,12 @@
         "description": "<p>We are introducing file archiving support in SharePoint Online, utilizing this feature administrators can seamlessly include archiving actions within their existing data retention policies. This means that, in addition to keeping or deleting data, admins can now leverage Purview DLM to archive files according to organizational requirements, ensuring comprehensive governance across all stages of the content lifecycle in SharePoint Online. Retention based file archiving moves inactive content to low-cost storage, lowering costs with no compromise on Compliance, keeping data discoverable and making Copilot results highly relevant.</p>",
         "id": 561208,
         "locale": null,
-        "modified": "2026-11-24T00:13:11",
+        "modified": "2026-12-04T00:17:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "September CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -107326,61 +107711,6 @@
     },
     {
         "created": "2025-11-05T00:00:26",
-        "description": "Microsoft Information Protection (MIP) content sensitivity label support in Planner will enable encryption, restrict unauthorised actions such as copying, printing, or exporting plan contents, and add visual markings like watermarks for clear sensitivity awareness. By enforcing content-level protections, Planner will help organisations prevent data leaks, maintain compliance, and enable secure collaboration without affecting productivity.",
-        "id": 523819,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Teams and Surface Devices"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Planner"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Teams and Surface Devices"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Planner"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Planner: Support for Microsoft Information Protection (MIP) content sensitivity labels"
-    },
-    {
-        "created": "2025-11-05T00:00:26",
         "description": "Microsoft Purview introduces the Classifier Simulation Mode, the first phase of the broader Classifier Health Monitoring Platform. \n \nThis capability enables you to test, analyze, and optimize custom classifiers on production data before publishing them, hence offering a reliable means of verifying the effectiveness of classifiers before committing them to live environments.  \n\nCustom classifiers are powerful tools but can sometimes include inefficient regex patterns or overly broad logic, leading to Noisy classifier due to high matches, False positives and High scanning latency \n\nSimulation Mode mitigates these risks by allowing you to validate classifier quality and performance before publishing, helping ensure healthy, performant, and more precise classification outcomes. ",
         "id": 523201,
         "locale": null,
@@ -108428,122 +108758,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Copilot chats conversations"
-    },
-    {
-        "created": "2025-10-31T22:00:11",
-        "description": "<p>Copilot connectors will offer improved content freshness with more frequent sync of updates using webhook event notifications. The following connectors are in scope - Azure DevOps, Jira cloud, Confluence cloud, Trello, Asana, Bitbucket, GitHub and Gitlab.</p>",
-        "id": 505442,
-        "locale": null,
-        "modified": "2026-11-19T21:32:07",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "August CY2026",
-        "publicPreviewDate": "March CY2026",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Improved content freshness using Copilot connectors with webhooks-led notifications"
-    },
-    {
-        "created": "2025-10-31T22:00:11",
-        "description": "<p>Copilot connectors will offer improved content freshness with more frequent sync of updates using webhook event notifications. The following connectors are in scope - Azure DevOps, Jira cloud, Confluence cloud, Trello, Asana, Bitbucket, GitHub and Gitlab.</p>",
-        "id": 505441,
-        "locale": null,
-        "modified": "2026-11-19T21:32:07",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2026",
-        "publicPreviewDate": "August CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Improved content freshness using Copilot connectors with webhooks-led notifications"
     },
     {
         "created": "2025-10-31T22:00:11",
@@ -111032,116 +111246,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Preview\u202fand chat with Word, Excel, and PowerPoint\u202ffiles in the Microsoft 365 Copilot\u202fapp\u202fon Android"
-    },
-    {
-        "created": "2025-10-22T23:15:17",
-        "description": "Data Security Investigations (DSI) now features advanced AI analysis tools, including options to add investigative context for higher-quality results, as well as improvements in vector search relevance and content categorization to better identify risky material. Additionally, we've launched a new AI-powered search function that lets investigators use natural language to locate specific files by searching through keywords, metadata, and embeddings.\n",
-        "id": 518228,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Data Security Investigations \u2013 Introducing new AI analysis capabilities"
-    },
-    {
-        "created": "2025-10-22T23:15:17",
-        "description": "Introducing a Data Security Investigations (DSI) lightweight cost estimator designed to help analysts model and forecast both storage and compute unit costs based on specific use cases, enabling more accurate budget planning. In addition to the estimator, a new report provides granular breakdowns of billed storage and compute unit usage, empowering DSI analysts to identify cost-saving opportunities and optimize resource allocation.",
-        "id": 518225,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Data Security Investigations \u2013 Introduction of both in-product cost estimator and transparency report"
     },
     {
         "created": "2025-10-22T23:15:17",
@@ -116149,55 +116253,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] [Search UX] Enable customization of icon & name for data sources in Search (& chat)"
-    },
-    {
-        "created": "2025-09-19T22:00:03",
-        "description": "<p>You can now edit and collaborate on the presentation outline generated by Copilot in a Page before the PowerPoint deck is created.  This item is no longer accurate and is being removed from the roadmap.  We apologize for any inconvenience</p>",
-        "id": 501785,
-        "locale": null,
-        "modified": "2026-11-11T01:23:34",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Edit your Copilot-generated PowerPoint presentation outline via Pages in Chat"
     },
     {
         "created": "2025-09-19T22:00:03",
@@ -124674,61 +124729,6 @@
     },
     {
         "created": "2025-06-23T23:15:26",
-        "description": "<p>Menus in Edge where the user has highlighted content in the browser will soon support a summarization, translation, and citation with Microsoft Copilot and Microsoft 365 Copilot Chat. Note: We have made the decision to cancel this planned release. We apologize for any inconvenience this may cause.</p>",
-        "id": 497135,
-        "locale": null,
-        "modified": "2026-11-26T00:16:54",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Edge"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Edge"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": " Microsoft Edge: Summarization, Translation, and Citation will soon be supported by Microsoft Copilot and Microsoft 365 Copilot Chat in our menus"
-    },
-    {
-        "created": "2025-06-23T23:15:26",
         "description": "<p>Microsoft Places features will now be available in GCC cloud</p>",
         "id": 495465,
         "locale": null,
@@ -126021,79 +126021,6 @@
         "title": "Microsoft Teams: New Workflows app experience in Teams and SharePoint"
     },
     {
-        "created": "2025-06-04T23:15:39",
-        "description": "In the Teams admin center, admins can now modify, review, and apply configuration settings to Android devices without overriding other settings ensuring only the desired changes are made.",
-        "id": 313800,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "July CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Teams and Surface Devices"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Teams and Surface Devices"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: Apply partial settings for Android devices using configuration profiles in the Teams admin center"
-    },
-    {
         "created": "2025-06-02T23:15:20",
         "description": "You can now interact with your favorite apps directly from Teams chat and channels compose box using slash commands.  Type / and start interacting with Apps and Agents, invoke workflows and more. ",
         "id": 495002,
@@ -126153,55 +126080,6 @@
             ]
         },
         "title": "Microsoft Teams: Slash commands for apps "
-    },
-    {
-        "created": "2025-06-02T23:15:20",
-        "description": "We are bringing Microsoft 365 Backup Service capabilities to GCC. Microsoft 365 Backup is a product offering spanning across the OneDrive, SharePoint, and Exchange Online services that provides customers with a consistent, cross product solution, to recover their M365 data from cataclysmic events such as: at scale ransomware attacks, or malicious/accidental data deletion/corruption by end users. ",
-        "id": 494517,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft 365"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "GCC"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft 365"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft 365: Microsoft 365 Backup capabilities available in GCC"
     },
     {
         "created": "2025-05-29T23:00:52",
@@ -131945,55 +131823,6 @@
         "title": "Outlook: Import calendars and contacts from PST file to mailbox in new Outlook for Windows"
     },
     {
-        "created": "2025-03-25T23:45:28",
-        "description": "Learners would be able to select skills for learning, view inferred skills and courses recommendations based on inferred skills. Inferred skills are generated by taking users activity in M365 ecosystem into account.",
-        "id": 485780,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "May CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Viva Learning - Ability to view inferred skills and course recommendations"
-    },
-    {
         "created": "2025-03-24T23:00:41",
         "description": "<p>We will be adding declarative agents support in Copilot Chat in Outlook. This roadmap item tracks availability in Outlook for Mac.</p>",
         "id": 486696,
@@ -132572,61 +132401,6 @@
             ]
         },
         "title": "Outlook: Import emails from PST file to mailbox in new Outlook for Windows"
-    },
-    {
-        "created": "2025-03-13T23:00:33",
-        "description": "Sync failure details pop-up will now have detailed error description and next steps.",
-        "id": 477822,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "July CY2025",
-        "publicPreviewDate": "August CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Viva Learning - Detailed error description for SuccessFactors sync failures"
     },
     {
         "created": "2025-03-13T00:15:05",
@@ -133310,61 +133084,6 @@
             ]
         },
         "title": "Microsoft Viva: Viva Amplify - Animated GIFs in email"
-    },
-    {
-        "created": "2025-03-05T23:30:41",
-        "description": "This creates LMS ingestion logs for sync summary, user sync, and LRS data. Logs will help admins debug any ingestion-related issues.",
-        "id": 477817,
-        "locale": null,
-        "modified": "2026-02-03T00:15:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "July CY2025",
-        "publicPreviewDate": "July CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Viva Learning - Ingestion logs in Viva Learning for SAP SuccessFactors"
     },
     {
         "created": "2025-03-03T21:30:03",
@@ -140893,67 +140612,6 @@
             ]
         },
         "title": "Microsoft Teams: School Connection \u2013  Providing access to parents via their phone number"
-    },
-    {
-        "created": "2024-05-15T23:30:02",
-        "description": "Copilot for Microsoft 365 usage will be added to the Microsoft Graph API, allowing for the creation of customized reporting and analytics. Metrics included in the Graph API will match those available in the Copilot for Microsoft 365 usage report in the Microsoft 365 admin center, including tenant-level count of enabled users and active users, as well as last activity date per user (all up and per Microsoft 365 app). #copilotcontrolsystem",
-        "id": 396562,
-        "locale": null,
-        "modified": "2026-02-02T22:00:38",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2025",
-        "publicPreviewDate": "September CY2024",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft 365 Admin Center"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft 365 Admin Center"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft365): Graph API - Copilot for Microsoft 365 usage"
     },
     {
         "created": "2024-01-12T23:30:16",

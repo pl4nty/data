@@ -246,6 +246,7 @@
             "CosmosDbAccountMoveEnableIQueryExecuteNext": true,
             "CosmosDbAccountMoveEnableReadFromSecondary": true,
             "ImprovementsToUnclogCosmosDbMigration": true,
+            "PauseInactiveSqlConnectorChangeFeed": true,
             "RetryOnClientSidePatchesWithNullOrStarETag": true
         }
     },
@@ -513,7 +514,9 @@
             "AutoACAlways": true,
             "DeviceInventoryReporting": true,
             "EnableAppleDdmLobApps": true,
+            "EnableDdmLobAvailBackend": true,
             "EnableDdmVppAppsBackend": true,
+            "EnableIosDdmAppsIWS": true,
             "EnableVerifyRecoveryLock": true,
             "EnforceEdgeManifestSignatureValidation": true,
             "GetToken": true,
@@ -1041,6 +1044,8 @@
             "EnableSideCarScriptsNotifications": true,
             "EnableSidecarFnlEgClassificationCache": true,
             "FireAndForgetNotificationQueueProcessor": false,
+            "FnlMdmEgmBatchSize": 4,
+            "FnlSideCarEgmBatchSize": 4,
             "IC3NotificationFlow": true,
             "IC3TimeoutFallbackToWNS": true,
             "NCSDelayBetweenBatches": 25,
