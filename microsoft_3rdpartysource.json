@@ -197239,6 +197239,27 @@
     "platform": "macOS"
   },
   {
+    "name": "Microsoft Electron/44.11.6@b1d96daf/Linux/microsoft-electron-v44.11.6-b1d96dafafada50031a9a569bc78929a6a182f2d-linux.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.11.6@b1d96daf",
+    "dependency": "microsoft-electron-v44.11.6-b1d96dafafada50031a9a569bc78929a6a182f2d-linux",
+    "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/44.11.6@b1d96daf/Windows/microsoft-electron-v44.11.6-b1d96dafafada50031a9a569bc78929a6a182f2d-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.11.6@b1d96daf",
+    "dependency": "microsoft-electron-v44.11.6-b1d96dafafada50031a9a569bc78929a6a182f2d-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/44.11.6@b1d96daf/macOS/microsoft-electron-v44.11.6-b1d96dafafada50031a9a569bc78929a6a182f2d-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.11.6@b1d96daf",
+    "dependency": "microsoft-electron-v44.11.6-b1d96dafafada50031a9a569bc78929a6a182f2d-mac",
+    "platform": "macOS"
+  },
+  {
     "name": "Microsoft Electron/44.3.0@7354b1f4/Linux/microsoft-electron-v44.3.0-7354b1f4393daa960f914241b611b5eaed787191-linux.tgz",
     "product": "Microsoft Electron",
     "release": "44.3.0@7354b1f4",
