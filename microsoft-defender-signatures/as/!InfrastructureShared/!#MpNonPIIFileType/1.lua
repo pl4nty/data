@@ -36,7 +36,8 @@ local l_0_0 = {
   "ALF:Trojan:Win32/MorvekDunal.B!dha",
   "ALF:Trojan:Win64/BranikVexor.B!dha",
   "ALF:Trojan:Win32/BlueLagoon.CB!dha",
-  "ALF:Trojan:Win32/BumblingElevator.D!dha"
+  "ALF:Trojan:Win32/BumblingElevator.D!dha",
+  "ALF:TrojanDropper:Win64/DapperThrum.C!dha"
 }
 for l_0_1, l_0_2 in ipairs(l_0_0) do
   if mp.get_mpattribute(l_0_2) then

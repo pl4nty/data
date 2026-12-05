@@ -9,4 +9,7 @@ end
 if string.find(l_0_0, "system32\\mrt.exe", 1, true) then
   return mp.CLEAN
 end
+if string.find(l_0_0, "c:\\program files", 1, true) and string.sub(l_0_0, -16) == "\\qmmemscan64.exe" then
+  return mp.CLEAN
+end
 return mp.INFECTED

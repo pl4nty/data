@@ -115,6 +115,11 @@ end
 if l_0_1 ~= nil and string.find(string.lower(l_0_1), "freecad\\v1-1\\webdata\\persistent\\network", 1, true) then
   return mp.CLEAN
 end
+local l_0_3 = "\\silverfort client\\cookies"
+local l_0_4 = "\\sfclient_localstorage_temp\\cookies"
+if l_0_0 ~= nil and l_0_1 ~= nil and string.find(string.lower(l_0_0), l_0_3, 1, true) and string.find(string.lower(l_0_1), l_0_4, 1, true) then
+  return mp.CLEAN
+end
 if l_0_0 ~= nil and sysio.IsFileExists(l_0_0) then
   bm.add_related_file(l_0_0)
 end
