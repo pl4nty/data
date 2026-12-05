@@ -1336,7 +1336,8 @@ function IsLegacyOrgMachine()
     ["7d8df643-d167-4f22-bb7b-512e3fdbb275"] = true, ["46449c61-d6a2-45fa-8851-5fa8a46d5ed2"] = true,
     ["40222833-e511-47af-9324-40c4531ba777"] = true, ["6d219195-ecf9-401b-9892-3568b7ee1833"] = true,
     ["27d074db-bf2f-4c3d-a19d-498603494a51"] = true, ["e0c103d7-e635-4e0e-b800-9b31892842f4"] = true,
-    ["e9323610-6354-4b09-a4aa-2307494bba43"] = true, ["0e2eb614-0a43-4328-9264-41c261c891b6"] = true
+    ["e9323610-6354-4b09-a4aa-2307494bba43"] = true, ["0e2eb614-0a43-4328-9264-41c261c891b6"] = true,
+    ["fad14a50-fccc-47b3-af8d-e174f249bc55"] = true
   }
   local r65_1 = versioning.GetOrgID()
   local r65_2 = false

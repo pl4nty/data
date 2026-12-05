@@ -1,5 +1,5 @@
 -- Threat: !InfrastructureShared
--- Name: 62182b83b7a07
+-- Name: 681824956bc22
 -- Type: 21
 
 -- Fallback: decompiled by unluac-rs, not verified against the original bytecode
@@ -296,6 +296,12 @@ local r0_16 = {
       check = r0_15()
     }
   },
+  ["scout.exe"] = {
+    {
+      atid = "43849c25-a0cc-bcbe-bb98-a7c126573fe5", name = "scout", vendor = "microsoft",
+      check = r0_1("Microsoft Scout")
+    }
+  },
   ["foundrylocald.exe"] = {
     {
       atid = "22d30330-3342-f4a1-fcb2-43c37b022e88", name = "foundry_local", vendor = "microsoft",
@@ -483,6 +489,18 @@ local r0_16 = {
     {
       atid = "8505c365-d5fb-256f-ffca-3d3f2a327995", name = "replit_agent", vendor = "replit",
       check = r0_13(r0_1("Replit"), r0_5("Replit"))
+    }
+  },
+  ["unsloth-studio.exe"] = {
+    {
+      atid = "8937a0b1-5124-7a40-bc3b-d4e35a5dc489", name = "unsloth_desktop", vendor = "unsloth",
+      check = r0_13(r0_1("Unsloth"), r0_5("Unsloth AI"))
+    }
+  },
+  ["osaurus.app.exe"] = {
+    {
+      atid = "823bce68-1182-fdd3-3332-733c4a1cdb8c", name = "osaurus", vendor = "osaurus",
+      check = r0_13(r0_1("Osaurus.App"), r0_5("Osaurus.App"))
     }
   },
   ["qclaw.exe"] = {
