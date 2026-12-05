@@ -1,5 +1,756 @@
 [
     {
+        "created": "2026-12-04T23:55:00",
+        "description": "<p>We are introducing the tools backing Copilot in SharePoint to Work IQ so that developers can incorporate the extensive capabilities and bespoke agentic actions within their applications.</p>",
+        "id": 570156,
+        "locale": null,
+        "modified": "2026-12-04T23:55:00",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "October CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Work IQ"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Work IQ"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Work IQ: Introducing SharePoint Tool in Work IQ"
+    },
+    {
+        "created": "2026-12-04T23:19:49",
+        "description": "<p>Enable employees to create, manage, and track HR-related cases using Copilot and agentic capabilities. Employees can submit HR inquiries, report issues, and request assistance for scenarios related to leave and absence, benefits, and personnel management. The capabilities provide a more centralized experience for employees to raise HR cases, monitor their progress, and receive updates throughout the resolution process.</p>\n<p><strong>Key capabilities include:</strong> Case creation: Enable employees to submit HR-related inquiries and requests. Case categorization: Organize cases based on the nature of the employee's request. Case tracking: Allow employees to view the status and progress of their submitted cases. Case notifications: Keep employees informed about case updates and resolution. Integrated HR case management: Enable HR teams to investigate, manage, and resolve employee requests through structured case management workflows. Business value This capability empowers employees to independently manage HR inquiries while helping organizations streamline HR service delivery.</p>\n<p><strong>Organizations can:</strong> Improve employee experience: Provide a convenient, centralized experience for submitting and tracking HR requests. Increase HR operational efficiency: Reduce manual communication and administrative effort associated with employee inquiries. Enhance transparency: Give employees greater visibility into the progress and resolution of their HR cases. Streamline HR service delivery: Standardize case submission, tracking, and resolution processes. Improve accountability: Enable structured case ownership and tracking across HR teams.</p>",
+        "id": 581898,
+        "locale": null,
+        "modified": "2026-12-04T23:19:49",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "April CY2027",
+        "publicPreviewDate": "February CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Human Resources"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Human Resources"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Human Resources: Copilot in Dynamics 365 - agentic case management "
+    },
+    {
+        "created": "2026-12-04T23:19:37",
+        "description": "<p>Experience richer, more visual and interactive responses with generative UI designed to help you explore information, make informed decisions, and take action with ease.</p>",
+        "id": 581864,
+        "locale": null,
+        "modified": "2026-12-04T23:19:37",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Richer, more visual responses with generative UI"
+    },
+    {
+        "created": "2026-12-04T23:19:22",
+        "description": "<p>The out-of-the-box Quality Evaluation historical dashboard now has a question responses page. It shows how evaluations answered each question in an evaluation criterion over time. Quality managers can see the responses recorded for each question across evaluations and how those responses change week to week.</p>",
+        "id": 581802,
+        "locale": null,
+        "modified": "2026-12-04T23:19:22",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "December CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Contact Center"
+            },
+            {
+                "tagName": "Dynamics 365 Customer Service"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Contact Center"
+                },
+                {
+                    "tagName": "Dynamics 365 Customer Service"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Contact Center: Quality Evaluation Agent- Historical Analytics dashboard"
+    },
+    {
+        "created": "2026-12-04T23:19:08",
+        "description": "<p>When recurring billing runs in a separate workflow, it's hard to tie what you deliver on a project to what you bill. Subscription billing in Project Operations, now in public preview for fee-based subscriptions, brings recurring invoicing into the project contract using the subscription billing engine in Dynamics 365 Finance. This update extends it:</p>\n<p>Item-based subscriptions. Subscription lines can bill items as well as fees through one invoicing approach, and the invoices are created through the Project Operations invoicing process.<br>\nRevenue deferral. You can select a deferral setting on billing schedule lines. When the invoice is posted in Finance, the deferral schedule is created and revenue is recognized using your existing Finance deferral templates.</p>",
+        "id": 578906,
+        "locale": null,
+        "modified": "2026-12-04T23:19:08",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2028",
+        "publicPreviewDate": "March CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Project Operations"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Project Operations"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Project Operations: Bill items and defer revenue on project subscriptions"
+    },
+    {
+        "created": "2026-12-04T23:15:54",
+        "description": "<p>Introducing Ink Canvas for capturing and developing ideas with pen, touch, and Copilot.</p>",
+        "id": 571190,
+        "locale": null,
+        "modified": "2026-12-04T23:15:54",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "April CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft 365"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft 365"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft 365: Introducing Ink Canvas for capturing and developing ideas with pen and touch"
+    },
+    {
+        "created": "2026-12-04T23:10:39",
+        "description": "<p>Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in control.</p>",
+        "id": 582104,
+        "locale": null,
+        "modified": "2026-12-04T23:10:39",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Android"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "iOS"
+            },
+            {
+                "tagName": "Mac"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Android"
+                },
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "iOS"
+                },
+                {
+                    "tagName": "Mac"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows"
+    },
+    {
+        "created": "2026-12-04T23:10:32",
+        "description": "<p>When building workflows in Microsoft Teams, you can use AI to generate values for supported fields. Simply describe what you want in natural language, and AI uses information available from earlier steps in your workflow to generate the value when the workflow runs. This makes it easier to create dynamic, context-aware workflows without having to manually find and configure the right dynamic content.</p>",
+        "id": 582564,
+        "locale": null,
+        "modified": "2026-12-04T23:10:32",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Mac"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Mac"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Teams: Generate workflow field values with AI"
+    },
+    {
+        "created": "2026-12-04T23:10:25",
+        "description": "<p>Work IQ business skills bring AI-assisted workflows into Dynamics 365 Sustainability, helping users complete common sustainability tasks faster and with less manual effort. Business skills span the core product workflows, including data collection, calculations, reporting, and insights. Users can use natural language to initiate and guide tasks such as importing and validating activity data, running and reviewing calculations, preparing reporting content, and exploring emissions trends and drivers.</p>",
+        "id": 582695,
+        "locale": null,
+        "modified": "2026-12-04T23:10:25",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "July CY2027",
+        "publicPreviewDate": "March CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Sustainability"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Sustainability"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Sustainability: Work IQ business skills"
+    },
+    {
+        "created": "2026-12-04T23:10:19",
+        "description": "<p>This feature uses AI to identify relevant calculated sustainability metrics and automatically populate them as facts in reporting assessments, starting with CSRD. Instead of manually locating and entering calculated values for each disclosure, users can review AI-suggested mappings between calculated metrics and reporting concepts, then accept or adjust them before they're added to the assessment. The capability is designed to be extensible, so the same approach can support other reporting standards over time.</p>",
+        "id": 582696,
+        "locale": null,
+        "modified": "2026-12-04T23:10:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "July CY2027",
+        "publicPreviewDate": "January CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Sustainability"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Sustainability"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Sustainability: AI-powered calculated metrics to reporting facts"
+    },
+    {
+        "created": "2026-12-04T23:10:09",
+        "description": "<p>Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported tool calls and tool results. Policy matches and actions appear in DLP alerts and Activity Explorer so admins can investigate activity.</p>",
+        "id": 582697,
+        "locale": null,
+        "modified": "2026-12-04T23:10:09",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "June CY2027",
+        "publicPreviewDate": "January CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Purview"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Purview"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Purview: DLP for Copilot Studio agents"
+    },
+    {
+        "created": "2026-12-04T23:09:31",
+        "description": "<p>People who join Teams meetings and one-on-one calls by phone (PSTN) can now choose how their audio is used, including when Copilot is on. Explicit Consent can now cover Copilot as well as recording and transcription. When the policy is applied, ne decision applies to all three, so participants aren't asked again if another one starts later in the same meeting or call. When prompted, phone participants press 1 to consent and speak, or press 2 to decline and stay muted.</p>",
+        "id": 582700,
+        "locale": null,
+        "modified": "2026-12-04T23:09:31",
+        "moreInfoLink": "https://learn.microsoft.com/en-us/microsoftteams/conferencing-recording-consent; https://learn.microsoft.com/en-us/microsoftteams/participant-agreement-recording-transcription",
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
+            },
+            {
+                "tagName": "Android"
+            },
+            {
+                "tagName": "iOS"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Android"
+                },
+                {
+                    "tagName": "iOS"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)"
+    },
+    {
+        "created": "2026-12-04T23:09:16",
+        "description": "<p>Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD).</p>",
+        "id": 582706,
+        "locale": null,
+        "modified": "2026-12-04T23:09:16",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Government Cloud Support for Copilot on Edge Sidebar and Edge NTP"
+    },
+    {
         "created": "2026-12-04T00:17:04",
         "description": "<p>Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your calendar.</p>",
         "id": 582705,
@@ -138,10 +889,10 @@
         "description": "<p>Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent.</p>",
         "id": 582702,
         "locale": null,
-        "modified": "2026-12-04T00:17:04",
+        "modified": "2026-12-04T23:09:23",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
-        "publicPreviewDate": "December CY2026",
+        "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -156,9 +907,6 @@
             },
             {
                 "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
             }
         ],
         "tagsContainer": {
@@ -180,9 +928,6 @@
             "releasePhase": [
                 {
                     "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
                 }
             ]
         },
@@ -6234,9 +6979,9 @@
         "description": "<p>Admins will be able to configure more granular and advanced controls for managing external bots and their access to meetings hosted in their organization. Admins will be able to configure a list of external meeting bots which are allowed to join meetings hosted in their organization. Admins can also opt to block all other bots or let them be enforced into the currently available high friction lobby experience. The allowed bots will be treated like a regular external participant to the meeting and meeting policies will be enforced as appropriate.</p>",
         "id": 580451,
         "locale": null,
-        "modified": "2026-11-20T23:20:27",
+        "modified": "2026-12-04T23:19:16",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "March CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -10737,12 +11482,12 @@
         "description": "<p>Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it\u2019s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.</p>",
         "id": 577548,
         "locale": null,
-        "modified": "2026-11-17T18:36:41",
+        "modified": "2026-12-04T23:18:04",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "November CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -14015,9 +14760,9 @@
         "description": "<p>Enable Work IQ to use federated connectors for governed access to additional enterprise data sources.</p>",
         "id": 570670,
         "locale": null,
-        "modified": "2026-11-06T23:04:41",
+        "modified": "2026-12-04T23:15:40",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -19683,9 +20428,9 @@
         "description": "<p>Microsoft Viva Insights and Copilot Analytics are coming to the Microsoft 365 Department of Defense (DoD) environment, providing eligible organizations with privacy-protected, role-based analytics experiences to help them understand Microsoft 365 Copilot adoption, usage, and impact. Viva Insights also provides data-driven behavioral insights into how employees collaborate, helping organizations improve productivity and wellbeing within the DoD environment.</p>",
         "id": 576277,
         "locale": null,
-        "modified": "2026-10-27T23:05:02",
+        "modified": "2026-12-04T23:16:48",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "June CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -20843,7 +21588,7 @@
         "description": "<p>This feature introduces policy strictness control, enabling organizations to define how rigorously each governance policy evaluates and flags potential violations in outgoing emails. Governance policies serve as real-time guardrails, ensuring communications adhere to business, legal, and compliance standards before they are sent to customers.</p>\n<p>With this enhancement, supervisors can configure the strictness level for each policy. Lower strictness settings apply more lenient enforcement, reducing false positives and allowing borderline scenarios to pass, while higher settings perform more rigorous checks to identify subtle or potentially risky violations. This flexibility allows organizations to align policy enforcement with their compliance requirements and risk tolerance.</p>\n<p>All policies are set to medium strictness by default, providing a balanced level of enforcement. Organizations can then adjust strictness levels per policy depending on the nature of the rule. For example, highly sensitive policies, such as those related to data protection or regulatory compliance, can be configured with stricter enforcement, while policies focused on tone or content guidance can be set to be more lenient to avoid unnecessary disruptions.</p>\n<p>At runtime, the governance policies use the configured strictness level to determine how policy violations are flagged when outgoing emails are evaluated. This ensures that enforcement is consistent and adaptable across different policy types and business scenarios.</p>\n<p>By enabling strictness control at the policy level, organizations can fine-tune governance enforcement without modifying the underlying policy definitions, helping balance compliance protection, agent productivity, and a seamless customer communication experience.</p>\n<p>Business Value:</p>\n<p>Take control of how your governance policies handle outbound email violations. With adjustable strictness levels, you can cut down on false positives when flexibility matters or apply tighter controls for sensitive situations. This balance helps you build confidence in AI-driven enforcement while keeping your policies aligned with your risk tolerance, compliance requirements, and business goals.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
         "id": 577798,
         "locale": null,
-        "modified": "2026-10-23T23:10:34",
+        "modified": "2026-12-04T23:18:13",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "July CY2026",
         "publicPreviewDate": "",
@@ -21283,7 +22028,7 @@
         "description": "<p>This feature enables Quality Managers to edit and override evaluation results even after they are marked as completed or expired. While completed evaluations remain read-only by default to preserve integrity, supervisors can initiate an <strong>Edit</strong> action when discrepancies are identified, such as incorrect AI predictions or errors in manual assessments.</p>\n<p>In edit mode, supervisors can update evaluation responses, adjust scores, and refine comments to reflect an accurate assessment. This ensures that evaluation records represent the final, validated view of agent performance and interaction quality. The capability is available across AI-assisted, AI agent-generated, and manual evaluations, providing a consistent correction experience.</p>\n<p>To maintain control and governance, only authorized users with supervisory permissions can perform overrides. All changes are tracked through audit signals, including who made the edit and when, and overridden evaluations are clearly flagged. This ensures full transparency for reporting, compliance, and downstream reviews.</p>\n<p>Business Value:</p>\n<p>Enables Quality Managers or users with privileges to correct completed evaluations when inaccuracies arise from AI predictions or human review errors. This ensures evaluation outcomes accurately reflect real-world context and business standards. By introducing controlled human-in-the-loop oversight with full auditability, organizations can confidently scale automated and manual evaluations while maintaining trust, transparency, and governance.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
         "id": 578070,
         "locale": null,
-        "modified": "2026-10-23T22:46:06",
+        "modified": "2026-12-04T23:19:00",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "July CY2026",
         "publicPreviewDate": "",
@@ -22028,12 +22773,12 @@
         "description": "<p>Microsoft Teams will support explicit consent for participants connected through the public switched telephone network (PSTN) in one-to-one calls. When explicit consent is required, PSTN participants will hear an audio prompt when recording or transcription is started. They can use their phone keypad to consent or decline. Participants who decline can remain in the call but stay muted. This capability extends the existing Teams calling policy for explicit consent to one-to-one PSTN calls.</p>",
         "id": 577543,
         "locale": null,
-        "modified": "2026-11-17T18:36:41",
+        "modified": "2026-12-04T23:17:43",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -22733,15 +23478,15 @@
     },
     {
         "created": "2026-10-22T23:45:47",
-        "description": "<p>The Customer Insights MCP server allows AI agents and chat experiences to access and understand insights generated by Customer Insights - Data.<br>\nThe Customer Insights MCP server uses the industry-standard MCP architecture to securely share unified profiles and insights with AI agents and chat experiences, providing the data context so AI agents can do their best work.</p>\n<p>AI tools can use the Customer Insights MCP server to:</p>\n<ul>\n<li>Resolve Dataverse contacts and leads to their unified customer profile.</li>\n<li>Access extended customer information unified by Customer Insights - Data from external sources not available to Dataverse.</li>\n<li>Understand calculated measures for a customer such as their purchase totals over the last 4 months, or the date of their most recent engagement.</li>\n<li>Quickly discover what segments the customer is a member of.</li>\n<li>See if a customer has multiple redundant contacts in your system, and which is considered authoritative for that customer.</li>\n<li>Get predictive insights for the customer such as Customer Lifetime Value (CLV) and Churn risk, giving you greater insights into the customer's current relationships with your company.</li>\n</ul>\n<p><strong>Scenario</strong><br>\nSally is a seller who is evaluating a lead named Joe who recently attended a product launch webinar. Sally asks her AI embedded on their Contact and Lead forms if there are any insights about this lead and is delighted to find that the lead Joe is matched to a VIP customer Joseph who has existing paid licenses for several products. Because Customer Insights - Data unifies her company's external Purchase and Rewards data with Dataverse contact and lead  data, the agent informs Sally that Joe is a valued Rewards and Loyalty points member, and it is able to provide other AI-generated insights such as the Customer Lifetime Value score, Churn Risk, and the segments Joe is a member of. Armed with a wealth of customer data, Sally is able to engage Joe and upsell Joe on their new product.</p>\n<p>Business Value:</p>\n<p>Agents give your marketing, sales, and service teams essential insights and can automate many business processes. But agents are only as good as the data they work with. When you give them access to customer insights that unify your customer data sources, you can get more valuable and actionable insights that enable organizational efficiencies that you couldn't achieve before.</p>\n<p>Now, more insights generated by Customer Insights - Data can be leveraged from within Microsoft Copilot Studio, allowing you to turn insights into a powerful business asset. Copilot Studio, and even your own custom copilots created in Microsoft Copilot Studio, can now simply and easily get access to more insights, allowing agents to understand, share, analyze, and act on these insights. Every team member gets tailored information and tools to reach their goals efficiently.</p>\n<p>Enabled for:</p>\n<p>Enabled for admins/makers/marketers automatically</p>",
+        "description": "<p>The Customer Insights MCP server allows AI agents and chat experiences to access and understand insights generated by Customer Insights - Data.<br>\nThe Customer Insights MCP server uses the industry-standard MCP architecture to securely share unified profiles and insights with AI agents and chat experiences, providing the data context so AI agents can do their best work.</p>\n<p>AI tools can use the Customer Insights MCP server to:</p>\n<ul>\n<li>Resolve Dataverse contacts and leads to their unified customer profile.</li>\n<li>Access extended customer information unified by Customer Insights - Data from external sources not available to Dataverse.</li>\n<li>Understand calculated measures for a customer such as their purchase totals over the last 4 months, or the date of their most recent engagement.</li>\n<li>Quickly discover what segments the customer is a member of.</li>\n<li>See if a customer has multiple redundant contacts in your system, and which is considered authoritative for that customer.</li>\n<li>Get predictive insights for the customer such as Customer Lifetime Value (CLV) and Churn risk, giving you greater insights into the customer's current relationships with your company.</li>\n</ul>\n<p><strong>Scenario</strong><br>\nSally is a seller who is evaluating a lead named Joe who recently attended a product launch webinar. Sally asks her AI embedded on their Contact and Lead forms if there are any insights about this lead and is delighted to find that the lead Joe is matched to a VIP customer Joseph who has existing paid licenses for several products. Because Customer Insights - Data unifies her company's external Purchase and Rewards data with Dataverse contact and lead  data, the agent informs Sally that Joe is a valued Rewards and Loyalty points member, and it is able to provide other AI-generated insights such as the Customer Lifetime Value score, Churn Risk, and the segments Joe is a member of. Armed with a wealth of customer data, Sally is able to engage Joe and upsell Joe on their new product.</p>\n<p>Business Value:</p>\n<p>Agents give your marketing, sales, and service teams essential insights and can automate many business processes. But agents are only as good as the data they work with. When you give them access to customer insights that unify your customer data sources, you can get more valuable and actionable insights that enable organizational efficiencies that you couldn't achieve before.</p>\n<p>Now, more insights generated by Customer Insights - Data can be leveraged from within Microsoft Copilot Studio, allowing you to turn insights into a powerful business asset. Copilot Studio, and even your own custom copilots created in Microsoft Copilot Studio, can now simply and easily get access to more insights, allowing agents to understand, share, analyze, and act on these insights. Every team member gets tailored information and tools to reach their goals efficiently.</p>\n<p>Enabled for:</p>\n<p>Enabled for admins/makers/marketers automatically</p>\n<p>Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
         "id": 577814,
         "locale": null,
-        "modified": "2026-10-22T23:45:47",
+        "modified": "2026-12-04T23:18:53",
         "moreInfoLink": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/mcp-server-tools",
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "June CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -24141,7 +24886,7 @@
         "description": "<p>This feature ensures that evaluation summaries and recommended actions always reflect the final, validated evaluation outcomes.</p>\n<p>When a reviewer or supervisor updates evaluation answers, either to correct AI misinterpretations or refine manual assessments, the system automatically regenerates the evaluation summary upon submission. This ensures that insights remain aligned with the finalized evaluation. If no changes are made, summary regeneration is skipped to optimize performance and cost.</p>\n<p>Administrators can control this behavior through a Customer Service admin center configuration setting. When enabled, summaries are automatically refreshed after edits to maintain accuracy. When disabled, the existing behavior is retained, and summaries remain unchanged after evaluation updates.</p>\n<p>Business Value:</p>\n<p>Ensures evaluation summaries accurately reflect final outcomes by regenerating them after corrections to AI predictions or human review are made. This helps you avoid mismatches between evaluation results and insights, improving trust, accuracy, and better decision-making. With flexible controls, you can scale AI-assisted and fully AI-driven evaluations while keeping reporting consistent and reliable.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
         "id": 577800,
         "locale": null,
-        "modified": "2026-10-22T23:45:24",
+        "modified": "2026-12-04T23:18:35",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "July CY2026",
         "publicPreviewDate": "",
@@ -24251,7 +24996,7 @@
         "description": "<p>This feature enables supervisors to assign percentage-based weights at the individual question level, ensuring that evaluation scores reflect the relative importance of each question within a section.</p>\n<p>When scoring and question-level weight is enabled for an evaluation criterion, users can assign explicit weight percentages to each question. These weights directly influence score calculation, allowing higher-priority questions to have a greater impact on the final evaluation outcome. The system validates that the total weight of all questions within a section matches the section weight, ensuring consistency and preventing scoring errors.</p>\n<p>This enhancement extends the scoring model without disrupting existing workflows. Supervisors can enable and configure question-level weighting per criterion based on business needs. As a result, organizations can create more flexible and accurate evaluation frameworks that better align with operational goals and quality standards, while maintaining ease of use and system integrity.</p>\n<p>Business Value:</p>\n<p>Enables organizations to move beyond equal scoring distribution by assigning custom weights to individual questions. This ensures evaluation scores better reflect business priorities, critical behaviors, and compliance requirements.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
         "id": 577799,
         "locale": null,
-        "modified": "2026-10-22T23:45:21",
+        "modified": "2026-12-04T23:18:22",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "July CY2026",
         "publicPreviewDate": "",
@@ -25481,10 +26226,10 @@
     },
     {
         "created": "2026-10-22T22:58:40",
-        "description": "<p>This feature will enable admins to define relevant pricing rules based on the following:<br>\nfor the added list price based on product attributes<br>\nDiscount on the list price based on tiered and absolute volume adjustment<br>\nThis ensures the organization to associate the right pricing and discount policies  to ensure profitability on their offered products and services.</p>",
+        "description": "<p>This feature will enable admins to define relevant pricing rules based on the following:<br>\nfor the added list price based on product attributes<br>\nDiscount on the list price based on tiered and absolute volume adjustment<br>\nThis ensures the organization to associate the right pricing and discount policies  to ensure profitability on their offered products and services.</p>\n<p>| Release Channel | [Semiannual] |<br>\n| Version | [Private Preview] |<br>\n| Applies to | Model-driven apps |<br>\n| Feature Scope | [Admins or makers] |</p>",
         "id": 576295,
         "locale": null,
-        "modified": "2026-10-22T22:58:40",
+        "modified": "2026-12-04T23:17:13",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "March CY2027",
         "publicPreviewDate": "",
@@ -25501,7 +26246,7 @@
                 "tagName": "Dynamics 365 Sales"
             },
             {
-                "tagName": "Targeted Release"
+                "tagName": "General Availability"
             }
         ],
         "tagsContainer": {
@@ -25522,7 +26267,7 @@
             ],
             "releasePhase": [
                 {
-                    "tagName": "Targeted Release"
+                    "tagName": "General Availability"
                 }
             ]
         },
@@ -25530,10 +26275,10 @@
     },
     {
         "created": "2026-10-22T22:58:40",
-        "description": "<p>This feature will allow admins to create the right set of compatibility, inclusion and exclusion rules, withing a single composite product to ensure the right set of products get bundled together. Based on the configured rules, the seller will receive relevant guidance while configuring a composite product for the customer to ensure an accurate product offering is provided to the customer. The scop of the rules will be at a single quote line relevant to a composite product.</p>",
+        "description": "<p>This feature will allow admins to create the right set of compatibility, inclusion and exclusion rules, withing a single composite product to ensure the right set of products get bundled together. Based on the configured rules, the seller will receive relevant guidance while configuring a composite product for the customer to ensure an accurate product offering is provided to the customer. The scop of the rules will be at a single quote line relevant to a composite product.</p>\n<p>| Release Channel | [Semiannual] |<br>\n| Version | [Private Preview] |<br>\n| Applies to | Model-driven apps |<br>\n| Feature Scope | [Admins or makers] |</p>",
         "id": 576294,
         "locale": null,
-        "modified": "2026-10-22T22:58:40",
+        "modified": "2026-12-04T23:16:57",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "March CY2027",
         "publicPreviewDate": "",
@@ -25550,7 +26295,7 @@
                 "tagName": "Dynamics 365 Sales"
             },
             {
-                "tagName": "Targeted Release"
+                "tagName": "General Availability"
             }
         ],
         "tagsContainer": {
@@ -25571,7 +26316,7 @@
             ],
             "releasePhase": [
                 {
-                    "tagName": "Targeted Release"
+                    "tagName": "General Availability"
                 }
             ]
         },
@@ -35202,12 +35947,12 @@
         "description": "<p>By combining forecast results with contextual insights, planners can gain a detailed understanding of the key factors influencing each forecast rather than simply viewing the numbers. This increased transparency builds confidence and supports more informed planning decisions.</p>\n<p>Key benefits include:</p>\n<ul>\n<li>See symmetric mean absolute percentage error (SMAPE) values.</li>\n<li>View historical data and forecast results in one place.</li>\n<li>Understand forecast drivers through AI-generated explanations.</li>\n<li>Gain greater confidence in planning outcomes.</li>\n<li>Make faster and more informed business decisions.</li>\n</ul>\n<p>These capabilities help planners spend less time analyzing forecast changes and more time acting.</p>\n<p>Business Value:</p>\n<p>Get a clear view of historical data alongside a calculated forecast supported by AI-generated explanations. This feature enhances planners' understanding of each forecast, builds confidence in the results, and enables better planning decisions.</p>\n<p>Enabled for:</p>\n<p>Enabled for end users automatically</p>",
         "id": 576754,
         "locale": null,
-        "modified": "2026-10-16T19:08:38",
+        "modified": "2026-12-04T23:17:31",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "July CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -35920,10 +36665,10 @@
     },
     {
         "created": "2026-10-16T19:08:25",
-        "description": "<p>This feature enables admins to register custom external insight sources through a step-by-step guided onboarding wizard. Once onboarded, the custom source appears alongside out-of-the-box agents in the Recommended Action Sources list and is governed by the same enable/disable controls. Actions from custom sources are normalized into action cards, ranked alongside built-in actions, and follow consistent UI patterns, execution flows, and prioritization models, ensuring a seamless and unified seller experience.</p>\n<p>The feature isn't enabled automatically. Admins must complete the guided registration flow by providing a source name and description, after which the system generates a unique source ID and registers the source for action ingestion and governance. Admins can enable or disable the custom source's participation in Recommended Action as needed, maintaining relevant governance and control.</p>\n<p>Business Value:</p>\n<p>You get a unified system that consolidates all seller actions from both built-in and custom sources, creating a single list of prioritized actions that the sellers need to focus on. This improves your sellers' productivity by prioritizing what to do next, saving time and reducing decision fatigue. It also enhances governance and visibility, helping your business operate more efficiently and with greater trust in the insights provided.</p>\n<p>Enabled for:</p>\n<p>Enabled for admins/makers/marketers automatically</p>",
+        "description": "<p>This feature enables admins to register custom external insight sources through a step-by-step guided onboarding wizard. Once onboarded, the custom source appears alongside out-of-the-box agents in the Recommended Action Sources list and is governed by the same enable/disable controls. Actions from custom sources are normalized into action cards, ranked alongside built-in actions, and follow consistent UI patterns, execution flows, and prioritization models, ensuring a seamless and unified seller experience.</p>\n<p>The feature isn't enabled automatically. Admins must complete the guided registration flow by providing a source name and description, after which the system generates a unique source ID and registers the source for action ingestion and governance. Admins can enable or disable the custom source's participation in Recommended Action as needed, maintaining relevant governance and control.</p>\n<p>Business Value:</p>\n<p>You get a unified system that consolidates all seller actions from both built-in and custom sources, creating a single list of prioritized actions that the sellers need to focus on. This improves your sellers' productivity by prioritizing what to do next, saving time and reducing decision fatigue. It also enhances governance and visibility, helping your business operate more efficiently and with greater trust in the insights provided.</p>\n<p>Enabled for:</p>\n<p>Enabled for admins/makers/marketers automatically</p>\n<p>| Release Channel | [Semiannual] |<br>\n| Version | [GA] |<br>\n| Applies to | Model-driven apps |<br>\n| Feature Scope | [Admins or makers] |</p>",
         "id": 576739,
         "locale": null,
-        "modified": "2026-10-16T19:08:25",
+        "modified": "2026-12-04T23:17:21",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "September CY2026",
         "publicPreviewDate": "June CY2026",
@@ -37979,12 +38724,12 @@
         "description": "<p>Planner Agent brings Planner\u2019s intelligent work management directly into Copilot Chat, enabling users to create, update, and manage personal tasks and shared basic plans without switching context. Integrated across Microsoft 365, it provides insights into priorities, deadlines, and at-risk work, along with interactive task cards to help users stay organized and keep work moving.</p>\n<p>Building on the initial launch, planned improvements include:</p>\n<ul>\n<li>Improved context handling and support for larger plans.</li>\n<li>Higher-quality responses through model upgrades, refined prompts, and better grounding.</li>\n<li>Greater reliability and reduced latency for more consistent, responsive interactions.</li>\n<li>Expanded task management capabilities, including broader task assignment support.</li>\n<li>User experience enhancements to make managing tasks and plans in Copilot Chat more intuitive.</li>\n<li>New capabilities, including scheduled task catch-ups.</li>\n</ul>",
         "id": 573168,
         "locale": null,
-        "modified": "2026-10-14T23:01:02",
+        "modified": "2026-12-04T23:16:25",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -39395,12 +40140,12 @@
         "description": "<p>Review shared files without losing conversation context. When you open a PDF, Markdown, or HTML file from a Teams chat or channel message, the conversation appears alongside the file and takes you directly to where it was shared, allowing you to catch up on the discussion and respond without closing the file preview or switching back to chat.</p>",
         "id": 574094,
         "locale": null,
-        "modified": "2026-10-22T22:58:40",
+        "modified": "2026-12-04T23:16:37",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -49626,12 +50371,12 @@
         "description": "<p>We are adding the ability to duplicate an event. Simply go to the event details and select \"duplicate event\"</p>",
         "id": 570666,
         "locale": null,
-        "modified": "2026-10-19T23:15:15",
+        "modified": "2026-12-04T23:15:31",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -56616,15 +57361,15 @@
     },
     {
         "created": "2026-08-17T22:52:47",
-        "description": "eDiscovery users will be able to view and select SharePoint Embedded content containers owned or created by a selected person. These containers store content from apps such as Microsoft Loop, Copilot Pages, and Copilot Notebooks.\n",
+        "description": "<p>eDiscovery users will be able to view and select SharePoint Embedded content containers owned or created by a selected person. These containers store content from apps such as Microsoft Loop, Copilot Pages, and Copilot Notebooks. Updated December 4, 2026: We are removing this item at this time. We apologize for any inconvenience.</p>",
         "id": 569364,
         "locale": null,
-        "modified": "2026-08-17T22:52:47",
+        "modified": "2026-12-04T23:15:24",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "September CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -60403,12 +61148,12 @@
     },
     {
         "created": "2026-07-28T22:43:45",
-        "description": "<p>Workforce Insights (WFI) Agent in Microsoft 365 Copilot is an agent designed to help leaders, managers, and their delegates quickly understand their organization by turning complex workforce data into clear, actionable insights. With WFI Agent, leaders can quickly explore their organization\u2019s structure, team composition, skills inventories, and flexible work patterns to move from insight to action in a single, unified experience directly in Copilot or Teams.</p>",
+        "description": "<p>Workforce Insights Agent in Microsoft 365 Copilot is designed to enable organizations to get grounded and contextually relevant responses in Copilot from their organizational data. The agent provides administrators with a dedicated workspace to configure organizational definitions, data descriptions and business context, and to validate how AI reason over those contexts in people and organizational queries.</p>\n<p>As the changes rolling out, configurations applied in Workforce Insights Agent will start to apply across some Copilot experiences, with the plan to extend availability across all Copilot experiences in the future.</p>",
         "id": 515145,
         "locale": null,
-        "modified": "2026-10-07T23:01:35",
+        "modified": "2026-12-04T23:12:05",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -63747,15 +64492,15 @@
     },
     {
         "created": "2026-07-07T23:01:01",
-        "description": "<p>You\u2019ll soon be able to bring your Microsoft Planner into Microsoft Cowork. In Cowork, you can view, create, and update your plans, buckets, goals, and tasks without switching apps. Cowork goes a step further by helping you execute your Planner tasks across Microsoft 365, such as drafting and sending emails, scheduling meetings, posting updates to Teams, and working with files. It can then write progress back to Planner with your approval. You can move from planning your work to getting it done in one place.</p>",
+        "description": "<p>Microsoft Planner is now available in Microsoft Copilot Cowork through the Planner plugin. In Copilot Cowork, you can view, create, and update your plans, buckets, goals, and tasks without switching apps. Copilot Cowork goes a step further by helping you execute your Planner tasks across Microsoft 365, such as drafting and sending emails, scheduling meetings, posting updates to Teams, and working with files. It can then write progress back to Planner with your approval. You can move from planning your work to getting it done in one place. The Planner plugin is also available in Copilot Chat, Autopilot, and Copilot Code.</p>",
         "id": 567315,
         "locale": null,
-        "modified": "2026-11-03T00:14:11",
+        "modified": "2026-12-04T23:15:08",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -63816,7 +64561,7 @@
                 }
             ]
         },
-        "title": "Planner: Capabilities in Microsoft Cowork"
+        "title": "Planner Capabilities in Microsoft Copilot Cowork"
     },
     {
         "created": "2026-07-07T23:01:01",
@@ -64970,9 +65715,9 @@
         "description": "<p>Save AI-filters generated by the Planner Agent for future use on your plans.</p>",
         "id": 566314,
         "locale": null,
-        "modified": "2026-11-03T00:14:11",
+        "modified": "2026-12-04T23:14:49",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "March CY2027",
         "publicPreviewDate": "July CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -66807,9 +67552,9 @@
         "description": "<p>Teams Rooms on Windows users can now benefit from next generation IntelliFrame features on certified AI-capable cameras with on-device video processing. With IntelliFrame\u2019s expanded AI data channel, participants experience faster active speaker framing, people recognition and labels, and more responsive meeting views\u2014even when network conditions are limited. These capabilities are available with Teams Rooms Pro.</p>",
         "id": 564969,
         "locale": null,
-        "modified": "2026-09-25T22:37:50",
+        "modified": "2026-12-04T23:14:30",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -71196,10 +71941,10 @@
         "description": "<p>Insights on sensitive M365 data (OneDrive and SharePoint) and recommendations on retention policies for customers to better govern their sensitive data.</p>",
         "id": 562343,
         "locale": null,
-        "modified": "2026-09-21T23:04:49",
+        "modified": "2026-12-04T23:14:00",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2027",
-        "publicPreviewDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "April CY2027",
+        "publicPreviewDate": "March CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -85363,15 +86108,15 @@
     },
     {
         "created": "2026-03-12T23:00:54",
-        "description": "This feature allows you to edit new and existing pages with an AI chat pane. Now, with just prompts, you can add webparts, grounding documents, and refine the visuals and text on your page. ",
+        "description": "<p>This feature allows you to edit new and existing pages with an AI chat pane. Now, with just prompts, you can add webparts, grounding documents, and refine the visuals and text on your page.</p>",
         "id": 558441,
         "locale": null,
-        "modified": "2026-03-12T23:00:54",
+        "modified": "2026-12-04T23:13:49",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "August CY2026",
         "publicPreviewDate": "March CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -87969,15 +88714,15 @@
     },
     {
         "created": "2026-02-26T23:45:10",
-        "description": "Enable change leaders to quickly identify and auto-populate Microsoft 365 Copilot power users and novice users based on organizational attributes and aggregated Copilot usage data. Automatic audience targeting in Viva Pulse will empower change leaders to capture sentiment on Copilot use cases, verbatims, and learnings with insights into whether specific audiences need more training or whether certain pockets of the organization would benefit from receiving upgraded Copilot licenses.",
+        "description": "<p>Enable change leaders to quickly identify and auto-populate Microsoft 365 Copilot power users and novice users based on organizational attributes and aggregated Copilot usage data. Automatic audience targeting in Viva Pulse will empower change leaders to capture sentiment on Copilot use cases, verbatims, and learnings with insights into whether specific audiences need more training or whether certain pockets of the organization would benefit from receiving upgraded Copilot licenses. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
         "id": 557980,
         "locale": null,
-        "modified": "2026-02-26T23:45:10",
+        "modified": "2026-12-04T23:13:42",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "July CY2026",
         "publicPreviewDate": "June CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -102792,9 +103537,9 @@
         "description": "<p>This feature in Purview Compliance Manager shall enable customers to automatically access the compliance posture of Agents created in AI Foundry. Customers can map Agents being created in AI Foundry to compliance regulations and assessments in Purview Compliance Manager and get to know the compliance status and improvement actions to be innovative and compliant.</p>",
         "id": 536576,
         "locale": null,
-        "modified": "2026-10-19T23:15:15",
+        "modified": "2026-12-04T23:13:34",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "August CY2027",
         "publicPreviewDate": "December CY2025",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -107601,15 +108346,15 @@
     },
     {
         "created": "2025-11-06T00:00:20",
-        "description": "This feature in Purview Compliance Manager shall enable customers to convert complex regulations from PDF documents to actionable controls and actions in multi cloud environment. Customers can use the converted regulatory templates to create assessments and identify compliance gaps, understand and implement controls to improve their compliance posture.",
+        "description": "<p>This feature in Purview Compliance Manager shall enable customers to convert complex regulations from PDF documents to actionable controls and actions in multi cloud environment. Customers can use the converted regulatory templates to create assessments and identify compliance gaps, understand and implement controls to improve their compliance posture. Updated December 4, 2026: We are removing this item from Roadmap and Message center at this time. We apologize for any inconvenience.</p>",
         "id": 523209,
         "locale": null,
-        "modified": "2026-08-26T22:50:58",
+        "modified": "2026-12-04T23:13:24",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "November CY2025",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -110698,15 +111443,15 @@
     },
     {
         "created": "2025-10-23T23:00:40",
-        "description": "Customers can connect M365 Copilot with Trello to organize boards and cards with Copilot Connector.",
+        "description": "<p>Customers can connect M365 Copilot with Trello to organize boards and cards with Copilot Connector.</p>",
         "id": 515176,
         "locale": null,
-        "modified": "2025-10-23T23:00:40",
+        "modified": "2026-12-04T23:12:27",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2025",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -110992,15 +111737,15 @@
     },
     {
         "created": "2025-10-23T23:00:40",
-        "description": "Customers can connect M365 Copilot with Zendesk Tickets to triage and resolve customer issues with Copilot Connector.",
+        "description": "<p>Customers can connect M365 Copilot with Zendesk Tickets to triage and resolve customer issues with Copilot Connector.</p>",
         "id": 515157,
         "locale": null,
-        "modified": "2025-10-23T23:00:40",
+        "modified": "2026-12-04T23:12:17",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2025",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -112350,9 +113095,9 @@
         "description": "<p>The PDF Viewer in Microsoft Edge is enhancing responsiveness and introducing a series of subtle visual upgrades aimed at improving overall usability and utility. This migration ensures UI coherence with the rest of the browser while maintaining the same user experience.<br>\nThe update focuses on improving underlying performance, consistency in design elements, and a smoother interaction without altering any existing workflows for users.</p>",
         "id": 516043,
         "locale": null,
-        "modified": "2026-10-05T23:03:05",
+        "modified": "2026-12-04T23:12:53",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -121719,12 +122464,12 @@
     },
     {
         "created": "2025-07-25T22:15:54",
-        "description": "Admins and developers can do a full refresh or sync of their datasource for Custom Connectors using Graph APIs. This also ensures that any items deleted in the source are automatically deleted during this full sync and admins do not have to use separate delete APIs to do this. ",
+        "description": "<p>Admins and developers can do a full refresh or sync of their datasource for Custom Connectors using Graph APIs. This also ensures that any items deleted in the source are automatically deleted during this full sync and admins do not have to use separate delete APIs to do this.</p>",
         "id": 498910,
         "locale": null,
-        "modified": "2025-07-25T22:15:54",
+        "modified": "2026-12-04T23:11:53",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "September CY2025",
+        "publicDisclosureAvailabilityDate": "May CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -129542,9 +130287,9 @@
         "description": "<p>Enterprise customers can view sensitivity labels applied to MIP protected PDF to be well informed of the data classification to enable them to handle such sensitive documents. This change will be available in the new PDF viewer on Microsoft Edge.</p>",
         "id": 489232,
         "locale": null,
-        "modified": "2026-10-05T23:03:05",
+        "modified": "2026-12-04T23:11:33",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -143067,15 +143812,15 @@
     },
     {
         "created": "2024-05-08T23:45:39",
-        "description": "When generating goals, users will be able to add more than one file from context IQ suggestions as references in their prompts to Copilot.",
+        "description": "<p>When generating goals, users will be able to add more than one file from context IQ suggestions as references in their prompts to Copilot.</p>",
         "id": 396287,
         "locale": null,
-        "modified": "2024-07-29T23:15:01",
+        "modified": "2026-12-04T23:11:46",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "April CY2025",
         "publicPreviewDate": "January CY2025",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"

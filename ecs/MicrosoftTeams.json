@@ -484,7 +484,6 @@
                 "fetchGuestAllowedFromAcms": true,
                 "removeIsSkypeTeamsEnabled": false,
                 "servicePlansToActivate": [],
-                "servicePlansToActivateList": "29c62f1c-8ffc-4304-9cb9-398a6aa1852b",
                 "skipCrossTenantLicenseInFreemiumTenant": true
             }
         }
@@ -1423,6 +1422,7 @@
             "EnableRTAFJoinConversationForTwoPartyCalls": true,
             "EnableRTAFJoinRecoveryConversation": false,
             "EnableRTAFTranscriptFetch": true,
+            "EnableRTAFVisualInsightsPublisher": true,
             "EnableReactiveStreamingCoT": true,
             "EnableRerunOsdlStatementExecuteActivity": true,
             "EnableSendEventAllRecipientScope": true,
@@ -1449,6 +1449,7 @@
             "ShouldFetchMeetingBodyFromGraph": true,
             "ShouldFetchPostMeetingTranscriptFromMcps": true,
             "ShouldSubscribeToRTAFConversationUpdateEvent": true,
+            "ShouldSubscribeToRTAFScreenshareSnapshots": true,
             "TranscriptsIngestionWaitTimeInSec": 5
         },
         "MCPSOptions": {
@@ -2850,60 +2851,6 @@
             "UPFGovernanceSkill_GPT5": [
                 {
                     "Flight": "UPF.enableGovernanceGpt56NanoLuna",
-                    "IsEnabled": true
-                }
-            ],
-            "Wave3ODM_EnableCheckAccessAPIMultiPersonCheck": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.EnableCheckAccessAPIMultiPersonCheck",
-                    "IsEnabled": true
-                }
-            ],
-            "Wave3ODM_EnableMarsSkillLocalization": [
-                {
-                    "Flight": "EnableMarsSkillLocalization",
-                    "IsEnabled": true
-                }
-            ],
-            "Wave3ODM_EnableOBOFlowForMars": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.EnableOBOFlowForMars",
-                    "IsEnabled": true
-                }
-            ],
-            "Wave3ODM_EnableReactiveAIAssistance": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.EnableReactiveAIAssistance",
-                    "IsEnabled": true
-                }
-            ],
-            "Wave3ODM_EnableShredderUserAccessAPI": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.EnableShredderUserAccessAPI",
-                    "IsEnabled": false
-                }
-            ],
-            "Wave3ODM_EnableSyncTasksInPlanner": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.EnableSyncTasksInPlanner",
-                    "IsEnabled": false
-                }
-            ],
-            "Wave3ODM_EnableTaskUpdateByTitle": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.EnableTaskUpdateByTitle",
-                    "IsEnabled": true
-                }
-            ],
-            "Wave3ODM_enableMarsSkill": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.enableMarsSkill",
-                    "IsEnabled": true
-                }
-            ],
-            "Wave3ODM_enableTeamsTaskManagementSkill": [
-                {
-                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.enableTeamsTaskManagementSkill",
                     "IsEnabled": true
                 }
             ],

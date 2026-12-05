@@ -533,7 +533,8 @@
     },
     "SVC_AuthZ": {
         "FlightingV2": {
-            "EnableEntraDirectGroupResolution": true
+            "EnableEntraDirectGroupResolution": true,
+            "EnableGntEffectiveUserPermissionsRawDataCache": true
         }
     },
     "SVC_CertificateAuthority": {
@@ -1014,6 +1015,7 @@
             "EnableAndroidPfxCreateV2FlightingV2": true,
             "EnableAndroidScepV2FlightingV2": true,
             "EnableAppleVpnDeviceRouting": true,
+            "EnableConnectorHealthWrite": true,
             "EnableDeleteProfileInstanceEarlyReturn": true,
             "EnableIOSWiredNetwork": true,
             "EnableQuotedOnPremDnCertificateEvaluation": true,
