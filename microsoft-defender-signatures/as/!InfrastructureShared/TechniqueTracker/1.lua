@@ -2176,8 +2176,8 @@ function isFilenameInSideLoadIndicators(p87_0)
     ["vulcanmessage5.dll"] = mp.INFECTED, ["gude.dll"] = mp.INFECTED,
     ["libvlccore.dll"] = mp.INFECTED, ["vmwarebase.dll"] = mp.INFECTED, ["d3d11.dll"] = mp.INFECTED,
     ["libmupdf.dll"] = mp.INFECTED, ["castlelib.dll"] = mp.INFECTED,
-    ["certificatevalidation.dll"] = mp.INFECTED, ["sqlite3.dll"] = mp.LOWFI,
-    ["ffmpeg.dll"] = mp.LOWFI, ["jli.dll"] = mp.LOWFI
+    ["certificatevalidation.dll"] = mp.INFECTED, ["atkex.dll"] = mp.INFECTED,
+    ["sqlite3.dll"] = mp.LOWFI, ["ffmpeg.dll"] = mp.LOWFI, ["jli.dll"] = mp.LOWFI
   }
   return r87_0[p87_0]
 end
