@@ -2464,7 +2464,8 @@
         "dummylokicopilotchildflight": true,
         "enableBRS": true,
         "enableSkillsYouViewForUnlicensedUsers": true,
-        "isProfanityCensorNotificationPanelEnabled": true
+        "isProfanityCensorNotificationPanelEnabled": true,
+        "isSmtpPrimaryForSpeedwayEnabled": true
     },
     "Lps": {
         "AllowLinkedInCallsWithJustDisplayName": false,

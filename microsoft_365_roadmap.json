@@ -132519,55 +132519,6 @@
         "title": "Microsoft Teams: Migration Tool for Teams"
     },
     {
-        "created": "2025-03-19T21:45:14",
-        "description": "With this update of support for .pst files (a.k.a. Outlook Data File) in the new Outlook for Windows, users will be able to browse and read contacts within a .pst file. Future releases of new Outlook will expand the support for .pst file capabilities. #newoutlookforwindows #pstfilesupport.",
-        "id": 485755,
-        "locale": null,
-        "modified": "2026-02-06T00:00:51",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "August CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Outlook"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Outlook"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Outlook: Read-only access to contacts within a PST file in new Outlook for Windows"
-    },
-    {
         "created": "2025-03-19T01:46:01",
         "description": "Copilot Dashboard users can now visualize trends in additional key adoption and impact metrics over time to more quickly identify patterns and opportunities in employee adoption for better licensing decisions. Users will be able to now view Adoption metrics on either a monthly or weekly timeframe for specific groups of interest, as well as deep dive into Impact metrics like Copilot Assisted Hours, Actions Taken, and feature-specific dimensions. ",
         "id": 485727,
