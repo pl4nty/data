@@ -275,6 +275,7 @@
                 "inferenceProviders": [
                     "anthropic"
                 ],
+                "max_output_tokens": 128000,
                 "name": "Claude Opus 5",
                 "publisher": "Anthropic",
                 "reasoning_efforts": [
@@ -294,6 +295,7 @@
                 "inferenceProviders": [
                     "anthropic"
                 ],
+                "max_output_tokens": 128000,
                 "name": "Claude Opus 5.5",
                 "publisher": "Anthropic",
                 "reasoning_efforts": [
@@ -313,6 +315,7 @@
                 "inferenceProviders": [
                     "anthropic"
                 ],
+                "max_output_tokens": 128000,
                 "name": "Claude Sonnet 5",
                 "publisher": "Anthropic",
                 "reasoning_efforts": [
@@ -332,6 +335,7 @@
                 "inferenceProviders": [
                     "anthropic"
                 ],
+                "max_output_tokens": 128000,
                 "name": "Claude Sonnet 5.5",
                 "publisher": "Anthropic",
                 "reasoning_efforts": [
@@ -351,6 +355,7 @@
                 "inferenceProviders": [
                     "anthropic"
                 ],
+                "max_output_tokens": 128000,
                 "name": "Claude Haiku 5.5",
                 "publisher": "Anthropic",
                 "reasoning_efforts": [
@@ -370,6 +375,7 @@
                 "inferenceProviders": [
                     "microsoft"
                 ],
+                "max_output_tokens": 128000,
                 "name": "GPT-5.6 Sol",
                 "publisher": "OpenAI",
                 "reasoning_efforts": [
@@ -390,6 +396,7 @@
                 "inferenceProviders": [
                     "OpenAI"
                 ],
+                "max_output_tokens": 128000,
                 "name": "GPT-5.6 Luna",
                 "publisher": "OpenAI",
                 "reasoning_efforts": [
@@ -411,6 +418,7 @@
                     "OpenAI",
                     "microsoft"
                 ],
+                "max_output_tokens": 128000,
                 "name": "GPT-6 Luna",
                 "publisher": "OpenAI",
                 "reasoning_efforts": [
@@ -431,6 +439,7 @@
                 "inferenceProviders": [
                     "OpenAI"
                 ],
+                "max_output_tokens": 128000,
                 "name": "GPT-6 Sol",
                 "publisher": "OpenAI",
                 "reasoning_efforts": [
@@ -452,6 +461,7 @@
                     "OpenAI",
                     "microsoft"
                 ],
+                "max_output_tokens": 128000,
                 "name": "GPT-6.1 Sol",
                 "publisher": "OpenAI",
                 "reasoning_efforts": [
@@ -471,6 +481,7 @@
                 "inferenceProviders": [
                     "OpenAI"
                 ],
+                "max_output_tokens": 128000,
                 "name": "GPT-6 Astra",
                 "publisher": "OpenAI",
                 "reasoning_efforts": [
@@ -1505,7 +1516,7 @@
         "EnableSydneyServerSideGptIdFilter": true,
         "EnableTeamsLicenseCheck": true,
         "EnableTidRoutingOnExternalDomain": true,
-        "EnableTopics": false,
+        "EnableTopics": true,
         "EnableUserPreferenceV2": true,
         "EnableVNextQuery": true,
         "EnableVivaLearning": true,
@@ -2901,6 +2912,7 @@
         "PeopleInTaskbarProdVersion": "1.20260520.11.0",
         "PeopleInTaskbarVersion": "1.20261119.12.0",
         "allowFallbackTenantIndexEntityServeFetch": 1,
+        "appRetirementNotice_shared": 1,
         "campaignSchedules": {
             "PeopleAppCampaign": {
                 "cronExpression": "0 0 10 * * 3",

@@ -1465,6 +1465,7 @@
             "EnableAiMetadata": true,
             "EnableAttachAppIdToSendActivity": true,
             "EnableBizchatIntegration": true,
+            "EnableBotAiSkillSizeGuard": true,
             "EnableBotMetadataDecorator": true,
             "EnableConversationalContinuity": true,
             "EnableDirectBotFrameworkIntegration": true,
