@@ -12,7 +12,7 @@ if l_0_1 == nil then
   return mp.CLEAN
 end
 local l_0_2
-for l_0_3 in l_0_1:gmatch(" [%w._%+%-]+@([A-Za-z0-9][A-Za-z0-9.]*%.[A-Za-z][A-Za-z]+)%f[%s%z]") do
+for l_0_3 in l_0_1:gmatch(" [%w._%+%-]+@([A-Za-z0-9][A-Za-z0-9.]*%.[A-Za-z][A-Za-z]+)%f[%s%z@]") do
   local l_0_4, l_0_5 = l_0_3:gsub("%.", "")
   if l_0_5 <= 3 and not l_0_3:find("..", 1, true) then
     l_0_2 = l_0_3
