@@ -59,6 +59,11 @@ BASE_DECLARE_FEATURE(kEnableVoiceTypingContextMenu);
 // https://aka.ms/edgefx/ffwiki
 namespace edge {
 
+#if BUILDFLAG(IS_WIN)
+COMPONENT_EXPORT(UI_BASE_FEATURES)
+BASE_DECLARE_FEATURE(kEdgeThemeOptimization);
+#endif  // BUILDFLAG(IS_WIN)
+
 // Turns on completed controls
 COMPONENT_EXPORT(UI_BASE_FEATURES) BASE_DECLARE_FEATURE(kFluentControls);
 COMPONENT_EXPORT(UI_BASE_FEATURES) bool IsControlsFluentStyleEnabled();

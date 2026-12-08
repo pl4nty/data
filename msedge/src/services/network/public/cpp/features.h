@@ -63,9 +63,6 @@ COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
 BASE_DECLARE_FEATURE(kCorsNonWildcardRequestHeadersSupport);
 
 COMPONENT_EXPORT(NETWORK_CPP) BASE_DECLARE_FEATURE(kCombineResponseBody);
-COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
-BASE_DECLARE_FEATURE(kCorsPreflightCacheKeyTaintedOrigin);
-
 // When enabled, disallows treating 'Intervention' as a CORS-safelisted header
 // in network/CORS checks (aligning with WHATWG Fetch) and stops attaching the
 // outgoing 'Intervention' HTTP request header to document.write intervention
@@ -452,6 +449,11 @@ BASE_DECLARE_FEATURE(kClearPartitionedCookiesOnExitByTopLevelSite);
 // `storage-access` Permissions Policy on navigations).
 COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
 BASE_DECLARE_FEATURE(kEnforceStorageAccessApiRestrictions);
+
+// Stages `NetToMojoPendingBuffer` writes in a heap buffer before copying
+// committed bytes into the Mojo data pipe buffer on completion.
+COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
+BASE_DECLARE_FEATURE(kStageNetToMojoBuffer);
 
 }  // namespace network::features
 

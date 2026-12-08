@@ -31,13 +31,13 @@
   },
   {
     "name": "android_toolchain",
-    "size": 567270,
+    "size": 567275,
     "file_count": 10
   },
   {
     "name": "angle",
-    "size": 6878756,
-    "file_count": 193
+    "size": 9709638,
+    "file_count": 354
   },
   {
     "name": "anonymous_tokens",
@@ -76,17 +76,17 @@
   },
   {
     "name": "blink",
-    "size": 34627354,
-    "file_count": 4105
+    "size": 34727148,
+    "file_count": 4109
   },
   {
     "name": "boringssl",
-    "size": 82166,
+    "size": 82424,
     "file_count": 15
   },
   {
     "name": "breakpad",
-    "size": 18031047,
+    "size": 18032184,
     "file_count": 1010
   },
   {
@@ -106,7 +106,7 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 97300,
+    "size": 102191,
     "file_count": 15
   },
   {
@@ -136,8 +136,8 @@
   },
   {
     "name": "cpython3",
-    "size": 78313440,
-    "file_count": 4633
+    "size": 85825332,
+    "file_count": 5005
   },
   {
     "name": "crabbyavif",
@@ -146,13 +146,13 @@
   },
   {
     "name": "crashpad",
-    "size": 159192,
-    "file_count": 30
+    "size": 161027,
+    "file_count": 35
   },
   {
     "name": "dawn",
-    "size": 128479217,
-    "file_count": 19389
+    "size": 128518023,
+    "file_count": 19411
   },
   {
     "name": "dbus",
@@ -171,7 +171,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 4880849,
+    "size": 4887959,
     "file_count": 51
   },
   {
@@ -206,8 +206,8 @@
   },
   {
     "name": "eigen3",
-    "size": 25353557,
-    "file_count": 2496
+    "size": 25968905,
+    "file_count": 2501
   },
   {
     "name": "entity_extraction",
@@ -236,12 +236,12 @@
   },
   {
     "name": "federated_compute",
-    "size": 441089,
-    "file_count": 130
+    "size": 453505,
+    "file_count": 158
   },
   {
     "name": "ffmpeg",
-    "size": 101818439,
+    "size": 101818919,
     "file_count": 11907
   },
   {
@@ -276,8 +276,8 @@
   },
   {
     "name": "glslang",
-    "size": 47224779,
-    "file_count": 3925
+    "size": 47329570,
+    "file_count": 3947
   },
   {
     "name": "googletest",
@@ -291,7 +291,7 @@
   },
   {
     "name": "grpc",
-    "size": 31320060,
+    "size": 31320420,
     "file_count": 3480
   },
   {
@@ -321,7 +321,7 @@
   },
   {
     "name": "hunspell_dictionaries",
-    "size": 178222675,
+    "size": 188828367,
     "file_count": 193
   },
   {
@@ -351,7 +351,7 @@
   },
   {
     "name": "inspector_protocol",
-    "size": 54194,
+    "size": 56531,
     "file_count": 12
   },
   {
@@ -376,7 +376,7 @@
   },
   {
     "name": "jni_zero",
-    "size": 30554,
+    "size": 29589,
     "file_count": 2
   },
   {
@@ -401,8 +401,8 @@
   },
   {
     "name": "libc++",
-    "size": 12807375,
-    "file_count": 1829
+    "size": 12773165,
+    "file_count": 1832
   },
   {
     "name": "libc++abi",
@@ -436,8 +436,8 @@
   },
   {
     "name": "liblouis",
-    "size": 11219424,
-    "file_count": 20
+    "size": 72616,
+    "file_count": 28
   },
   {
     "name": "libphonenumber",
@@ -471,7 +471,7 @@
   },
   {
     "name": "libxml",
-    "size": 360295,
+    "size": 360429,
     "file_count": 36
   },
   {
@@ -491,8 +491,8 @@
   },
   {
     "name": "llvm-build",
-    "size": 409425695,
-    "file_count": 386
+    "size": 411008980,
+    "file_count": 387
   },
   {
     "name": "logilab",
@@ -511,7 +511,7 @@
   },
   {
     "name": "metrics_proto",
-    "size": 300224,
+    "size": 300104,
     "file_count": 45
   },
   {
@@ -521,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19632107,
+    "size": 19633131,
     "file_count": 19
   },
   {
@@ -536,8 +536,8 @@
   },
   {
     "name": "mutter",
-    "size": 28285649,
-    "file_count": 2148
+    "size": 28307085,
+    "file_count": 2149
   },
   {
     "name": "nasm",
@@ -566,12 +566,12 @@
   },
   {
     "name": "oak",
-    "size": 15127556,
+    "size": 15206868,
     "file_count": 153
   },
   {
     "name": "omnibox_proto",
-    "size": 90037,
+    "size": 90083,
     "file_count": 38
   },
   {
@@ -591,7 +591,7 @@
   },
   {
     "name": "openscreen",
-    "size": 1278308,
+    "size": 1277131,
     "file_count": 299
   },
   {
@@ -606,7 +606,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4942156,
+    "size": 4942411,
     "file_count": 649
   },
   {
@@ -655,13 +655,8 @@
     "file_count": 2
   },
   {
-    "name": "readability",
-    "size": 1572500,
-    "file_count": 15
-  },
-  {
     "name": "rust",
-    "size": 3741700,
+    "size": 3751009,
     "file_count": 412
   },
   {
@@ -691,7 +686,7 @@
   },
   {
     "name": "skia",
-    "size": 3495335,
+    "size": 3496258,
     "file_count": 1218
   },
   {
@@ -706,7 +701,7 @@
   },
   {
     "name": "spirv-headers",
-    "size": 566305,
+    "size": 568829,
     "file_count": 15
   },
   {
@@ -766,8 +761,8 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 39625122,
-    "file_count": 53
+    "size": 25233730,
+    "file_count": 55
   },
   {
     "name": "undocked_copilot_mac",
@@ -781,8 +776,8 @@
   },
   {
     "name": "vulkan-headers",
-    "size": 1538556,
-    "file_count": 23
+    "size": 1551771,
+    "file_count": 24
   },
   {
     "name": "vulkan-loader",
@@ -796,7 +791,7 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8091491,
+    "size": 8107417,
     "file_count": 214
   },
   {
@@ -806,12 +801,12 @@
   },
   {
     "name": "wayland-protocols",
-    "size": 667,
-    "file_count": 3
+    "size": 30510,
+    "file_count": 7
   },
   {
     "name": "webdriver",
-    "size": 450943,
+    "size": 455583,
     "file_count": 21
   },
   {

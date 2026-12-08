@@ -50,9 +50,7 @@ struct EdgeFeatureTraits {
 struct LOGICALLY_CONST EdgeRuntimeFeature;
 struct LOGICALLY_CONST EdgeFirstRunFeature;
 struct LOGICALLY_CONST EdgeCopilotFeature;
-struct LOGICALLY_CONST EdgeFeatureWithHoldout;
-struct LOGICALLY_CONST EdgeRuntimeFeatureWithHoldout;
-struct LOGICALLY_CONST EdgeFirstRunFeatureWithHoldout;
+struct EdgeTriggerFeature;
 
 namespace internal {
 
@@ -82,6 +80,49 @@ static_assert(
     "move larger payloads to an EdgeFeature subclass.");
 
 class LOGICALLY_CONST EdgeFeatureWithHoldoutBase;
+
+// Compile-time default-state validator for the `EdgeFeature` macro family
+// (`BASE_EDGE_FEATURE_INTERNAL_DEFINE`), which embeds `edge_state_` instead of
+// using `BASE_FEATURE_INTERNAL_STATE`. Mirrors the template-parameter
+// `FeatureState` checks already enforced upstream by `BASE_FEATURE` and
+// `BASE_FEATURE_WITH_COUNTRY_RESTRICTIONS`.
+template <FeatureState kDefaultState>
+consteval FeatureState CheckedEdgeFeatureDefaultState() {
+  constexpr bool kIsValid = kDefaultState == FEATURE_DISABLED_BY_DEFAULT ||
+                            kDefaultState == FEATURE_ENABLED_BY_DEFAULT;
+  static_assert(
+      kIsValid,
+      "Edge feature macros only accept FEATURE_DISABLED_BY_DEFAULT or "
+      "FEATURE_ENABLED_BY_DEFAULT (country-specific defaults require "
+      "BASE_FEATURE_WITH_COUNTRY_RESTRICTIONS).");
+  // Return a valid fallback on failure to suppress cascading constinit errors.
+  return kIsValid ? kDefaultState : FEATURE_DISABLED_BY_DEFAULT;
+}
+
+// Compile-time validator at the `BASE_COPILOT_FEATURE` and
+// `BASE_COPILOT_RUNTIME_MUTABLE_FEATURE` macro boundaries. Rejects `kNone`,
+// out-of-range casts, and non-`kUnifiedOnly` runtime-mutable features with a
+// direct `static_assert` before entering `EdgeFeature`'s constructor.
+template <CopilotAppType kAppType, bool kRequireUnifiedOnly = false>
+consteval CopilotAppType CheckedEdgeCopilotAppType() {
+  if constexpr (kRequireUnifiedOnly) {
+    static_assert(kAppType == CopilotAppType::kUnifiedOnly,
+                  "BASE_COPILOT_RUNTIME_MUTABLE_FEATURE requires "
+                  "base::CopilotAppType::kUnifiedOnly.");
+    return CopilotAppType::kUnifiedOnly;
+  } else {
+    constexpr bool kIsValid = kAppType == CopilotAppType::kAll ||
+                              kAppType == CopilotAppType::kLegacyConsumerOnly ||
+                              kAppType == CopilotAppType::kUnifiedOnly;
+    static_assert(
+        kIsValid,
+        "BASE_COPILOT_FEATURE requires a valid non-kNone base::CopilotAppType "
+        "(kAll, kLegacyConsumerOnly, or kUnifiedOnly).");
+    // Return a valid fallback on failure to suppress cascading constinit
+    // errors.
+    return kIsValid ? kAppType : CopilotAppType::kAll;
+  }
+}
 
 constexpr void ValidateEdgeFeatureKind(EdgeFeatureKind kind) {
   switch (kind) {
@@ -228,6 +269,9 @@ class LOGICALLY_CONST EdgeFeature : public Feature {
   mutable FeatureStateStorage edge_state_;
 };
 
+template <EdgeFeatureKind Kind>
+class LOGICALLY_CONST TypedEdgeFeatureWithHoldoutBase;
+
 // Opt-in `EdgeFeature` extension for features that carry a `holdout_` pointer.
 // Keeping pointer-sized metadata on a subclass (gated by `traits.has_holdout`)
 // rather than in `EdgeHeader` / `EdgeFeature` avoids inflating `EdgeFeature`
@@ -243,9 +287,8 @@ class LOGICALLY_CONST EdgeFeatureWithHoldoutBase : public EdgeFeature {
   constexpr const Feature* holdout() const { return holdout_; }
 
  private:
-  friend struct base::EdgeFeatureWithHoldout;
-  friend struct base::EdgeRuntimeFeatureWithHoldout;
-  friend struct base::EdgeFirstRunFeatureWithHoldout;
+  template <EdgeFeatureKind Kind>
+  friend class TypedEdgeFeatureWithHoldoutBase;
 
   constexpr EdgeFeatureWithHoldoutBase(const char* feature_name,
                                        FeatureState feature_default_state,
@@ -259,6 +302,35 @@ class LOGICALLY_CONST EdgeFeatureWithHoldoutBase : public EdgeFeature {
         holdout_(holdout_feature) {}
 
   RAW_PTR_EXCLUSION const Feature* const holdout_;
+};
+
+// Shared base for holdout feature types. New holdout feature types
+// should inherit from this and `using`-inherit its constructors so
+// they share holdout validation (such as rejecting
+// `BASE_FEATURE_TRIGGER` holdouts).
+template <EdgeFeatureKind Kind>
+class LOGICALLY_CONST TypedEdgeFeatureWithHoldoutBase
+    : public EdgeFeatureWithHoldoutBase {
+ public:
+  constexpr TypedEdgeFeatureWithHoldoutBase(const char* feature_name,
+                                            FeatureState feature_default_state,
+                                            const Feature* holdout_feature,
+                                            FeatureMacroHandshake handshake)
+      : EdgeFeatureWithHoldoutBase(feature_name,
+                                   feature_default_state,
+                                   Kind,
+                                   holdout_feature,
+                                   handshake) {}
+
+  // A `BASE_FEATURE_TRIGGER` is always `DISABLED_BY_DEFAULT` and only records
+  // trigger events; using it as a holdout would silently force the gated
+  // feature off. Use a regular `BASE_FEATURE` for the holdout instead.
+  template <typename HoldoutFeature>
+    requires std::is_same_v<HoldoutFeature, EdgeTriggerFeature>
+  TypedEdgeFeatureWithHoldoutBase(const char* feature_name,
+                                  FeatureState feature_default_state,
+                                  const HoldoutFeature* holdout_feature,
+                                  FeatureMacroHandshake handshake) = delete;
 };
 
 // Edge features are passed to `FeatureList` as `const Feature&` and inspected
@@ -380,52 +452,27 @@ struct LOGICALLY_CONST EdgeCopilotFeature final : internal::EdgeFeature {
 };
 
 struct LOGICALLY_CONST EdgeFeatureWithHoldout final
-    : internal::EdgeFeatureWithHoldoutBase {
-  constexpr EdgeFeatureWithHoldout(const char* feature_name,
-                                   FeatureState feature_default_state,
-                                   const Feature* holdout_feature,
-                                   internal::FeatureMacroHandshake handshake)
-      : EdgeFeatureWithHoldoutBase(feature_name,
-                                   feature_default_state,
-                                   EdgeFeatureKind::kNormal,
-                                   holdout_feature,
-                                   handshake) {}
+    : internal::TypedEdgeFeatureWithHoldoutBase<EdgeFeatureKind::kNormal> {
+  using TypedEdgeFeatureWithHoldoutBase::TypedEdgeFeatureWithHoldoutBase;
 };
 
 struct LOGICALLY_CONST EdgeRuntimeFeatureWithHoldout final
-    : internal::EdgeFeatureWithHoldoutBase {
-  constexpr EdgeRuntimeFeatureWithHoldout(
-      const char* feature_name,
-      FeatureState feature_default_state,
-      const Feature* holdout_feature,
-      internal::FeatureMacroHandshake handshake)
-      : EdgeFeatureWithHoldoutBase(feature_name,
-                                   feature_default_state,
-                                   EdgeFeatureKind::kRuntime,
-                                   holdout_feature,
-                                   handshake) {}
+    : internal::TypedEdgeFeatureWithHoldoutBase<EdgeFeatureKind::kRuntime> {
+  using TypedEdgeFeatureWithHoldoutBase::TypedEdgeFeatureWithHoldoutBase;
 };
 
 struct LOGICALLY_CONST EdgeFirstRunFeatureWithHoldout final
-    : internal::EdgeFeatureWithHoldoutBase {
-  constexpr EdgeFirstRunFeatureWithHoldout(
-      const char* feature_name,
-      FeatureState feature_default_state,
-      const Feature* holdout_feature,
-      internal::FeatureMacroHandshake handshake)
-      : EdgeFeatureWithHoldoutBase(feature_name,
-                                   feature_default_state,
-                                   EdgeFeatureKind::kFirstRun,
-                                   holdout_feature,
-                                   handshake) {}
+    : internal::TypedEdgeFeatureWithHoldoutBase<EdgeFeatureKind::kFirstRun> {
+  using TypedEdgeFeatureWithHoldoutBase::TypedEdgeFeatureWithHoldoutBase;
 };
 
-struct LOGICALLY_CONST EdgeTriggerFeature final : Feature {
+struct EdgeTriggerFeature final : Feature {
   constexpr EdgeTriggerFeature(const char* feature_name,
                                void* feature_tagged_state,
                                internal::FeatureMacroHandshake handshake)
       : Feature(feature_name, feature_tagged_state, handshake) {}
 };
+static_assert(std::is_trivially_destructible_v<EdgeTriggerFeature>);
 
 // Makes name-based feature construction explicit when no suitable static
 // feature definition exists, such as for runtime-supplied names or test
@@ -486,7 +533,9 @@ class DynamicFeature final : public Feature {
 #define BASE_EDGE_FEATURE_INTERNAL_DEFINE(Type, feature, name, default_state, \
                                           ...)                                \
   constinit const base::Type feature(                                         \
-      name, default_state __VA_OPT__(, ) __VA_ARGS__,                         \
+      name,                                                                   \
+      base::internal::CheckedEdgeFeatureDefaultState<(default_state)>()       \
+          __VA_OPT__(, ) __VA_ARGS__,                                         \
       base::internal::MakeEdgeMacroHandshake<base::Type>())
 
 // The same as `BASE_DECLARE_FEATURE()` but such feature is also declared to be
@@ -578,11 +627,12 @@ class DynamicFeature final : public Feature {
   BASE_COPILOT_FEATURE_INTERNAL_3_ARGS(feature, default_state,       \
                                        base::CopilotAppType::kAll)
 
-#define BASE_COPILOT_FEATURE_INTERNAL_3_ARGS(feature, default_state,          \
-                                             copilot_app_type)                \
-  BASE_EDGE_FEATURE_INTERNAL_DEFINE(EdgeCopilotFeature, feature,              \
-                                    BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
-                                    default_state, copilot_app_type)
+#define BASE_COPILOT_FEATURE_INTERNAL_3_ARGS(feature, default_state,         \
+                                             copilot_app_type)               \
+  BASE_EDGE_FEATURE_INTERNAL_DEFINE(                                         \
+      EdgeCopilotFeature, feature, BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
+      default_state,                                                         \
+      base::internal::CheckedEdgeCopilotAppType<(copilot_app_type)>())
 
 // Defines a Copilot feature restricted to `base::CopilotAppType::kUnifiedOnly`
 // whose state may be mutated at runtime via
@@ -593,13 +643,8 @@ class DynamicFeature final : public Feature {
   BASE_EDGE_FEATURE_INTERNAL_DEFINE(                                         \
       EdgeCopilotFeature, feature, BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
       default_state,                                                         \
-      []() {                                                                 \
-        static_assert(                                                       \
-            (copilot_app_type) == base::CopilotAppType::kUnifiedOnly,        \
-            "BASE_COPILOT_RUNTIME_MUTABLE_FEATURE requires "                 \
-            "base::CopilotAppType::kUnifiedOnly");                           \
-        return copilot_app_type;                                             \
-      }(),                                                                   \
+      base::internal::CheckedEdgeCopilotAppType<                             \
+          (copilot_app_type), /*kRequireUnifiedOnly=*/true>(),               \
       /*is_runtime_mutable=*/true)
 
 // Runtime features bypass `FeatureList::IsEnabled()` state caching and
@@ -791,8 +836,9 @@ class DynamicFeature final : public Feature {
 // you can use feature trigger to create a feature flag solely for recording
 // trigger events.
 //
-// The only difference between feature triggers vs features is that feature
-// trigger default state is always DISABLED_BY_DEFAULT.
+// Unlike `BASE_FEATURE`, a feature trigger is always `DISABLED_BY_DEFAULT` and
+// is solely for recording trigger events via `base::FeatureList::TriggerUsage`
+// -- not for gating behavior, attaching `FeatureParam`s, or use as a holdout.
 //
 // Provides a forward declaration for `kFeature` feature trigger in a header
 // file, e.g.

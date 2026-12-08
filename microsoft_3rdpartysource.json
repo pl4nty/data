@@ -148596,6 +148596,20 @@
     "platform": "Android arm64"
   },
   {
+    "name": "Microsoft Edge/158.0.4370.63-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "158.0.4370.63-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/158.0.4370.63-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "158.0.4370.63-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
     "name": "Microsoft Edge/158.0.4370.7-NA/Linux x64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "158.0.4370.7-NA",
@@ -149656,6 +149670,69 @@
     "name": "Microsoft Edge/159.0.4402.43-NA/Windows x86/chromium.zip",
     "product": "Microsoft Edge",
     "release": "159.0.4402.43-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.48-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.48-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.48-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.48-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.48-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.48-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.48-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.48-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.48-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.48-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.48-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.48-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.49-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.49-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.49-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.49-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.49-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.49-NA",
     "dependency": "chromium",
     "platform": "Windows x86"
   },
@@ -150729,6 +150806,62 @@
     "release": "160.0.4443.0-NA",
     "dependency": "chromium",
     "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4449.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4449.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4449.0-canary/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4449.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4451.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4451.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4451.0-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4451.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4451.0-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4451.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4451.0-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4451.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4451.0-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4451.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4451.0-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4451.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
   },
   {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
@@ -197257,6 +197390,27 @@
     "product": "Microsoft Electron",
     "release": "44.11.6@b1d96daf",
     "dependency": "microsoft-electron-v44.11.6-b1d96dafafada50031a9a569bc78929a6a182f2d-mac",
+    "platform": "macOS"
+  },
+  {
+    "name": "Microsoft Electron/44.12.1@1ccb66ae/Linux/microsoft-electron-v44.12.1-1ccb66aef1d60432a02f97b941b1d5455104ddc4-linux.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.12.1@1ccb66ae",
+    "dependency": "microsoft-electron-v44.12.1-1ccb66aef1d60432a02f97b941b1d5455104ddc4-linux",
+    "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/44.12.1@1ccb66ae/Windows/microsoft-electron-v44.12.1-1ccb66aef1d60432a02f97b941b1d5455104ddc4-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.12.1@1ccb66ae",
+    "dependency": "microsoft-electron-v44.12.1-1ccb66aef1d60432a02f97b941b1d5455104ddc4-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/44.12.1@1ccb66ae/macOS/microsoft-electron-v44.12.1-1ccb66aef1d60432a02f97b941b1d5455104ddc4-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.12.1@1ccb66ae",
+    "dependency": "microsoft-electron-v44.12.1-1ccb66aef1d60432a02f97b941b1d5455104ddc4-mac",
     "platform": "macOS"
   },
   {
