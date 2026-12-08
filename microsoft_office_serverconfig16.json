@@ -1,6 +1,6 @@
 <?xml version="1.0" ?><o:OfficeConfig xmlns:o="urn:schemas-microsoft-com:office:office">
   <o:services>
-    <!--Build: 16.0.20628.40132-->
+    <!--Build: 16.0.20801.40127-->
     <o:default>
       <o:ticket o:headerName="Authorization" o:headerValue="{}"/>
     </o:default>
@@ -448,7 +448,7 @@
       <o:url>https://fs-edog.microsoft.com/fs/2.2</o:url>
     </o:service>
     <o:service o:name="FontService1cdnEndpoint">
-      <o:url>https://res.public.onecdn.static.microsoft/mro1cdnstorage/fonts/prod/4.42</o:url>
+      <o:url>https://res.public.onecdn.static.microsoft/mro1cdnstorage/fonts/prod/4.43</o:url>
     </o:service>
     <o:service o:name="ResourceServiceEndpoint2">
       <o:url>https://fs-edog.microsoft.com/fs/2.2</o:url>
@@ -487,7 +487,7 @@
       <o:url>https://fs-edog.microsoft.com/fs/ExcelResources/1.2</o:url>
     </o:service>
     <o:service o:name="ExcelRichValueIcons">
-      <o:url>https://fs-edog.microsoft.com/fs/RichValueIcons/3.29</o:url>
+      <o:url>https://fs-edog.microsoft.com/fs/RichValueIcons/3.31</o:url>
     </o:service>
     <o:service o:name="ExcelRichValueIconsOneCdn">
       <o:url>https://res.public.onecdn.static.microsoft/mro1cdnstorage/excel-rich-value-icon/prod/3.29/</o:url>
@@ -1185,14 +1185,14 @@
       <o:url>https://ogma.osi.office.net/TradukoApi/api/v1.0/</o:url>
     </o:service>
     <o:service o:name="MathSolverService" o:authentication="2">
-      <o:url>https://edumathsolver.microsoft.com</o:url>
+      <o:url>https://mathsolver.edu.svc.cloud.microsoft</o:url>
       <o:ticket o:policy="MBI_SSL" o:idprovider="1" o:target="ssl.live.com" o:headerValue="Passport1.4 from-PP='{}&amp;p='"/>
-      <o:ticket o:idprovider="3" o:headerValue="Bearer {}" o:resourceId="https://edumathsolver.microsoft.com" o:authorityUrl="https://login.windows.net/common/oauth2/authorize"/>
+      <o:ticket o:idprovider="3" o:headerValue="Bearer {}" o:resourceId="https://mathsolver.edu.svc.cloud.microsoft" o:authorityUrl="https://login.windows.net/common/oauth2/authorize"/>
     </o:service>
     <o:service o:name="MathRecognizerService" o:authentication="2">
-      <o:url>https://edumathrecognizer.microsoft.com</o:url>
+      <o:url>https://mathrecognizer.edu.svc.cloud.microsoft</o:url>
       <o:ticket o:policy="MBI_SSL" o:idprovider="1" o:target="ssl.live.com" o:headerValue="Passport1.4 from-PP='{}&amp;p='"/>
-      <o:ticket o:idprovider="3" o:headerValue="Bearer {}" o:resourceId="https://edumathrecognizer.microsoft.com" o:authorityUrl="https://login.windows.net/common/oauth2/authorize"/>
+      <o:ticket o:idprovider="3" o:headerValue="Bearer {}" o:resourceId="https://mathrecognizer.edu.svc.cloud.microsoft" o:authorityUrl="https://login.windows.net/common/oauth2/authorize"/>
     </o:service>
     <o:service o:name="PlannerAzureBaseUrl">
       <o:url>https://management.azure.com</o:url>
@@ -1796,6 +1796,9 @@
       <o:url>https://substrate.office.com</o:url>
       <o:ticket o:policy="DELEGATION" o:idprovider="1" o:target="https://substrate.office.com/.default" o:headerValue="{}"/>
       <o:ticket o:idprovider="3" o:headerValue="Bearer {}" o:resourceId="https://substrate.office.com" o:authorityUrl="https://login.windows.net/common/oauth2/authorize"/>
+    </o:service>
+    <o:service o:name="OCMSydneyMiraHost" o:authentication="2">
+      <o:url>https://m365copilot.svc.cloud.microsoft</o:url>
     </o:service>
     <o:service o:name="OCMSubstrateValidateGpt" o:authentication="2">
       <o:url>https://substrate.office.com/m365Copilot/ValidateGpt</o:url>

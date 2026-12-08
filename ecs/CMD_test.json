@@ -1480,6 +1480,7 @@
         "EnableWindowsUpdateForceScan": true,
         "EnableWorkspaceFastStreamLog": true,
         "EnableWorkspaceRecoverFromBlob": true,
+        "EnableWvdAllocationRequestIdempotency": true,
         "EnableWvdHoboCogsExport": true,
         "Enable_CosmosDB_QueryHedging": true,
         "Enable_EndUserCloudPcs_Return_EnterpriseProvisioning": true,

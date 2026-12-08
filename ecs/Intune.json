@@ -1153,10 +1153,12 @@
             "EnableAOSPReferencedAppUX": true,
             "EnableAppsInstallStatusReportExplorer": true,
             "EnableDdmVppAppsUX": true,
+            "EnableDeviceInstallStatusReportExplorer": true,
             "EnableEvergreenApps": true,
             "EnableIosDdmReqApps": true,
             "EnableNewAppPicker": true,
             "EnableRemoteHelpAppDeactivation": true,
+            "EnableUserInstallStatusReportExplorer": true,
             "EnableWin32InstallerScriptsGA": true,
             "ExplorerAppConfigPolicyOverview": true,
             "ExplorerAppDeploymentOverview": true,
@@ -1176,6 +1178,7 @@
     "UX_Compliance": {
         "FlightingV2": {
             "EnableBYOCPartnerComplianceUX": true,
+            "EnableComplianceScriptFileUpload": true,
             "EnableComplianceScriptMinuteCadenceInUX": true,
             "EnableUXForCustomComplianceForMacOS": true
         }
@@ -1199,6 +1202,7 @@
             "AndroidDCv2AssignmentFilter": true,
             "AndroidDCv2ManagementModeFilter": true,
             "CanAccessSupportCentralWidget": true,
+            "EnableCompliancePolicyReportExplorer": true,
             "EnableCompliancePolicySettingsOrgReport": true,
             "EnableDeviceExecutionStatusReportExportV2": true,
             "EnableDeviceStatusPolicyNoncomplianceReportExplorer": true,

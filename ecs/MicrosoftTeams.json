@@ -417,6 +417,10 @@
         "migrationStatus": "Default"
     },
     "MicrosoftTeamsAuthSvc": {
+        "CountryBlocking": {
+            "TenantAllowed": false,
+            "UserAllowed": false
+        },
         "MobrTesting": true,
         "ringSettings": {
             "settings": {
