@@ -1,19 +1,19 @@
 #----------------------------------------------------------------------------------------------
 # Copyright (c) Microsoft Corporation.  All rights reserved.
 #----------------------------------------------------------------------------------------------
-# PowerShell script to install the VC++ runtime distribables.
+# PowerShell script to install the VC++ 2015-2022 runtime redistributables.
 #   Uses the VcRedist PowerShell module.
 #   https://www.powershellgallery.com/packages/VcRedist
 #
 
-# Check VC++ 2013 runtime installation status.
-$vcRegKey= "HKLM:\SOFTWARE\Microsoft\DevDiv\vc\Servicing\12.0\RuntimeAdditional"
-$installStatus = (Get-ItemProperty -Path $vcRegKey -ErrorAction SilentlyContinue).Install
+# Check VC++ 2015-2022 runtime installation status.
+$vcRegKey = "HKLM:\SOFTWARE\Microsoft\VisualStudio\14.0\VC\Runtimes\X64"
+$installStatus = (Get-ItemProperty -Path $vcRegKey -ErrorAction SilentlyContinue).Installed
 
-if (($installStatus.length -eq 0) -Or ($installStatus -eq 0))
+if (($null -eq $installStatus) -Or ($installStatus -eq 0))
 {
-    Write-Host "Required VC++ 2013 x64 Runtimes do not exist."  -ForegroundColor Yellow
-    Write-Host "Installing the VC++ 2013 x64 Runtime now." -ForegroundColor Yellow
+    Write-Host "Required VC++ 2015-2022 x64 Runtimes do not exist."  -ForegroundColor Yellow
+    Write-Host "Installing the VC++ 2015-2022 x64 Runtime now." -ForegroundColor Yellow
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
     try {
@@ -30,24 +30,23 @@ if (($installStatus.length -eq 0) -Or ($installStatus -eq 0))
         $tmpPath = -join($env:TEMP, "\VcRedist")
         New-Item -Path $tmpPath -ItemType Directory -Force -ErrorAction Stop | Out-Null
 
-        Write-Host "Downloading the VC++ 2013 x64 Runtime ..." -ForegroundColor Yellow
+        Write-Host "Downloading the VC++ 2015-2022 x64 Runtime ..." -ForegroundColor Yellow
         if ($currentVersion -ge $cutoffVersion)
         {
-            # VC 2013 is marked as unsupported now, export all possible versions
-            $VcList = Get-VcList -Export All `
+            $VcList = Get-VcList -Export Supported `
             | Where-Object {$_.Architecture -eq 'x64'} `
-            | Where-Object {$_.Name -like '*2013*'} `
+            | Where-Object {$_.Release -in @('14', '2022')} `
             | Sort-Object Version `
             | Select-Object -Last 1 `
             | Save-VcRedist -Path $tmpPath
 
-            Write-Host "Installing the VC++ 2013 x64 Runtime ..." -ForegroundColor Yellow
+            Write-Host "Installing the VC++ 2015-2022 x64 Runtime ..." -ForegroundColor Yellow
             $VcList | Install-VcRedist | Out-Null
         }
         else {
-            $VcList = Get-VcList | Where-Object {$_.Architecture -eq 'x64'} | Where-Object {$_.Name -like '*2013*'} | Get-VcRedist -Path $tmpPath
+            $VcList = Get-VcList | Where-Object {$_.Architecture -eq 'x64'} | Where-Object {$_.Release -in @('14', '2022')} | Get-VcRedist -Path $tmpPath
 
-            Write-Host "Installing the VC++ 2013 x64 Runtime ..." -ForegroundColor Yellow
+            Write-Host "Installing the VC++ 2015-2022 x64 Runtime ..." -ForegroundColor Yellow
             $VcList | Install-VcRedist -Path $tmpPath | Out-Null
         }
 
@@ -55,6 +54,6 @@ if (($installStatus.length -eq 0) -Or ($installStatus -eq 0))
         Remove-Item -Path $tmpPath -Force -Recurse
     }
     catch {
-        Write-Host "Failed to install VC++ 2013 x64 Runtime. Please download and install it manually..." -ForegroundColor Red
+        Write-Host "Failed to install VC++ 2015-2022 x64 Runtime. Please download and install it manually..." -ForegroundColor Red
     }
 }
