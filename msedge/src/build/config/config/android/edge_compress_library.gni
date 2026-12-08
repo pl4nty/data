@@ -13,8 +13,6 @@ edge_library_always_compress = [
   "liboneds.so",
   "libOneAuth.so",
   "libnative-lib.so",
-  "libmsaoaidsec.so",
-  "libmsaoaidauth.so",
   "libmip_core_gn.so",
   "libmicrosoft_apis.so",
   "liblearning_tools.so",

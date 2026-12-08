@@ -2,7 +2,7 @@
 
 
 After cloning **depot_tools** in the instructions below, checkout the commit
-**96a7c1418eedaa6bea333a8941e8a0078681b4d0** before proceeding.
+**2e69d2953ddf4a4c671c701773991ff68475db00** before proceeding.
 
 
 # Building Edge Project for Windows

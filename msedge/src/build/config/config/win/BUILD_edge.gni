@@ -3,9 +3,32 @@ import("//build/config/chrome_build.gni")
 import("//build/config/compiler/compiler.gni")
 import("//build/toolchain/toolchain.gni")
 
+declare_args() {
+  # Compact PDB unique type names longer than this many bytes; 0 disables it.
+  # Requires an lld-link with /pdb-unique-name-threshold support.
+  if (use_lld) {
+    edge_pdb_unique_name_threshold = 256
+  } else {
+    edge_pdb_unique_name_threshold = 0
+  }
+}
+
+assert(
+    edge_pdb_unique_name_threshold == 0 ||
+        (edge_pdb_unique_name_threshold >= 36 &&
+             edge_pdb_unique_name_threshold <= 4294967295),
+    "edge_pdb_unique_name_threshold must be 0 or an integer from 36 to 4294967295.")
+assert(edge_pdb_unique_name_threshold == 0 || use_lld,
+       "edge_pdb_unique_name_threshold requires use_lld = true.")
+
 template("edge_overlay_config_win_compiler") {
   config(target_name) {
     forward_variables_from(invoker, "*", [])
+
+    if (edge_pdb_unique_name_threshold != 0) {
+      ldflags +=
+          [ "/pdb-unique-name-threshold:$edge_pdb_unique_name_threshold" ]
+    }
 
     # For Edge, enable /OPT:REF in debug and component builds to prevent
     # overflow of symbol information in the resulting PDBs. This requires
@@ -41,6 +64,7 @@ template("edge_overlay_config_win_delayloads_except_dbghelp") {
       "/DELAYLOAD:ffmpeg.dll",
       "/DELAYLOAD:mspdf.dll",
       "/DELAYLOAD:oneds.dll",
+      "/DELAYLOAD:xmllite.dll",
 
       # Edge specific dependency on d2d1.
       "/DELAYLOAD:d2d1.dll",

@@ -11,7 +11,7 @@
   },
   {
     "name": "android_deps",
-    "size": 1192160,
+    "size": 1190630,
     "file_count": 48
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9709638,
+    "size": 9711386,
     "file_count": 354
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "name": "blink",
-    "size": 34727148,
+    "size": 34736401,
     "file_count": 4109
   },
   {
@@ -171,7 +171,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 4887959,
+    "size": 4887966,
     "file_count": 51
   },
   {
@@ -206,8 +206,8 @@
   },
   {
     "name": "eigen3",
-    "size": 25968905,
-    "file_count": 2501
+    "size": 26056343,
+    "file_count": 2506
   },
   {
     "name": "entity_extraction",
@@ -351,7 +351,7 @@
   },
   {
     "name": "inspector_protocol",
-    "size": 56531,
+    "size": 57549,
     "file_count": 12
   },
   {
@@ -491,7 +491,7 @@
   },
   {
     "name": "llvm-build",
-    "size": 411008980,
+    "size": 411016148,
     "file_count": 387
   },
   {
@@ -606,7 +606,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4942411,
+    "size": 4943510,
     "file_count": 649
   },
   {
@@ -696,8 +696,8 @@
   },
   {
     "name": "speedometer",
-    "size": 1546838,
-    "file_count": 19
+    "size": 15016365,
+    "file_count": 129
   },
   {
     "name": "spirv-headers",
@@ -791,7 +791,7 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8107417,
+    "size": 8107109,
     "file_count": 214
   },
   {

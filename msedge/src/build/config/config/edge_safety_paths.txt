@@ -32,6 +32,9 @@
 #   Chromium code should not be scanned. Edge-authored code lives under paths
 #   containing "edge" (e.g. chrome/browser/edge_copilot/, edge_webui/,
 #   third_party/blink/renderer/edge_*/, etc.) per Edge naming convention.
+#   Copilot code isolation also puts Edge-authored Copilot code in directories
+#   named copilot_app (e.g. chrome/browser/copilot_app/), which the
+#   "~+copilot_app/" rule opts in.
 #
 #   Strategy: substring layer is used as a default-deny gate. The "~-/" rule
 #   matches every path (every relative path contains a '/'); the "~+edge" /
@@ -74,9 +77,17 @@ $../../
 ~+edge
 ~+Edge
 
+# --- Opt-in: Copilot app code (any directory named copilot_app) ---
+# Copilot code isolation keeps Edge-authored Copilot code in copilot_app
+# directories (chrome/browser/edge_copilot_app/docs/copilot_code_isolation.md),
+# whose paths need not contain "edge". The pattern is shorter than
+# "_nocompile.nc" so that nocompile tests stay excluded.
+~+copilot_app/
+
 # Nocompile tests (.nc) use -Xclang -verify which requires every diagnostic
 # to be annotated. Edge-safety warnings are unexpected by these files.
-# Longer than "~+edge" / "~+Edge" so it wins for any Edge-authored .nc files.
+# Longer than "~+edge", "~+Edge" and "~+copilot_app/", so it wins for any
+# Edge-authored .nc files.
 ~-_nocompile.nc
 
 # --- Per-file opt-outs (Edge-authored files with intentional violations) ---
