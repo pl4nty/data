@@ -237,6 +237,7 @@
         "FlightingV2": {
             "MBEnableProcessorClientSdkV3": true,
             "MBV1StorageWrapperUseEntraAuth": true,
+            "NonUserAuthorizationFilterEnforcementEnabled": true,
             "UseFic": true,
             "UseManagedIdentity": true
         }
@@ -558,6 +559,7 @@
             "DataSyncDeviceThreatQMSDeduplicationEnabled": true,
             "DataSyncDeviceThreatQMSPublisherDisabled": true,
             "DeleteDPSBlob": true,
+            "DevicePatch_DeleteAadOnlyIfUnique": true,
             "EGM_Process": true,
             "EGM_TriggerComplianceCalc": true,
             "EGM_UseRedisCache": true,
@@ -735,6 +737,7 @@
             "APv2EnableManagedInstallerProvider": true,
             "APv2EnableMinimumGetMdmProvisioningStatusesCalls": true,
             "APv2EnablePublishResultsResiliencyBehavior": true,
+            "APv2EnableWindowsCompanyPortalLaunchProvider": true,
             "AllowNonOobeBootstrappingFlight": true,
             "DJPPGroupsV2Enabled": true,
             "ECv2RaceConditionFix": true,
@@ -1012,6 +1015,7 @@
             "EnableAndroidPfxCreateV2FlightingV2": true,
             "EnableAndroidScepV2FlightingV2": true,
             "EnableAppleVpnDeviceRouting": true,
+            "EnableConnectorHealthRead": true,
             "EnableConnectorHealthWrite": true,
             "EnableDeleteProfileInstanceEarlyReturn": true,
             "EnableIOSWiredNetwork": true,
@@ -1201,7 +1205,6 @@
             "AndroidDCv2AssignmentFilter": true,
             "AndroidDCv2ManagementModeFilter": true,
             "CanAccessSupportCentralWidget": true,
-            "EnableCompliancePolicyReportExplorer": true,
             "EnableCompliancePolicySettingsOrgReport": true,
             "EnableDeviceExecutionStatusReportExportV2": true,
             "EnableDeviceStatusPolicyNoncomplianceReportExplorer": true,
@@ -1301,6 +1304,7 @@
     "UX_TenantSetup": {
         "FlightingV2": {
             "APv2EnableAssociatedDeviceCustomName": true,
+            "APv2EnableWinCPAutoLaunch": true,
             "AllowOOBEUpdatesUX": true,
             "EnableADEScopeTagBypass": true,
             "EnableAllowOOBEUpdatesUX": true,

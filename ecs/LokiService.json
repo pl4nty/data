@@ -649,7 +649,11 @@
             "timeoutMilliseconds": 5000
         },
         "LlmProxyInferenceSourcePolicy_CodeTab": {
-            "enabled": false
+            "applicationLocation": "Copilot.M365.CodeTab",
+            "enabled": true,
+            "integratedApplicationName": "Copilot-Code",
+            "maxBatchItems": 10,
+            "timeoutMilliseconds": 5000
         },
         "LlmProxyInferenceSourcePolicy_GithubCopilotApp": {
             "enabled": false
@@ -1248,6 +1252,18 @@
         "CompactInsightTypeViewCache": true,
         "ConsumerLinkedInFullProfileMaximumRequests": 300,
         "ConsumerLinkedInFullProfileWindowSeconds": 900,
+        "ConsumerNeptuneBillingWorkflows": {
+            "CodeTab": {
+                "product": "Copilot Code",
+                "scenarioId": "bf62943c-7414-46be-83c5-0e6a16acee7a",
+                "serviceId": "7bc9e539-2406-4cb9-a4f5-04e5f9b6ab03",
+                "tags": {
+                    "deviceType": "Desktop",
+                    "feature": "CodeTab",
+                    "os": "Windows"
+                }
+            }
+        },
         "DecoratedProfileLookupBatchSize": 10,
         "DisableBizchatCreateUploadSession": true,
         "DisableDisplayNameInConversationQuery": true,
@@ -1460,6 +1476,7 @@
         "EnableKnowYourTeamAdminPromptApi": true,
         "EnableKnowYourTeamCopilotSettingsApi": true,
         "EnableLlmInsights": false,
+        "EnableLlmProxyConsumerNeptune": true,
         "EnableLokiOdspTempAuthPreviewMitigation": true,
         "EnableLokiQueryAnnouncementsScenario": true,
         "EnableM365AdminConsumption": true,

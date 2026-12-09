@@ -474,6 +474,78 @@
                 {
                     "applied_policy": "OptOut",
                     "domain": "ups.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "docs.google.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "github.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "github.dev"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "vscode.dev"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "leetcode.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "colab.research.google.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "dev.azure.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "visualstudio.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "replit.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "codesandbox.io"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "stackblitz.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "codepen.io"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "hackerrank.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "kaggle.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "gitlab.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "overleaf.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "portal.azure.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "script.google.com"
                 }
             ],
             "policies": [

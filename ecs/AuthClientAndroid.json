@@ -23,6 +23,7 @@
         "EnableBrokerProtocolVersionCheck": true,
         "EnableBrowserSso": "true",
         "EnableDcfInBroker": true,
+        "EnableDeviceCaAuthorizeOnlyCredentialForwarding": true,
         "EnableHttpAuthOriginDisplay": true,
         "EnableWebViewMultipleWindows": false,
         "ForceBrokerDiscoveryEnabledForIntune": true,
