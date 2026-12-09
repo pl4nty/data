@@ -149744,6 +149744,20 @@
     "platform": "iOS arm64"
   },
   {
+    "name": "Microsoft Edge/159.0.4402.50-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.50-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.50-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.50-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
     "name": "Microsoft Edge/159.0.4402.7-NA/Linux x64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "159.0.4402.7-NA",
@@ -150808,6 +150822,55 @@
     "platform": "Linux x64"
   },
   {
+    "name": "Microsoft Edge/160.0.4443.7-NA/iOS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.7-NA",
+    "dependency": "chromium",
+    "platform": "iOS arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.7-beta/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.7-beta",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.7-beta/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.7-beta",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.8-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.8-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.8-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.8-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.8-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.8-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.8-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.8-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
     "name": "Microsoft Edge/161.0.4449.0-canary/Android arm/chromium.tar",
     "product": "Microsoft Edge",
     "release": "161.0.4449.0-canary",
@@ -150904,6 +150967,62 @@
     "release": "161.0.4452.0-NA",
     "dependency": "chromium",
     "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-NA/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-NA/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-NA",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4453.0-canary/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4453.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm64"
   },
   {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
@@ -151779,20 +151898,6 @@
     "release": "77.0.190.1",
     "dependency": "chromium",
     "platform": "Windows x64"
-  },
-  {
-    "name": "Microsoft Edge/77.0.190.1/Windows x86/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "77.0.190.1",
-    "dependency": "chromium",
-    "platform": "Windows x86"
-  },
-  {
-    "name": "Microsoft Edge/77.0.193.0/Mac OS x64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "77.0.193.0",
-    "dependency": "chromium",
-    "platform": "Mac OS x64"
   },
   {
     "name": "Microsoft Edge/77.0.193.0/Windows x64/chromium.zip",
@@ -155995,6 +156100,20 @@
     "platform": "Mac OS x64"
   },
   {
+    "name": "Microsoft Edge/81.0.363.0/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "81.0.363.0",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/81.0.366.0/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "81.0.366.0",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
     "name": "Microsoft Edge/81.0.366.0/Windows arm64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "81.0.366.0",
@@ -157381,20 +157500,6 @@
     "platform": "Windows x64"
   },
   {
-    "name": "Microsoft Edge/81.0.416.60/Windows x86/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "81.0.416.60",
-    "dependency": "chromium",
-    "platform": "Windows x86"
-  },
-  {
-    "name": "Microsoft Edge/81.0.416.62/Mac OS x64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "81.0.416.62",
-    "dependency": "chromium",
-    "platform": "Mac OS x64"
-  },
-  {
     "name": "Microsoft Edge/81.0.416.62/Windows arm64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "81.0.416.62",
@@ -158095,6 +158200,20 @@
     "platform": "Windows x86"
   },
   {
+    "name": "Microsoft Edge/82.0.444.0/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "82.0.444.0",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/82.0.444.0/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "82.0.444.0",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
     "name": "Microsoft Edge/82.0.445.0/Mac OS x64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "82.0.445.0",
@@ -158779,20 +158898,6 @@
     "release": "83.0.478.25",
     "dependency": "chromium",
     "platform": "Windows x86"
-  },
-  {
-    "name": "Microsoft Edge/83.0.478.28/Mac OS x64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "83.0.478.28",
-    "dependency": "chromium",
-    "platform": "Mac OS x64"
-  },
-  {
-    "name": "Microsoft Edge/83.0.478.28/Windows arm64/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "83.0.478.28",
-    "dependency": "chromium",
-    "platform": "Windows arm64"
   },
   {
     "name": "Microsoft Edge/83.0.478.28/Windows x64/chromium.zip",
@@ -160179,6 +160284,20 @@
     "release": "84.0.522.40",
     "dependency": "chromium",
     "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/84.0.522.44/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "84.0.522.44",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/84.0.522.44/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "84.0.522.44",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
   },
   {
     "name": "Microsoft Edge/84.0.522.44/Mac OS x64/chromium.tar",
@@ -162281,20 +162400,6 @@
     "platform": "Windows x86"
   },
   {
-    "name": "Microsoft Edge/86.0.590.0/Mac OS x64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "86.0.590.0",
-    "dependency": "chromium",
-    "platform": "Mac OS x64"
-  },
-  {
-    "name": "Microsoft Edge/86.0.590.0/Windows arm64/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "86.0.590.0",
-    "dependency": "chromium",
-    "platform": "Windows arm64"
-  },
-  {
     "name": "Microsoft Edge/86.0.590.0/Windows x64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "86.0.590.0",
@@ -162979,6 +163084,20 @@
     "release": "86.0.619.0",
     "dependency": "chromium",
     "platform": "Mac OS x64"
+  },
+  {
+    "name": "Microsoft Edge/86.0.619.0/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "86.0.619.0",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/86.0.619.0/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "86.0.619.0",
+    "dependency": "chromium",
+    "platform": "Windows x64"
   },
   {
     "name": "Microsoft Edge/86.0.619.0/Windows arm64/chromium.zip",
@@ -164379,20 +164498,6 @@
     "release": "87.0.664.0",
     "dependency": "chromium",
     "platform": "Windows x64"
-  },
-  {
-    "name": "Microsoft Edge/87.0.664.0/Windows x86/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "87.0.664.0",
-    "dependency": "chromium",
-    "platform": "Windows x86"
-  },
-  {
-    "name": "Microsoft Edge/87.0.664.11/Mac OS x64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "87.0.664.11",
-    "dependency": "chromium",
-    "platform": "Mac OS x64"
   },
   {
     "name": "Microsoft Edge/87.0.664.11/Windows arm64/chromium.zip",
@@ -166495,6 +166600,20 @@
     "platform": "Mac OS x64"
   },
   {
+    "name": "Microsoft Edge/89.0.723.0/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "89.0.723.0",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/89.0.723.0/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "89.0.723.0",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
     "name": "Microsoft Edge/89.0.723.0/Windows arm64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "89.0.723.0",
@@ -168581,20 +168700,6 @@
     "platform": "Mac OS x64"
   },
   {
-    "name": "Microsoft Edge/90.0.792.0/Windows arm64/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "90.0.792.0",
-    "dependency": "chromium",
-    "platform": "Windows arm64"
-  },
-  {
-    "name": "Microsoft Edge/90.0.792.0/Windows x64/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "90.0.792.0",
-    "dependency": "chromium",
-    "platform": "Windows x64"
-  },
-  {
     "name": "Microsoft Edge/90.0.792.0/Windows x86/chromium.zip",
     "product": "Microsoft Edge",
     "release": "90.0.792.0",
@@ -169279,6 +169384,20 @@
     "release": "90.0.818.0",
     "dependency": "chromium",
     "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/90.0.818.14/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "90.0.818.14",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/90.0.818.14/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "90.0.818.14",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
   },
   {
     "name": "Microsoft Edge/90.0.818.14/Mac OS arm64/chromium.tar",
@@ -171381,20 +171500,6 @@
     "platform": "Linux x64"
   },
   {
-    "name": "Microsoft Edge/91.0.864.36/Mac OS arm64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "91.0.864.36",
-    "dependency": "chromium",
-    "platform": "Mac OS arm64"
-  },
-  {
-    "name": "Microsoft Edge/91.0.864.36/Mac OS x64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "91.0.864.36",
-    "dependency": "chromium",
-    "platform": "Mac OS x64"
-  },
-  {
     "name": "Microsoft Edge/91.0.864.36/Windows arm64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "91.0.864.36",
@@ -172079,6 +172184,20 @@
     "release": "92.0.873.0",
     "dependency": "chromium",
     "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/92.0.873.1/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "92.0.873.1",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/92.0.873.1/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "92.0.873.1",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
   },
   {
     "name": "Microsoft Edge/92.0.873.1/Linux x64/chromium.tar",
@@ -175581,20 +175700,6 @@
     "platform": "Windows x64"
   },
   {
-    "name": "Microsoft Edge/93.0.952.0/Windows x86/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "93.0.952.0",
-    "dependency": "chromium",
-    "platform": "Windows x86"
-  },
-  {
-    "name": "Microsoft Edge/93.0.953.0-canary/Android arm/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "93.0.953.0-canary",
-    "dependency": "chromium",
-    "platform": "Android arm"
-  },
-  {
     "name": "Microsoft Edge/93.0.953.0-canary/Android arm64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "93.0.953.0-canary",
@@ -176279,6 +176384,20 @@
     "release": "93.0.961.33",
     "dependency": "chromium",
     "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/93.0.961.33/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "93.0.961.33",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/93.0.961.33/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "93.0.961.33",
+    "dependency": "chromium",
+    "platform": "Windows x86"
   },
   {
     "name": "Microsoft Edge/93.0.961.33/Windows x64/chromium.zip",
@@ -178381,20 +178500,6 @@
     "platform": "Android arm64"
   },
   {
-    "name": "Microsoft Edge/94.0.995.0/Mac OS arm64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "94.0.995.0",
-    "dependency": "chromium",
-    "platform": "Mac OS arm64"
-  },
-  {
-    "name": "Microsoft Edge/94.0.995.0/Mac OS x64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "94.0.995.0",
-    "dependency": "chromium",
-    "platform": "Mac OS x64"
-  },
-  {
     "name": "Microsoft Edge/94.0.995.0/Windows arm64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "94.0.995.0",
@@ -179779,6 +179884,20 @@
     "release": "95.0.997.0",
     "dependency": "chromium",
     "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/95.0.997.1-dev/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "95.0.997.1-dev",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/95.0.997.1-dev/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "95.0.997.1-dev",
+    "dependency": "chromium",
+    "platform": "Android arm64"
   },
   {
     "name": "Microsoft Edge/95.0.997.1-dev/Android arm/chromium.tar",
@@ -182581,20 +182700,6 @@
     "platform": "Windows x86"
   },
   {
-    "name": "Microsoft Edge/97.0.1072.54-beta/Android arm/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "97.0.1072.54-beta",
-    "dependency": "chromium",
-    "platform": "Android arm"
-  },
-  {
-    "name": "Microsoft Edge/97.0.1072.54-beta/Android arm64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "97.0.1072.54-beta",
-    "dependency": "chromium",
-    "platform": "Android arm64"
-  },
-  {
     "name": "Microsoft Edge/97.0.1072.54/Linux x64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "97.0.1072.54",
@@ -183279,6 +183384,20 @@
     "release": "98.0.1084.0",
     "dependency": "chromium",
     "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/98.0.1084.0/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "98.0.1084.0",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/98.0.1085.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "98.0.1085.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
   },
   {
     "name": "Microsoft Edge/98.0.1084.0/Windows x86/chromium.zip",
@@ -183981,20 +184100,6 @@
     "platform": "Android arm"
   },
   {
-    "name": "Microsoft Edge/98.0.1100.0-canary/Android arm64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "98.0.1100.0-canary",
-    "dependency": "chromium",
-    "platform": "Android arm64"
-  },
-  {
-    "name": "Microsoft Edge/98.0.1100.0/Mac OS arm64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "98.0.1100.0",
-    "dependency": "chromium",
-    "platform": "Mac OS arm64"
-  },
-  {
     "name": "Microsoft Edge/98.0.1100.0/Mac OS x64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "98.0.1100.0",
@@ -184695,6 +184800,20 @@
     "platform": "Windows x64"
   },
   {
+    "name": "Microsoft Edge/98.0.1108.50/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "98.0.1108.50",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/98.0.1108.50/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "98.0.1108.50",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
     "name": "Microsoft Edge/98.0.1108.50/Windows x86/chromium.zip",
     "product": "Microsoft Edge",
     "release": "98.0.1108.50",
@@ -185379,20 +185498,6 @@
     "release": "99.0.1128.0-canary",
     "dependency": "chromium",
     "platform": "Android arm"
-  },
-  {
-    "name": "Microsoft Edge/99.0.1128.0-canary/Android arm64/chromium.tar",
-    "product": "Microsoft Edge",
-    "release": "99.0.1128.0-canary",
-    "dependency": "chromium",
-    "platform": "Android arm64"
-  },
-  {
-    "name": "Microsoft Edge/99.0.1128.0/Windows arm64/chromium.zip",
-    "product": "Microsoft Edge",
-    "release": "99.0.1128.0",
-    "dependency": "chromium",
-    "platform": "Windows arm64"
   },
   {
     "name": "Microsoft Edge/99.0.1128.0/Windows x64/chromium.zip",
@@ -186795,6 +186900,20 @@
     "platform": "Mac OS x64"
   },
   {
+    "name": "Microsoft Edge/99.0.1150.52/Mac OS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "99.0.1150.52",
+    "dependency": "chromium",
+    "platform": "Mac OS arm64"
+  },
+  {
+    "name": "Microsoft Edge/99.0.1150.52/Mac OS x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "99.0.1150.52",
+    "dependency": "chromium",
+    "platform": "Mac OS x64"
+  },
+  {
     "name": "Microsoft Edge/99.0.1150.52/Windows arm64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "99.0.1150.52",
@@ -188179,20 +188298,6 @@
     "release": "22.3.7@4f2da173",
     "dependency": "microsoft-electron-v22.3.7-4f2da173ba6862baf4af4603f6850f34d6e0891f-windows",
     "platform": "Windows"
-  },
-  {
-    "name": "Microsoft Electron/22.3.7@4f2da173/macOS/microsoft-electron-v22.3.7-4f2da173ba6862baf4af4603f6850f34d6e0891f-mac.zip",
-    "product": "Microsoft Electron",
-    "release": "22.3.7@4f2da173",
-    "dependency": "microsoft-electron-v22.3.7-4f2da173ba6862baf4af4603f6850f34d6e0891f-mac",
-    "platform": "macOS"
-  },
-  {
-    "name": "Microsoft Electron/22.3.8@36b0ccca/Linux/microsoft-electron-v22.3.8-36b0cccab98162ccb98f5c9ba639716ad63bf746-linux.zip",
-    "product": "Microsoft Electron",
-    "release": "22.3.8@36b0ccca",
-    "dependency": "microsoft-electron-v22.3.8-36b0cccab98162ccb98f5c9ba639716ad63bf746-linux",
-    "platform": "Linux"
   },
   {
     "name": "Microsoft Electron/22.3.8@36b0ccca/Windows/microsoft-electron-v22.3.8-36b0cccab98162ccb98f5c9ba639716ad63bf746-windows.zip",
@@ -190295,6 +190400,20 @@
     "platform": "macOS"
   },
   {
+    "name": "Microsoft Electron/28.2.1@13b3fc2f/Windows/microsoft-electron-v28.2.1-13b3fc2f45bf823088b46cc830eba04e212b57e3-windows.zip",
+    "product": "Microsoft Electron",
+    "release": "28.2.1@13b3fc2f",
+    "dependency": "microsoft-electron-v28.2.1-13b3fc2f45bf823088b46cc830eba04e212b57e3-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/28.2.1@13b3fc2f/macOS/microsoft-electron-v28.2.1-13b3fc2f45bf823088b46cc830eba04e212b57e3-mac.zip",
+    "product": "Microsoft Electron",
+    "release": "28.2.1@13b3fc2f",
+    "dependency": "microsoft-electron-v28.2.1-13b3fc2f45bf823088b46cc830eba04e212b57e3-mac",
+    "platform": "macOS"
+  },
+  {
     "name": "Microsoft Electron/28.2.2@2e12b850/Linux/microsoft-electron-v28.2.2-2e12b85039f616e5a9507f9f77ee90ea7e67a67c-linux.zip",
     "product": "Microsoft Electron",
     "release": "28.2.2@2e12b850",
@@ -190979,20 +191098,6 @@
     "release": "30.3.1@db5e7376",
     "dependency": "microsoft-electron-v30.3.1-db5e7376c3d2a1bbbf5859af57efbd0a77d336ca-linux",
     "platform": "Linux"
-  },
-  {
-    "name": "Microsoft Electron/30.3.1@db5e7376/Windows/microsoft-electron-v30.3.1-db5e7376c3d2a1bbbf5859af57efbd0a77d336ca-windows.zip",
-    "product": "Microsoft Electron",
-    "release": "30.3.1@db5e7376",
-    "dependency": "microsoft-electron-v30.3.1-db5e7376c3d2a1bbbf5859af57efbd0a77d336ca-windows",
-    "platform": "Windows"
-  },
-  {
-    "name": "Microsoft Electron/30.3.1@db5e7376/macOS/microsoft-electron-v30.3.1-db5e7376c3d2a1bbbf5859af57efbd0a77d336ca-mac.zip",
-    "product": "Microsoft Electron",
-    "release": "30.3.1@db5e7376",
-    "dependency": "microsoft-electron-v30.3.1-db5e7376c3d2a1bbbf5859af57efbd0a77d336ca-mac",
-    "platform": "macOS"
   },
   {
     "name": "Microsoft Electron/30.4.0@3b3db819/Linux/microsoft-electron-v30.4.0-3b3db819e09f1f23ee747a718f9018b7899d80f1-linux.zip",
@@ -191695,6 +191800,20 @@
     "platform": "Linux"
   },
   {
+    "name": "Microsoft Electron/32.2.5@986e5688/macOS/microsoft-electron-v32.2.5-986e568877dad4a05fee4f1f5e5885d163d24979-mac.zip",
+    "product": "Microsoft Electron",
+    "release": "32.2.5@986e5688",
+    "dependency": "microsoft-electron-v32.2.5-986e568877dad4a05fee4f1f5e5885d163d24979-mac",
+    "platform": "macOS"
+  },
+  {
+    "name": "Microsoft Electron/32.2.6@c2fd0e2e/Linux/microsoft-electron-v32.2.6-c2fd0e2e18cf0bb94a52162e148312b56210067b-linux.zip",
+    "product": "Microsoft Electron",
+    "release": "32.2.6@c2fd0e2e",
+    "dependency": "microsoft-electron-v32.2.6-c2fd0e2e18cf0bb94a52162e148312b56210067b-linux",
+    "platform": "Linux"
+  },
+  {
     "name": "Microsoft Electron/32.2.6@c2fd0e2e/Windows/microsoft-electron-v32.2.6-c2fd0e2e18cf0bb94a52162e148312b56210067b-windows.zip",
     "product": "Microsoft Electron",
     "release": "32.2.6@c2fd0e2e",
@@ -192379,20 +192498,6 @@
     "release": "34.2.0@998aa79f",
     "dependency": "microsoft-electron-v34.2.0-998aa79fdca0034c2acf0164b2a3c566ed51a6b1-mac",
     "platform": "macOS"
-  },
-  {
-    "name": "Microsoft Electron/34.3.0@62186e13/Linux/microsoft-electron-v34.3.0-62186e130d73175a2b74c1240604813beb5d6441-linux.zip",
-    "product": "Microsoft Electron",
-    "release": "34.3.0@62186e13",
-    "dependency": "microsoft-electron-v34.3.0-62186e130d73175a2b74c1240604813beb5d6441-linux",
-    "platform": "Linux"
-  },
-  {
-    "name": "Microsoft Electron/34.3.0@62186e13/Windows/microsoft-electron-v34.3.0-62186e130d73175a2b74c1240604813beb5d6441-windows.zip",
-    "product": "Microsoft Electron",
-    "release": "34.3.0@62186e13",
-    "dependency": "microsoft-electron-v34.3.0-62186e130d73175a2b74c1240604813beb5d6441-windows",
-    "platform": "Windows"
   },
   {
     "name": "Microsoft Electron/34.3.0@62186e13/macOS/microsoft-electron-v34.3.0-62186e130d73175a2b74c1240604813beb5d6441-mac.zip",
@@ -193095,6 +193200,20 @@
     "platform": "Linux"
   },
   {
+    "name": "Microsoft Electron/35.5.1@f4e604ff/macOS/microsoft-electron-v35.5.1-f4e604ffe8e9bc2065153d09fed86242616c998b-mac.zip",
+    "product": "Microsoft Electron",
+    "release": "35.5.1@f4e604ff",
+    "dependency": "microsoft-electron-v35.5.1-f4e604ffe8e9bc2065153d09fed86242616c998b-mac",
+    "platform": "macOS"
+  },
+  {
+    "name": "Microsoft Electron/35.6.0@35f7dde4/Linux/microsoft-electron-v35.6.0-35f7dde4d6cc07834e5ee04b6ac4bc034100a7be-linux.zip",
+    "product": "Microsoft Electron",
+    "release": "35.6.0@35f7dde4",
+    "dependency": "microsoft-electron-v35.6.0-35f7dde4d6cc07834e5ee04b6ac4bc034100a7be-linux",
+    "platform": "Linux"
+  },
+  {
     "name": "Microsoft Electron/35.6.0@35f7dde4/Windows/microsoft-electron-v35.6.0-35f7dde4d6cc07834e5ee04b6ac4bc034100a7be-windows.zip",
     "product": "Microsoft Electron",
     "release": "35.6.0@35f7dde4",
@@ -193779,20 +193898,6 @@
     "release": "37.2.5@0fbc77d8",
     "dependency": "microsoft-electron-v37.2.5-0fbc77d8396c22589a3daf035cb32c7f7d4c4160-mac",
     "platform": "macOS"
-  },
-  {
-    "name": "Microsoft Electron/37.2.6@43984905/Linux/microsoft-electron-v37.2.6-4398490521e5c30408cdc071cd468faa34eb7612-linux.zip",
-    "product": "Microsoft Electron",
-    "release": "37.2.6@43984905",
-    "dependency": "microsoft-electron-v37.2.6-4398490521e5c30408cdc071cd468faa34eb7612-linux",
-    "platform": "Linux"
-  },
-  {
-    "name": "Microsoft Electron/37.2.6@43984905/Windows/microsoft-electron-v37.2.6-4398490521e5c30408cdc071cd468faa34eb7612-windows.zip",
-    "product": "Microsoft Electron",
-    "release": "37.2.6@43984905",
-    "dependency": "microsoft-electron-v37.2.6-4398490521e5c30408cdc071cd468faa34eb7612-windows",
-    "platform": "Windows"
   },
   {
     "name": "Microsoft Electron/37.2.6@43984905/macOS/microsoft-electron-v37.2.6-4398490521e5c30408cdc071cd468faa34eb7612-mac.zip",
@@ -194495,6 +194600,20 @@
     "platform": "macOS"
   },
   {
+    "name": "Microsoft Electron/39.2.1@8fe46172/Windows/microsoft-electron-v39.2.1-8fe4617211ce6a3a8cc3570d090bf72a4e9821b9-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "39.2.1@8fe46172",
+    "dependency": "microsoft-electron-v39.2.1-8fe4617211ce6a3a8cc3570d090bf72a4e9821b9-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/39.2.1@8fe46172/macOS/microsoft-electron-v39.2.1-8fe4617211ce6a3a8cc3570d090bf72a4e9821b9-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "39.2.1@8fe46172",
+    "dependency": "microsoft-electron-v39.2.1-8fe4617211ce6a3a8cc3570d090bf72a4e9821b9-mac",
+    "platform": "macOS"
+  },
+  {
     "name": "Microsoft Electron/39.2.3@f2d0e359/Linux/microsoft-electron-v39.2.3-f2d0e359a233e8ebe693b54b0f128b0ed545e20f-linux.tgz",
     "product": "Microsoft Electron",
     "release": "39.2.3@f2d0e359",
@@ -195179,20 +195298,6 @@
     "release": "40.6.0@9442c814",
     "dependency": "microsoft-electron-v40.6.0-9442c8145f59a036263d66508be6ac83cc8b2e3d-windows",
     "platform": "Windows"
-  },
-  {
-    "name": "Microsoft Electron/40.6.0@9442c814/macOS/microsoft-electron-v40.6.0-9442c8145f59a036263d66508be6ac83cc8b2e3d-mac.tgz",
-    "product": "Microsoft Electron",
-    "release": "40.6.0@9442c814",
-    "dependency": "microsoft-electron-v40.6.0-9442c8145f59a036263d66508be6ac83cc8b2e3d-mac",
-    "platform": "macOS"
-  },
-  {
-    "name": "Microsoft Electron/40.6.1@1b643a93/Linux/microsoft-electron-v40.6.1-1b643a93405441bdd1740a04bf10e1c4fe0bc19f-linux.tgz",
-    "product": "Microsoft Electron",
-    "release": "40.6.1@1b643a93",
-    "dependency": "microsoft-electron-v40.6.1-1b643a93405441bdd1740a04bf10e1c4fe0bc19f-linux",
-    "platform": "Linux"
   },
   {
     "name": "Microsoft Electron/40.6.1@1b643a93/Windows/microsoft-electron-v40.6.1-1b643a93405441bdd1740a04bf10e1c4fe0bc19f-windows.tgz",
@@ -196579,6 +196684,20 @@
     "release": "42.8.1@eae504ff",
     "dependency": "microsoft-electron-v42.8.1-eae504ffc2f932c2a3d1766b698a173aed8bbb67-linux",
     "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/42.8.1@eae504ff/Windows/microsoft-electron-v42.8.1-eae504ffc2f932c2a3d1766b698a173aed8bbb67-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "42.8.1@eae504ff",
+    "dependency": "microsoft-electron-v42.8.1-eae504ffc2f932c2a3d1766b698a173aed8bbb67-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/42.8.1@eae504ff/macOS/microsoft-electron-v42.8.1-eae504ffc2f932c2a3d1766b698a173aed8bbb67-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "42.8.1@eae504ff",
+    "dependency": "microsoft-electron-v42.8.1-eae504ffc2f932c2a3d1766b698a173aed8bbb67-mac",
+    "platform": "macOS"
   },
   {
     "name": "Microsoft Electron/42.8.1@eae504ff/Windows/microsoft-electron-v42.8.1-eae504ffc2f932c2a3d1766b698a173aed8bbb67-windows.tgz",
@@ -198678,20 +198797,6 @@
     "product": "Microsoft Wireless Display Adapter 1.0",
     "release": "September 2014",
     "dependency": "openssl-1.0.1g",
-    "platform": null
-  },
-  {
-    "name": "Microsoft Wireless Display Adapter 1.0/September 2014/pango-1.28.4.zip",
-    "product": "Microsoft Wireless Display Adapter 1.0",
-    "release": "September 2014",
-    "dependency": "pango-1.28.4",
-    "platform": null
-  },
-  {
-    "name": "Microsoft Wireless Display Adapter 1.0/September 2014/pixman-0.17.6.zip",
-    "product": "Microsoft Wireless Display Adapter 1.0",
-    "release": "September 2014",
-    "dependency": "pixman-0.17.6",
     "platform": null
   },
   {
@@ -202895,6 +203000,20 @@
     "platform": null
   },
   {
+    "name": "Power BI Desktop/February 2020/cef branch 3770.zip",
+    "product": "Power BI Desktop",
+    "release": "February 2020",
+    "dependency": "cef branch 3770",
+    "platform": null
+  },
+  {
+    "name": "Power BI Desktop/February 2020/cefsharp 75.1.142.zip",
+    "product": "Power BI Desktop",
+    "release": "February 2020",
+    "dependency": "cefsharp 75.1.142",
+    "platform": null
+  },
+  {
     "name": "Power BI Desktop/February 2020/chromium-75.0.3770.100.zip",
     "product": "Power BI Desktop",
     "release": "February 2020",
@@ -204981,20 +205100,6 @@
     "platform": null
   },
   {
-    "name": "Project Astoria/Preview 2015/aosp.platform.hardware.invensense.zip",
-    "product": "Project Astoria",
-    "release": "Preview 2015",
-    "dependency": "aosp.platform.hardware.invensense",
-    "platform": null
-  },
-  {
-    "name": "Project Astoria/Preview 2015/aosp.platform.hardware.libhardware.zip",
-    "product": "Project Astoria",
-    "release": "Preview 2015",
-    "dependency": "aosp.platform.hardware.libhardware",
-    "platform": null
-  },
-  {
     "name": "Project Astoria/Preview 2015/aosp.platform.hardware.libhardware_legacy.zip",
     "product": "Project Astoria",
     "release": "Preview 2015",
@@ -206395,6 +206500,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/Alpine 3.10.3 base container image/libtls-standalone-2.9.1.zip",
+    "product": "Redistributed OSS",
+    "release": "Alpine 3.10.3 base container image",
+    "dependency": "libtls-standalone-2.9.1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Alpine 3.10.3 base container image/libunistring-0.9.10-r0.zip",
+    "product": "Redistributed OSS",
+    "release": "Alpine 3.10.3 base container image",
+    "dependency": "libunistring-0.9.10-r0",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/Alpine 3.10.3 base container image/libverto-0.3.1-r0.zip",
     "product": "Redistributed OSS",
     "release": "Alpine 3.10.3 base container image",
@@ -207778,20 +207897,6 @@
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.11.0(3)",
     "dependency": "mingw-w64-x86_64-expat-2.2.0-2",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.11.0(3)/mingw-w64-x86_64-gcc-6.3.0-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.11.0(3)",
-    "dependency": "mingw-w64-x86_64-gcc-6.3.0-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.11.0(3)/mingw-w64-x86_64-gettext-0.19.7-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.11.0(3)",
-    "dependency": "mingw-w64-x86_64-gettext-0.19.7-1",
     "platform": null
   },
   {
@@ -211995,6 +212100,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/Git For Windows 2.12.2(2)/gnupg-1.4.21-2.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.12.2(2)",
+    "dependency": "gnupg-1.4.21-2",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.12.2(2)/grep-3.0-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.12.2(2)",
+    "dependency": "grep-3.0-1",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/Git For Windows 2.12.2(2)/gzip-1.8-1.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.12.2(2)",
@@ -214781,20 +214900,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git For Windows 2.13.1(2)/mingw-w64-x86_64-gcc-6.3.0-3.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.13.1(2)",
-    "dependency": "mingw-w64-x86_64-gcc-6.3.0-3",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.13.1(2)/mingw-w64-x86_64-gettext-0.19.8.1-2.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.13.1(2)",
-    "dependency": "mingw-w64-x86_64-gettext-0.19.8.1-2",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git For Windows 2.13.1(2)/mingw-w64-x86_64-git-2.13.1.2.a36e14b3aa-1.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.13.1(2)",
@@ -215478,6 +215583,20 @@
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.13.1",
     "dependency": "filesystem-2017.05-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.13.1/findutils-4.6.0-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.13.1",
+    "dependency": "findutils-4.6.0-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.13.1/gawk-4.1.4-2.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.13.1",
+    "dependency": "gawk-4.1.4-2",
     "platform": null
   },
   {
@@ -216878,20 +216997,6 @@
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.13.2",
     "dependency": "patch-2.7.5-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.13.2/pcre-8.40-2.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.13.2",
-    "dependency": "pcre-8.40-2",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.13.2/perl-5.24.1-3.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.13.2",
-    "dependency": "perl-5.24.1-3",
     "platform": null
   },
   {
@@ -218995,6 +219100,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/Git For Windows 2.14.0(2)/zlib-1.2.11-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.14.0(2)",
+    "dependency": "zlib-1.2.11-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.14.1/Third Party Notices.txt",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.14.1",
+    "dependency": "Third Party Notices",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/Git For Windows 2.14.1/apr-1.5.2-1.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.14.1",
@@ -220378,20 +220497,6 @@
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.14.2",
     "dependency": "ncurses-6.0.20170708-2",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.14.2/openssh-7.5p1-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.14.2",
-    "dependency": "openssh-7.5p1-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.14.2/openssl-1.0.2.l-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.14.2",
-    "dependency": "openssl-1.0.2.l-1",
     "platform": null
   },
   {
@@ -223195,6 +223300,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/Git For Windows 2.15.1(2)/perl-File-Listing-6.04-2.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.15.1(2)",
+    "dependency": "perl-File-Listing-6.04-2",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.15.1(2)/perl-HTML-Parser-3.72-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.15.1(2)",
+    "dependency": "perl-HTML-Parser-3.72-1",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/Git For Windows 2.15.1(2)/perl-HTML-Tagset-3.20-2.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.15.1(2)",
@@ -225981,20 +226100,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git For Windows 2.16.1(3)/perl-HTML-Tagset-3.20-2.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.16.1(3)",
-    "dependency": "perl-HTML-Tagset-3.20-2",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.16.1(3)/perl-HTTP-Cookies-6.01-2.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.16.1(3)",
-    "dependency": "perl-HTTP-Cookies-6.01-2",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git For Windows 2.16.1(3)/perl-HTTP-Daemon-6.01-2.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.16.1(3)",
@@ -226678,6 +226783,20 @@
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.16.1(4)",
     "dependency": "mingw-w64-x86_64-libtasn1-4.13-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.16.1(4)/mingw-w64-x86_64-libunistring-0.9.8-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.16.1(4)",
+    "dependency": "mingw-w64-x86_64-libunistring-0.9.8-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.16.1(4)/mingw-w64-x86_64-libzip-1.3.0-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.16.1(4)",
+    "dependency": "mingw-w64-x86_64-libzip-1.3.0-1",
     "platform": null
   },
   {
@@ -230181,20 +230300,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git For Windows 2.22.0/subversion-1.9.7-3.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.22.0",
-    "dependency": "subversion-1.9.7-3",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.22.0/tar-1.32-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.22.0",
-    "dependency": "tar-1.32-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git For Windows 2.22.0/tig-2.4.0-1.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.22.0",
@@ -232295,6 +232400,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/Git For Windows 2.24.1(2)/util-linux-2.34-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.24.1(2)",
+    "dependency": "util-linux-2.34-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.24.1(2)/vim-8.1.2292-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.24.1(2)",
+    "dependency": "vim-8.1.2292-1",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/Git For Windows 2.24.1(2)/which-2.21-2.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.24.1(2)",
@@ -232981,20 +233100,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git For Windows 2.25.0/ncurses-6.1.20190615-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.25.0",
-    "dependency": "ncurses-6.1.20190615-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.25.0/nettle-3.5.1-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.25.0",
-    "dependency": "nettle-3.5.1-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git For Windows 2.25.0/npth-1.6-1.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.25.0",
@@ -233678,6 +233783,20 @@
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.25.1",
     "dependency": "libxml2-2.9.10-2",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.25.1/libxslt-1.1.34-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.25.1",
+    "dependency": "libxslt-1.1.34-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.25.1/mingw-w64-x86_64-antiword-0.37-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.25.1",
+    "dependency": "mingw-w64-x86_64-antiword-0.37-1",
     "platform": null
   },
   {
@@ -235081,20 +235200,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git For Windows 2.9.2/libssh2-1.7.0-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.9.2",
-    "dependency": "libssh2-1.7.0-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git For Windows 2.9.2/libtasn1-4.7-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git For Windows 2.9.2",
-    "dependency": "libtasn1-4.7-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git For Windows 2.9.2/mingw-w64-x86_64-antiword-0.37-1.zip",
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.9.2",
@@ -236478,6 +236583,20 @@
     "product": "Redistributed OSS",
     "release": "Git For Windows 2.9.3",
     "dependency": "tar-1.29-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.9.3/unzip-6.0-2.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.9.3",
+    "dependency": "unzip-6.0-2",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git For Windows 2.9.3/util-linux-2.26.2-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git For Windows 2.9.3",
+    "dependency": "util-linux-2.26.2-1",
     "platform": null
   },
   {
@@ -239981,20 +240100,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git for Windows 2.24.0/mingw-w64-x86_64-winpthreads-git-7.0.0.5544.15da3ce2-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows 2.24.0",
-    "dependency": "mingw-w64-x86_64-winpthreads-git-7.0.0.5544.15da3ce2-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git for Windows 2.24.0/mingw-w64-x86_64-wintoast-1.0.0.181.9b0663d-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows 2.24.0",
-    "dependency": "mingw-w64-x86_64-wintoast-1.0.0.181.9b0663d-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git for Windows 2.24.0/mingw-w64-x86_64-xpdf-tools-4.00-1.zip",
     "product": "Redistributed OSS",
     "release": "Git for Windows 2.24.0",
@@ -240678,6 +240783,20 @@
     "product": "Redistributed OSS",
     "release": "Git for Windows 2.26.0",
     "dependency": "libfido2-1.3.1-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git for Windows 2.26.0/libgcrypt-1.8.5-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git for Windows 2.26.0",
+    "dependency": "libgcrypt-1.8.5-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git for Windows 2.26.0/libgpg-error-1.37-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git for Windows 2.26.0",
+    "dependency": "libgpg-error-1.37-1",
     "platform": null
   },
   {
@@ -242081,20 +242200,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git for Windows 2.27.0/mingw-w64-x86_64-wintoast-1.0.0.181.9b0663d-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows 2.27.0",
-    "dependency": "mingw-w64-x86_64-wintoast-1.0.0.181.9b0663d-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git for Windows 2.27.0/mingw-w64-x86_64-xpdf-tools-4.00-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows 2.27.0",
-    "dependency": "mingw-w64-x86_64-xpdf-tools-4.00-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git for Windows 2.27.0/mingw-w64-x86_64-xz-5.2.5-1.zip",
     "product": "Redistributed OSS",
     "release": "Git for Windows 2.27.0",
@@ -242778,6 +242883,20 @@
     "product": "Redistributed OSS",
     "release": "Git for Windows 2.28.0",
     "dependency": "libgcrypt-1.8.6-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git for Windows 2.28.0/libgpg-error-1.38-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git for Windows 2.28.0",
+    "dependency": "libgpg-error-1.38-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git for Windows 2.28.0/libiconv-1.16-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git for Windows 2.28.0",
+    "dependency": "libiconv-1.16-1",
     "platform": null
   },
   {
@@ -244881,20 +245000,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git for Windows v2.26.1/less-551-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows v2.26.1",
-    "dependency": "less-551-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git for Windows v2.26.1/libassuan-2.5.3-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows v2.26.1",
-    "dependency": "libassuan-2.5.3-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git for Windows v2.26.1/libcbor-0.5.0-1.zip",
     "product": "Redistributed OSS",
     "release": "Git for Windows v2.26.1",
@@ -245578,6 +245683,20 @@
     "product": "Redistributed OSS",
     "release": "Git for Windows v2.26.1",
     "dependency": "perl-URI-1.76-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git for Windows v2.26.1/perl-WWW-RobotRules-6.02-2.zip",
+    "product": "Redistributed OSS",
+    "release": "Git for Windows v2.26.1",
+    "dependency": "perl-WWW-RobotRules-6.02-2",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/Git for Windows v2.26.1/perl-libwww-6.43-1.zip",
+    "product": "Redistributed OSS",
+    "release": "Git for Windows v2.26.1",
+    "dependency": "perl-libwww-6.43-1",
     "platform": null
   },
   {
@@ -246281,20 +246400,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/Git for Windows v2.26.2/mingw-w64-x86_64-pcre-8.44-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows v2.26.2",
-    "dependency": "mingw-w64-x86_64-pcre-8.44-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Git for Windows v2.26.2/mingw-w64-x86_64-pcre2-10.33-1.zip",
-    "product": "Redistributed OSS",
-    "release": "Git for Windows v2.26.2",
-    "dependency": "mingw-w64-x86_64-pcre2-10.33-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/Git for Windows v2.26.2/mingw-w64-x86_64-tcl-8.6.10-1.zip",
     "product": "Redistributed OSS",
     "release": "Git for Windows v2.26.2",
@@ -246978,6 +247083,20 @@
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.10.0",
     "dependency": "mingw-w64-x86_64-jansson-2.7-2",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit For Windows 2.10.0/mingw-w64-x86_64-libffi-3.2.1-4.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.10.0",
+    "dependency": "mingw-w64-x86_64-libffi-3.2.1-4",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit For Windows 2.10.0/mingw-w64-x86_64-libiconv-1.14-5.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.10.0",
+    "dependency": "mingw-w64-x86_64-libiconv-1.14-5",
     "platform": null
   },
   {
@@ -249081,20 +249200,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/MinGit For Windows 2.12.0/heimdal-1.5.3-9.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.12.0",
-    "dependency": "heimdal-1.5.3-9",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit For Windows 2.12.0/libiconv-1.14-2.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.12.0",
-    "dependency": "libiconv-1.14-2",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/MinGit For Windows 2.12.0/mingw-w64-x86_64-ca-certificates-20150426-2.zip",
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.12.0",
@@ -250478,6 +250583,20 @@
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.12.2",
     "dependency": "rebase-4.4.2-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit For Windows 2.12.2/sed-4.4-2.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.12.2",
+    "dependency": "sed-4.4-2",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit For Windows 2.12.2/sqlite-3.10.0.0-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.12.2",
+    "dependency": "sqlite-3.10.0.0-1",
     "platform": null
   },
   {
@@ -252581,20 +252700,6 @@
     "platform": null
   },
   {
-    "name": "Redistributed OSS/MinGit For Windows 2.13.3/mingw-w64-x86_64-libssh2-1.8.0-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.13.3",
-    "dependency": "mingw-w64-x86_64-libssh2-1.8.0-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit For Windows 2.13.3/mingw-w64-x86_64-libtasn1-4.12-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.13.3",
-    "dependency": "mingw-w64-x86_64-libtasn1-4.12-1",
-    "platform": null
-  },
-  {
     "name": "Redistributed OSS/MinGit For Windows 2.13.3/mingw-w64-x86_64-libunistring-0.9.7-1.zip",
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.13.3",
@@ -253278,6 +253383,20 @@
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.14.1",
     "dependency": "mingw-w64-x86_64-git-2.14.1.1.82d9b3f3b2-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit For Windows 2.14.1/mingw-w64-x86_64-git-credential-manager-1.12.0-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.14.1",
+    "dependency": "mingw-w64-x86_64-git-credential-manager-1.12.0-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit For Windows 2.14.1/mingw-w64-x86_64-gmp-6.1.2-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.14.1",
+    "dependency": "mingw-w64-x86_64-gmp-6.1.2-1",
     "platform": null
   },
   {
@@ -254678,20 +254797,6 @@
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.14.4(2)",
     "dependency": "mingw-w64-x86_64-git-credential-manager-1.14.0-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit For Windows 2.14.4(2)/mingw-w64-x86_64-gmp-6.1.2-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.14.4(2)",
-    "dependency": "mingw-w64-x86_64-gmp-6.1.2-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit For Windows 2.14.4(2)/mingw-w64-x86_64-jansson-2.10-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.14.4(2)",
-    "dependency": "mingw-w64-x86_64-jansson-2.10-1",
     "platform": null
   },
   {
@@ -256795,6 +256900,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/MinGit For Windows 2.16.1(4)/mingw-w64-x86_64-libffi-3.2.1-4.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.16.1(4)",
+    "dependency": "mingw-w64-x86_64-libffi-3.2.1-4",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit For Windows 2.16.1(4)/mingw-w64-x86_64-libiconv-1.15-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit For Windows 2.16.1(4)",
+    "dependency": "mingw-w64-x86_64-libiconv-1.15-1",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/MinGit For Windows 2.16.1(4)/mingw-w64-x86_64-libidn2-2.0.4-1.zip",
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.16.1(4)",
@@ -257478,20 +257597,6 @@
     "product": "Redistributed OSS",
     "release": "MinGit For Windows 2.19.0",
     "dependency": "mingw-w64-x86_64-jemalloc-5.1.0-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit For Windows 2.19.0/mingw-w64-x86_64-libffi-3.2.1-4.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.19.0",
-    "dependency": "mingw-w64-x86_64-libffi-3.2.1-4",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit For Windows 2.19.0/mingw-w64-x86_64-libiconv-1.15-3.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit For Windows 2.19.0",
-    "dependency": "mingw-w64-x86_64-libiconv-1.15-3",
     "platform": null
   },
   {
@@ -258895,6 +259000,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/MinGit for Windows 2.10.1.2/mingw-w64-x86_64-git-credential-manager-1.7.0-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit for Windows 2.10.1.2",
+    "dependency": "mingw-w64-x86_64-git-credential-manager-1.7.0-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit for Windows 2.10.1.2/mingw-w64-x86_64-gmp-6.1.1-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit for Windows 2.10.1.2",
+    "dependency": "mingw-w64-x86_64-gmp-6.1.1-1",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/MinGit for Windows 2.10.1.2/mingw-w64-x86_64-gnutls-3.5.5-2.zip",
     "product": "Redistributed OSS",
     "release": "MinGit for Windows 2.10.1.2",
@@ -259578,20 +259697,6 @@
     "product": "Redistributed OSS",
     "release": "MinGit for Windows 2.11.1(5)",
     "dependency": "mingw-w64-x86_64-gettext-0.19.8.1-3",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit for Windows 2.11.1(5)/mingw-w64-x86_64-git-2.11.1.mingit.prerelease.5-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit for Windows 2.11.1(5)",
-    "dependency": "mingw-w64-x86_64-git-2.11.1.mingit.prerelease.5-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit for Windows 2.11.1(5)/mingw-w64-x86_64-git-credential-manager-1.15.2-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit for Windows 2.11.1(5)",
-    "dependency": "mingw-w64-x86_64-git-credential-manager-1.15.2-1",
     "platform": null
   },
   {
@@ -260295,6 +260400,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/MinGit for Windows 2.14.4(4)/mingw-w64-x86_64-gmp-6.1.2-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit for Windows 2.14.4(4)",
+    "dependency": "mingw-w64-x86_64-gmp-6.1.2-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit for Windows 2.14.4(4)/mingw-w64-x86_64-jansson-2.10-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit for Windows 2.14.4(4)",
+    "dependency": "mingw-w64-x86_64-jansson-2.10-1",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/MinGit for Windows 2.14.4(4)/mingw-w64-x86_64-libffi-3.2.1-4.zip",
     "product": "Redistributed OSS",
     "release": "MinGit for Windows 2.14.4(4)",
@@ -260978,20 +261097,6 @@
     "product": "Redistributed OSS",
     "release": "MinGit for Windows 2.21.0(3)",
     "dependency": "mingw-w64-x86_64-gettext-0.19.8.1-7",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit for Windows 2.21.0(3)/mingw-w64-x86_64-git-2.21.0.windows.3-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit for Windows 2.21.0(3)",
-    "dependency": "mingw-w64-x86_64-git-2.21.0.windows.3-1",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/MinGit for Windows 2.21.0(3)/mingw-w64-x86_64-git-credential-manager-1.18.4.0-1.zip",
-    "product": "Redistributed OSS",
-    "release": "MinGit for Windows 2.21.0(3)",
-    "dependency": "mingw-w64-x86_64-git-credential-manager-1.18.4.0-1",
     "platform": null
   },
   {
@@ -263795,6 +263900,20 @@
     "platform": null
   },
   {
+    "name": "Redistributed OSS/MinGit for Windows 2.29.0/gettext-0.19.8.1-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit for Windows 2.29.0",
+    "dependency": "gettext-0.19.8.1-1",
+    "platform": null
+  },
+  {
+    "name": "Redistributed OSS/MinGit for Windows 2.29.0/git-extra-1.1.499.f02ba34-1.zip",
+    "product": "Redistributed OSS",
+    "release": "MinGit for Windows 2.29.0",
+    "dependency": "git-extra-1.1.499.f02ba34-1",
+    "platform": null
+  },
+  {
     "name": "Redistributed OSS/MinGit for Windows 2.29.0/gmp-6.2.0-1.zip",
     "product": "Redistributed OSS",
     "release": "MinGit for Windows 2.29.0",
@@ -266578,20 +266697,6 @@
     "product": "Redistributed OSS",
     "release": "Service Fabric build container \u2013 Ubuntu 16.04",
     "dependency": "libffi_3.2.1-4",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Service Fabric build container \u2013 Ubuntu 16.04/libgcrypt20_1.6.5-2ubuntu0.4.zip",
-    "product": "Redistributed OSS",
-    "release": "Service Fabric build container \u2013 Ubuntu 16.04",
-    "dependency": "libgcrypt20_1.6.5-2ubuntu0.4",
-    "platform": null
-  },
-  {
-    "name": "Redistributed OSS/Service Fabric build container \u2013 Ubuntu 16.04/libidn_1.32-3ubuntu1.2.zip",
-    "product": "Redistributed OSS",
-    "release": "Service Fabric build container \u2013 Ubuntu 16.04",
-    "dependency": "libidn_1.32-3ubuntu1.2",
     "platform": null
   },
   {
@@ -270795,6 +270900,20 @@
     "platform": null
   },
   {
+    "name": "Surface RTX Spark Devbox/Windows 11 26H1/update-manager-1%3A24.04.12.zip",
+    "product": "Surface RTX Spark Devbox",
+    "release": "Windows 11 26H1",
+    "dependency": "update-manager-1%3A24.04.12",
+    "platform": null
+  },
+  {
+    "name": "Surface RTX Spark Devbox/Windows 11 26H1/update-motd-3.12.zip",
+    "product": "Surface RTX Spark Devbox",
+    "release": "Windows 11 26H1",
+    "dependency": "update-motd-3.12",
+    "platform": null
+  },
+  {
     "name": "Surface RTX Spark Devbox/Windows 11 26H1/usb.ids-2024.03.18-1.zip",
     "product": "Surface RTX Spark Devbox",
     "release": "Windows 11 26H1",
@@ -272881,20 +273000,6 @@
     "platform": "Android Lollipop (API 21)"
   },
   {
-    "name": "Visual Studio Emulator for Android/November 2015/Android Lollipop (API 21)/platform.ndk.zip",
-    "product": "Visual Studio Emulator for Android",
-    "release": "November 2015",
-    "dependency": "platform.ndk",
-    "platform": "Android Lollipop (API 21)"
-  },
-  {
-    "name": "Visual Studio Emulator for Android/November 2015/Android Lollipop (API 21)/platform.prebuilts.misc.zip",
-    "product": "Visual Studio Emulator for Android",
-    "release": "November 2015",
-    "dependency": "platform.prebuilts.misc",
-    "platform": "Android Lollipop (API 21)"
-  },
-  {
     "name": "Visual Studio Emulator for Android/November 2015/Android Lollipop (API 21)/platform.prebuilts.tools.zip",
     "product": "Visual Studio Emulator for Android",
     "release": "November 2015",
@@ -273579,6 +273684,20 @@
     "release": "September 2015",
     "dependency": "vsemu.device.microsoft.donatello-kernel",
     "platform": "Android Lollipop (API 22)"
+  },
+  {
+    "name": "Visual Studio Installer/1.11/Third Party Notices.txt",
+    "product": "Visual Studio Installer",
+    "release": "1.11",
+    "dependency": "Third Party Notices",
+    "platform": null
+  },
+  {
+    "name": "Visual Studio Installer/1.11/apple_cctools-855.zip",
+    "product": "Visual Studio Installer",
+    "release": "1.11",
+    "dependency": "apple_cctools-855",
+    "platform": null
   },
   {
     "name": "Visual Studio Installer/1.11/Third Party Notices.txt",
@@ -274981,20 +275100,6 @@
     "platform": "linux-arm64"
   },
   {
-    "name": "arb-otel-collector/0.161.3/linux-arm64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
-    "product": "arb-otel-collector",
-    "release": "0.161.3",
-    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
-    "platform": "linux-arm64"
-  },
-  {
-    "name": "arb-otel-collector/0.161.3/linux-arm64/github.com_hashicorp_nomad_api_v0.0.0-20260724112153-37c73b2918bd.zip",
-    "product": "arb-otel-collector",
-    "release": "0.161.3",
-    "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20260724112153-37c73b2918bd",
-    "platform": "linux-arm64"
-  },
-  {
     "name": "arb-otel-collector/0.161.3/linux-arm64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
     "product": "arb-otel-collector",
     "release": "0.161.3",
@@ -275678,6 +275783,20 @@
     "product": "azureotelcollector",
     "release": "0.153.0",
     "dependency": "github.com_hashicorp_go-rootcerts_v1.0.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "azureotelcollector/0.153.0/linux-arm64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "azureotelcollector",
+    "release": "0.153.0",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "azureotelcollector/0.153.0/linux-arm64/github.com_hashicorp_golang-lru_simplelru_v1.0.2.zip",
+    "product": "azureotelcollector",
+    "release": "0.153.0",
+    "dependency": "github.com_hashicorp_golang-lru_simplelru_v1.0.2",
     "platform": "linux-arm64"
   },
   {
@@ -276379,20 +276498,6 @@
     "release": "0.155.0",
     "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20260528135333-5b027732945f",
     "platform": "linux-arm64"
-  },
-  {
-    "name": "azureotelcollector/0.155.0/linux-arm64/github.com_hashicorp_serf_coordinate_v0.10.1.zip",
-    "product": "azureotelcollector",
-    "release": "0.155.0",
-    "dependency": "github.com_hashicorp_serf_coordinate_v0.10.1",
-    "platform": "linux-arm64"
-  },
-  {
-    "name": "azureotelcollector/0.156.1/linux-amd64/github.com_hashicorp_consul_api_v1.32.1.zip",
-    "product": "azureotelcollector",
-    "release": "0.156.1",
-    "dependency": "github.com_hashicorp_consul_api_v1.32.1",
-    "platform": "linux-amd64"
   },
   {
     "name": "azureotelcollector/0.156.1/linux-amd64/github.com_hashicorp_errwrap_v1.1.0.zip",
@@ -277795,6 +277900,20 @@
     "platform": "linux-amd64"
   },
   {
+    "name": "azureotelcollector/0.158.3/linux-amd64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "azureotelcollector",
+    "release": "0.158.3",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "azureotelcollector/0.158.3/linux-amd64/github.com_hashicorp_golang-lru_simplelru_v1.0.2.zip",
+    "product": "azureotelcollector",
+    "release": "0.158.3",
+    "dependency": "github.com_hashicorp_golang-lru_simplelru_v1.0.2",
+    "platform": "linux-amd64"
+  },
+  {
     "name": "azureotelcollector/0.158.3/linux-amd64/github.com_hashicorp_golang-lru_v2_v1.0.2.zip",
     "product": "azureotelcollector",
     "release": "0.158.3",
@@ -278479,20 +278598,6 @@
     "release": "0.160.1",
     "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20260724112153-37c73b2918bd",
     "platform": "linux-amd64"
-  },
-  {
-    "name": "azureotelcollector/0.160.1/linux-amd64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
-    "product": "azureotelcollector",
-    "release": "0.160.1",
-    "dependency": "github.com_hashicorp_serf_coordinate_v0.10.4",
-    "platform": "linux-amd64"
-  },
-  {
-    "name": "azureotelcollector/0.160.1/linux-arm64/github.com_hashicorp_consul_api_v1.33.7.zip",
-    "product": "azureotelcollector",
-    "release": "0.160.1",
-    "dependency": "github.com_hashicorp_consul_api_v1.33.7",
-    "platform": "linux-arm64"
   },
   {
     "name": "azureotelcollector/0.160.1/linux-arm64/github.com_hashicorp_errwrap_v1.1.0.zip",
@@ -279195,6 +279300,20 @@
     "platform": "linux-arm64"
   },
   {
+    "name": "azureotelcollector/0.161.2/linux-arm64/github.com_hashicorp_go-immutable-radix_v1.3.1.zip",
+    "product": "azureotelcollector",
+    "release": "0.161.2",
+    "dependency": "github.com_hashicorp_go-immutable-radix_v1.3.1",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "azureotelcollector/0.161.2/linux-arm64/github.com_hashicorp_go-multierror_v1.1.1.zip",
+    "product": "azureotelcollector",
+    "release": "0.161.2",
+    "dependency": "github.com_hashicorp_go-multierror_v1.1.1",
+    "platform": "linux-arm64"
+  },
+  {
     "name": "azureotelcollector/0.161.2/linux-arm64/github.com_hashicorp_go-retryablehttp_v0.7.8.zip",
     "product": "azureotelcollector",
     "release": "0.161.2",
@@ -279878,20 +279997,6 @@
     "product": "cert-manager for Arc-enabled Kubernetes",
     "release": "0.13.3",
     "dependency": "github.com_hashicorp_go-secure-stdlib_cryptoutil@v0.1.1",
-    "platform": null
-  },
-  {
-    "name": "cert-manager for Arc-enabled Kubernetes/0.13.3/github.com_hashicorp_go-secure-stdlib_parseutil@v0.2.0.zip",
-    "product": "cert-manager for Arc-enabled Kubernetes",
-    "release": "0.13.3",
-    "dependency": "github.com_hashicorp_go-secure-stdlib_parseutil@v0.2.0",
-    "platform": null
-  },
-  {
-    "name": "cert-manager for Arc-enabled Kubernetes/0.13.3/github.com_hashicorp_go-secure-stdlib_strutil@v0.1.2.zip",
-    "product": "cert-manager for Arc-enabled Kubernetes",
-    "release": "0.13.3",
-    "dependency": "github.com_hashicorp_go-secure-stdlib_strutil@v0.1.2",
     "platform": null
   },
   {
@@ -281995,6 +282100,20 @@
     "platform": "linux-amd64"
   },
   {
+    "name": "opentelemetry-collector-internal/0.155.1/linux-amd64/github.com_hashicorp_go-multierror_v1.1.1.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.155.1",
+    "dependency": "github.com_hashicorp_go-multierror_v1.1.1",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.155.1/linux-amd64/github.com_hashicorp_go-retryablehttp_v0.7.8.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.155.1",
+    "dependency": "github.com_hashicorp_go-retryablehttp_v0.7.8",
+    "platform": "linux-amd64"
+  },
+  {
     "name": "opentelemetry-collector-internal/0.155.1/linux-amd64/github.com_hashicorp_go-rootcerts_v1.0.2.zip",
     "product": "opentelemetry-collector-internal",
     "release": "0.155.1",
@@ -282678,20 +282797,6 @@
     "product": "opentelemetry-collector-internal",
     "release": "0.157.3",
     "dependency": "github.com_hashicorp_go-version_v1.9.0",
-    "platform": "linux-amd64"
-  },
-  {
-    "name": "opentelemetry-collector-internal/0.157.3/linux-amd64/github.com_hashicorp_golang-lru_simplelru_v1.0.2.zip",
-    "product": "opentelemetry-collector-internal",
-    "release": "0.157.3",
-    "dependency": "github.com_hashicorp_golang-lru_simplelru_v1.0.2",
-    "platform": "linux-amd64"
-  },
-  {
-    "name": "opentelemetry-collector-internal/0.157.3/linux-amd64/github.com_hashicorp_golang-lru_v2_v1.0.2.zip",
-    "product": "opentelemetry-collector-internal",
-    "release": "0.157.3",
-    "dependency": "github.com_hashicorp_golang-lru_v2_v1.0.2",
     "platform": "linux-amd64"
   },
   {
@@ -283379,6 +283484,20 @@
     "release": "0.158.4",
     "dependency": "github.com_hashicorp_serf_coordinate_v0.10.1",
     "platform": "linux-amd64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.158.4/linux-arm64/github.com_hashicorp_consul_api_v1.32.1.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.158.4",
+    "dependency": "github.com_hashicorp_consul_api_v1.32.1",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "opentelemetry-collector-internal/0.158.4/linux-arm64/github.com_hashicorp_errwrap_v1.1.0.zip",
+    "product": "opentelemetry-collector-internal",
+    "release": "0.158.4",
+    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
+    "platform": "linux-arm64"
   },
   {
     "name": "opentelemetry-collector-internal/0.158.4/linux-arm64/github.com_hashicorp_consul_api_v1.32.1.zip",
@@ -285481,20 +285600,6 @@
     "platform": "linux-arm64"
   },
   {
-    "name": "opentelemetry-collector-internal/0.163.2/linux-amd64/github.com_hashicorp_consul_api_v1.34.4.zip",
-    "product": "opentelemetry-collector-internal",
-    "release": "0.163.2",
-    "dependency": "github.com_hashicorp_consul_api_v1.34.4",
-    "platform": "linux-amd64"
-  },
-  {
-    "name": "opentelemetry-collector-internal/0.163.2/linux-amd64/github.com_hashicorp_errwrap_v1.1.0.zip",
-    "product": "opentelemetry-collector-internal",
-    "release": "0.163.2",
-    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
-    "platform": "linux-amd64"
-  },
-  {
     "name": "opentelemetry-collector-internal/0.163.2/linux-amd64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
     "product": "opentelemetry-collector-internal",
     "release": "0.163.2",
@@ -286878,6 +286983,20 @@
     "product": "otel-arrow-internal",
     "release": "0.2.13",
     "dependency": "option-ext_0.2.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otel-arrow-internal/0.2.13/linux-amd64/paris_1.5.15.zip",
+    "product": "otel-arrow-internal",
+    "release": "0.2.13",
+    "dependency": "paris_1.5.15",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otel-arrow-internal/0.2.13/linux-amd64/uluru_3.1.0.zip",
+    "product": "otel-arrow-internal",
+    "release": "0.2.13",
+    "dependency": "uluru_3.1.0",
     "platform": "linux-amd64"
   },
   {
@@ -288981,20 +289100,6 @@
     "platform": "linux-arm64"
   },
   {
-    "name": "otelcol-acsa/0.153.1/linux-arm64/github.com_hashicorp_errwrap_v1.1.0.zip",
-    "product": "otelcol-acsa",
-    "release": "0.153.1",
-    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
-    "platform": "linux-arm64"
-  },
-  {
-    "name": "otelcol-acsa/0.153.1/linux-arm64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
-    "product": "otelcol-acsa",
-    "release": "0.153.1",
-    "dependency": "github.com_hashicorp_go-cleanhttp_v0.5.2",
-    "platform": "linux-arm64"
-  },
-  {
     "name": "otelcol-acsa/0.153.1/linux-arm64/github.com_hashicorp_go-immutable-radix_v1.3.1.zip",
     "product": "otelcol-acsa",
     "release": "0.153.1",
@@ -290395,6 +290500,20 @@
     "platform": "linux-arm64"
   },
   {
+    "name": "otelcol-acsa/0.153.17/linux-arm64/github.com_hashicorp_golang-lru_v2_v1.0.2.zip",
+    "product": "otelcol-acsa",
+    "release": "0.153.17",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v1.0.2",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-acsa/0.153.17/linux-arm64/github.com_hashicorp_nomad_api_v0.0.0-20260324203407-b27b0c2e019a.zip",
+    "product": "otelcol-acsa",
+    "release": "0.153.17",
+    "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20260324203407-b27b0c2e019a",
+    "platform": "linux-arm64"
+  },
+  {
     "name": "otelcol-acsa/0.153.17/linux-arm64/github.com_hashicorp_serf_coordinate_v0.10.1.zip",
     "product": "otelcol-acsa",
     "release": "0.153.17",
@@ -291078,20 +291197,6 @@
     "product": "otelcol-acsa",
     "release": "0.153.6",
     "dependency": "github.com_hashicorp_consul_api_v1.32.1",
-    "platform": "linux-amd64"
-  },
-  {
-    "name": "otelcol-acsa/0.153.6/linux-amd64/github.com_hashicorp_errwrap_v1.1.0.zip",
-    "product": "otelcol-acsa",
-    "release": "0.153.6",
-    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
-    "platform": "linux-amd64"
-  },
-  {
-    "name": "otelcol-acsa/0.153.6/linux-amd64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
-    "product": "otelcol-acsa",
-    "release": "0.153.6",
-    "dependency": "github.com_hashicorp_go-cleanhttp_v0.5.2",
     "platform": "linux-amd64"
   },
   {
@@ -292495,6 +292600,20 @@
     "platform": "linux-amd64"
   },
   {
+    "name": "otelcol-acsa/0.163.1/linux-amd64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "otelcol-acsa",
+    "release": "0.163.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "otelcol-acsa/0.163.1/linux-amd64/github.com_hashicorp_nomad_api_v0.0.0-20260907080526-08ef8f3d26da.zip",
+    "product": "otelcol-acsa",
+    "release": "0.163.1",
+    "dependency": "github.com_hashicorp_nomad_api_v0.0.0-20260907080526-08ef8f3d26da",
+    "platform": "linux-amd64"
+  },
+  {
     "name": "otelcol-acsa/0.163.1/linux-amd64/github.com_hashicorp_serf_coordinate_v0.10.4.zip",
     "product": "otelcol-acsa",
     "release": "0.163.1",
@@ -293181,20 +293300,6 @@
     "platform": "linux-arm64"
   },
   {
-    "name": "otelcol-acsa/0.165.2/linux-arm64/github.com_hashicorp_errwrap_v1.1.0.zip",
-    "product": "otelcol-acsa",
-    "release": "0.165.2",
-    "dependency": "github.com_hashicorp_errwrap_v1.1.0",
-    "platform": "linux-arm64"
-  },
-  {
-    "name": "otelcol-acsa/0.165.2/linux-arm64/github.com_hashicorp_go-cleanhttp_v0.5.2.zip",
-    "product": "otelcol-acsa",
-    "release": "0.165.2",
-    "dependency": "github.com_hashicorp_go-cleanhttp_v0.5.2",
-    "platform": "linux-arm64"
-  },
-  {
     "name": "otelcol-acsa/0.165.2/linux-arm64/github.com_hashicorp_go-immutable-radix_v1.3.1.zip",
     "product": "otelcol-acsa",
     "release": "0.165.2",
@@ -293878,6 +293983,20 @@
     "product": "otelcol-internal",
     "release": "0.146.0-155762644-buddy",
     "dependency": "github.com_hashicorp_go-multierror_v1.1.1",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-internal/0.146.0-155762644-buddy/linux-arm64/github.com_hashicorp_go-retryablehttp_v0.7.7.zip",
+    "product": "otelcol-internal",
+    "release": "0.146.0-155762644-buddy",
+    "dependency": "github.com_hashicorp_go-retryablehttp_v0.7.7",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "otelcol-internal/0.146.0-155762644-buddy/linux-arm64/github.com_hashicorp_go-rootcerts_v1.0.2.zip",
+    "product": "otelcol-internal",
+    "release": "0.146.0-155762644-buddy",
+    "dependency": "github.com_hashicorp_go-rootcerts_v1.0.2",
     "platform": "linux-arm64"
   },
   {

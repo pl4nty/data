@@ -50,7 +50,7 @@ struct EdgeFeatureTraits {
 struct LOGICALLY_CONST EdgeRuntimeFeature;
 struct LOGICALLY_CONST EdgeFirstRunFeature;
 struct LOGICALLY_CONST EdgeCopilotFeature;
-struct EdgeTriggerFeature;
+struct EdgeTrigger;
 
 namespace internal {
 
@@ -326,7 +326,7 @@ class LOGICALLY_CONST TypedEdgeFeatureWithHoldoutBase
   // trigger events; using it as a holdout would silently force the gated
   // feature off. Use a regular `BASE_FEATURE` for the holdout instead.
   template <typename HoldoutFeature>
-    requires std::is_same_v<HoldoutFeature, EdgeTriggerFeature>
+    requires std::is_same_v<HoldoutFeature, EdgeTrigger>
   TypedEdgeFeatureWithHoldoutBase(const char* feature_name,
                                   FeatureState feature_default_state,
                                   const HoldoutFeature* holdout_feature,
@@ -400,7 +400,7 @@ inline const Feature* GetEdgeFeatureHoldout(const Feature& feature) {
 // - EdgeFeatureWithHoldout: ordinary features gated by a group holdout.
 // - EdgeRuntimeFeatureWithHoldout: runtime features gated by a group holdout.
 // - EdgeFirstRunFeatureWithHoldout: first-run features with a group holdout.
-// - EdgeTriggerFeature: experiment trigger recording; disabled by default.
+// - EdgeTrigger: experiment trigger recording; disabled by default.
 //
 // Prefer Feature for general use; reserve these types for category-specific
 // feature declarations and definitions.
@@ -466,13 +466,16 @@ struct LOGICALLY_CONST EdgeFirstRunFeatureWithHoldout final
   using TypedEdgeFeatureWithHoldoutBase::TypedEdgeFeatureWithHoldoutBase;
 };
 
-struct EdgeTriggerFeature final : Feature {
-  constexpr EdgeTriggerFeature(const char* feature_name,
-                               void* feature_tagged_state,
-                               internal::FeatureMacroHandshake handshake)
+struct EdgeTrigger final : Feature {
+  constexpr EdgeTrigger(const char* feature_name,
+                        void* feature_tagged_state,
+                        internal::FeatureMacroHandshake handshake)
       : Feature(feature_name, feature_tagged_state, handshake) {}
 };
-static_assert(std::is_trivially_destructible_v<EdgeTriggerFeature>);
+static_assert(std::is_trivially_destructible_v<EdgeTrigger>);
+
+// Temporary alias while call sites migrate to `base::EdgeTrigger`.
+using EdgeTriggerFeature = EdgeTrigger;
 
 // Makes name-based feature construction explicit when no suitable static
 // feature definition exists, such as for runtime-supplied names or test
@@ -850,7 +853,7 @@ class DynamicFeature final : public Feature {
 //
 //   COMPONENT_EXPORT(MY_COMPONENT) BASE_DECLARE_FEATURE_TRIGGER(kMyFeature);
 #define BASE_DECLARE_FEATURE_TRIGGER(feature) \
-  extern constinit const base::EdgeTriggerFeature feature
+  extern constinit const base::EdgeTrigger feature
 
 // Provides a definition for `kFeature` feature trigger with `name`, e.g.
 //
@@ -876,7 +879,7 @@ class DynamicFeature final : public Feature {
 // Features triggers should *not* be defined in header files; do not use this
 // macro in header files.
 #define BASE_FEATURE_TRIGGER_INTERNAL_2_ARGS(feature, name)                 \
-  BASE_FEATURE_SECTION constinit const base::EdgeTriggerFeature feature(    \
+  BASE_FEATURE_SECTION constinit const base::EdgeTrigger feature(           \
       name,                                                                 \
       BASE_FEATURE_INTERNAL_STATE(false, base::FEATURE_DISABLED_BY_DEFAULT, \
                                   !base::IsCountrySpecificFeatureState),    \
