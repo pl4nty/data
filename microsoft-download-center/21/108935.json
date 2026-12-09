@@ -1,0 +1,158 @@
+{
+    "error": "",
+    "downloadTitle": "Update for Microsoft Identity Manager 2016 (KB5137037)",
+    "downloadDescription": "Update for Microsoft Identity Manager 2016 (KB5137037)",
+    "downloadFile": [
+        {
+            "isPrimary": "True",
+            "name": "MIMAddinsExtensions_x64_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMAddinsExtensions_x64_KB5137037.msp",
+            "size": "16674816",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMAddinsExtensions_x86_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMAddinsExtensions_x86_KB5137037.msp",
+            "size": "8921088",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMAddinsExtensionsLP_x64_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMAddinsExtensionsLP_x64_KB5137037.msp",
+            "size": "9334784",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMAddinsExtensionsLP_x86_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMAddinsExtensionsLP_x86_KB5137037.msp",
+            "size": "3301376",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMCM_x64_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMCM_x64_KB5137037.msp",
+            "size": "22687744",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMCMBulkClient_x86_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMCMBulkClient_x86_KB5137037.msp",
+            "size": "14852096",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMCMClient_x64_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMCMClient_x64_KB5137037.msp",
+            "size": "13152256",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMCMClient_x86_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMCMClient_x86_KB5137037.msp",
+            "size": "11984896",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMService_x64_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMService_x64_KB5137037.msp",
+            "size": "187412480",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMServiceLP_x64_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMServiceLP_x64_KB5137037.msp",
+            "size": "19308544",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIMSyncService_x64_KB5137037.msp",
+            "url": "https://download.microsoft.com/download/db1d84ed-c113-4737-a169-8163127425ad/MIMSyncService_x64_KB5137037.msp",
+            "size": "51679232",
+            "version": "4.7.17.0",
+            "datePublished": "12/8/2026 3:37:29 PM"
+        }
+    ],
+    "localeDropdown": [
+        {
+            "cultureCode": "en-us",
+            "name": "English"
+        }
+    ],
+    "detailsSection": "Microsoft has released a hotfix for Microsoft Identity Manager 2016 Service Pack 3. This update provides the latest fixes and enhancements to Microsoft Identity Manager 2016. Additionally, this update contains improvements outlined in <a href=\"https://support.microsoft.com/en-us/servicing/management-tools/identity-manager/hotfix/hotfix-rollup-package-build-4-7-17-0\">Knowledge Base Article 5137037</a>",
+    "detailsSection_kbArticles": {
+        "link": "http://support.microsoft.com/kb/KB5137037",
+        "name": "KB5137037"
+    },
+    "detailsSection_securityBulletins": {
+        "link": "http://technet.microsoft.com/en-us/security/Bulletin/",
+        "name": ""
+    },
+    "detailsSection_file_version": "4.7.17.0",
+    "detailsSection_file_name": [
+        "MIMAddinsExtensions_x64_KB5137037.msp",
+        "MIMAddinsExtensions_x86_KB5137037.msp",
+        "MIMAddinsExtensionsLP_x64_KB5137037.msp",
+        "MIMAddinsExtensionsLP_x86_KB5137037.msp",
+        "MIMCM_x64_KB5137037.msp",
+        "MIMCMBulkClient_x86_KB5137037.msp",
+        "MIMCMClient_x64_KB5137037.msp",
+        "MIMCMClient_x86_KB5137037.msp",
+        "MIMService_x64_KB5137037.msp",
+        "MIMServiceLP_x64_KB5137037.msp",
+        "MIMSyncService_x64_KB5137037.msp"
+    ],
+    "detailsSection_file_size": [
+        "15.9 MB",
+        "8.5 MB",
+        "8.9 MB",
+        "3.1 MB",
+        "21.6 MB",
+        "14.2 MB",
+        "12.5 MB",
+        "11.4 MB",
+        "178.7 MB",
+        "18.4 MB",
+        "49.3 MB"
+    ],
+    "detailsSection_file_date": "12/8/2026",
+    "systemRequirementsSection": "Microsoft Identity Manager 2016",
+    "systemRequirementsSection_supportedOS": [
+        "Windows Server 2019",
+        "Windows Server 2022"
+    ],
+    "installInstructionSection": "Perform a backup of your data and install the msp from an administrative command prompt. Visit the documentation site for more information.",
+    "relatedResourcesSection": [
+        {
+            "title": "microsoft Identity Manager Documentation",
+            "url": "https://docs.microsoft.com/en-us/microsoft-identity-manager"
+        },
+        {
+            "title": "microsoft Identity Manager Version Release",
+            "url": "https://docs.microsoft.com/en-us/microsoft-identity-manager/reference/version-history"
+        }
+    ],
+    "locale": "en-us",
+    "detailsId": "108935",
+    "downloadPreload": true,
+    "enableMorayDropdown": false
+}

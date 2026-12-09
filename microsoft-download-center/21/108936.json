@@ -1,0 +1,254 @@
+{
+    "error": "",
+    "downloadTitle": "Connectors for Microsoft Identity Manager 2016",
+    "downloadDescription": "The Connectors helps you synchronize identity information, easily provision and deprovision accounts, manage identity information and provides password management capabilities.",
+    "downloadFile": [
+        {
+            "isPrimary": "True",
+            "name": "PSDefaultProject.exe",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/PSDefaultProject.exe",
+            "size": "787760",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIM-WebServiceConnector.msi",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/MIM-WebServiceConnector.msi",
+            "size": "2433024",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "EBSDefaultProject.exe",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/EBSDefaultProject.exe",
+            "size": "424760",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIM-GenericCSVConnector.msi",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/MIM-GenericCSVConnector.msi",
+            "size": "1003520",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIM-GraphConnector.msi",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/MIM-GraphConnector.msi",
+            "size": "3117056",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIM-PowerShellConnector.msi",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/MIM-PowerShellConnector.msi",
+            "size": "999424",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "SAPECC5DefaultProjectWithUser.exe",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/SAPECC5DefaultProjectWithUser.exe",
+            "size": "251720",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "SAPECC6DefaultProject.exe",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/SAPECC6DefaultProject.exe",
+            "size": "215336",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIM-GenericSqlConnector.msi",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/MIM-GenericSqlConnector.msi",
+            "size": "1490944",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIM-LotusConnector.msi",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/MIM-LotusConnector.msi",
+            "size": "1568768",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "SAPECC5DefaultProject.exe",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/SAPECC5DefaultProject.exe",
+            "size": "208712",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "MIM-GenericLdapConnector.msi",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/MIM-GenericLdapConnector.msi",
+            "size": "1482752",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "SAPECC6DefaultProjectWithUser.exe",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/SAPECC6DefaultProjectWithUser.exe",
+            "size": "282912",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "Script and Readme  to pull Azure AD B2B users on-prem_v1.0.3.zip",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/Script and Readme  to pull Azure AD B2B users on-prem_v1.0.3.zip",
+            "size": "459205",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "sapecc.wsconfig",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/sapecc.wsconfig",
+            "size": "991377",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "Connector for Oracle EBS.docx",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/Connector for Oracle EBS.docx",
+            "size": "1977856",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "Connector for WebServices.docx",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/Connector for WebServices.docx",
+            "size": "3207680",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "Connector for SAP.docx",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/Connector for SAP.docx",
+            "size": "3616768",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "Deploying SAP NetWeaver AS ABAP 7.pdf",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/Deploying SAP NetWeaver AS ABAP 7.pdf",
+            "size": "2679515",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "Connector for Oracle PeopeSoft.docx",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/Connector for Oracle PeopeSoft.docx",
+            "size": "5581824",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        },
+        {
+            "isPrimary": "False",
+            "name": "Authoring SAP ECC 7 Template for ECMA2Host.pdf",
+            "url": "https://download.microsoft.com/download/5b8afc03-5531-40cc-b669-5b0ab8626bd5/Authoring SAP ECC 7 Template for ECMA2Host.pdf",
+            "size": "1944620",
+            "version": "1.1.2070.0",
+            "datePublished": "12/8/2026 3:37:48 PM"
+        }
+    ],
+    "localeDropdown": [
+        {
+            "cultureCode": "en-us",
+            "name": "English"
+        }
+    ],
+    "detailsSection": "The Connectors helps you synchronize identity information, easily provision and deprovision accounts, manage identity information and provides password management capabilities.",
+    "detailsSection_kbArticles": {
+        "link": "http://support.microsoft.com/kb/",
+        "name": ""
+    },
+    "detailsSection_securityBulletins": {
+        "link": "http://technet.microsoft.com/en-us/security/Bulletin/",
+        "name": ""
+    },
+    "detailsSection_file_version": "1.1.2070.0",
+    "detailsSection_file_name": [
+        "PSDefaultProject.exe",
+        "MIM-WebServiceConnector.msi",
+        "EBSDefaultProject.exe",
+        "MIM-GenericCSVConnector.msi",
+        "MIM-GraphConnector.msi",
+        "MIM-PowerShellConnector.msi",
+        "SAPECC5DefaultProjectWithUser.exe",
+        "SAPECC6DefaultProject.exe",
+        "MIM-GenericSqlConnector.msi",
+        "MIM-LotusConnector.msi",
+        "SAPECC5DefaultProject.exe",
+        "MIM-GenericLdapConnector.msi",
+        "SAPECC6DefaultProjectWithUser.exe",
+        "Script and Readme  to pull Azure AD B2B users on-prem_v1.0.3.zip",
+        "sapecc.wsconfig",
+        "Connector for Oracle EBS.docx",
+        "Connector for WebServices.docx",
+        "Connector for SAP.docx",
+        "Deploying SAP NetWeaver AS ABAP 7.pdf",
+        "Connector for Oracle PeopeSoft.docx",
+        "Authoring SAP ECC 7 Template for ECMA2Host.pdf"
+    ],
+    "detailsSection_file_size": [
+        "769.3 KB",
+        "2.3 MB",
+        "414.8 KB",
+        "980.0 KB",
+        "3.0 MB",
+        "976.0 KB",
+        "245.8 KB",
+        "210.3 KB",
+        "1.4 MB",
+        "1.5 MB",
+        "203.8 KB",
+        "1.4 MB",
+        "276.3 KB",
+        "448.4 KB",
+        "968.1 KB",
+        "1.9 MB",
+        "3.1 MB",
+        "3.4 MB",
+        "2.6 MB",
+        "5.3 MB",
+        "1.9 MB"
+    ],
+    "detailsSection_file_date": "12/8/2026",
+    "systemRequirementsSection": "<b>Minimum Requirements</b>\n<ul>\n  <li>Microsoft Identity Manager 2016 SP3 (MIM2016SP3)\n    <ul>\n      <li>Must use hotfix 4.7.6.0 or later (KB5085154).</li>\n    </ul>\n  </li>\n  <li>Microsoft .NET 4.6.2 Framework or later</li>\n</ul>",
+    "systemRequirementsSection_supportedOS": [
+        "Windows Server 2019",
+        "Windows Server 2022"
+    ],
+    "installInstructionSection": "Click on the download link to start the download. Save the downloaded MSI to your server.\nFor version release history for the Connectors, please see\n<a href=\"https://docs.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-connector-version-history\">Connector Version history</a>.\n<br/>\nFor more information on the Connectors, please see:\n<ul>\n  <li><a href=\"https://learn.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-connector-genericcsv\">Generic CSV Connector</a></li>\n  <li><a href=\"https://learn.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-connector-genericldap\">Generic LDAP Connector</a></li>\n  <li><a href=\"https://learn.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-connector-genericsql\">Generic SQL Connector</a></li>\n  <li><a href=\"https://learn.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-ma-ws/\">WebServices Connector</a></li>\n  <li><a href=\"https://learn.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-connector-powershell\">PowerShell Connector</a></li>\n  <li><a href=\"https://learn.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-connector-domino\">Lotus Domino Connector</a></li>\n  <li><a href=\"https://learn.microsoft.com/en-us/microsoft-identity-manager/microsoft-identity-manager-2016-connector-graph\">Graph Connector</a></li>\n</ul>",
+    "relatedResourcesSection": [
+        {
+            "title": "connectors Version History",
+            "url": "https://learn.microsoft.com/en-us/microsoft-identity-manager/reference/microsoft-identity-manager-2016-connector-version-history"
+        }
+    ],
+    "locale": "en-us",
+    "detailsId": "108936",
+    "downloadPreload": true,
+    "enableMorayDropdown": false
+}
