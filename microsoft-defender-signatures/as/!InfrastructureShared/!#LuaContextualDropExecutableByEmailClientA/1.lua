@@ -160,7 +160,7 @@ elseif IsSuspiciousFileExt(l_0_3) then
       if string.find(l_0_1, l_0_12 .. "[^\\]+\\appdata\\local\\temp\\deployment\\[^\\]+\\[^\\]+\\mssolvehelper%-databroker%.exe") ~= nil then
         return mp.CLEAN
       end
-      if versioning.IsSampled(2000, false, true, true) == true and string.find(l_0_1, l_0_12 .. "[^\\]+\\appdata\\local\\temp\\deployment\\[^\\]+\\[^\\]+\\cssverifyemaillibcore%.dll") ~= nil then
+      if versioning.IsSampled(4000, false, true, true) == true and string.find(l_0_1, l_0_12 .. "[^\\]+\\appdata\\local\\temp\\deployment\\[^\\]+\\[^\\]+\\cssverifyemaillibcore%.dll") ~= nil then
         return mp.CLEAN
       end
     end

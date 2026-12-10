@@ -521,32 +521,32 @@ function WsPhpSkeletonFast(p15_0, p15_1)
 end
 
 function WsPhpAnalyze(p19_0, p19_1)
-  local r19_0, r19_1, r19_2, r19_3, r19_4, r19_5, r19_6, r19_7, r19_8, r19_9, r19_10, r19_11, r19_12, r19_13
-  local r19_14 = {}
+  local r19_0, r19_1, r19_2, r19_3, r19_4, r19_5, r19_6, r19_7, r19_8, r19_9, r19_10, r19_11, r19_12, r19_13, r19_14, r19_15, r19_16
+  local r19_17 = {}
   if type(p19_0) == "string" then
-    local r19_15 = string.find
-    local r19_16 = string.sub
-    local r19_17 = string.lower
-    local r19_18 = string.gsub
-    local r19_19 = string.gmatch
-    local r19_20 = string.match
-    local r19_21 = {
+    local r19_18 = string.find
+    local r19_19 = string.sub
+    local r19_20 = string.lower
+    local r19_21 = string.gsub
+    local r19_22 = string.gmatch
+    local r19_23 = string.match
+    local r19_24 = {
       system = true, exec = true, shell_exec = true, passthru = true, popen = true, proc_open = true,
       pcntl_exec = true, assert = true, create_function = true, call_user_func = true,
       call_user_func_array = true
     }
-    local r19_22 = {
+    local r19_25 = {
       _get = true, _post = true, _request = true, _cookie = true, _files = true, _server = true,
       _env = true, _session = true, globals = true, this = true
     }
-    local r19_23 = { _get = true, _post = true, _request = true, _cookie = true, _files = true }
+    local r19_26 = { _get = true, _post = true, _request = true, _cookie = true, _files = true }
 
-    local function r19_24(p20_0, p20_1, p20_2, p20_3)
+    local function r19_27(p20_0, p20_1, p20_2, p20_3)
       local r20_0 = p20_3 or p19_0
       local r20_1 = p20_0 .. "("
       local r20_2, r20_3, r20_4 = 1, 0, 0
       while r20_3 < p20_1 and r20_4 < p20_1 * 4 + 12 do
-        local r20_5, r20_6 = r19_15(r20_0, r20_1, r20_2, true)
+        local r20_5, r20_6 = r19_18(r20_0, r20_1, r20_2, true)
         if not r20_5 then
           return
         end
@@ -554,11 +554,11 @@ function WsPhpAnalyze(p19_0, p19_1)
         r20_4 = r20_4 + 1
         local r20_7 = true
         if r20_5 > 1 then
-          local r20_8 = r19_16(r20_0, r20_5 - 1, r20_5 - 1)
-          if r19_15(r20_8, "[%w_%$]") then
+          local r20_8 = r19_19(r20_0, r20_5 - 1, r20_5 - 1)
+          if r19_18(r20_8, "[%w_%$]") then
             r20_7 = false
           elseif r20_8 == ">" or r20_8 == ":" then
-            local r20_9 = r19_16
+            local r20_9 = r19_19
             local r20_10 = r20_0
             local r20_11 = r20_5 > 2 and r20_5 - 2 or 1
             r20_9 = r20_9(r20_10, r20_11, r20_5 - 1)
@@ -566,43 +566,43 @@ function WsPhpAnalyze(p19_0, p19_1)
               r20_7 = false
             end
           elseif r20_8 == "\\" then
-            if r20_5 > 2 and r19_15(r19_16(r20_0, r20_5 - 2, r20_5 - 2), "[%w_]") then
+            if r20_5 > 2 and r19_18(r19_19(r20_0, r20_5 - 2, r20_5 - 2), "[%w_]") then
               r20_7 = false
             end
           elseif r20_8 == " " or r20_8 == "&" then
-            local r20_12 = r19_16
+            local r20_12 = r19_19
             local r20_13 = r20_0
             local r20_14 = r20_5 > 10 and r20_5 - 10 or 1
             r20_12 = r20_12(r20_13, r20_14, r20_5 - 1)
-            r20_13 = r19_15
-            if r20_13(r20_12, "function[ &]$") or r19_15(r20_12, "new $") then
+            r20_13 = r19_18
+            if r20_13(r20_12, "function[ &]$") or r19_18(r20_12, "new $") then
               r20_7 = false
             end
           end
         end
         if r20_7 then
           r20_3 = r20_3 + 1
-          local r20_15, r20_16 = r19_15(r20_0, "^%b()", r20_6)
+          local r20_15, r20_16 = r19_18(r20_0, "^%b()", r20_6)
           local r20_17 = nil
           if r20_15 then
-            r20_17 = r19_16(r20_0, r20_15 + 1, r20_16 - 1)
+            r20_17 = r19_19(r20_0, r20_15 + 1, r20_16 - 1)
           else
-            r20_17 = r19_16(r20_0, r20_6 + 1, r20_6 + 240)
+            r20_17 = r19_19(r20_0, r20_6 + 1, r20_6 + 240)
           end
           if #r20_17 > 1200 then
-            r20_17 = r19_16(r20_17, 1, 1200)
+            r20_17 = r19_19(r20_17, 1, 1200)
           end
           p20_2(r20_17, r20_5)
         end
       end
       if p20_3 and r20_3 < p20_1 then
-        r19_14["Analysis.Incomplete"] = true
+        r19_17["Analysis.Incomplete"] = true
       end
     end
 
-    local function r19_25(p21_0, p21_1)
+    local function r19_28(p21_0, p21_1)
       local r21_0 = false
-      r19_24(p21_0, 1,
+      r19_27(p21_0, 1,
         function()
           r21_0 = true
         end,
@@ -610,651 +610,690 @@ function WsPhpAnalyze(p19_0, p19_1)
       return r21_0
     end
 
-    local function r19_26(p23_0)
-      return r19_15(p23_0, "headers(", 1, true) ~= nil
-        and (r19_25("getallheaders", p23_0) or r19_25("apache_request_headers", p23_0))
+    local function r19_29(p23_0)
+      return r19_18(p23_0, "headers(", 1, true) ~= nil
+        and (r19_28("getallheaders", p23_0) or r19_28("apache_request_headers", p23_0))
     end
 
-    local function r19_27(p24_0, p24_1)
-      return r19_15(p24_0, "^" .. p24_1) ~= nil
-        or r19_15(p24_0, "[^$:]" .. p24_1) ~= nil
-        or r19_15(p24_0, "^:" .. p24_1) ~= nil
-        or r19_15(p24_0, "[^:]:" .. p24_1) ~= nil
+    local function r19_30(p24_0, p24_1)
+      return r19_18(p24_0, "^" .. p24_1) ~= nil
+        or r19_18(p24_0, "[^$:]" .. p24_1) ~= nil
+        or r19_18(p24_0, "^:" .. p24_1) ~= nil
+        or r19_18(p24_0, "[^:]:" .. p24_1) ~= nil
     end
 
-    local function r19_28(p25_0)
-      return r19_27(p25_0, "%$_post%f[^%w_]")
-        or r19_27(p25_0, "%$_get%f[^%w_]")
-        or r19_27(p25_0, "%$_request%f[^%w_]")
-        or r19_27(p25_0, "%$_cookie%f[^%w_]")
-        or r19_27(p25_0, "%$_files%f[^%w_]")
+    local function r19_31(p25_0)
+      return r19_30(p25_0, "%$_post%f[^%w_]")
+        or r19_30(p25_0, "%$_get%f[^%w_]")
+        or r19_30(p25_0, "%$_request%f[^%w_]")
+        or r19_30(p25_0, "%$_cookie%f[^%w_]")
+        or r19_30(p25_0, "%$_files%f[^%w_]")
     end
 
-    local r19_29 = "[pP][hH][pP]://[iI][nN][pP][uU][tT]"
+    local r19_32 = "[pP][hH][pP]://[iI][nN][pP][uU][tT]"
 
-    local function r19_30(p26_0)
-      if r19_15(p26_0, "$_", 1, true) then
-        if r19_28(p26_0) then
+    local function r19_33(p26_0)
+      if r19_18(p26_0, "$_", 1, true) then
+        if r19_31(p26_0) then
           return true
         end
-        if r19_15(p26_0, r19_29) then
+        if r19_18(p26_0, r19_32) then
           return true
         end
-        if r19_26(p26_0) then
+        if r19_29(p26_0) then
           return true
         end
-        if r19_27(p26_0, "%$_server%[%$") then
+        if r19_30(p26_0, "%$_server%[%$") then
           return true
         end
-        if r19_27(p26_0, "%$_server%[\001!?[hH][tT][tT][pP]_") then
+        if r19_30(p26_0, "%$_server%[\001!?[hH][tT][tT][pP]_") then
           return true
         end
         return false
       end
-      if r19_15(p26_0, r19_29) then
+      if r19_18(p26_0, r19_32) then
         return true
       end
-      if r19_26(p26_0) then
+      if r19_29(p26_0) then
         return true
       end
       return false
     end
 
-    local function r19_31(p27_0)
-      if r19_15(p27_0, "(", 1, true) then
-        if r19_15(p27_0, "escapeshell", 1, true) then
-          p27_0 = r19_18(r19_18(p27_0, "escapeshellarg%b()", ""), "escapeshellcmd%b()", "")
+    local function r19_34(p27_0)
+      if r19_18(p27_0, "(", 1, true) then
+        if r19_18(p27_0, "escapeshell", 1, true) then
+          p27_0 = r19_21(r19_21(p27_0, "escapeshellarg%b()", ""), "escapeshellcmd%b()", "")
         end
-        if r19_15(p27_0, "isset(", 1, true) then
-          p27_0 = r19_18(p27_0, "isset%b()", "")
+        if r19_18(p27_0, "isset(", 1, true) then
+          p27_0 = r19_21(p27_0, "isset%b()", "")
         end
-        if r19_15(p27_0, "empty(", 1, true) then
-          p27_0 = r19_18(p27_0, "empty%b()", "")
+        if r19_18(p27_0, "empty(", 1, true) then
+          p27_0 = r19_21(p27_0, "empty%b()", "")
         end
-        if r19_15(p27_0, "count(", 1, true) then
-          p27_0 = r19_18(p27_0, "count%b()", "")
+        if r19_18(p27_0, "count(", 1, true) then
+          p27_0 = r19_21(p27_0, "count%b()", "")
         end
-        if r19_15(p27_0, "strlen(", 1, true) then
-          p27_0 = r19_18(p27_0, "strlen%b()", "")
+        if r19_18(p27_0, "strlen(", 1, true) then
+          p27_0 = r19_21(p27_0, "strlen%b()", "")
         end
-        if r19_15(p27_0, "md5(", 1, true) then
-          p27_0 = r19_18(p27_0, "md5%b()", "")
+        if r19_18(p27_0, "md5(", 1, true) then
+          p27_0 = r19_21(p27_0, "md5%b()", "")
         end
-        if r19_15(p27_0, "sha1(", 1, true) then
-          p27_0 = r19_18(p27_0, "sha1%b()", "")
+        if r19_18(p27_0, "sha1(", 1, true) then
+          p27_0 = r19_21(p27_0, "sha1%b()", "")
         end
         return p27_0
       end
       return p27_0
     end
 
-    local function r19_32(p28_0)
-      if r19_15(p28_0, "val(", 1, true) then
-        p28_0 = r19_18(r19_18(p28_0, "intval%b()", ""), "floatval%b()", "")
-      end
-      if r19_15(p28_0, "absint(", 1, true) then
-        p28_0 = r19_18(p28_0, "absint%b()", "")
-      end
-      if r19_15(p28_0, "(int)", 1, true) then
-        p28_0 = r19_18(r19_18(p28_0, "%(int%)%$[%w_]+%b[]", ""), "%(int%)%$[%w_]+", "")
-      end
-      if r19_15(p28_0, "(float)", 1, true) then
-        p28_0 = r19_18(r19_18(p28_0, "%(float%)%$[%w_]+%b[]", ""), "%(float%)%$[%w_]+", "")
+    local function r19_35(p28_0)
+      if r19_18(p28_0, "(", 1, true) then
+        if r19_18(p28_0, "var_export(", 1, true) then
+          p28_0 = r19_21(p28_0, "var_export%b()", "")
+        end
+        if r19_18(p28_0, "json_encode(", 1, true) then
+          p28_0 = r19_21(p28_0, "%f[%w_]json_encode%b()", "")
+        end
+        if r19_18(p28_0, "serialize(", 1, true) then
+          p28_0 = r19_21(p28_0, "%f[%w_]serialize%b()", "")
+        end
+        if r19_18(p28_0, "addslashes(", 1, true) then
+          p28_0 = r19_21(p28_0, "addslashes%b()", "")
+        end
+        if r19_18(p28_0, "htmlspecialchars(", 1, true) then
+          p28_0 = r19_21(p28_0, "htmlspecialchars%b()", "")
+        end
+        if r19_18(p28_0, "htmlentities(", 1, true) then
+          p28_0 = r19_21(p28_0, "htmlentities%b()", "")
+        end
+        return p28_0
       end
       return p28_0
     end
 
-    local r19_33 = {
-      "base64_decode", "gzinflate", "gzuncompress", "gzdecode", "str_rot13", "hex2bin",
-      "convert_uudecode", "strrev"
-    }
-    for r19_34 = 1, #r19_33 do
-      if r19_25(r19_33[r19_34]) then
-        r19_14["Xform.Decode"] = true
-        break
-      end
-    end
-    if p19_1
-      or r19_15(p19_0, "pack(\001H*\002", 1, true)
-      or r19_15(p19_0, "pack(\001h*\002", 1, true) then
-      r19_14["Xform.Decode"] = true
-    end
-    if r19_25("chr") and r19_25("ord") and r19_15(p19_0, "^", 1, true) then
-      r19_14["Xform.CharLoop"] = true
-    end
-    local r19_35 = false
-    if p19_1 then
-      r19_35 = true
-    end
-
     local function r19_36(p29_0)
-      if r19_15(p29_0, "\007", 1, true) then
-        return nil
+      if r19_18(p29_0, "val(", 1, true) then
+        p29_0 = r19_21(r19_21(p29_0, "intval%b()", ""), "floatval%b()", "")
       end
-      if r19_16(p29_0, 1, 1) == "!" then
-        return r19_16(p29_0, 2)
+      if r19_18(p29_0, "absint(", 1, true) then
+        p29_0 = r19_21(p29_0, "absint%b()", "")
+      end
+      if r19_18(p29_0, "(int)", 1, true) then
+        p29_0 = r19_21(r19_21(p29_0, "%(int%)%$[%w_]+%b[]", ""), "%(int%)%$[%w_]+", "")
+      end
+      if r19_18(p29_0, "(float)", 1, true) then
+        p29_0 = r19_21(r19_21(p29_0, "%(float%)%$[%w_]+%b[]", ""), "%(float%)%$[%w_]+", "")
       end
       return p29_0
     end
 
-    local function r19_37(p30_0)
-      if #p30_0 <= 64 and not r19_15(p30_0, "[^%w_:/%.%*%-]") then
-        return "\001!" .. p30_0 .. "\002"
+    local r19_37 = {
+      "base64_decode", "gzinflate", "gzuncompress", "gzdecode", "str_rot13", "hex2bin",
+      "convert_uudecode", "strrev"
+    }
+    for r19_38 = 1, #r19_37 do
+      if r19_28(r19_37[r19_38]) then
+        r19_17["Xform.Decode"] = true
+        break
+      end
+    end
+    if p19_1
+      or r19_18(p19_0, "pack(\001H*\002", 1, true)
+      or r19_18(p19_0, "pack(\001h*\002", 1, true) then
+      r19_17["Xform.Decode"] = true
+    end
+    if r19_28("chr") and r19_28("ord") and r19_18(p19_0, "^", 1, true) then
+      r19_17["Xform.CharLoop"] = true
+    end
+    local r19_39 = false
+    if p19_1 then
+      r19_39 = true
+    end
+
+    local function r19_40(p30_0)
+      if r19_18(p30_0, "\007", 1, true) then
+        return nil
+      end
+      if r19_19(p30_0, 1, 1) == "!" then
+        return r19_19(p30_0, 2)
+      end
+      return p30_0
+    end
+
+    local function r19_41(p31_0)
+      if #p31_0 <= 64 and not r19_18(p31_0, "[^%w_:/%.%*%-]") then
+        return "\001!" .. p31_0 .. "\002"
       end
       return "\001\007\002"
     end
 
-    local function r19_38(p31_0)
-      if r19_15(p31_0, "\002.\001", 1, true) then
-        p31_0 = r19_18(p31_0, "\002%.\001!?", "\003")
+    local function r19_42(p32_0)
+      if r19_18(p32_0, "\002.\001", 1, true) then
+        p32_0 = r19_21(p32_0, "\002%.\001!?", "\003")
       end
-      if r19_15(p31_0, "\003", 1, true) then
-        p31_0 = r19_18(r19_18(p31_0, "\001!?([^\002]*\003[^\002]*)\002", "\001!%1\002"), "\003", "")
+      if r19_18(p32_0, "\003", 1, true) then
+        p32_0 = r19_21(r19_21(p32_0, "\001!?([^\002]*\003[^\002]*)\002", "\001!%1\002"), "\003", "")
       end
-      return p31_0
+      return p32_0
     end
 
-    local function r19_39(p32_0)
-      local r32_0, r32_1 = 0, 0
-      if r19_15(p32_0, "pack(", 1, true) then
-        local r32_2, r32_3 = r19_18(p32_0, "pack%(\001!?([hH])%*\002,\001([^\002]*)\002%)",
-          function(p33_0, p33_1)
-            local r33_0 = r19_36(p33_1)
-            local r33_1 = r33_0 and r0_0(p33_0, r33_0)
-            if r33_1 then
-              r19_35 = true
-              return r19_37(r33_1)
-            end
-            return nil
-          end,
-          32)
-        r32_1 = r32_3
-        p32_0 = r32_2
-        r32_0 = r32_0 + r32_1
-      end
-      if r19_15(p32_0, "hex2bin(", 1, true) then
-        local r32_4, r32_5 = r19_18(p32_0, "hex2bin%(\001([^\002]*)\002%)",
-          function(p34_0)
-            local r34_0 = r19_36(p34_0)
-            local r34_1 = r34_0 and WsPhpUnhex(r34_0)
+    local function r19_43(p33_0)
+      local r33_0, r33_1 = 0, 0
+      if r19_18(p33_0, "pack(", 1, true) then
+        local r33_2, r33_3 = r19_21(p33_0, "pack%(\001!?([hH])%*\002,\001([^\002]*)\002%)",
+          function(p34_0, p34_1)
+            local r34_0 = r19_40(p34_1)
+            local r34_1 = r34_0 and r0_0(p34_0, r34_0)
             if r34_1 then
-              r19_35 = true
-              return r19_37(r34_1)
+              r19_39 = true
+              return r19_41(r34_1)
             end
             return nil
           end,
           32)
-        r32_1 = r32_5
-        p32_0 = r32_4
-        r32_0 = r32_0 + r32_1
+        r33_1 = r33_3
+        p33_0 = r33_2
+        r33_0 = r33_0 + r33_1
       end
-      if r19_15(p32_0, "base64_decode(", 1, true) then
-        local r32_6, r32_7 = r19_18(p32_0, "base64_decode%(\001([^\002]*)\002%)",
+      if r19_18(p33_0, "hex2bin(", 1, true) then
+        local r33_4, r33_5 = r19_21(p33_0, "hex2bin%(\001([^\002]*)\002%)",
           function(p35_0)
-            local r35_0 = r19_36(p35_0)
-            if r35_0 and not (#r35_0 < 4) and not (#r35_0 > 4096) then
-              local r35_1, r35_2 = pcall(MpCommon.Base64Decode, r35_0)
-              if r35_1 and type(r35_2) == "string" and #r35_2 ~= 0 then
-                r19_35 = true
-                return r19_37(r35_2)
+            local r35_0 = r19_40(p35_0)
+            local r35_1 = r35_0 and WsPhpUnhex(r35_0)
+            if r35_1 then
+              r19_39 = true
+              return r19_41(r35_1)
+            end
+            return nil
+          end,
+          32)
+        r33_1 = r33_5
+        p33_0 = r33_4
+        r33_0 = r33_0 + r33_1
+      end
+      if r19_18(p33_0, "base64_decode(", 1, true) then
+        local r33_6, r33_7 = r19_21(p33_0, "base64_decode%(\001([^\002]*)\002%)",
+          function(p36_0)
+            local r36_0 = r19_40(p36_0)
+            if r36_0 and not (#r36_0 < 4) and not (#r36_0 > 4096) then
+              local r36_1, r36_2 = pcall(MpCommon.Base64Decode, r36_0)
+              if r36_1 and type(r36_2) == "string" and #r36_2 ~= 0 then
+                r19_39 = true
+                return r19_41(r36_2)
               end
               return nil
             end
             return nil
           end,
           32)
-        r32_1 = r32_7
-        p32_0 = r32_6
-        r32_0 = r32_0 + r32_1
+        r33_1 = r33_7
+        p33_0 = r33_6
+        r33_0 = r33_0 + r33_1
       end
-      if r19_15(p32_0, "strrev(", 1, true) then
-        local r32_8, r32_9 = r19_18(p32_0, "strrev%(\001([^\002]*)\002%)",
-          function(p36_0)
-            local r36_0 = r19_36(p36_0)
-            if r36_0 and #r36_0 ~= 0 and not (#r36_0 > 4096) then
-              r19_35 = true
-              return r19_37(string.reverse(r36_0))
-            end
-            return nil
-          end,
-          32)
-        r32_1 = r32_9
-        p32_0 = r32_8
-        r32_0 = r32_0 + r32_1
-      end
-      if r19_15(p32_0, "str_rot13(", 1, true) then
-        local r32_10, r32_11 = r19_18(p32_0, "str_rot13%(\001([^\002]*)\002%)",
+      if r19_18(p33_0, "strrev(", 1, true) then
+        local r33_8, r33_9 = r19_21(p33_0, "strrev%(\001([^\002]*)\002%)",
           function(p37_0)
-            local r37_0 = r19_36(p37_0)
+            local r37_0 = r19_40(p37_0)
             if r37_0 and #r37_0 ~= 0 and not (#r37_0 > 4096) then
-              r19_35 = true
-              return r19_37(WsPhpRot13(r37_0))
+              r19_39 = true
+              return r19_41(string.reverse(r37_0))
             end
             return nil
           end,
           32)
-        r32_1 = r32_11
-        p32_0 = r32_10
-        r32_0 = r32_0 + r32_1
+        r33_1 = r33_9
+        p33_0 = r33_8
+        r33_0 = r33_0 + r33_1
       end
-      return p32_0, r32_0
+      if r19_18(p33_0, "str_rot13(", 1, true) then
+        local r33_10, r33_11 = r19_21(p33_0, "str_rot13%(\001([^\002]*)\002%)",
+          function(p38_0)
+            local r38_0 = r19_40(p38_0)
+            if r38_0 and #r38_0 ~= 0 and not (#r38_0 > 4096) then
+              r19_39 = true
+              return r19_41(WsPhpRot13(r38_0))
+            end
+            return nil
+          end,
+          32)
+        r33_1 = r33_11
+        p33_0 = r33_10
+        r33_0 = r33_0 + r33_1
+      end
+      return p33_0, r33_0
     end
 
-    if r19_15(p19_0, "chr(", 1, true) then
-      p19_0 = r19_18(p19_0, "chr%((%d+)%)",
-        function(p38_0)
-          local r38_0 = tonumber(p38_0)
-          if r38_0 and not (r38_0 > 255) then
-            return r19_37(string.char(r38_0))
+    if r19_18(p19_0, "chr(", 1, true) then
+      p19_0 = r19_21(p19_0, "chr%((%d+)%)",
+        function(p39_0)
+          local r39_0 = tonumber(p39_0)
+          if r39_0 and not (r39_0 > 255) then
+            return r19_41(string.char(r39_0))
           end
           return nil
         end,
         128)
     end
-    p19_0 = r19_38(p19_0)
-    for r19_40 = 1, 2 do
-      local r19_41 = 0
-      local r19_42, r19_43 = r19_39(p19_0)
-      r19_41 = r19_43
-      p19_0 = r19_42
-      if r19_41 == 0 then
+    p19_0 = r19_42(p19_0)
+    for r19_44 = 1, 2 do
+      local r19_45 = 0
+      local r19_46, r19_47 = r19_43(p19_0)
+      r19_45 = r19_47
+      p19_0 = r19_46
+      if r19_45 == 0 then
         break
       end
-      local r19_44 = r19_38(p19_0)
-      p19_0 = r19_44
+      local r19_48 = r19_42(p19_0)
+      p19_0 = r19_48
     end
-    if r19_35 then
-      r19_14["Xform.LitDecode"] = true
+    if r19_39 then
+      r19_17["Xform.LitDecode"] = true
     end
-    local r19_45 = #p19_0
-    local r19_46 = {}
-    local r19_47, r19_48, r19_49 = nil, 1, 0
-    for r19_50 = 1, 160 do
-      local r19_51, r19_52 = r19_15(p19_0, "%f[%w_]function%f[^%w_]", r19_48)
-      if not r19_51 then
-        r19_48 = r19_45 + 1
+    local r19_49 = #p19_0
+    local r19_50 = {}
+    local r19_51, r19_52, r19_53 = nil, 1, 0
+    for r19_54 = 1, 160 do
+      local r19_55, r19_56 = r19_18(p19_0, "%f[%w_]function%f[^%w_]", r19_52)
+      if not r19_55 then
+        r19_52 = r19_49 + 1
         break
       end
-      r19_48 = r19_52 + 1
-      local r19_53, r19_54 = r19_15(p19_0, "^%s*&?[%w_]*%b()", r19_48)
-      if r19_54 then
-        local r19_55 = r19_15(p19_0, "{", r19_54 + 1, true)
-        if r19_55
-          and r19_55 - r19_54 <= 256
-          and not r19_15(r19_16(p19_0, r19_54 + 1, r19_55 - 1), ";", 1, true) then
-          local r19_56, r19_57 = r19_15(p19_0, "^%b{}", r19_55)
-          if not r19_57 then
-            r19_47 = r19_55
-            r19_14["Analysis.Incomplete"] = true
+      r19_52 = r19_56 + 1
+      local r19_57, r19_58 = r19_18(p19_0, "^%s*&?[%w_]*%b()", r19_52)
+      if r19_58 then
+        local r19_59 = r19_18(p19_0, "{", r19_58 + 1, true)
+        if r19_59
+          and r19_59 - r19_58 <= 256
+          and not r19_18(r19_19(p19_0, r19_58 + 1, r19_59 - 1), ";", 1, true) then
+          local r19_60, r19_61 = r19_18(p19_0, "^%b{}", r19_59)
+          if not r19_61 then
+            r19_51 = r19_59
+            r19_17["Analysis.Incomplete"] = true
             break
           end
-          while r19_49 > 0 and r19_46[r19_49].last < r19_55 do
-            r19_49 = r19_46[r19_49].parent
+          while r19_53 > 0 and r19_50[r19_53].last < r19_59 do
+            r19_53 = r19_50[r19_53].parent
           end
-          r19_46[#r19_46 + 1] = { first = r19_55 + 1, last = r19_57 - 1, parent = r19_49 }
-          r19_49 = #r19_46
+          r19_50[#r19_50 + 1] = { first = r19_59 + 1, last = r19_61 - 1, parent = r19_53 }
+          r19_53 = #r19_50
         end
       end
     end
-    if r19_48 <= r19_45 and not r19_47 then
-      r19_47 = r19_15(p19_0, "%f[%w_]function%f[^%w_]", r19_48)
-      if r19_47 then
-        r19_14["Analysis.Incomplete"] = true
+    if r19_52 <= r19_49 and not r19_51 then
+      r19_51 = r19_18(p19_0, "%f[%w_]function%f[^%w_]", r19_52)
+      if r19_51 then
+        r19_17["Analysis.Incomplete"] = true
       end
     end
-    local r19_58 = {}
+    local r19_62 = {}
 
-    local function r19_59(p39_0)
-      if r19_47 and r19_47 <= p39_0 then
+    local function r19_63(p40_0)
+      if r19_51 and r19_51 <= p40_0 then
         return nil
       end
-      if r19_58[p39_0] == nil then
-        local r39_0 = 1
-        local r39_1 = #r19_46
-        local r39_2 = 0
-        while r39_0 <= r39_1 do
-          local r39_3 = r39_0 + (r39_1 - r39_0 - (r39_1 - r39_0) % 2) / 2
-          if r19_46[r39_3].first <= p39_0 then
-            r39_0 = r39_3 + 1
-            r39_2 = r39_3
+      if r19_62[p40_0] == nil then
+        local r40_0 = 1
+        local r40_1 = #r19_50
+        local r40_2 = 0
+        while r40_0 <= r40_1 do
+          local r40_3 = r40_0 + (r40_1 - r40_0 - (r40_1 - r40_0) % 2) / 2
+          if r19_50[r40_3].first <= p40_0 then
+            r40_0 = r40_3 + 1
+            r40_2 = r40_3
           else
-            r39_1 = r39_3 - 1
+            r40_1 = r40_3 - 1
           end
         end
-        while r39_2 > 0 and r19_46[r39_2].last < p39_0 do
-          r39_2 = r19_46[r39_2].parent
+        while r40_2 > 0 and r19_50[r40_2].last < p40_0 do
+          r40_2 = r19_50[r40_2].parent
         end
-        r19_58[p39_0] = r39_2
-        return r39_2
+        r19_62[p40_0] = r40_2
+        return r40_2
       end
-      return r19_58[p39_0]
+      return r19_62[p40_0]
     end
 
-    local r19_60 = false
-    local r19_61, r19_62 = nil, nil
-    local r19_63, r19_64 = 0, 1
-    local r19_65 = r19_45 + 1
+    local r19_64 = false
+    local r19_65, r19_66 = nil, nil
+    local r19_67, r19_68 = 0, 1
+    local r19_69 = r19_49 + 1
 
-    local function r19_66(p40_0)
-      r19_60 = false
-      r19_63 = r19_59(p40_0)
-      r19_64 = r19_63 and r19_63 > 0 and r19_46[r19_63].first or 1
-      r19_65 = p40_0
-      return r19_63 ~= nil
+    local function r19_70(p41_0)
+      r19_64 = false
+      r19_67 = r19_63(p41_0)
+      r19_68 = r19_67 and r19_67 > 0 and r19_50[r19_67].first or 1
+      r19_69 = p41_0
+      return r19_67 ~= nil
     end
 
-    local function r19_67(p41_0)
-      local r41_0 = r19_16(p19_0, p41_0 > 2 and p41_0 - 2 or 1, p41_0 - 1)
-      return r41_0 ~= "::" and r41_0 ~= "->" and r19_16(r41_0, -1) ~= "$"
+    local function r19_71(p42_0)
+      local r42_0 = r19_19(p19_0, p42_0 > 2 and p42_0 - 2 or 1, p42_0 - 1)
+      return r42_0 ~= "::" and r42_0 ~= "->" and r19_19(r42_0, -1) ~= "$"
     end
 
-    local r19_68 = {}
-    local r19_69, r19_70 = 0, 0
-    local r19_71, r19_72, r19_73 = r19_19(p19_0, "\001!([acepsACEPS][%w_]+)\002")
-    for r19_74 in r19_71, r19_72, r19_73 do
-      r19_70 = r19_70 + 1
-      if r19_70 > 60 then
+    local r19_72 = {}
+    local r19_73, r19_74 = 0, 0
+    for r19_75 in r19_22(p19_0, "\001!([acepsACEPS][%w_]+)\002") do
+      r19_74 = r19_74 + 1
+      if r19_74 > 60 then
         break
       end
-      local r19_75 = r19_17
-      r19_75 = r19_75(r19_74)
-      if r19_21[r19_75] and not r19_68[r19_75] then
-        r19_68[r19_75] = true
-        r19_69 = r19_69 + 1
+      local r19_76 = r19_20(r19_75)
+      if r19_24[r19_76] and not r19_72[r19_76] then
+        r19_72[r19_76] = true
+        r19_73 = r19_73 + 1
       end
     end
-    if r19_69 >= 1 then
-      r19_14["Indirect.HiddenSink"] = true
+    if r19_73 >= 1 then
+      r19_17["Indirect.HiddenSink"] = true
     end
-    if r19_69 >= 3 then
-      r19_14["Indirect.HiddenSinkMulti"] = true
+    if r19_73 >= 3 then
+      r19_17["Indirect.HiddenSinkMulti"] = true
     end
-    r19_71 = {}
-    local r19_76 = 0
-    local r19_77
-    r19_72, r19_73, r19_77 = r19_19(p19_0, "%$([%a_][%w_]*)=\001(!?)([acepsACEPS][%w_]+)\002")
-    for r19_78, r19_79, r19_80 in r19_72, r19_73, r19_77 do
-      r19_76 = r19_76 + 1
-      if r19_76 > 200 then
+    local r19_77 = false
+    if r19_73 >= 1 then
+      local r19_78 = 0
+      r19_0, r19_1, r19_2 = r19_22(p19_0, "\001!([acepsACEPS][%w_]+)\002%)?%(")
+      for r19_79 in r19_0, r19_1, r19_2 do
+        r19_78 = r19_78 + 1
+        if r19_78 > 60 then
+          break
+        end
+        local r19_80 = r19_20
+        r19_80 = r19_80(r19_79)
+        r19_80 = r19_24[r19_80]
+        if r19_80 then
+          r19_77 = true
+        end
+      end
+    end
+    local r19_81 = {}
+    local r19_82 = 0
+    local r19_83, r19_84, r19_85 = r19_22(p19_0, "%$([%a_][%w_]*)=\001(!?)([acepsACEPS][%w_]+)\002")
+    for r19_86, r19_87, r19_88 in r19_83, r19_84, r19_85 do
+      r19_82 = r19_82 + 1
+      if r19_82 > 200 then
         break
       end
-      local r19_81 = r19_17
-      r19_81 = r19_81(r19_80)
-      r19_81 = r19_21[r19_81]
-      if r19_81 then
-        if r19_79 == "!" then
-          r19_71[r19_78] = "hidden"
+      local r19_89 = r19_20
+      r19_89 = r19_89(r19_88)
+      r19_89 = r19_24[r19_89]
+      if r19_89 then
+        if r19_87 == "!" then
+          r19_81[r19_86] = "hidden"
         else
-          r19_71[r19_78] = "plain"
+          r19_81[r19_86] = "plain"
         end
       end
     end
-    local r19_82 = false
-    r19_73 = r19_15(p19_0, "=$_server;", 1, true)
-    if r19_73 then
-      r19_82 = true
+    local r19_90 = false
+    r19_84 = r19_18(p19_0, "=$_server;", 1, true)
+    if r19_84 then
+      r19_90 = true
     end
 
-    function r19_73(p42_0)
-      local r42_0 = p42_0
-      for r42_1 = 1, 32 do
-        local r42_2, r42_3, r42_4 = r19_15(p19_0, "([%(%[%){},;%]])", r42_0)
-        if not r42_2 then
-          if r19_45 - p42_0 < 1500 then
-            return r19_16(p19_0, p42_0)
+    function r19_84(p43_0)
+      local r43_0 = p43_0
+      for r43_1 = 1, 32 do
+        local r43_2, r43_3, r43_4 = r19_18(p19_0, "([%(%[%){},;%]])", r43_0)
+        if not r43_2 then
+          if r19_49 - p43_0 < 1500 then
+            return r19_19(p19_0, p43_0)
           end
           break
         end
-        if r42_2 - p42_0 > 1500 then
+        if r43_2 - p43_0 > 1500 then
           break
         end
-        if r42_4 ~= "(" and r42_4 ~= "[" then
-          return r19_16(p19_0, p42_0, r42_2 - 1)
+        if r43_4 ~= "(" and r43_4 ~= "[" then
+          return r19_19(p19_0, p43_0, r43_2 - 1)
         end
-        local r42_5 = nil
-        if r42_4 == "(" then
-          r42_3, r42_5 = r19_15(p19_0, "^%b()", r42_2)
+        local r43_5 = nil
+        if r43_4 == "(" then
+          r43_3, r43_5 = r19_18(p19_0, "^%b()", r43_2)
         else
-          r42_3, r42_5 = r19_15(p19_0, "^%b[]", r42_2)
+          r43_3, r43_5 = r19_18(p19_0, "^%b[]", r43_2)
         end
-        if not r42_5 or r42_5 - p42_0 > 1500 then
+        if not r43_5 or r43_5 - p43_0 > 1500 then
           break
         end
-        r42_0 = r42_5 + 1
+        r43_0 = r43_5 + 1
       end
-      r19_14["Analysis.Incomplete"] = true
+      r19_17["Analysis.Incomplete"] = true
       return ""
     end
 
-    r19_77 = {}
-    local r19_83 = r19_15
-    r19_83 = r19_83(p19_0, "foreach(", 1, true)
-    if r19_83 then
-      local r19_84 = 0
-      r19_0, r19_1, r19_2 = r19_19(p19_0, "()foreach%(([^;{]-) ?as ?&?(%$[^%)]*)%)")
-      local r19_85, r19_86 = nil, nil
-      for r19_87, r19_88, r19_89 in r19_0, r19_1, r19_2 do
-        r19_84 = r19_84 + 1
-        if r19_84 > 40 then
+    r19_85 = {}
+    local r19_91 = r19_18
+    r19_91 = r19_91(p19_0, "foreach(", 1, true)
+    if r19_91 then
+      local r19_92 = 0
+      r19_3, r19_4, r19_5 = r19_22(p19_0, "()foreach%(([^;{]-) ?as ?&?(%$[^%)]*)%)")
+      local r19_93, r19_94 = nil, nil
+      for r19_95, r19_96, r19_97 in r19_3, r19_4, r19_5 do
+        r19_92 = r19_92 + 1
+        if r19_92 > 40 then
           break
         end
-        r19_3, r19_4, r19_5 = r19_19(r19_89, "%$([%a_][%w_]*)")
-        r19_6, r19_7 = r19_85, r19_86
-        for r19_90 in r19_3, r19_4, r19_5 do
-          if not r19_77[r19_90] then
-            r19_77[r19_90] = {}
+        r19_6, r19_7, r19_8 = r19_22(r19_97, "%$([%a_][%w_]*)")
+        r19_9, r19_10 = r19_93, r19_94
+        for r19_98 in r19_6, r19_7, r19_8 do
+          if not r19_85[r19_98] then
+            r19_85[r19_98] = {}
           end
-          local r19_91 = r19_77[r19_90]
-          local r19_92 = #r19_91 + 1
-          local r19_93 = {}
-          r19_93.expr = r19_88
-          r19_93.pos = r19_87
-          local r19_94 = r19_59
-          r19_94 = r19_94(r19_87)
-          r19_93.scope = r19_94
-          r19_91[r19_92] = r19_93
-          r19_6, r19_7 = r19_92, r19_93
+          local r19_99 = r19_85[r19_98]
+          local r19_100 = #r19_99 + 1
+          local r19_101 = {}
+          r19_101.expr = r19_96
+          r19_101.pos = r19_95
+          local r19_102 = r19_63
+          r19_102 = r19_102(r19_95)
+          r19_101.scope = r19_102
+          r19_99[r19_100] = r19_101
+          r19_9, r19_10 = r19_100, r19_101
         end
-        r19_85, r19_86 = r19_6, r19_7
+        r19_93, r19_94 = r19_9, r19_10
       end
-      r19_8, r19_9 = r19_85, r19_86
+      r19_11, r19_12 = r19_93, r19_94
     else
-      r19_8 = nil
-      r19_9 = nil
+      r19_11 = nil
+      r19_12 = nil
     end
-    local r19_95 = {}
-    local r19_96, r19_97 = 0, nil
+    local r19_103 = {}
+    local r19_104, r19_105 = 0, nil
 
-    local function r19_98(p43_0)
-      if r19_60 then
-        return r19_61(p43_0, r19_65)
+    local function r19_106(p44_0)
+      if r19_64 then
+        return r19_65(p44_0, r19_69)
       end
-      return r19_30(p43_0) or r19_61(p43_0, r19_65)
+      return r19_33(p44_0) or r19_65(p44_0, r19_69)
     end
 
-    local function r19_99(p44_0, p44_1, p44_2)
-      local r44_0 = r19_65
-      r19_65 = p44_2
-      local r44_1 = r19_97(p44_0, p44_1)
-      r19_65 = r44_0
-      return r44_1
+    local function r19_107(p45_0, p45_1, p45_2)
+      local r45_0 = r19_69
+      r19_69 = p45_2
+      local r45_1 = r19_105(p45_0, p45_1)
+      r19_69 = r45_0
+      return r45_1
     end
 
-    local function r19_100(p45_0, p45_1, p45_2)
-      local r45_0 = r19_20(r19_16(p19_0, p45_2, p45_0 - 1), "([^;{}]*)$")
-      return (r45_0 == "" or r45_0 == "@") and not r19_15(r19_16(p19_0, p45_0, p45_1 - 1), "[{}]")
+    local function r19_108(p46_0, p46_1, p46_2)
+      local r46_0 = r19_23(r19_19(p19_0, p46_2, p46_0 - 1), "([^;{}]*)$")
+      return (r46_0 == "" or r46_0 == "@") and not r19_18(r19_19(p19_0, p46_0, p46_1 - 1), "[{}]")
     end
 
-    local function r19_101(p46_0, p46_1)
-      local r46_0 = p46_0 .. ":" .. r19_65 .. (r19_60 and ":h" or ":r")
-      local r46_1 = r19_95[r46_0]
-      if r46_1 == nil then
-        if not r19_22[p46_0] and r19_63 ~= nil then
-          if not (p46_1 > 5) and not (r19_96 >= 60) then
-            r19_96 = r19_96 + 1
-            r19_95[r46_0] = 0
-            local r46_2 = 0
-            local r46_3 = r19_64
-            local r46_4 = "$" .. p46_0 .. "="
-            local r46_5, r46_6 = r19_64, 0
-            while r46_6 < 6 do
-              local r46_7, r46_8 = r19_15(p19_0, r46_4, r46_5, true)
-              if not r46_7 then
+    local function r19_109(p47_0, p47_1)
+      local r47_0 = p47_0 .. ":" .. r19_69 .. (r19_64 and ":h" or ":r")
+      local r47_1 = r19_103[r47_0]
+      if r47_1 == nil then
+        if not r19_25[p47_0] and r19_67 ~= nil then
+          if not (p47_1 > 5) and not (r19_104 >= 60) then
+            r19_104 = r19_104 + 1
+            r19_103[r47_0] = 0
+            local r47_2 = 0
+            local r47_3 = r19_68
+            local r47_4 = "$" .. p47_0 .. "="
+            local r47_5, r47_6 = r19_68, 0
+            while r47_6 < 6 do
+              local r47_7, r47_8 = r19_18(p19_0, r47_4, r47_5, true)
+              if not r47_7 then
                 break
               end
-              if r19_65 <= r46_7 then
+              if r19_69 <= r47_7 then
                 break
               end
-              r46_5 = r46_8 + 1
-              r46_6 = r46_6 + 1
-              local r46_9 = r19_16(p19_0, r46_8 + 1, r46_8 + 1)
-              if r46_9 ~= "=" and r46_9 ~= ">" and r19_67(r46_7) and r19_59(r46_7) == r19_63 then
-                local r46_10 = r19_99(r19_73(r46_8 + 1), p46_1 + 1, r46_7)
-                if r19_100(r46_7, r19_65, r19_64) then
-                  r46_3 = r46_7
-                  r46_2 = r46_10
-                elseif r46_2 < r46_10 then
-                  r46_2 = r46_10
+              r47_5 = r47_8 + 1
+              r47_6 = r47_6 + 1
+              local r47_9 = r19_19(p19_0, r47_8 + 1, r47_8 + 1)
+              if r47_9 ~= "=" and r47_9 ~= ">" and r19_71(r47_7) and r19_63(r47_7) == r19_67 then
+                local r47_10 = r19_107(r19_84(r47_8 + 1), p47_1 + 1, r47_7)
+                if r19_108(r47_7, r19_69, r19_68) then
+                  r47_3 = r47_7
+                  r47_2 = r47_10
+                elseif r47_2 < r47_10 then
+                  r47_2 = r47_10
                 end
               end
             end
-            r46_4 = "$" .. p46_0 .. ".="
-            r46_5, r46_6 = r46_3, 0
-            while r46_6 < 4 and r46_2 < 2 do
-              local r46_11, r46_12 = r19_15(p19_0, r46_4, r46_5, true)
-              if not r46_11 then
+            r47_4 = "$" .. p47_0 .. ".="
+            r47_5, r47_6 = r47_3, 0
+            while r47_6 < 4 and r47_2 < 2 do
+              local r47_11, r47_12 = r19_18(p19_0, r47_4, r47_5, true)
+              if not r47_11 then
                 break
               end
-              if r19_65 <= r46_11 then
+              if r19_69 <= r47_11 then
                 break
               end
-              r46_5 = r46_12 + 1
-              r46_6 = r46_6 + 1
-              if r19_67(r46_11) and r19_59(r46_11) == r19_63 then
-                local r46_13 = r19_99(r19_73(r46_12 + 1), p46_1 + 1, r46_11)
-                if r46_2 < r46_13 then
-                  r46_2 = r46_13
+              r47_5 = r47_12 + 1
+              r47_6 = r47_6 + 1
+              if r19_71(r47_11) and r19_63(r47_11) == r19_67 then
+                local r47_13 = r19_107(r19_84(r47_12 + 1), p47_1 + 1, r47_11)
+                if r47_2 < r47_13 then
+                  r47_2 = r47_13
                 end
               end
             end
-            r46_4 = "$" .. p46_0 .. "["
-            r46_5, r46_6 = r46_3, 0
-            while r46_6 < 8 and r46_2 < 2 do
-              local r46_14, r46_15 = r19_15(p19_0, r46_4, r46_5, true)
-              if not r46_14 then
+            r47_4 = "$" .. p47_0 .. "["
+            r47_5, r47_6 = r47_3, 0
+            while r47_6 < 8 and r47_2 < 2 do
+              local r47_14, r47_15 = r19_18(p19_0, r47_4, r47_5, true)
+              if not r47_14 then
                 break
               end
-              if r19_65 <= r46_14 then
+              if r19_69 <= r47_14 then
                 break
               end
-              r46_5 = r46_15 + 1
-              r46_6 = r46_6 + 1
-              local r46_16 = r46_15
-              local r46_17 = r19_67(r46_14)
-              r46_17 = r46_17 and r19_59(r46_14) == r19_63
-              local r46_18 = 0
-              while r46_17 and r19_16(p19_0, r46_16, r46_16) == "[" do
-                local r46_19, r46_20 = r19_15(p19_0, "^%b[]", r46_16)
-                r46_18 = r46_18 + 1
-                if not r46_20 or r46_18 > 6 then
-                  r19_14["Analysis.Incomplete"] = true
-                  r46_17 = false
+              r47_5 = r47_15 + 1
+              r47_6 = r47_6 + 1
+              local r47_16 = r47_15
+              local r47_17 = r19_71(r47_14)
+              r47_17 = r47_17 and r19_63(r47_14) == r19_67
+              local r47_18 = 0
+              while r47_17 and r19_19(p19_0, r47_16, r47_16) == "[" do
+                local r47_19, r47_20 = r19_18(p19_0, "^%b[]", r47_16)
+                r47_18 = r47_18 + 1
+                if not r47_20 or r47_18 > 6 then
+                  r19_17["Analysis.Incomplete"] = true
+                  r47_17 = false
                   break
                 end
-                r46_16 = r46_20 + 1
+                r47_16 = r47_20 + 1
               end
-              if r46_17 and r19_16(p19_0, r46_16, r46_16) == "=" then
-                local r46_21 = r19_16(p19_0, r46_16 + 1, r46_16 + 1)
-                if r46_21 ~= "=" and r46_21 ~= ">" then
-                  local r46_22 = r19_99(r19_73(r46_16 + 1), p46_1 + 1, r46_14)
-                  if r46_2 < r46_22 then
-                    r46_2 = r46_22
+              if r47_17 and r19_19(p19_0, r47_16, r47_16) == "=" then
+                local r47_21 = r19_19(p19_0, r47_16 + 1, r47_16 + 1)
+                if r47_21 ~= "=" and r47_21 ~= ">" then
+                  local r47_22 = r19_107(r19_84(r47_16 + 1), p47_1 + 1, r47_14)
+                  if r47_2 < r47_22 then
+                    r47_2 = r47_22
                   end
                 end
               end
             end
-            local r46_23 = r19_77[p46_0]
-            if r46_23 and r46_2 < 2 then
-              for r46_24, r46_25 in ipairs(r46_23) do
-                if r46_25.scope == r19_63 and r46_25.pos >= r46_3 and r46_25.pos < r19_65 then
-                  local r46_26 = r19_20(r46_25.expr, "^%$([%a_][%w_]*)$")
-                  local r46_27 = nil
-                  r46_27 = r46_26 and r19_62(r46_26, r46_25.pos, 0) and 2
-                    or r19_99(r46_25.expr, p46_1 + 1, r46_25.pos)
-                  if r46_2 < r46_27 then
-                    r46_2 = r46_27
+            local r47_23 = r19_85[p47_0]
+            if r47_23 and r47_2 < 2 then
+              for r47_24, r47_25 in ipairs(r47_23) do
+                if r47_25.scope == r19_67 and r47_25.pos >= r47_3 and r47_25.pos < r19_69 then
+                  local r47_26 = r19_23(r47_25.expr, "^%$([%a_][%w_]*)$")
+                  local r47_27 = nil
+                  r47_27 = r47_26 and r19_66(r47_26, r47_25.pos, 0) and 2
+                    or r19_107(r47_25.expr, p47_1 + 1, r47_25.pos)
+                  if r47_2 < r47_27 then
+                    r47_2 = r47_27
                   end
                 end
               end
             end
-            r19_95[r46_0] = r46_2
-            return r46_2
+            r19_103[r47_0] = r47_2
+            return r47_2
           end
-          r19_14["Analysis.Incomplete"] = true
+          r19_17["Analysis.Incomplete"] = true
           return 0
         end
         return 0
       end
-      return r46_1
+      return r47_1
     end
 
-    function r19_97(p47_0, p47_1)
-      if p47_0 == "$_server" then
-        r19_82 = true
+    function r19_105(p48_0, p48_1)
+      if p48_0 == "$_server" then
+        r19_90 = true
       end
-      local r47_0 = r19_31(p47_0)
-      local r47_1 = r19_32(r47_0)
-      if r19_98(r47_1) then
+      local r48_0 = r19_34(p48_0)
+      local r48_1 = r19_36(r48_0)
+      if r19_106(r48_1) then
         return 2
       end
       do
-        local r47_2, r47_3 = 0, 0
-        local r47_4 = r19_15(r47_1, "$", 1, true)
-        local r47_5
-        if r47_4 then
-          local r47_6, r47_7, r47_8 = r19_19(r47_1, "%$([%a_][%w_]*)")
-          r47_5 = r47_2
-          for r47_9 in r47_6, r47_7, r47_8 do
-            r47_3 = r47_3 + 1
-            if r47_3 > 8 then
-              r47_5 = r47_2
+        local r48_2, r48_3 = 0, 0
+        local r48_4 = r19_18(r48_1, "$", 1, true)
+        local r48_5
+        if r48_4 then
+          local r48_6, r48_7, r48_8 = r19_22(r48_1, "%$([%a_][%w_]*)")
+          r48_5 = r48_2
+          for r48_9 in r48_6, r48_7, r48_8 do
+            r48_3 = r48_3 + 1
+            if r48_3 > 8 then
+              r48_5 = r48_2
               break
             end
-            local r47_10 = r19_101(r47_9, p47_1)
-            if r47_10 == 2 then
+            local r48_10 = r19_109(r48_9, p48_1)
+            if r48_10 == 2 then
               return 2
             end
-            if r47_2 < r47_10 then
-              r47_2 = r47_10
+            if r48_2 < r48_10 then
+              r48_2 = r48_10
             end
           end
         else
-          r47_5 = r47_2
+          r48_5 = r48_2
         end
-        local r47_11 = r47_5 == 1
-        local r47_12
-        if r47_11 or r47_1 == r47_0 then
-          r47_12 = r47_11
-        elseif r19_98(r47_0) then
-          r47_12 = true
+        local r48_11 = r48_5 == 1
+        local r48_12
+        if r48_11 or r48_1 == r48_0 then
+          r48_12 = r48_11
+        elseif r19_106(r48_0) then
+          r48_12 = true
         else
-          local r47_13 = 0
-          local r47_14, r47_15, r47_16 = r19_19(r47_0, "%$([%a_][%w_]*)")
-          r47_12 = r47_11
-          for r47_17 in r47_14, r47_15, r47_16 do
-            r47_13 = r47_13 + 1
-            if r47_13 > 8 then
+          local r48_13 = 0
+          local r48_14, r48_15, r48_16 = r19_22(r48_0, "%$([%a_][%w_]*)")
+          r48_12 = r48_11
+          for r48_17 in r48_14, r48_15, r48_16 do
+            r48_13 = r48_13 + 1
+            if r48_13 > 8 then
               break
             end
-            if r19_101(r47_17, p47_1) >= 1 then
-              r47_12 = true
+            if r19_109(r48_17, p48_1) >= 1 then
+              r48_12 = true
               break
             end
           end
         end
-        if r47_12 then
-          local r47_18 = r19_15(p47_0, "chr(", 1, true)
-          if r47_18 then
+        if r48_12 then
+          local r48_18 = r19_18(p48_0, "chr(", 1, true)
+          if r48_18 then
             return 2
           end
           return 1
@@ -1263,155 +1302,155 @@ function WsPhpAnalyze(p19_0, p19_1)
       end
     end
 
-    local function r19_102(p48_0, p48_1, p48_2)
-      if r19_66(p48_1) then
-        r19_60 = p48_2 == true
-        return r19_97(p48_0, 0) == 2
+    local function r19_110(p49_0, p49_1, p49_2)
+      if r19_70(p49_1) then
+        r19_64 = p49_2 == true
+        return r19_105(p49_0, 0) == 2
       end
       return false
     end
 
-    local function r19_103(p49_0)
-      local r49_0 = {}
-      local r49_1, r49_2, r49_3 = 1, 1, 0
-      while r49_3 < 32 do
-        local r49_4, r49_5, r49_6 = r19_15(p49_0, "([%(%[{,])", r49_2)
-        if not r49_4 then
-          r49_0[#r49_0 + 1] = r19_16(p49_0, r49_1)
-          return r49_0
+    local function r19_111(p50_0)
+      local r50_0 = {}
+      local r50_1, r50_2, r50_3 = 1, 1, 0
+      while r50_3 < 32 do
+        local r50_4, r50_5, r50_6 = r19_18(p50_0, "([%(%[{,])", r50_2)
+        if not r50_4 then
+          r50_0[#r50_0 + 1] = r19_19(p50_0, r50_1)
+          return r50_0
         end
-        r49_3 = r49_3 + 1
-        if r49_6 == "," then
-          r49_0[#r49_0 + 1] = r19_16(p49_0, r49_1, r49_4 - 1)
-          local r49_7 = r49_4 + 1
-          r49_2 = r49_4 + 1
-          r49_1 = r49_7
-          if #r49_0 == 3 then
-            return r49_0
+        r50_3 = r50_3 + 1
+        if r50_6 == "," then
+          r50_0[#r50_0 + 1] = r19_19(p50_0, r50_1, r50_4 - 1)
+          local r50_7 = r50_4 + 1
+          r50_2 = r50_4 + 1
+          r50_1 = r50_7
+          if #r50_0 == 3 then
+            return r50_0
           end
         else
-          local r49_8
-          if r49_6 == "(" then
-            local r49_9
-            r49_8 = r49_9
-          elseif r49_6 == "[" then
-            local r49_10
-            r49_8 = r49_10
+          local r50_8
+          if r50_6 == "(" then
+            local r50_9
+            r50_8 = r50_9
+          elseif r50_6 == "[" then
+            local r50_10
+            r50_8 = r50_10
           else
-            local r49_11
-            r49_8 = r49_11
+            local r50_11
+            r50_8 = r50_11
           end
-          if not r49_8 then
-            r19_14["Analysis.Incomplete"] = true
+          if not r50_8 then
+            r19_17["Analysis.Incomplete"] = true
             return {}
           end
-          r49_2 = r49_8 + 1
+          r50_2 = r50_8 + 1
         end
       end
-      r19_14["Analysis.Incomplete"] = true
+      r19_17["Analysis.Incomplete"] = true
       return {}
     end
 
-    local function r19_104(p50_0, p50_1, p50_2)
-      local r50_0 = "$" .. p50_0 .. "="
-      local r50_1 = r19_59(p50_1)
-      local r50_2, r50_3 = r50_1 and r50_1 > 0 and r19_46[r50_1].first or 1, 0
-      while r50_3 < 24 do
-        local r50_4, r50_5 = r19_15(p19_0, r50_0, r50_2, true)
-        if not r50_4 or p50_1 <= r50_4 then
+    local function r19_112(p51_0, p51_1, p51_2)
+      local r51_0 = "$" .. p51_0 .. "="
+      local r51_1 = r19_63(p51_1)
+      local r51_2, r51_3 = r51_1 and r51_1 > 0 and r19_50[r51_1].first or 1, 0
+      while r51_3 < 24 do
+        local r51_4, r51_5 = r19_18(p19_0, r51_0, r51_2, true)
+        if not r51_4 or p51_1 <= r51_4 then
           return true
         end
-        r50_3 = r50_3 + 1
-        r50_2 = r50_5 + 1
-        local r50_6 = r19_16(p19_0, r50_5 + 1, r50_5 + 1)
-        if r50_6 ~= "="
-          and r50_6 ~= ">"
-          and r19_67(r50_4)
-          and r50_1 ~= nil
-          and r19_59(r50_4) == r50_1 then
-          local r50_7 = p50_2
-          r50_7(r19_73(r50_5 + 1), r50_4)
+        r51_3 = r51_3 + 1
+        r51_2 = r51_5 + 1
+        local r51_6 = r19_19(p19_0, r51_5 + 1, r51_5 + 1)
+        if r51_6 ~= "="
+          and r51_6 ~= ">"
+          and r19_71(r51_4)
+          and r51_1 ~= nil
+          and r19_63(r51_4) == r51_1 then
+          local r51_7 = p51_2
+          r51_7(r19_84(r51_5 + 1), r51_4)
         end
       end
-      r19_14["Analysis.Incomplete"] = true
+      r19_17["Analysis.Incomplete"] = true
       return false
     end
 
-    local function r19_105(p51_0, p51_1)
-      local r51_0, r51_1
-      if r19_104(p51_0, p51_1,
-        function(p52_0, p52_1)
-          r51_0, r51_1 = p52_0, p52_1
+    local function r19_113(p52_0, p52_1)
+      local r52_0, r52_1
+      if r19_112(p52_0, p52_1,
+        function(p53_0, p53_1)
+          r52_0, r52_1 = p53_0, p53_1
         end) then
-        return r51_0, r51_1
+        return r52_0, r52_1
       end
       return nil
     end
 
-    function r19_62(p53_0, p53_1, p53_2)
-      if p53_0 == "_server" then
-        local r53_0 = r19_16(p19_0, p53_1 > 2 and p53_1 - 2 or 1, p53_1 - 1)
-        return r53_0 ~= "::" and r19_16(r53_0, -1) ~= "$"
+    function r19_66(p54_0, p54_1, p54_2)
+      if p54_0 == "_server" then
+        local r54_0 = r19_19(p19_0, p54_1 > 2 and p54_1 - 2 or 1, p54_1 - 1)
+        return r54_0 ~= "::" and r19_19(r54_0, -1) ~= "$"
       end
-      local r53_1 = p53_0 .. ":" .. p53_1 .. ":s"
-      local r53_2 = r19_95[r53_1]
-      if r53_2 == nil then
-        local r53_3 = r19_59(p53_1)
-        if r53_3 == nil then
+      local r54_1 = p54_0 .. ":" .. p54_1 .. ":s"
+      local r54_2 = r19_103[r54_1]
+      if r54_2 == nil then
+        local r54_3 = r19_63(p54_1)
+        if r54_3 == nil then
           return false
         end
-        if not (p53_2 >= 4) and not (r19_96 >= 60) then
-          r19_96 = r19_96 + 1
-          r19_95[r53_1] = -1
-          local r53_4 = r53_3 > 0 and r19_46[r53_3].first or 1
-          local r53_5 = false
-          local r53_6 = r19_104(p53_0, p53_1,
-            function(p54_0, p54_1)
-              local r54_0, r54_1 = r19_20(p54_0, "^(&?)%$([%a_][%w_]*)$")
-              local r54_2 = r54_0 == "&" and p53_1 or p54_1
-              local r54_3 = r54_1 ~= nil and r19_62(r54_1, r54_2, p53_2 + 1)
-              if r54_3 or r19_100(p54_1, p53_1, r53_4) then
-                r53_5 = r54_3
+        if not (p54_2 >= 4) and not (r19_104 >= 60) then
+          r19_104 = r19_104 + 1
+          r19_103[r54_1] = -1
+          local r54_4 = r54_3 > 0 and r19_50[r54_3].first or 1
+          local r54_5 = false
+          local r54_6 = r19_112(p54_0, p54_1,
+            function(p55_0, p55_1)
+              local r55_0, r55_1 = r19_23(p55_0, "^(&?)%$([%a_][%w_]*)$")
+              local r55_2 = r55_0 == "&" and p54_1 or p55_1
+              local r55_3 = r55_1 ~= nil and r19_66(r55_1, r55_2, p54_2 + 1)
+              if r55_3 or r19_108(p55_1, p54_1, r54_4) then
+                r54_5 = r55_3
               end
             end)
-          r19_95[r53_1] = r53_6 and r53_5 and 2 or 0
-          return r19_95[r53_1] == 2
+          r19_103[r54_1] = r54_6 and r54_5 and 2 or 0
+          return r19_103[r54_1] == 2
         end
-        r19_14["Analysis.Incomplete"] = true
+        r19_17["Analysis.Incomplete"] = true
         return false
       end
-      if r53_2 == -1 then
-        r19_14["Analysis.Incomplete"] = true
+      if r54_2 == -1 then
+        r19_17["Analysis.Incomplete"] = true
       end
-      return r53_2 == 2
+      return r54_2 == 2
     end
 
-    function r19_61(p55_0, p55_1)
-      if r19_26(p55_0) then
+    function r19_65(p56_0, p56_1)
+      if r19_29(p56_0) then
         return true
       end
-      if r19_15(p55_0, "[", 1, true) then
-        local r55_0 = 0
-        for r55_1, r55_2, r55_3 in r19_19(p55_0, "()%$([%a_][%w_]*)(%b[])") do
-          r55_0 = r55_0 + 1
-          if r55_0 > 12 then
-            r19_14["Analysis.Incomplete"] = true
+      if r19_18(p56_0, "[", 1, true) then
+        local r56_0 = 0
+        for r56_1, r56_2, r56_3 in r19_22(p56_0, "()%$([%a_][%w_]*)(%b[])") do
+          r56_0 = r56_0 + 1
+          if r56_0 > 12 then
+            r19_17["Analysis.Incomplete"] = true
             return false
           end
-          local r55_4 = r19_16
-          local r55_5 = r55_1 > 2 and r55_1 - 2 or 1
-          r55_4 = r55_4(p55_0, r55_5, r55_1 - 1)
-          if r55_4 ~= "::" and r19_16(r55_4, -1) ~= "$" and r19_62(r55_2, p55_1, 0) then
-            local r55_6 = r19_20(r55_3, "^%[\001!?([^\002]*)\002%]$")
-            local r55_7 = r19_20(r55_3, "^%[%$([%a_][%w_]*)%]$")
-            if r55_7 then
-              local r55_8 = r19_105(r55_7, p55_1)
-              r55_6 = r55_8 and r19_20(r55_8, "^\001!?([^\002]*)\002$")
-              if not r55_6 then
+          local r56_4 = r19_19
+          local r56_5 = r56_1 > 2 and r56_1 - 2 or 1
+          r56_4 = r56_4(p56_0, r56_5, r56_1 - 1)
+          if r56_4 ~= "::" and r19_19(r56_4, -1) ~= "$" and r19_66(r56_2, p56_1, 0) then
+            local r56_6 = r19_23(r56_3, "^%[\001!?([^\002]*)\002%]$")
+            local r56_7 = r19_23(r56_3, "^%[%$([%a_][%w_]*)%]$")
+            if r56_7 then
+              local r56_8 = r19_113(r56_7, p56_1)
+              r56_6 = r56_8 and r19_23(r56_8, "^\001!?([^\002]*)\002$")
+              if not r56_6 then
                 return true
               end
             end
-            if r55_6 and r19_16(r19_17(r55_6), 1, 5) == "http_" then
+            if r56_6 and r19_19(r19_20(r56_6), 1, 5) == "http_" then
               return true
             end
           end
@@ -1421,148 +1460,148 @@ function WsPhpAnalyze(p19_0, p19_1)
       return false
     end
 
-    local function r19_106(p56_0, p56_1, p56_2)
-      if p56_2 >= 4 then
-        r19_14["Analysis.Incomplete"] = true
+    local function r19_114(p57_0, p57_1, p57_2)
+      if p57_2 >= 4 then
+        r19_17["Analysis.Incomplete"] = true
         return nil
       end
-      local r56_0 = r19_20(p56_0, "^(%b())$")
-      if r56_0 then
-        p56_0 = r19_16(r56_0, 2, -2)
+      local r57_0 = r19_23(p57_0, "^(%b())$")
+      if r57_0 then
+        p57_0 = r19_19(r57_0, 2, -2)
       end
-      local r56_1 = r19_20(p56_0, "^\001!?([^\002]*)\002$")
-      if r56_1 then
-        if r19_15(r56_1, "\007", 1, true) then
+      local r57_1 = r19_23(p57_0, "^\001!?([^\002]*)\002$")
+      if r57_1 then
+        if r19_18(r57_1, "\007", 1, true) then
           return nil
         end
-        return "l:" .. r19_17(r56_1)
+        return "l:" .. r19_20(r57_1)
       end
-      local r56_2 = r19_20(p56_0, "^%$([%a_][%w_]*)$")
-      if r56_2 then
-        local r56_3, r56_4 = r19_105(r56_2, p56_1)
-        local r56_5 = r56_4 or 1
-        local r56_6 = nil
-        local r56_7 = r19_59(p56_1)
-        for r56_8 = 1, 8 do
-          local r56_9, r56_10 = r19_15(p19_0, "$" .. r56_2 .. ".=", r56_5, true)
-          if not r56_9 or p56_1 <= r56_9 then
+      local r57_2 = r19_23(p57_0, "^%$([%a_][%w_]*)$")
+      if r57_2 then
+        local r57_3, r57_4 = r19_113(r57_2, p57_1)
+        local r57_5 = r57_4 or 1
+        local r57_6 = nil
+        local r57_7 = r19_63(p57_1)
+        for r57_8 = 1, 8 do
+          local r57_9, r57_10 = r19_18(p19_0, "$" .. r57_2 .. ".=", r57_5, true)
+          if not r57_9 or p57_1 <= r57_9 then
             break
           end
-          r56_5 = r56_10 + 1
-          if r19_67(r56_9) and r19_59(r56_9) == r56_7 then
-            r56_6 = r56_9
+          r57_5 = r57_10 + 1
+          if r19_71(r57_9) and r19_63(r57_9) == r57_7 then
+            r57_6 = r57_9
           end
         end
-        local r56_11 = r19_15
-        local r56_12 = p19_0
-        local r56_13, r56_14 = "$", r56_2
-        local r56_15 = r56_13 .. r56_14 .. ".="
-        r56_14 = r56_5
-        r56_11 = r56_11(r56_12, r56_15, r56_14, true)
-        if r56_11 and r56_11 < p56_1 then
-          r19_14["Analysis.Incomplete"] = true
+        local r57_11 = r19_18
+        local r57_12 = p19_0
+        local r57_13, r57_14 = "$", r57_2
+        local r57_15 = r57_13 .. r57_14 .. ".="
+        r57_14 = r57_5
+        r57_11 = r57_11(r57_12, r57_15, r57_14, true)
+        if r57_11 and r57_11 < p57_1 then
+          r19_17["Analysis.Incomplete"] = true
           return nil
         end
-        local r56_16 = r19_15
-        local r56_17 = p19_0
-        r56_14 = "%$"
-        local r56_18 = r56_2
-        local r56_19 = r56_14 .. r56_18 .. "%b[]="
-        r56_18 = r56_4 or 1
-        r56_16 = r56_16(r56_17, r56_19, r56_18)
-        if r56_16 and r56_16 < p56_1 and r19_59(r56_16) == r56_7 then
-          r19_14["Analysis.Incomplete"] = true
+        local r57_16 = r19_18
+        local r57_17 = p19_0
+        r57_14 = "%$"
+        local r57_18 = r57_2
+        local r57_19 = r57_14 .. r57_18 .. "%b[]="
+        r57_18 = r57_4 or 1
+        r57_16 = r57_16(r57_17, r57_19, r57_18)
+        if r57_16 and r57_16 < p57_1 and r19_63(r57_16) == r57_7 then
+          r19_17["Analysis.Incomplete"] = true
           return nil
         end
-        if r56_6 then
-          local r56_20 = r56_6
-          return "m:" .. r56_20
+        if r57_6 then
+          local r57_20 = r57_6
+          return "m:" .. r57_20
         end
-        if r56_3 then
-          local r56_21 = r19_106(r56_3, r56_4, p56_2 + 1)
-          if r56_21 then
-            return r56_21
+        if r57_3 then
+          local r57_21 = r19_114(r57_3, r57_4, p57_2 + 1)
+          if r57_21 then
+            return r57_21
           end
         end
-        local r56_22 = r56_2
-        return "v:" .. r56_22 .. ":" .. (r56_4 or 0)
+        local r57_22 = r57_2
+        return "v:" .. r57_22 .. ":" .. (r57_4 or 0)
       end
-      local r56_23 = {}
-      local r56_24 = {}
-      local r56_25, r56_26 = true, 1
-      for r56_27 = 1, 8 do
-        local r56_28, r56_29 = r19_15(p56_0, "^%$[%a_][%w_]*", r56_26)
-        if not r56_28 then
-          r56_28, r56_29 = r19_15(p56_0, "^\001[^\002]*\002", r56_26)
+      local r57_23 = {}
+      local r57_24 = {}
+      local r57_25, r57_26 = true, 1
+      for r57_27 = 1, 8 do
+        local r57_28, r57_29 = r19_18(p57_0, "^%$[%a_][%w_]*", r57_26)
+        if not r57_28 then
+          r57_28, r57_29 = r19_18(p57_0, "^\001[^\002]*\002", r57_26)
         end
-        if not r56_28 then
+        if not r57_28 then
           return nil
         end
-        local r56_30 = r19_106(r19_16(p56_0, r56_28, r56_29), p56_1, p56_2 + 1)
-        if not r56_30 then
+        local r57_30 = r19_114(r19_19(p57_0, r57_28, r57_29), p57_1, p57_2 + 1)
+        if not r57_30 then
           return nil
         end
-        r56_23[#r56_23 + 1] = r56_30
-        if r19_16(r56_30, 1, 2) == "l:" then
-          r56_24[#r56_24 + 1] = r19_16(r56_30, 3)
+        r57_23[#r57_23 + 1] = r57_30
+        if r19_19(r57_30, 1, 2) == "l:" then
+          r57_24[#r57_24 + 1] = r19_19(r57_30, 3)
         else
-          r56_25 = false
+          r57_25 = false
         end
-        if r56_29 == #p56_0 then
-          if r56_25 then
-            return "l:" .. table.concat(r56_24)
+        if r57_29 == #p57_0 then
+          if r57_25 then
+            return "l:" .. table.concat(r57_24)
           end
-          return "c:" .. table.concat(r56_23, "\004")
+          return "c:" .. table.concat(r57_23, "\004")
         end
-        if r19_16(p56_0, r56_29 + 1, r56_29 + 1) ~= "." then
+        if r19_19(p57_0, r57_29 + 1, r57_29 + 1) ~= "." then
           return nil
         end
-        r56_26 = r56_29 + 2
+        r57_26 = r57_29 + 2
       end
-      r19_14["Analysis.Incomplete"] = true
+      r19_17["Analysis.Incomplete"] = true
       return nil
     end
 
-    local function r19_107(p57_0, p57_1, p57_2)
-      if p57_2 >= 4 then
-        r19_14["Analysis.Incomplete"] = true
+    local function r19_115(p58_0, p58_1, p58_2)
+      if p58_2 >= 4 then
+        r19_17["Analysis.Incomplete"] = true
         return nil
       end
-      local r57_0 = r19_20(p57_0, "^%$([%a_][%w_]*)$")
-      if r57_0 then
-        local r57_1, r57_2 = r19_105(r57_0, p57_1)
-        if r57_1 then
-          return r19_107(r57_1, r57_2, p57_2 + 1)
+      local r58_0 = r19_23(p58_0, "^%$([%a_][%w_]*)$")
+      if r58_0 then
+        local r58_1, r58_2 = r19_113(r58_0, p58_1)
+        if r58_1 then
+          return r19_115(r58_1, r58_2, p58_2 + 1)
         end
         return nil
       end
-      local r57_3 = r19_20(p57_0, "^@?fopen(%b())$")
-      if r57_3 then
-        local r57_4 = r19_103(r19_16(r57_3, 2, -2))
-        local r57_5 = r57_4[2] and r19_20(r57_4[2], "^\001!?([^\002]*)\002$")
-        if r57_5 and not r19_15(r57_5, "[waxc+]") then
+      local r58_3 = r19_23(p58_0, "^@?fopen(%b())$")
+      if r58_3 then
+        local r58_4 = r19_111(r19_19(r58_3, 2, -2))
+        local r58_5 = r58_4[2] and r19_23(r58_4[2], "^\001!?([^\002]*)\002$")
+        if r58_5 and not r19_18(r58_5, "[waxc+]") then
           return nil
         end
-        return r57_4[1] and r19_106(r57_4[1], p57_1, 0) or nil
+        return r58_4[1] and r19_114(r58_4[1], p58_1, 0) or nil
       end
       return nil
     end
 
-    local r19_108 = r19_28
-    r19_108 = r19_108(p19_0)
-    if r19_108
-      or r19_15(p19_0, r19_29)
-      or r19_25("getallheaders")
-      or r19_25("apache_request_headers") then
-      r19_14["Src.Request"] = true
+    local r19_116 = r19_31
+    r19_116 = r19_116(p19_0)
+    if r19_116
+      or r19_18(p19_0, r19_32)
+      or r19_28("getallheaders")
+      or r19_28("apache_request_headers") then
+      r19_17["Src.Request"] = true
     end
-    r19_108 = r19_27
-    if r19_108(p19_0, "%$_server%[%$") then
-      r19_14["Src.ServerDynKey"] = true
+    r19_116 = r19_30
+    if r19_116(p19_0, "%$_server%[%$") then
+      r19_17["Src.ServerDynKey"] = true
     end
-    local r19_109 = r19_15(p19_0, "$_server", 1, true)
-    if r19_109 and r19_15(p19_0, "\001!?[hH][tT][tT][pP]_") then
-      local r19_110 = {
+    local r19_117 = r19_18(p19_0, "$_server", 1, true)
+    if r19_117 and r19_18(p19_0, "\001!?[hH][tT][tT][pP]_") then
+      local r19_118 = {
         http_host = true, http_user_agent = true, http_connection = true, http_cache_control = true,
         http_cookie = true, http_referer = true, http_content_type = true,
         http_content_length = true, http_authorization = true, http_x_requested_with = true,
@@ -1575,254 +1614,265 @@ function WsPhpAnalyze(p19_0, p19_1)
         http_x_wap_profile = true, http_profile = true, http_x_csrf_token = true,
         http_x_xsrf_token = true
       }
-      local r19_111 = {
+      local r19_119 = {
         "http_x_forwarded", "http_sec_", "http_cf_", "http_if_", "http_accept", "http_x_wp_",
         "http_x_wc_", "http_x_hub_", "http_x_github_", "http_stripe_"
       }
 
-      local function r19_112(p58_0)
-        local r58_0 = r19_17(p58_0)
-        local r58_1 = r19_110[r58_0]
-        if not r58_1 then
-          for r58_2 = 1, #r19_111 do
-            local r58_3 = r19_111[r58_2]
-            if r19_16(r58_0, 1, #r58_3) == r58_3 then
-              r58_1 = true
+      local function r19_120(p59_0)
+        local r59_0 = r19_20(p59_0)
+        local r59_1 = r19_118[r59_0]
+        if not r59_1 then
+          for r59_2 = 1, #r19_119 do
+            local r59_3 = r19_119[r59_2]
+            if r19_19(r59_0, 1, #r59_3) == r59_3 then
+              r59_1 = true
               break
             end
           end
         end
-        if not r58_1 then
-          r19_14["Gate.CustomHeader"] = true
+        if not r59_1 then
+          r19_17["Gate.CustomHeader"] = true
         end
       end
 
-      local r19_113 = 0
-      for r19_114, r19_115, r19_116 in r19_19(p19_0,
+      local r19_121 = 0
+      for r19_122, r19_123, r19_124 in r19_22(p19_0,
         "()%$([%a_][%w_]*)%[\001!?([hH][tT][tT][pP]_[%w_]+)\002%]") do
-        r19_113 = r19_113 + 1
-        if r19_113 > 60 then
-          r19_14["Analysis.Incomplete"] = true
+        r19_121 = r19_121 + 1
+        if r19_121 > 60 then
+          r19_17["Analysis.Incomplete"] = true
           break
         end
-        if r19_62(r19_115, r19_114, 0) then
-          r19_112(r19_116)
+        if r19_66(r19_123, r19_122, 0) then
+          r19_120(r19_124)
         end
       end
-      if not r19_14["Gate.CustomHeader"] then
-        local r19_117 = 0
-        for r19_118, r19_119, r19_120 in r19_19(p19_0, "()%$([%a_][%w_]*)%[%$([%a_][%w_]*)%]") do
-          r19_117 = r19_117 + 1
-          if r19_117 > 60 then
-            r19_14["Analysis.Incomplete"] = true
+      if not r19_17["Gate.CustomHeader"] then
+        local r19_125 = 0
+        for r19_126, r19_127, r19_128 in r19_22(p19_0, "()%$([%a_][%w_]*)%[%$([%a_][%w_]*)%]") do
+          r19_125 = r19_125 + 1
+          if r19_125 > 60 then
+            r19_17["Analysis.Incomplete"] = true
             break
           end
-          if r19_62(r19_119, r19_118, 0) then
-            local r19_121 = r19_105(r19_120, r19_118)
-            local r19_122
-            if r19_121 then
-              local r19_123 = r19_20
-              r19_123 = r19_123(r19_121, "^\001!?([hH][tT][tT][pP]_[%w_]+)\002$")
-              r19_122 = r19_123
+          if r19_66(r19_127, r19_126, 0) then
+            local r19_129 = r19_113(r19_128, r19_126)
+            local r19_130
+            if r19_129 then
+              local r19_131 = r19_23
+              r19_131 = r19_131(r19_129, "^\001!?([hH][tT][tT][pP]_[%w_]+)\002$")
+              r19_130 = r19_131
             else
-              r19_122 = r19_121
+              r19_130 = r19_129
             end
-            if r19_122 then
-              local r19_124 = r19_112
-              r19_124(r19_122)
+            if r19_130 then
+              local r19_132 = r19_120
+              r19_132(r19_130)
             end
           end
         end
       end
     end
-    local r19_125, r19_126 = r19_15(p19_0, "function_exists($", 1, true)
-    if r19_126 and r19_15(p19_0, "function_exists($", r19_126 + 1, true) then
-      r19_14["Indirect.FuncProbe"] = true
+    local r19_133, r19_134 = r19_18(p19_0, "function_exists($", 1, true)
+    if r19_134 and r19_18(p19_0, "function_exists($", r19_134 + 1, true) then
+      r19_17["Indirect.FuncProbe"] = true
     end
-    local r19_127, r19_128, r19_129 = false, false, false
+    local r19_135, r19_136, r19_137 = false, false, false
 
-    local function r19_130(p59_0, p59_1)
-      r19_127 = true
-      if not r19_128 and r19_102(p59_0, p59_1) then
-        r19_128 = true
+    local function r19_138(p60_0, p60_1)
+      r19_135 = true
+      if not r19_136 and r19_110(p60_0, p60_1) then
+        r19_136 = true
       end
-      if r19_128 and not r19_129 and r19_102(p59_0, p59_1, true) then
-        r19_129 = true
-      end
-    end
-
-    local function r19_131(p60_0, p60_1)
-      r19_127 = true
-      local r60_0 = r19_20(p60_0, "^\001[^\002]*\002,\001[^\002]*\002$")
-        or r19_20(p60_0, "^\001[^\002]*\002,%s*'[^']*'%s*$")
-      if not r60_0 then
-        r19_130(p60_0, p60_1)
+      if r19_136 and not r19_137 and r19_110(p60_0, p60_1, true) then
+        r19_137 = true
       end
     end
 
-    local r19_132 = r19_24
-    r19_132("eval", 40, r19_130)
-    r19_132 = r19_24
-    r19_132("create_function", 10, r19_131)
-    r19_132 = r19_24
-    r19_132("assert", 20,
-      function(p61_0, p61_1)
-        local r61_0 = r19_20(p61_0, "^%$([%a_][%w_]*)$")
-        if r19_66(p61_1) and (r61_0 and r19_101(r61_0, 0) == 2 or r19_15(p61_0, "^%$_%a+%b[]$")) then
-          r19_127 = true
-          r19_128 = true
-          if not r19_129 and r19_102(p61_0, p61_1, true) then
-            r19_129 = true
+    local function r19_139(p61_0, p61_1)
+      r19_135 = true
+      local r61_0 = r19_23(p61_0, "^\001[^\002]*\002,\001[^\002]*\002$")
+        or r19_23(p61_0, "^\001[^\002]*\002,%s*'[^']*'%s*$")
+      if not r61_0 then
+        r19_138(p61_0, p61_1)
+      end
+    end
+
+    local r19_140 = r19_27
+    r19_140("eval", 40, r19_138)
+    r19_140 = r19_27
+    r19_140("create_function", 10, r19_139)
+    r19_140 = r19_27
+    r19_140("assert", 20,
+      function(p62_0, p62_1)
+        local r62_0 = r19_23(p62_0, "^%$([%a_][%w_]*)$")
+        if r19_70(p62_1) and (r62_0 and r19_109(r62_0, 0) == 2 or r19_18(p62_0, "^%$_%a+%b[]$")) then
+          r19_135 = true
+          r19_136 = true
+          if not r19_137 and r19_110(p62_0, p62_1, true) then
+            r19_137 = true
           end
         end
       end)
-    local r19_133, r19_134 = false, false
+    local r19_141, r19_142 = false, false
 
-    local function r19_135(p62_0, p62_1)
-      r19_133 = true
-      if not r19_134 and r19_102(p62_0, p62_1) then
-        r19_134 = true
+    local function r19_143(p63_0, p63_1)
+      r19_141 = true
+      if not r19_142 and r19_110(p63_0, p63_1) then
+        r19_142 = true
       end
     end
 
-    local r19_136 = {
+    local r19_144 = {
       "system", "exec", "shell_exec", "passthru", "popen", "proc_open", "pcntl_exec"
     }
-    for r19_137 = 1, #r19_136 do
-      local r19_138 = r19_24
-      r19_138(r19_136[r19_137], 20, r19_135)
+    for r19_145 = 1, #r19_144 do
+      local r19_146 = r19_27
+      r19_146(r19_144[r19_145], 20, r19_143)
     end
-    local r19_139 = {}
-    local r19_140, r19_141 = false, false
+    local r19_147 = {}
+    local r19_148, r19_149 = false, false
 
-    local function r19_142(p63_0)
-      local r63_0 = 0
-      for r63_1, r63_2 in r19_19(p19_0, p63_0) do
-        r63_0 = r63_0 + 1
-        if r63_0 > 30 then
+    local function r19_150(p64_0)
+      local r64_0 = 0
+      for r64_1, r64_2 in r19_22(p19_0, p64_0) do
+        r64_0 = r64_0 + 1
+        if r64_0 > 30 then
           break
         end
-        local r63_3 = not (r63_1 > 1) and "" or r19_16(p19_0, r63_1 - 1, r63_1 - 1)
-        if not r19_15(r63_3, "[%w_%$>:\\]") then
-          r19_140 = true
-          local r63_4, r63_5 = r19_15(p19_0, "^[%a_]+", r63_1)
-          local r63_6 = r19_139
-          local r63_7 = #r19_139 + 1
-          local r63_8 = {}
-          local r63_9 = r19_73(r63_5 + 1)
-          r63_8.expr = r63_9
-          r63_8.pos = r63_1
-          r63_9 = r19_59
-          r63_9 = r63_9(r63_1)
-          r63_8.scope = r63_9
-          r63_6[r63_7] = r63_8
-          if not r19_141 and r19_66(r63_1) and (r19_23[r63_2] or r19_101(r63_2, 0) == 2) then
-            r19_141 = true
+        local r64_3 = not (r64_1 > 1) and "" or r19_19(p19_0, r64_1 - 1, r64_1 - 1)
+        if not r19_18(r64_3, "[%w_%$>:\\]") then
+          r19_148 = true
+          local r64_4, r64_5 = r19_18(p19_0, "^[%a_]+", r64_1)
+          local r64_6 = r19_147
+          local r64_7 = #r19_147 + 1
+          local r64_8 = {}
+          local r64_9 = r19_84(r64_5 + 1)
+          r64_8.expr = r64_9
+          r64_8.pos = r64_1
+          r64_9 = r19_63
+          r64_9 = r64_9(r64_1)
+          r64_8.scope = r64_9
+          r64_6[r64_7] = r64_8
+          if not r19_149 and r19_70(r64_1) and (r19_26[r64_2] or r19_109(r64_2, 0) == 2) then
+            r19_149 = true
           end
         end
       end
     end
 
-    local r19_143 = r19_15
-    r19_143 = r19_143(p19_0, "include", 1, true)
-    if r19_143 then
-      r19_142("()include[_once]*%(?%$([%a_][%w_]*)")
-      local r19_144 = r19_142
-      r19_144("()include[_once]*%(?\001[^\002]*\002%.%$([%a_][%w_]*)")
+    local r19_151 = r19_18
+    r19_151 = r19_151(p19_0, "include", 1, true)
+    if r19_151 then
+      r19_150("()include[_once]*%(?%$([%a_][%w_]*)")
+      local r19_152 = r19_150
+      r19_152("()include[_once]*%(?\001[^\002]*\002%.%$([%a_][%w_]*)")
     end
-    r19_143 = r19_15
-    r19_143 = r19_143(p19_0, "require", 1, true)
-    if r19_143 then
-      r19_142("()require[_once]*%(?%$([%a_][%w_]*)")
-      local r19_145 = r19_142
-      r19_145("()require[_once]*%(?\001[^\002]*\002%.%$([%a_][%w_]*)")
+    r19_151 = r19_18
+    r19_151 = r19_151(p19_0, "require", 1, true)
+    if r19_151 then
+      r19_150("()require[_once]*%(?%$([%a_][%w_]*)")
+      local r19_153 = r19_150
+      r19_153("()require[_once]*%(?\001[^\002]*\002%.%$([%a_][%w_]*)")
     end
-    local r19_146 = {}
-    local r19_147 = false
+    local r19_154 = {}
+    local r19_155 = false
 
-    local function r19_148(p64_0, p64_1, p64_2)
-      local r64_0 = r19_103(p64_0)
-      if not (r64_0[1] and r64_0[2]) then
+    local function r19_156(p65_0, p65_1, p65_2)
+      local r65_0 = r19_111(p65_0)
+      if not (r65_0[1] and r65_0[2]) then
         return
       end
-      local r64_1 = r19_102(r64_0[2], p64_1)
-      if r64_1 then
-        r19_147 = true
+      local r65_1 = r19_110(r65_0[2], p65_1)
+      if r65_1 then
+        r19_155 = true
       end
-      local r64_2 = r19_146
-      local r64_3 = #r19_146 + 1
-      local r64_4 = {}
-      r64_4.expr = r64_0[1]
-      r64_4.pos = p64_1
-      local r64_5 = r19_59(p64_1)
-      r64_4.scope = r64_5
-      r64_4.hot = r64_1
-      r64_4.handle = p64_2
-      r64_5 = not (p64_2 or r64_0[3] and r64_0[3] ~= "0" and r64_0[3] ~= "lock_ex")
-      r64_4.replaces = r64_5
-      r64_2[r64_3] = r64_4
-    end
-
-    local function r19_149(p65_0, p65_1)
-      r19_148(p65_0, p65_1, true)
-    end
-
-    local function r19_150(p66_0, p66_1)
-      r19_148(p66_0, p66_1, false)
-    end
-
-    local r19_151 = r19_24
-    r19_151("fwrite", 20, r19_149)
-    r19_151 = r19_24
-    r19_151("fputs", 10, r19_149)
-    r19_151 = r19_24
-    r19_151("file_put_contents", 20, r19_150)
-    local r19_152 = {}
-
-    local function r19_153()
-      local r67_0 = 0
-      for r67_1, r67_2 in ipairs(r19_146) do
-        if r67_2.handle then
-          r67_2.key = r19_107(r67_2.expr, r67_2.pos, 0)
-        else
-          r67_2.key = r19_106(r67_2.expr, r67_2.pos, 0)
+      local r65_2 = r65_1
+      if r65_1 then
+        local r65_3 = r19_35(r65_0[2])
+        if r65_3 ~= r65_0[2] then
+          r65_2 = r19_110(r65_3, p65_1)
         end
       end
-      for r67_3, r67_4 in ipairs(r19_139) do
-        local r67_5 = r19_106(r67_4.expr, r67_4.pos, 0)
-        if r67_5 and r67_4.scope ~= nil then
-          for r67_6, r67_7 in ipairs(r19_146) do
-            r67_0 = r67_0 + 1
-            if r67_0 > 256 then
-              r19_14["Analysis.Incomplete"] = true
+      local r65_4 = r19_154
+      local r65_5 = #r19_154 + 1
+      local r65_6 = {}
+      r65_6.expr = r65_0[1]
+      r65_6.pos = p65_1
+      local r65_7 = r19_63(p65_1)
+      r65_6.scope = r65_7
+      r65_6.hot = r65_1
+      r65_6.code = r65_2
+      r65_6.handle = p65_2
+      r65_7 = not (p65_2 or r65_0[3] and r65_0[3] ~= "0" and r65_0[3] ~= "lock_ex")
+      r65_6.replaces = r65_7
+      r65_4[r65_5] = r65_6
+    end
+
+    local function r19_157(p66_0, p66_1)
+      r19_156(p66_0, p66_1, true)
+    end
+
+    local function r19_158(p67_0, p67_1)
+      r19_156(p67_0, p67_1, false)
+    end
+
+    local r19_159 = r19_27
+    r19_159("fwrite", 20, r19_157)
+    r19_159 = r19_27
+    r19_159("fputs", 10, r19_157)
+    r19_159 = r19_27
+    r19_159("file_put_contents", 20, r19_158)
+    local r19_160 = {}
+
+    local function r19_161()
+      local r68_0 = 0
+      for r68_1, r68_2 in ipairs(r19_154) do
+        if r68_2.handle then
+          r68_2.key = r19_115(r68_2.expr, r68_2.pos, 0)
+        else
+          r68_2.key = r19_114(r68_2.expr, r68_2.pos, 0)
+        end
+      end
+      for r68_3, r68_4 in ipairs(r19_147) do
+        local r68_5 = r19_114(r68_4.expr, r68_4.pos, 0)
+        if r68_5 and r68_4.scope ~= nil then
+          for r68_6, r68_7 in ipairs(r19_154) do
+            r68_0 = r68_0 + 1
+            if r68_0 > 256 then
+              r19_17["Analysis.Incomplete"] = true
               return
             end
-            if r67_7.hot
-              and r67_7.key == r67_5
-              and r67_7.scope == r67_4.scope
-              and r67_7.pos < r67_4.pos then
-              local r67_8 = false
-              r19_66(r67_4.pos)
-              local r67_9, r67_10, r67_11 = ipairs(r19_146)
-              local r67_12 = r67_8
-              for r67_13, r67_14 in r67_9, r67_10, r67_11 do
-                r67_0 = r67_0 + 1
-                if r67_0 > 256 then
-                  r19_14["Analysis.Incomplete"] = true
+            if r68_7.hot
+              and r68_7.key == r68_5
+              and r68_7.scope == r68_4.scope
+              and r68_7.pos < r68_4.pos then
+              local r68_8 = false
+              r19_70(r68_4.pos)
+              local r68_9, r68_10, r68_11 = ipairs(r19_154)
+              local r68_12 = r68_8
+              for r68_13, r68_14 in r68_9, r68_10, r68_11 do
+                r68_0 = r68_0 + 1
+                if r68_0 > 256 then
+                  r19_17["Analysis.Incomplete"] = true
                   return
                 end
-                if r67_14.replaces
-                  and not r67_14.hot
-                  and r67_14.key == r67_5
-                  and r67_14.scope == r67_4.scope
-                  and r67_7.pos < r67_14.pos
-                  and r67_14.pos < r67_4.pos
-                  and r19_100(r67_14.pos, r67_4.pos, r19_64) then
-                  r67_12 = true
+                if r68_14.replaces
+                  and not r68_14.hot
+                  and r68_14.key == r68_5
+                  and r68_14.scope == r68_4.scope
+                  and r68_7.pos < r68_14.pos
+                  and r68_14.pos < r68_4.pos
+                  and r19_108(r68_14.pos, r68_4.pos, r19_68) then
+                  r68_12 = true
                 end
               end
-              if not r67_12 then
-                r19_152[#r19_152 + 1] = { key = r67_5, include = r67_4 }
+              if not r68_12 then
+                local r68_15 = r19_160
+                local r68_16 = #r19_160 + 1
+                local r68_17 = { key = r68_5, include = r68_4, code = r68_7.code }
+                r68_15[r68_16] = r68_17
               end
             end
           end
@@ -1830,198 +1880,221 @@ function WsPhpAnalyze(p19_0, p19_1)
       end
     end
 
-    if r19_147 and r19_140 then
-      local r19_154 = r19_153
-      r19_154()
+    if r19_155 and r19_148 then
+      local r19_162 = r19_161
+      r19_162()
     end
-    local r19_155 = false
-    if next(r19_152) then
-      r19_24("unlink", 20,
-        function(p68_0, p68_1)
-          local r68_0 = r19_103(p68_0)[1]
-          local r68_1 = r68_0 and r19_106(r68_0, p68_1, 0)
-          local r68_2 = r19_59(p68_1)
-          for r68_3, r68_4 in ipairs(r19_152) do
-            if r68_1
-              and r68_1 == r68_4.key
-              and r68_2 == r68_4.include.scope
-              and r68_4.include.pos < p68_1 then
-              r19_155 = true
+    local r19_163, r19_164 = false, false
+    if next(r19_160) then
+      r19_27("unlink", 20,
+        function(p69_0, p69_1)
+          local r69_0 = r19_111(p69_0)[1]
+          local r69_1 = r69_0 and r19_114(r69_0, p69_1, 0)
+          local r69_2 = r19_63(p69_1)
+          for r69_3, r69_4 in ipairs(r19_160) do
+            if r69_1
+              and r69_1 == r69_4.key
+              and r69_2 == r69_4.include.scope
+              and r69_4.include.pos < p69_1 then
+              r19_163 = true
+              if r69_4.code then
+                local r69_5 = r19_19(p19_0, r69_4.include.pos, p69_1)
+                local r69_6, r69_7 = r19_21(r69_5, "{", "")
+                local r69_8, r69_9 = r19_21(r69_5, "}", "")
+                if r69_7 <= r69_9 then
+                  r19_164 = true
+                end
+              end
             end
           end
         end)
     end
-    local r19_156, r19_157, r19_158 = false, false, false
-    r19_10, r19_11, r19_12, r19_13 = false, false, 1, 0
-    while r19_13 < 60 do
-      r19_13 = r19_13 + 1
-      local r19_159, r19_160, r19_161 = r19_15(p19_0, "%$([%a_][%w_]*)%(", r19_12)
-      if not r19_159 then
+    local r19_165, r19_166, r19_167 = false, false, false
+    r19_13, r19_14, r19_15, r19_16 = false, false, 1, 0
+    while r19_16 < 60 do
+      r19_16 = r19_16 + 1
+      local r19_168, r19_169, r19_170 = r19_18(p19_0, "%$([%a_][%w_]*)%(", r19_15)
+      if not r19_168 then
         break
       end
-      r19_12 = r19_160 + 1
-      local r19_162
-      if r19_159 > 2 then
-        r19_162 = r19_16(p19_0, r19_159 - 2, r19_159 - 1)
-      elseif r19_159 > 1 then
-        r19_162 = r19_16(p19_0, r19_159 - 1, r19_159 - 1)
+      r19_15 = r19_169 + 1
+      local r19_171
+      if r19_168 > 2 then
+        r19_171 = r19_19(p19_0, r19_168 - 2, r19_168 - 1)
+      elseif r19_168 > 1 then
+        r19_171 = r19_19(p19_0, r19_168 - 1, r19_168 - 1)
       else
-        r19_162 = ""
+        r19_171 = ""
       end
-      local r19_163 = r19_16
-      r19_163 = r19_163(r19_162, -1)
-      if r19_161 ~= "this"
-        and r19_162 ~= "->"
-        and r19_162 ~= "::"
-        and r19_163 ~= "$"
-        and r19_163 ~= "\\" then
-        r19_10 = true
-        local r19_164, r19_165 = r19_15(p19_0, "^%b()", r19_160)
-        local r19_166 = nil
-        if r19_164 then
-          local r19_167 = r19_16
-          r19_167 = r19_167(p19_0, r19_164 + 1, r19_165 - 1)
-          r19_166 = r19_167
+      local r19_172 = r19_19
+      r19_172 = r19_172(r19_171, -1)
+      if r19_170 ~= "this"
+        and r19_171 ~= "->"
+        and r19_171 ~= "::"
+        and r19_172 ~= "$"
+        and r19_172 ~= "\\" then
+        r19_13 = true
+        if r19_81[r19_170] == "hidden" then
+          r19_77 = true
+        end
+        local r19_173, r19_174 = r19_18(p19_0, "^%b()", r19_169)
+        local r19_175 = nil
+        if r19_173 then
+          local r19_176 = r19_19
+          r19_176 = r19_176(p19_0, r19_173 + 1, r19_174 - 1)
+          r19_175 = r19_176
         else
-          local r19_168 = r19_16
-          r19_168 = r19_168(p19_0, r19_160 + 1, r19_160 + 240)
-          r19_166 = r19_168
+          local r19_177 = r19_19
+          r19_177 = r19_177(p19_0, r19_169 + 1, r19_169 + 240)
+          r19_175 = r19_177
         end
-        if #r19_166 > 1200 then
-          r19_166 = r19_16(r19_166, 1, 1200)
+        if #r19_175 > 1200 then
+          r19_175 = r19_19(r19_175, 1, 1200)
         end
-        if #r19_166 > 0 and r19_102(r19_166, r19_159) then
-          r19_11 = true
-          local r19_169 = r19_71[r19_161]
-          if r19_169 then
-            r19_156 = true
-            if r19_169 == "hidden" then
-              r19_157 = true
+        if #r19_175 > 0 and r19_110(r19_175, r19_168) then
+          r19_14 = true
+          local r19_178 = r19_81[r19_170]
+          if r19_178 then
+            r19_165 = true
+            if r19_178 == "hidden" then
+              r19_166 = true
             end
           end
-          local r19_170 = r19_101
-          r19_170 = r19_170(r19_161, 0)
-          if r19_170 == 2 then
-            r19_158 = true
+          local r19_179 = r19_109
+          r19_179 = r19_179(r19_170, 0)
+          if r19_179 == 2 then
+            r19_167 = true
           end
         end
       end
     end
-    local r19_171, r19_172 = 1, 0
-    while r19_172 < 20 do
-      r19_172 = r19_172 + 1
-      local r19_173, r19_174 = r19_15(p19_0, "%$_%a+%b[]%(", r19_171)
-      if not r19_173 then
+    local r19_180, r19_181 = 1, 0
+    while r19_181 < 20 do
+      r19_181 = r19_181 + 1
+      local r19_182, r19_183 = r19_18(p19_0, "%$_%a+%b[]%(", r19_180)
+      if not r19_182 then
         break
       end
-      r19_171 = r19_174 + 1
-      local r19_175 = r19_20
-      r19_175 = r19_175(p19_0, "^%$(_%a+)", r19_173)
-      if r19_23[r19_175] then
-        r19_158 = true
+      r19_180 = r19_183 + 1
+      local r19_184 = r19_23
+      r19_184 = r19_184(p19_0, "^%$(_%a+)", r19_182)
+      if r19_26[r19_184] then
+        r19_167 = true
       end
     end
 
-    local function r19_176(p69_0, p69_1)
-      local r69_0, r69_1 = r19_20(p69_0, "^([^,]*),(.*)$")
-      if not (r69_0 and r19_102(r69_1, p69_1)) then
+    local function r19_185(p70_0, p70_1)
+      local r70_0, r70_1 = r19_23(p70_0, "^([^,]*),(.*)$")
+      if not r70_0 then
         return
       end
-      local r69_2, r69_3 = r19_20(r69_0, "^\001(!?)([%w_]+)\002$")
-      if r69_3 and r19_21[r19_17(r69_3)] then
-        r19_156 = true
-        if r69_2 == "!" then
-          r19_157 = true
+      local r70_2, r70_3 = r19_23(r70_0, "^\001(!?)([%w_]+)\002$")
+      local r70_4 = r19_23(r70_0, "^%$([%a_][%w_]*)$")
+      if r70_2 == "!" and r70_3 and r19_24[r19_20(r70_3)] or r70_4 and r19_81[r70_4] == "hidden" then
+        r19_77 = true
+      end
+      if not r19_110(r70_1, p70_1) then
+        return
+      end
+      if r70_3 and r19_24[r19_20(r70_3)] then
+        r19_165 = true
+        if r70_2 == "!" then
+          r19_166 = true
         end
         return
       end
-      local r69_4 = r19_20(r69_0, "^%$([%a_][%w_]*)$")
-      if r69_4 then
-        local r69_5 = r19_71[r69_4]
-        if r69_5 then
-          r19_156 = true
-          if r69_5 == "hidden" then
-            r19_157 = true
+      if r70_4 then
+        local r70_5 = r19_81[r70_4]
+        if r70_5 then
+          r19_165 = true
+          if r70_5 == "hidden" then
+            r19_166 = true
           end
         end
-        if r19_101(r69_4, 0) == 2 then
-          r19_158 = true
+        if r19_109(r70_4, 0) == 2 then
+          r19_167 = true
         end
-      elseif r19_30(r69_0) then
-        r19_158 = true
+      elseif r19_33(r70_0) then
+        r19_167 = true
       end
     end
 
-    local r19_177 = r19_24
-    r19_177("call_user_func", 20, r19_176)
-    r19_177 = r19_24
-    r19_177("call_user_func_array", 20, r19_176)
-    r19_177 = r19_24
-    r19_177("array_map", 20, r19_176)
-    if r19_82 then
-      r19_14["Src.ServerAlias"] = true
+    local r19_186 = r19_27
+    r19_186("call_user_func", 20, r19_185)
+    r19_186 = r19_27
+    r19_186("call_user_func_array", 20, r19_185)
+    r19_186 = r19_27
+    r19_186("array_map", 20, r19_185)
+    if r19_90 then
+      r19_17["Src.ServerAlias"] = true
     end
-    if r19_127 then
-      r19_14["Sink.Code"] = true
-    end
-    if r19_133 then
-      r19_14["Sink.Cmd"] = true
-    end
-    if r19_140 then
-      r19_14["Sink.DynInclude"] = true
-    end
-    if r19_128 then
-      r19_14["Flow.SrcToCode"] = true
-    end
-    if r19_129 then
-      r19_14["Flow.HeaderToCode"] = true
-    end
-    if r19_134 then
-      r19_14["Flow.SrcToCmd"] = true
+    if r19_135 then
+      r19_17["Sink.Code"] = true
     end
     if r19_141 then
-      r19_14["Flow.SrcToInclude"] = true
+      r19_17["Sink.Cmd"] = true
     end
-    if r19_147 then
-      r19_14["Flow.SrcToFile"] = true
+    if r19_148 then
+      r19_17["Sink.DynInclude"] = true
+    end
+    if r19_136 then
+      r19_17["Flow.SrcToCode"] = true
+    end
+    if r19_137 then
+      r19_17["Flow.HeaderToCode"] = true
+    end
+    if r19_142 then
+      r19_17["Flow.SrcToCmd"] = true
+    end
+    if r19_149 then
+      r19_17["Flow.SrcToInclude"] = true
     end
     if r19_155 then
-      r19_14["Flow.StageIncludeUnlink"] = true
-      r19_14["Flow.SrcStagedInclude"] = true
+      r19_17["Flow.SrcToFile"] = true
     end
-    if r19_10 then
-      r19_14["Indirect.VarCall"] = true
+    if r19_163 then
+      r19_17["Flow.StageIncludeUnlink"] = true
+      r19_17["Flow.SrcStagedInclude"] = true
     end
-    if r19_11 then
-      r19_14["Flow.SrcToVarCall"] = true
+    if r19_164 then
+      r19_17["Flow.SrcStagedCode"] = true
     end
-    if r19_156 then
-      r19_14["Flow.SrcToVarSink"] = true
+    if r19_77 then
+      r19_17["Indirect.HiddenSinkCalled"] = true
     end
-    if r19_157 then
-      r19_14["Flow.SrcToHiddenSink"] = true
+    if r19_13 then
+      r19_17["Indirect.VarCall"] = true
     end
-    if r19_158 then
-      r19_14["Flow.SrcCallee"] = true
+    if r19_14 then
+      r19_17["Flow.SrcToVarCall"] = true
     end
-    return r19_14
+    if r19_165 then
+      r19_17["Flow.SrcToVarSink"] = true
+    end
+    if r19_166 then
+      r19_17["Flow.SrcToHiddenSink"] = true
+    end
+    if r19_167 then
+      r19_17["Flow.SrcCallee"] = true
+    end
+    return r19_17
   end
-  return r19_14
+  return r19_17
 end
 
-function WsPhpExtract(p70_0, p70_1)
-  if type(p70_0) == "string" then
-    local r70_0, r70_1 = nil, nil
-    local r70_2, r70_3 = string.gsub(p70_0, "[\"'/#?<]", "")
-    if r70_3 <= 400 then
-      r70_0, r70_1 = WsPhpSkeleton(p70_0, p70_1), false
+function WsPhpExtract(p71_0, p71_1)
+  if type(p71_0) == "string" then
+    local r71_0, r71_1 = nil, nil
+    local r71_2, r71_3 = string.gsub(p71_0, "[\"'/#?<]", "")
+    if r71_3 <= 400 then
+      r71_0, r71_1 = WsPhpSkeleton(p71_0, p71_1), false
     else
-      r70_0, r70_1 = WsPhpSkeletonFast(p70_0, p70_1)
+      r71_0, r71_1 = WsPhpSkeletonFast(p71_0, p71_1)
     end
-    if #r70_0 < 6 then
+    if #r71_0 < 6 then
       return {}
     end
-    return WsPhpAnalyze(r70_0, r70_1)
+    return WsPhpAnalyze(r71_0, r71_1)
   end
   return {}
 end

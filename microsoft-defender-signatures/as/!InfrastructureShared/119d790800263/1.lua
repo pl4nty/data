@@ -15,7 +15,7 @@ l_0_1 = l_0_1:gsub("%^", "")
 l_0_1 = l_0_1:gsub("'", "")
 l_0_1 = l_0_1:gsub("\"", "")
 l_0_1 = l_0_1:gsub("%s+", " ")
-if string.find(l_0_1, "delims=", 1, true) and string.find(l_0_1, "for ", 1, true) and string.find(l_0_1, " do ", 1, true) and string.find(l_0_1, "@[%w%.%-]+%.[%a][%a]+") then
+if (string.find(l_0_1, "delims=", 1, true) or string.find(l_0_1, "tokens=", 1, true)) and string.find(l_0_1, "for ", 1, true) and string.find(l_0_1, " do ", 1, true) and string.find(l_0_1, "@[%w%.%-]+%.[%a][%a]+") then
   return mp.INFECTED
 end
 return mp.CLEAN

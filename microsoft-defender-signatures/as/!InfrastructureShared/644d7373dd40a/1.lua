@@ -18,7 +18,7 @@ if not isnull(l_0_0) then
         return mp.CLEAN
       end
       l_0_4 = string.lower(l_0_4)
-      if string.find(l_0_4, "-ap \"msexchangeecpapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeowaapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeoabapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeowacalendarapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeservicesapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeautodiscoverapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangemapifrontendapppool\"", 1, true) then
+      if string.find(l_0_4, "-ap \"msexchangeecpapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeowaapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeoabapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeowacalendarapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeservicesapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangeautodiscoverapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangepushnotificationsapppool\"", 1, true) or string.find(l_0_4, "-ap \"msexchangemapifrontendapppool\"", 1, true) then
         TrackPidAndTechnique(l_0_3, "T1505.003", "webshell_parent", 604800)
         return mp.INFECTED
       end

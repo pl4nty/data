@@ -25,25 +25,4 @@ if string.match(Remediation.Threat.Name, "Esfury") then
       end
     end
   end
-  local l_0_9 = sysio.RegOpenKey("HKLM\\SOFTWARE\\Microsoft\\Internet Explorer\\Main")
-  if l_0_9 then
-    sysio.SetRegValueAsString(l_0_9, "Start Page", l_0_0)
-    sysio.SetRegValueAsString(l_0_9, "Default_Page_URL", l_0_0)
-    sysio.SetRegValueAsString(l_0_9, "Default_Search_URL", l_0_0)
-    sysio.SetRegValueAsString(l_0_9, "Search Page", l_0_0)
-    sysio.SetRegValueAsString(l_0_9, "Local Page", l_0_0)
-  end
-  local l_0_10 = "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options"
-  local l_0_11 = sysio.RegOpenKey(l_0_10)
-  if l_0_11 then
-    local l_0_12 = sysio.RegEnumKeys(l_0_11)
-    if l_0_12 then
-      for l_0_13, l_0_14 in pairs(l_0_12) do
-        local l_0_15 = sysio.RegOpenKey(l_0_10 .. "\\" .. l_0_14)
-        if l_0_15 then
-          sysio.DeleteRegValue(l_0_15, "Debugger")
-        end
-      end
-    end
-  end
 end

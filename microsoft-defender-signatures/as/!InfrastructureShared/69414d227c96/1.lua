@@ -17,7 +17,7 @@ l_0_1 = l_0_1:gsub([[
 +]], "\n")
 l_0_1 = l_0_1:gsub("%s+", " ")
 local l_0_2 = string.lower(l_0_1)
-if not string.find(l_0_2, "never logged in", 1, true) or not string.find(l_0_2, "cmd", 1, true) and not string.find(l_0_2, "powershell", 1, true) and not string.find(l_0_2, "conhost", 1, true) and not string.find(l_0_2, "curl", 1, true) and not string.find(l_0_2, "python", 1, true) and not string.find(l_0_2, "ipwy", 1, true) and not string.find(l_0_2, "msiexec", 1, true) and not string.find(l_0_2, "mshta", 1, true) and not string.find(l_0_2, "pushd ", 1, true) and not string.find(l_0_2, "/v:on", 1, true) and not string.find(l_0_2, "for ", 1, true) and not string.find(l_0_2, "tar -", 1, true) then
+if not string.find(l_0_2, "never logged in", 1, true) or not string.find(l_0_2, "cmd", 1, true) and not string.find(l_0_2, "powershell", 1, true) and not string.find(l_0_2, "conhost", 1, true) and not string.find(l_0_2, "curl", 1, true) and not string.find(l_0_2, "python", 1, true) and not string.find(l_0_2, "ipwy", 1, true) and not string.find(l_0_2, "ipy32", 1, true) and not string.find(l_0_2, "msiexec", 1, true) and not string.find(l_0_2, "mshta", 1, true) and not string.find(l_0_2, "pushd ", 1, true) and not string.find(l_0_2, "/v:on", 1, true) and not string.find(l_0_2, "for ", 1, true) and not string.find(l_0_2, "tar -", 1, true) then
   return mp.CLEAN
 end
 local l_0_3 = {}

@@ -177,19 +177,32 @@ local l_0_14 = {
 }
 database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_AE", l_0_14, 1)
 local l_0_15 = {
-  "SOAP:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/mdav/WdCpSrvc.asmx",
-  "REST:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/mdav/wdcp.svc/submitReport",
-  "BOND:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/mdav/wdcp.svc/bond/submitreport",
-  "AGWURI:https://mdav.bla.endpoint.defender.svc.sovcloud.fr",
-  "XPLATBROKER:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/xplat/api/report",
-  "DEFUPDATE:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/packages",
-  "DEFUPDATEMAC:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/packages/?ostype=mac",
-  "DEFUPDATELIN:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/packages/?ostype=linux",
-  "ECSURI:https://mdav.bla.endpoint.defender.svc.sovcloud.fr/ecs",
+  "SOAP:https://mdav.endpoint.defender.svc.sovcloud.de/mdav/WdCpSrvc.asmx",
+  "REST:https://mdav.endpoint.defender.svc.sovcloud.de/mdav/wdcp.svc/submitReport",
+  "BOND:https://mdav.endpoint.defender.svc.sovcloud.de/mdav/wdcp.svc/bond/submitreport",
+  "AGWURI:https://mdav.endpoint.defender.svc.sovcloud.de",
+  "XPLATBROKER:https://mdav.endpoint.defender.svc.sovcloud.de/xplat/api/report",
+  "DEFUPDATE:https://mdav.endpoint.defender.svc.sovcloud.de/packages",
+  "DEFUPDATEMAC:https://mdav.endpoint.defender.svc.sovcloud.de/packages/?ostype=mac",
+  "DEFUPDATELIN:https://mdav.endpoint.defender.svc.sovcloud.de/packages/?ostype=linux",
+  "ECSURI:https://mdav.endpoint.defender.svc.sovcloud.de/ecs",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_Bleu", l_0_15, 1)
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_Delos", l_0_15, 1)
 local l_0_16 = {
+  "SOAP:https://mdav.endpoint.defender.svc.sovcloud.fr/mdav/WdCpSrvc.asmx",
+  "REST:https://mdav.endpoint.defender.svc.sovcloud.fr/mdav/wdcp.svc/submitReport",
+  "BOND:https://mdav.endpoint.defender.svc.sovcloud.fr/mdav/wdcp.svc/bond/submitreport",
+  "AGWURI:https://mdav.endpoint.defender.svc.sovcloud.fr",
+  "XPLATBROKER:https://mdav.endpoint.defender.svc.sovcloud.fr/xplat/api/report",
+  "DEFUPDATE:https://mdav.endpoint.defender.svc.sovcloud.fr/packages",
+  "DEFUPDATEMAC:https://mdav.endpoint.defender.svc.sovcloud.fr/packages/?ostype=mac",
+  "DEFUPDATELIN:https://mdav.endpoint.defender.svc.sovcloud.fr/packages/?ostype=linux",
+  "ECSURI:https://mdav.endpoint.defender.svc.sovcloud.fr/ecs",
+  ""
+}
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_Bleu", l_0_16, 1)
+local l_0_17 = {
   "SOAP:https://unitedstates1.cp.wd.microsoft.us/WdCpSrvc.asmx",
   "REST:https://unitedstates1.cp.wd.microsoft.us/wdcp.svc/submitReport",
   "BOND:https://unitedstates1.cp.wd.microsoft.us/wdcp.svc/bond/submitReport",
@@ -197,11 +210,11 @@ local l_0_16 = {
   "ECSURI:https://config.ecs.gov.teams.microsoft.us/",
   ""
 }
-local l_0_17 = false
+local l_0_18 = false
 if versioning.GetEngineBuild() >= 16700 then
-  local l_0_18 = string.lower(versioning.GetOrgID())
-  if l_0_18 == "baf4c18d-0c51-4329-9062-65c312537885" or l_0_18 == "d6ba914f-6a8f-47f9-9843-23913bb1a5a9" then
-    local l_0_19 = {
+  local l_0_19 = string.lower(versioning.GetOrgID())
+  if l_0_19 == "baf4c18d-0c51-4329-9062-65c312537885" or l_0_19 == "d6ba914f-6a8f-47f9-9843-23913bb1a5a9" then
+    local l_0_20 = {
       "SOAP:https://unitedstates4.cp.wd.microsoft.us/WdCpSrvc.asmx",
       "REST:https://unitedstates4.cp.wd.microsoft.us/wdcp.svc/submitReport",
       "BOND:https://unitedstates4.cp.wd.microsoft.us/wdcp.svc/bond/submitReport",
@@ -209,14 +222,14 @@ if versioning.GetEngineBuild() >= 16700 then
       "ECSURI:https://gccmod.ecs.office.com/",
       ""
     }
-    database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL4", l_0_19, 1)
-    l_0_17 = true
+    database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL4", l_0_20, 1)
+    l_0_18 = true
   end
 end
-if l_0_17 == false then
-  database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL4", l_0_16, 1)
+if l_0_18 == false then
+  database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL4", l_0_17, 1)
 end
-local l_0_20 = {
+local l_0_21 = {
   "SOAP:https://mdav.usg.endpoint.security.microsoft.us/mdav/WdCpSrvc.asmx",
   "REST:https://mdav.usg.endpoint.security.microsoft.us/mdav/wdcp.svc/submitReport",
   "BOND:https://mdav.usg.endpoint.security.microsoft.us/mdav/wdcp.svc/bond/submitReport",
@@ -226,8 +239,8 @@ local l_0_20 = {
   "DEFUPDATELIN:https://mdav.usg.endpoint.security.microsoft.us/packages/?ostype=linux",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_FFL4", l_0_20, 1)
-local l_0_21 = {
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_FFL4", l_0_21, 1)
+local l_0_22 = {
   "SOAP:https://unitedstates4.cp.wd.microsoft.us/WdCpSrvc.asmx",
   "REST:https://unitedstates4.cp.wd.microsoft.us/wdcp.svc/submitReport",
   "BOND:https://unitedstates4.cp.wd.microsoft.us/wdcp.svc/bond/submitReport",
@@ -235,8 +248,8 @@ local l_0_21 = {
   "ECSURI:https://gccmod.ecs.office.com/",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL4Mod", l_0_21, 1)
-local l_0_22 = {
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL4Mod", l_0_22, 1)
+local l_0_23 = {
   "SOAP:https://mdav.usm.endpoint.security.microsoft.us/mdav/WdCpSrvc.asmx",
   "REST:https://mdav.usm.endpoint.security.microsoft.us/mdav/wdcp.svc/submitReport",
   "BOND:https://mdav.usm.endpoint.security.microsoft.us/mdav/wdcp.svc/bond/submitReport",
@@ -246,8 +259,8 @@ local l_0_22 = {
   "DEFUPDATELIN:https://mdav.usm.endpoint.security.microsoft.us/packages/?ostype=linux",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_FFL4Mod", l_0_22, 1)
-local l_0_23 = {
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_FFL4Mod", l_0_23, 1)
+local l_0_24 = {
   "SOAP:https://unitedstates2.cp.wd.microsoft.us/WdCpSrvc.asmx",
   "REST:https://unitedstates2.cp.wd.microsoft.us/wdcp.svc/submitReport",
   "BOND:https://unitedstates2.cp.wd.microsoft.us/wdcp.svc/bond/submitReport",
@@ -255,8 +268,8 @@ local l_0_23 = {
   "ECSURI:https://config.ecs.dod.teams.microsoft.us/",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL5", l_0_23, 1)
-local l_0_24 = {
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_FFL5", l_0_24, 1)
+local l_0_25 = {
   "SOAP:https://mdav.usd.endpoint.security.microsoft.us/mdav/WdCpSrvc.asmx",
   "REST:https://mdav.usd.endpoint.security.microsoft.us/mdav/wdcp.svc/submitReport",
   "BOND:https://mdav.usd.endpoint.security.microsoft.us/mdav/wdcp.svc/bond/submitReport",
@@ -266,8 +279,8 @@ local l_0_24 = {
   "DEFUPDATELIN:https://mdav.usd.endpoint.security.microsoft.us/packages/?ostype=linux",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_FFL5", l_0_24, 1)
-local l_0_25 = {
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_FFL5", l_0_25, 1)
+local l_0_26 = {
   "SOAP:https://mdav.uss.endpoint.security.microsoft.scloud/mdav/WdCpSrvc.asmx",
   "REST:https://mdav.uss.endpoint.security.microsoft.scloud/mdav/wdcp.svc/submitReport",
   "BOND:https://mdav.uss.endpoint.security.microsoft.scloud/mdav/wdcp.svc/bond/submitReport",
@@ -280,8 +293,8 @@ local l_0_25 = {
   "ECSURI:https://config.ecs.teams.microsoft.scloud/",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_USSec", l_0_25, 1)
-local l_0_26 = {
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_USSec", l_0_26, 1)
+local l_0_27 = {
   "SOAP:https://mdav.usn.endpoint.security.eaglex.ic.gov/mdav/WdCpSrvc.asmx",
   "REST:https://mdav.usn.endpoint.security.eaglex.ic.gov/mdav/wdcp.svc/submitReport",
   "BOND:https://mdav.usn.endpoint.security.eaglex.ic.gov/mdav/wdcp.svc/bond/submitReport",
@@ -294,4 +307,4 @@ local l_0_26 = {
   "ECSURI:https://config.ecs.teams.eaglex.ic.gov/",
   ""
 }
-database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_USNat", l_0_26, 1)
+database.LoadDBVar(database.DBVAR_ARRAY_WIDESTRING, "MAPSURL_GW_USNat", l_0_27, 1)

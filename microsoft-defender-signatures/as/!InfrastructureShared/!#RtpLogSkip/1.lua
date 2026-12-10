@@ -197,13 +197,17 @@ if l_0_8 == 1 then
   return 0
 end
 local l_0_39 = false
-if l_0_8 == skip.SCANREASON_ONOPEN and (l_0_20 == "python.exe" or l_0_20 == "pythonw.exe" or l_0_20 == "_conda.exe") then
-  if l_0_0(l_0_17, ".pyc") then
-    local l_0_40 = l_0_4(l_0_12, l_0_17)
-    if l_0_20 == "python.exe" and l_0_40 then
+if l_0_8 == skip.SCANREASON_ONOPEN and (l_0_20 == "python.exe" or l_0_20 == "pythonw.exe" or l_0_20 == "_conda.exe" or l_0_20 == "uv.exe") then
+  local l_0_40 = l_0_17
+  if l_0_20 == "uv.exe" and l_0_0(l_0_12, "\\__pycache__") then
+    l_0_40 = l_0_17:match("^(.+%.pyc)%.%d+$") or l_0_17
+  end
+  if l_0_0(l_0_40, ".pyc") then
+    local l_0_41 = l_0_4(l_0_12, l_0_40)
+    if (l_0_20 == "python.exe" or l_0_20 == "uv.exe") and l_0_41 then
       return 1
     end
-    l_0_39 = not l_0_40
+    l_0_39 = not l_0_41
   elseif l_0_17 == "subprocess_cli.py" then
     l_0_39 = l_0_0(l_0_12, "\\claude_agent_sdk\\_internal\\transport")
   elseif l_0_17 == "_telemetry.py" then
@@ -227,11 +231,11 @@ if l_0_8 == skip.SCANREASON_ONMODIFIEDHANDLECLOSE and not skip.IsHipsRuleEnabled
     return 1
   end
   if string.find(l_0_20, "rar.exe", 1, true) ~= nil or string.sub(l_0_20, 1, 2) == "7z" then
-    local l_0_42 = string.find(l_0_21, "\\program files\\7-zip", 1, true) ~= nil or string.find(l_0_21, "\\program files (x86)\\7-zip", 1, true) ~= nil
-    local l_0_44 = l_0_42 and string.sub(l_0_20, 1, 2) == "7z" and (l_0_20 == "7z.exe" or l_0_20 == "7za.exe" or l_0_20 == "7zfm.exe" or l_0_20 == "7zg.exe" or string.find(l_0_20, "7z%d%d%d%d%-x64%.exe") ~= nil or string.find(l_0_20, "7z%d%d%d%d%.exe") ~= nil)
-    local l_0_46 = string.find(l_0_21, "\\program files\\winrar", 1, true) ~= nil or string.find(l_0_21, "\\program files (x86)\\winrar", 1, true) ~= nil
-    local l_0_48 = l_0_46 and (l_0_20 == "rar.exe" or l_0_20 == "unrar.exe" or l_0_20 == "winrar.exe")
-    if (l_0_44 or l_0_48) and not skip.IsHipsRuleEnabled("be9ba2d9-53ea-4cdc-84e5-9b1eeee46550") and not skip.IsHipsRuleEnabled("5beb7efe-fd9a-4556-801d-275e5ffc04cc") then
+    local l_0_43 = string.find(l_0_21, "\\program files\\7-zip", 1, true) ~= nil or string.find(l_0_21, "\\program files (x86)\\7-zip", 1, true) ~= nil
+    local l_0_45 = l_0_43 and string.sub(l_0_20, 1, 2) == "7z" and (l_0_20 == "7z.exe" or l_0_20 == "7za.exe" or l_0_20 == "7zfm.exe" or l_0_20 == "7zg.exe" or string.find(l_0_20, "7z%d%d%d%d%-x64%.exe") ~= nil or string.find(l_0_20, "7z%d%d%d%d%.exe") ~= nil)
+    local l_0_47 = string.find(l_0_21, "\\program files\\winrar", 1, true) ~= nil or string.find(l_0_21, "\\program files (x86)\\winrar", 1, true) ~= nil
+    local l_0_49 = l_0_47 and (l_0_20 == "rar.exe" or l_0_20 == "unrar.exe" or l_0_20 == "winrar.exe")
+    if (l_0_45 or l_0_49) and not skip.IsHipsRuleEnabled("be9ba2d9-53ea-4cdc-84e5-9b1eeee46550") and not skip.IsHipsRuleEnabled("5beb7efe-fd9a-4556-801d-275e5ffc04cc") then
       return 1
     end
   end
@@ -239,8 +243,8 @@ if l_0_8 == skip.SCANREASON_ONMODIFIEDHANDLECLOSE and not skip.IsHipsRuleEnabled
     return 1
   end
   if string.find(l_0_20, "setup", 1, true) ~= nil or string.find(l_0_20, "install", 1, true) ~= nil then
-    local l_0_49, l_0_50 = l_0_12:match("^\\device\\harddiskvolume%d*\\users\\([^\\]+)\\appdata\\local\\programs\\([^\\]+)\\")
-    if l_0_49 and l_0_50 then
+    local l_0_50, l_0_51 = l_0_12:match("^\\device\\harddiskvolume%d*\\users\\([^\\]+)\\appdata\\local\\programs\\([^\\]+)\\")
+    if l_0_50 and l_0_51 then
       return 1
     end
   end
@@ -248,12 +252,12 @@ if l_0_8 == skip.SCANREASON_ONMODIFIEDHANDLECLOSE and not skip.IsHipsRuleEnabled
     return 1
   end
   if string.find(l_0_12, "\\program files", 1, true) ~= nil then
-    local l_0_51 = l_0_12:match("^\\device\\harddiskvolume%d*\\program files\\")
-    if l_0_51 ~= nil then
+    local l_0_52 = l_0_12:match("^\\device\\harddiskvolume%d*\\program files\\")
+    if l_0_52 ~= nil then
       return 1
     end
-    l_0_51 = l_0_12:match("^\\device\\harddiskvolume%d*\\program files %(x86%)\\")
-    if l_0_51 ~= nil then
+    l_0_52 = l_0_12:match("^\\device\\harddiskvolume%d*\\program files %(x86%)\\")
+    if l_0_52 ~= nil then
       return 1
     end
   end
@@ -267,8 +271,8 @@ if l_0_8 == skip.SCANREASON_ONMODIFIEDHANDLECLOSE and not skip.IsHipsRuleEnabled
     return 1
   end
   if l_0_0(l_0_20, ".tmp") and l_0_0(l_0_17, ".tmp") then
-    local l_0_52, l_0_53, l_0_54 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\(is%-[a-z0-9]+%.tmp)\\[^\\]+%.tmp$")
-    if l_0_52 and l_0_53 and l_0_54 then
+    local l_0_53, l_0_54, l_0_55 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\(is%-[a-z0-9]+%.tmp)\\[^\\]+%.tmp$")
+    if l_0_53 and l_0_54 and l_0_55 then
       return 1
     end
   end
@@ -286,12 +290,12 @@ if l_0_8 == skip.SCANREASON_ONMODIFIEDHANDLECLOSE and not skip.IsHipsRuleEnabled
       return 1
     end
   end
-  local l_0_55, l_0_56 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\")
-  if l_0_55 ~= nil and l_0_56 ~= nil then
-    local l_0_57 = l_0_0(l_0_17, ".exe") or l_0_0(l_0_17, ".dll") or l_0_0(l_0_17, ".sys") or l_0_0(l_0_17, ".scr") or l_0_0(l_0_17, ".ocx") or l_0_0(l_0_17, ".cpl") or l_0_0(l_0_17, ".ps1") or l_0_0(l_0_17, ".psm1") or l_0_0(l_0_17, ".vbs") or l_0_0(l_0_17, ".vbe") or l_0_0(l_0_17, ".js") or l_0_0(l_0_17, ".jse") or l_0_0(l_0_17, ".cjs") or l_0_0(l_0_17, ".mjs") or l_0_0(l_0_17, ".node") or l_0_0(l_0_17, ".hta") or l_0_0(l_0_17, ".bat") or l_0_0(l_0_17, ".cmd") or l_0_0(l_0_17, ".jar") or l_0_0(l_0_17, ".lnk") or l_0_0(l_0_17, ".scf") or l_0_0(l_0_17, ".url") or l_0_0(l_0_17, ".chm") or l_0_0(l_0_17, ".iso") or l_0_0(l_0_17, ".img") or l_0_0(l_0_17, ".vhd") or l_0_0(l_0_17, ".vhdx") or l_0_0(l_0_17, ".msi") or l_0_0(l_0_17, ".msix") or l_0_0(l_0_17, ".appx") or l_0_0(l_0_17, ".mptest")
-    if not l_0_57 then
-      local l_0_58, l_0_59 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\")
-      if l_0_55 == l_0_58 and l_0_56 == l_0_59 then
+  local l_0_56, l_0_57 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\")
+  if l_0_56 ~= nil and l_0_57 ~= nil then
+    local l_0_58 = l_0_0(l_0_17, ".exe") or l_0_0(l_0_17, ".dll") or l_0_0(l_0_17, ".sys") or l_0_0(l_0_17, ".scr") or l_0_0(l_0_17, ".ocx") or l_0_0(l_0_17, ".cpl") or l_0_0(l_0_17, ".ps1") or l_0_0(l_0_17, ".psm1") or l_0_0(l_0_17, ".vbs") or l_0_0(l_0_17, ".vbe") or l_0_0(l_0_17, ".js") or l_0_0(l_0_17, ".jse") or l_0_0(l_0_17, ".cjs") or l_0_0(l_0_17, ".mjs") or l_0_0(l_0_17, ".node") or l_0_0(l_0_17, ".hta") or l_0_0(l_0_17, ".bat") or l_0_0(l_0_17, ".cmd") or l_0_0(l_0_17, ".jar") or l_0_0(l_0_17, ".lnk") or l_0_0(l_0_17, ".scf") or l_0_0(l_0_17, ".url") or l_0_0(l_0_17, ".chm") or l_0_0(l_0_17, ".iso") or l_0_0(l_0_17, ".img") or l_0_0(l_0_17, ".vhd") or l_0_0(l_0_17, ".vhdx") or l_0_0(l_0_17, ".msi") or l_0_0(l_0_17, ".msix") or l_0_0(l_0_17, ".appx") or l_0_0(l_0_17, ".mptest")
+    if not l_0_58 then
+      local l_0_59, l_0_60 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\")
+      if l_0_56 == l_0_59 and l_0_57 == l_0_60 then
         return 1
       end
     end
@@ -338,26 +342,26 @@ if l_0_20 == "chrome.exe" then
   if l_0_0(l_0_21, "\\google\\chrome\\application") and string.find(l_0_12, "microsoft\\cryptneturlcache\\", 1, true) ~= nil then
     return 1
   end
-  local l_0_60, l_0_61 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\google\\chrome\\user data")
-  if l_0_61 ~= nil and l_0_60 ~= nil then
-    local l_0_62 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\google\\chrome\\application")
-    if l_0_60 == l_0_62 then
+  local l_0_61, l_0_62 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\google\\chrome\\user data")
+  if l_0_62 ~= nil and l_0_61 ~= nil then
+    local l_0_63 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\google\\chrome\\application")
+    if l_0_61 == l_0_63 then
       return 1
     end
   end
 end
 if l_0_8 == skip.SCANREASON_ONOPEN and l_0_20 == "electron.exe" then
-  local l_0_63, l_0_64 = l_0_21:match("^\\device\\harddiskvolume(%d+)\\users\\([^\\]+)\\.+\\node_modules\\electron\\dist$")
-  local l_0_65, l_0_66, l_0_67 = l_0_12:match("^\\device\\harddiskvolume(%d+)\\users\\([^\\]+)\\appdata\\local\\temp\\(.*)$")
-  if l_0_63 ~= nil and l_0_63 == l_0_65 and l_0_64 == l_0_66 and string.find("\\" .. l_0_67 .. "\\", "\\node_modules\\", 1, true) ~= nil then
+  local l_0_64, l_0_65 = l_0_21:match("^\\device\\harddiskvolume(%d+)\\users\\([^\\]+)\\.+\\node_modules\\electron\\dist$")
+  local l_0_66, l_0_67, l_0_68 = l_0_12:match("^\\device\\harddiskvolume(%d+)\\users\\([^\\]+)\\appdata\\local\\temp\\(.*)$")
+  if l_0_64 ~= nil and l_0_64 == l_0_66 and l_0_65 == l_0_67 and string.find("\\" .. l_0_68 .. "\\", "\\node_modules\\", 1, true) ~= nil then
     return 1
   end
 end
 if l_0_20 == "doubao.exe" then
-  local l_0_68, l_0_69 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\doubao\\user data")
-  if l_0_69 ~= nil and l_0_68 ~= nil then
-    local l_0_70 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\doubao\\application")
-    if l_0_68 == l_0_70 then
+  local l_0_69, l_0_70 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\doubao\\user data")
+  if l_0_70 ~= nil and l_0_69 ~= nil then
+    local l_0_71 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\doubao\\application")
+    if l_0_69 == l_0_71 then
       return 1
     end
   end
@@ -366,88 +370,88 @@ if l_0_20 == "msedge.exe" or l_0_20 == "msedgewebview2.exe" then
   if l_0_0(l_0_21, "\\application") and string.find(l_0_12, "microsoft\\cryptneturlcache\\", 1, true) ~= nil then
     return 1
   end
-  local l_0_71, l_0_72, l_0_73 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\edge([^\\]*)\\user data")
-  local l_0_74, l_0_75, l_0_76 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\edge([^\\]*)\\application")
-  if l_0_72 ~= nil and l_0_71 ~= nil and l_0_71 == l_0_74 and l_0_72 == l_0_75 and l_0_73 == l_0_76 then
+  local l_0_72, l_0_73, l_0_74 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\edge([^\\]*)\\user data")
+  local l_0_75, l_0_76, l_0_77 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\edge([^\\]*)\\application")
+  if l_0_73 ~= nil and l_0_72 ~= nil and l_0_72 == l_0_75 and l_0_73 == l_0_76 and l_0_74 == l_0_77 then
     return 1
   end
-  l_0_71, l_0_72, l_0_73 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\edge([^\\]*)\\application")
-  if l_0_72 ~= nil and l_0_71 ~= nil and l_0_71 == l_0_74 and l_0_72 == l_0_75 and l_0_73 == l_0_76 then
+  l_0_72, l_0_73, l_0_74 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\edge([^\\]*)\\application")
+  if l_0_73 ~= nil and l_0_72 ~= nil and l_0_72 == l_0_75 and l_0_73 == l_0_76 and l_0_74 == l_0_77 then
     return 1
   end
-  l_0_71, l_0_72 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
-  if l_0_72 ~= nil and l_0_71 ~= nil and l_0_71 == l_0_74 and l_0_72 == l_0_75 and l_0_76 ~= nil then
+  l_0_72, l_0_73 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
+  if l_0_73 ~= nil and l_0_72 ~= nil and l_0_72 == l_0_75 and l_0_73 == l_0_76 and l_0_77 ~= nil then
     return 1
   end
-  l_0_71, l_0_72 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages")
-  if l_0_72 ~= nil and l_0_71 ~= nil and l_0_71 == l_0_74 and l_0_72 == l_0_75 and l_0_76 ~= nil then
+  l_0_72, l_0_73 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages")
+  if l_0_73 ~= nil and l_0_72 ~= nil and l_0_72 == l_0_75 and l_0_73 == l_0_76 and l_0_77 ~= nil then
     return 1
   end
-  l_0_71 = l_0_12:match("^\\device\\harddiskvolume(.*)\\windows\\fonts")
-  if l_0_71 ~= nil and l_0_71 == l_0_74 and l_0_75 ~= nil and l_0_76 ~= nil then
+  l_0_72 = l_0_12:match("^\\device\\harddiskvolume(.*)\\windows\\fonts")
+  if l_0_72 ~= nil and l_0_72 == l_0_75 and l_0_76 ~= nil and l_0_77 ~= nil then
     return 1
   end
 end
 if l_0_20 == "onedrive.exe" or l_0_20 == "filecoauth.exe" or l_0_20 == "onedrivesetup.exe" or l_0_20 == "onedrivefilelauncher.exe" or l_0_20 == "onedrivestandaloneupdater.exe" then
-  local l_0_77, l_0_78 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\onedrive")
-  if l_0_77 ~= nil and l_0_78 ~= nil then
-    local l_0_79, l_0_80 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\onedrive")
-    if l_0_79 == l_0_77 and l_0_80 == l_0_78 and not l_0_0(l_0_17, ".dll") then
+  local l_0_78, l_0_79 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\onedrive")
+  if l_0_78 ~= nil and l_0_79 ~= nil then
+    local l_0_80, l_0_81 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\onedrive")
+    if l_0_80 == l_0_78 and l_0_81 == l_0_79 and not l_0_0(l_0_17, ".dll") then
       return 1
     end
   end
 end
 if l_0_20 == "nuget.exe" then
-  local l_0_81, l_0_82 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.nuget\\packages")
-  if l_0_81 ~= nil and l_0_82 ~= nil then
+  local l_0_82, l_0_83 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.nuget\\packages")
+  if l_0_82 ~= nil and l_0_83 ~= nil then
     return 1
   end
 end
 if l_0_20 == "vlc-cache-gen.exe" then
-  local l_0_83, l_0_84 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files([^\\]*)\\videolan\\vlc")
-  local l_0_85, l_0_86 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files([^\\]*)\\videolan\\vlc")
-  if l_0_83 ~= nil and l_0_83 == l_0_85 and l_0_84 == l_0_86 and (l_0_84 == "" or l_0_84 == " (x86)" or l_0_84 == " (arm)") then
+  local l_0_84, l_0_85 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files([^\\]*)\\videolan\\vlc")
+  local l_0_86, l_0_87 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files([^\\]*)\\videolan\\vlc")
+  if l_0_84 ~= nil and l_0_84 == l_0_86 and l_0_85 == l_0_87 and (l_0_85 == "" or l_0_85 == " (x86)" or l_0_85 == " (arm)") then
     return 1
   end
 end
 if l_0_20 == "installer.exe" then
-  local l_0_87, l_0_88 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\roaming\\zoom")
-  if l_0_87 ~= nil and l_0_88 ~= nil then
-    local l_0_89, l_0_90 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
-    if l_0_87 == l_0_89 and l_0_88 == l_0_90 then
+  local l_0_88, l_0_89 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\roaming\\zoom")
+  if l_0_88 ~= nil and l_0_89 ~= nil then
+    local l_0_90, l_0_91 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
+    if l_0_88 == l_0_90 and l_0_89 == l_0_91 then
       return 1
     end
   end
 end
 if string.sub(l_0_20, 1, 5) == "gimp-" and l_0_0(l_0_20, "-setup.tmp") then
-  local l_0_91 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\gimp 2")
-  if l_0_91 ~= nil then
-    return 1
-  end
-end
-if string.sub(l_0_20, 1, 11) == "postgresql-" and l_0_0(l_0_20, "-windows-x64.exe") then
-  local l_0_92 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\postgresql\\18\\")
+  local l_0_92 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\gimp 2")
   if l_0_92 ~= nil then
     return 1
   end
 end
+if string.sub(l_0_20, 1, 11) == "postgresql-" and l_0_0(l_0_20, "-windows-x64.exe") then
+  local l_0_93 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\postgresql\\18\\")
+  if l_0_93 ~= nil then
+    return 1
+  end
+end
 if (l_0_20 == "setup.exe" or l_0_20 == "un_a.exe") and l_0_8 == skip.SCANREASON_ONOPEN then
-  local l_0_93, l_0_94 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
-  if l_0_93 ~= nil and l_0_94 ~= nil then
-    local l_0_95, l_0_96 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
-    if l_0_93 == l_0_95 and l_0_94 == l_0_96 and (not l_0_0(l_0_17, ".dll") or l_0_12 ~= l_0_21) then
+  local l_0_94, l_0_95 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
+  if l_0_94 ~= nil and l_0_95 ~= nil then
+    local l_0_96, l_0_97 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
+    if l_0_94 == l_0_96 and l_0_95 == l_0_97 and (not l_0_0(l_0_17, ".dll") or l_0_12 ~= l_0_21) then
       return 1
     end
   else
-    if l_0_93 == nil then
-      l_0_93 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\mozilla ")
+    if l_0_94 == nil then
+      l_0_94 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\mozilla ")
     end
-    if l_0_93 == nil then
-      l_0_93 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\mozilla ")
+    if l_0_94 == nil then
+      l_0_94 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\mozilla ")
     end
-    if l_0_93 ~= nil then
-      local l_0_97, l_0_98 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
-      if l_0_93 == l_0_97 and l_0_98 ~= nil and (not l_0_0(l_0_17, ".dll") or l_0_12 ~= l_0_21) then
+    if l_0_94 ~= nil then
+      local l_0_98, l_0_99 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
+      if l_0_94 == l_0_98 and l_0_99 ~= nil and (not l_0_0(l_0_17, ".dll") or l_0_12 ~= l_0_21) then
         return 1
       end
     end
@@ -471,25 +475,25 @@ if l_0_11(l_0_20, l_0_21) == true then
   end
 end
 if l_0_20 == "officeclicktorun.exe" then
-  local l_0_99 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\common files\\microsoft shared\\clicktorun")
-  if l_0_99 == nil then
-    l_0_99 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\common files\\microsoft shared\\clicktorun")
+  local l_0_100 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\common files\\microsoft shared\\clicktorun")
+  if l_0_100 == nil then
+    l_0_100 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\common files\\microsoft shared\\clicktorun")
   end
-  if l_0_99 ~= nil then
-    local l_0_100 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\common files\\microsoft shared\\clicktorun\\updates")
-    if l_0_100 == nil then
-      l_0_100 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\common files\\microsoft shared\\clicktorun\\updates")
+  if l_0_100 ~= nil then
+    local l_0_101 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\common files\\microsoft shared\\clicktorun\\updates")
+    if l_0_101 == nil then
+      l_0_101 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\common files\\microsoft shared\\clicktorun\\updates")
     end
-    if l_0_100 == nil then
-      l_0_100 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\microsoft\\clicktorun")
+    if l_0_101 == nil then
+      l_0_101 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\microsoft\\clicktorun")
     end
-    if l_0_100 == nil then
-      l_0_100 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\microsoft office")
+    if l_0_101 == nil then
+      l_0_101 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\microsoft office")
     end
-    if l_0_100 == nil then
-      l_0_100 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\microsoft office")
+    if l_0_101 == nil then
+      l_0_101 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files %(x86%)\\microsoft office")
     end
-    if l_0_100 == l_0_99 then
+    if l_0_101 == l_0_100 then
       return 1
     end
   end
@@ -498,21 +502,21 @@ if l_0_0(l_0_17, ".pf") then
   if l_0_13 == 4 then
     return 1
   end
-  local l_0_101 = l_0_12:match("^\\device\\harddiskvolume(.*)\\windows\\prefetch")
-  if l_0_101 ~= nil then
+  local l_0_102 = l_0_12:match("^\\device\\harddiskvolume(.*)\\windows\\prefetch")
+  if l_0_102 ~= nil then
     if l_0_1(l_0_17, l_0_20) then
       return 1
     end
-    local l_0_102 = l_0_21:match("^\\device\\harddiskvolume(.*)\\windows")
-    if l_0_102 ~= nil then
+    local l_0_103 = l_0_21:match("^\\device\\harddiskvolume(.*)\\windows")
+    if l_0_103 ~= nil then
       return 1
     end
   end
 end
 if l_0_0(l_0_17, ".log") or l_0_0(l_0_17, ".log1") or l_0_0(l_0_17, ".log2") or l_0_0(l_0_17, ".cat") or l_0_0(l_0_17, ".sqm") or l_0_0(l_0_17, ".etl") or l_0_0(l_0_17, ".db") or l_0_0(l_0_17, ".db3") or l_0_0(l_0_17, ".db-wal") or l_0_0(l_0_17, ".db3-wal") or l_0_0(l_0_17, ".db-journal") or l_0_0(l_0_17, ".db3-journal") or l_0_0(l_0_17, ".bin") or l_0_0(l_0_17, ".dat") or l_0_0(l_0_17, ".dmp") or l_0_0(l_0_17, ".data") or l_0_0(l_0_17, ".mui") or l_0_0(l_0_17, ".edb") or l_0_0(l_0_17, ".chk") or l_0_0(l_0_17, ".ini") or l_0_0(l_0_17, ".evtx") or l_0_0(l_0_17, ".manifest") or l_0_0(l_0_17, ".hve") or l_0_0(l_0_17, ".tmp.xml") or l_0_0(l_0_17, ".tmp.werinternalmetadata.xml") or l_0_0(l_0_17, ".hdmp") or l_0_0(l_0_17, ".dmp") or l_0_0(l_0_17, ".wer") or l_0_0(l_0_17, ".sdb") or l_0_0(l_0_17, ".tmp.appcompat.txt") then
   if l_0_13 == 4 then
-    local l_0_103 = skip.get_contextdata(39)
-    if not l_0_103 or l_0_103 == "" then
+    local l_0_104 = skip.get_contextdata(39)
+    if not l_0_104 or l_0_104 == "" then
       return 1
     end
   end
@@ -522,23 +526,23 @@ if l_0_0(l_0_17, ".log") or l_0_0(l_0_17, ".log1") or l_0_0(l_0_17, ".log2") or 
   if (l_0_20 == "processhacker.exe" or l_0_20 == "powershell.exe" or l_0_20 == "powershell_ise.exe" or l_0_20 == "dllhost.exe" or l_0_20 == "rundll32.exe") and l_0_0(l_0_17, ".dmp") then
     return 0
   end
-  local l_0_104 = l_0_21:match("^\\device\\harddiskvolume(.*)\\windows\\system32")
-  if l_0_104 == nil then
-    l_0_104 = l_0_21:match("^\\\\%?\\volume{%x%x%x%x%x%x%x%x%-%x%x%x%x%-%x%x%x%x%-%x%x%x%x%-%x%x%x%x%x%x%x%x%x%x%x%x}\\windows\\system32")
+  local l_0_105 = l_0_21:match("^\\device\\harddiskvolume(.*)\\windows\\system32")
+  if l_0_105 == nil then
+    l_0_105 = l_0_21:match("^\\\\%?\\volume{%x%x%x%x%x%x%x%x%-%x%x%x%x%-%x%x%x%x%-%x%x%x%x%-%x%x%x%x%x%x%x%x%x%x%x%x}\\windows\\system32")
   end
-  if l_0_104 ~= nil then
+  if l_0_105 ~= nil then
     return 1
   end
 end
 if l_0_20 == "firefox.exe" then
-  local l_0_105, l_0_106, l_0_107 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\([^\\]*)\\mozilla\\firefox")
-  if l_0_105 ~= nil and l_0_106 ~= nil and l_0_107 ~= nil then
+  local l_0_106, l_0_107, l_0_108 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\([^\\]*)\\mozilla\\firefox")
+  if l_0_106 ~= nil and l_0_107 ~= nil and l_0_108 ~= nil then
     return 1
   end
-  l_0_105 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\mozilla firefox")
-  if l_0_105 ~= nil then
-    l_0_105 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\mozilla firefox")
-    if l_0_105 ~= nil then
+  l_0_106 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\mozilla firefox")
+  if l_0_106 ~= nil then
+    l_0_106 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\mozilla firefox")
+    if l_0_106 ~= nil then
       return 1
     end
     if l_0_0(l_0_17, ".mui") or l_0_0(l_0_17, ".ttf") or l_0_0(l_0_17, ".icm") or l_0_0(l_0_17, ".db") or l_0_0(l_0_17, ".bin") then
@@ -546,31 +550,31 @@ if l_0_20 == "firefox.exe" then
     end
   end
 end
-local l_0_108 = string.find(l_0_20, ".", 1, true)
-if l_0_108 == nil and (l_0_20 == "cp" or l_0_20 == "dash" or l_0_20 == "node" or l_0_20 == "npm" or l_0_20 == "grep" or l_0_20 == "cat" or l_0_20 == "dpkg" or l_0_20 == "dpkg-query" or l_0_20 == "sudo" or l_0_20 == "apt" or l_0_20 == "store" or l_0_20 == "apt-extracttemplates" or l_0_20 == "perl" or l_0_20 == "systemd-hwdb" or l_0_20 == "ldconfig" or l_0_20 == "update-alternatives") then
-  local l_0_110 = (l_0_20 == "node" or l_0_20 == "npm") and l_0_2(l_0_17)
-  if not l_0_110 then
-    local l_0_111, l_0_112, l_0_113 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\([^\\]*)\\localstate\\rootfs")
-    if l_0_111 ~= nil and l_0_112 ~= nil and l_0_113 ~= nil then
-      local l_0_114, l_0_115, l_0_116 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\([^\\]*)\\localstate\\rootfs\\usr\\bin")
-      if l_0_116 == nil then
-        l_0_114, l_0_115, l_0_116 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\([^\\]*)\\localstate\\rootfs\\bin")
+local l_0_109 = string.find(l_0_20, ".", 1, true)
+if l_0_109 == nil and (l_0_20 == "cp" or l_0_20 == "dash" or l_0_20 == "node" or l_0_20 == "npm" or l_0_20 == "grep" or l_0_20 == "cat" or l_0_20 == "dpkg" or l_0_20 == "dpkg-query" or l_0_20 == "sudo" or l_0_20 == "apt" or l_0_20 == "store" or l_0_20 == "apt-extracttemplates" or l_0_20 == "perl" or l_0_20 == "systemd-hwdb" or l_0_20 == "ldconfig" or l_0_20 == "update-alternatives") then
+  local l_0_111 = (l_0_20 == "node" or l_0_20 == "npm") and l_0_2(l_0_17)
+  if not l_0_111 then
+    local l_0_112, l_0_113, l_0_114 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\([^\\]*)\\localstate\\rootfs")
+    if l_0_112 ~= nil and l_0_113 ~= nil and l_0_114 ~= nil then
+      local l_0_115, l_0_116, l_0_117 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\([^\\]*)\\localstate\\rootfs\\usr\\bin")
+      if l_0_117 == nil then
+        l_0_115, l_0_116, l_0_117 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\([^\\]*)\\localstate\\rootfs\\bin")
       end
-      if l_0_111 == l_0_114 and l_0_112 == l_0_115 and l_0_113 == l_0_116 then
+      if l_0_112 == l_0_115 and l_0_113 == l_0_116 and l_0_114 == l_0_117 then
         return 1
       end
     end
   end
 end
 if l_0_20 == "firefox.exe" or l_0_20 == "gimp-2.8.exe" or l_0_20 == "soffice.bin" or l_0_20 == "chrome.exe" then
-  local l_0_117, l_0_118 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\ul\\pcmark 10\\chops\\dlc\\([^\\]*)\\")
-  if l_0_117 ~= nil and l_0_118 ~= nil then
-    local l_0_119, l_0_120 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\ul\\pcmark 10\\chops\\dlc\\([^\\]*)\\")
-    if l_0_117 == l_0_119 or l_0_118 == l_0_120 then
+  local l_0_118, l_0_119 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\ul\\pcmark 10\\chops\\dlc\\([^\\]*)\\")
+  if l_0_118 ~= nil and l_0_119 ~= nil then
+    local l_0_120, l_0_121 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\ul\\pcmark 10\\chops\\dlc\\([^\\]*)\\")
+    if l_0_118 == l_0_120 or l_0_119 == l_0_121 then
       return 1
     end
-    l_0_119 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\ul\\pcmark 10\\tmp")
-    if l_0_119 == l_0_117 then
+    l_0_120 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\ul\\pcmark 10\\tmp")
+    if l_0_120 == l_0_118 then
       return 1
     end
   end
@@ -590,76 +594,76 @@ if l_0_20 == "devenv.exe" and l_0_7(l_0_21) then
   return 1
 end
 if l_0_20 == "rustup.exe" then
-  local l_0_121, l_0_122 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.cargo\\bin")
-  if l_0_121 ~= nil and l_0_122 ~= nil then
-    local l_0_123, l_0_124 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.rustup\\")
-    if l_0_123 == l_0_121 and l_0_124 == l_0_122 then
+  local l_0_122, l_0_123 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.cargo\\bin")
+  if l_0_122 ~= nil and l_0_123 ~= nil then
+    local l_0_124, l_0_125 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.rustup\\")
+    if l_0_124 == l_0_122 and l_0_125 == l_0_123 then
       return 1
     end
   end
 end
 if l_0_20 == "teams.exe" then
-  local l_0_125, l_0_126 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\teams")
-  if l_0_125 ~= nil and l_0_126 ~= nil then
-    local l_0_127, l_0_128 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\roaming\\microsoft\\teams")
-    if l_0_127 == l_0_125 and l_0_128 == l_0_126 then
+  local l_0_126, l_0_127 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\teams")
+  if l_0_126 ~= nil and l_0_127 ~= nil then
+    local l_0_128, l_0_129 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\roaming\\microsoft\\teams")
+    if l_0_128 == l_0_126 and l_0_129 == l_0_127 then
       return 1
     end
-    local l_0_129, l_0_130 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\teams")
-    if l_0_129 == l_0_125 and l_0_130 == l_0_126 then
+    local l_0_130, l_0_131 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\microsoft\\teams")
+    if l_0_130 == l_0_126 and l_0_131 == l_0_127 then
       return 1
     end
   end
 end
 if l_0_20 == "dllhost.exe" and l_0_0(l_0_21, "\\windows\\system32") then
-  local l_0_131, l_0_132 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\microsoftwindows.client.cbs_cw5n1h2txyewy\\appdata\\cachestorage")
-  if l_0_131 ~= nil and l_0_132 ~= nil then
+  local l_0_132, l_0_133 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\microsoftwindows.client.cbs_cw5n1h2txyewy\\appdata\\cachestorage")
+  if l_0_132 ~= nil and l_0_133 ~= nil then
     return 1
   end
-  l_0_131, l_0_132 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\microsoftwindows.client_cw5n1h2txyewy\\appdata\\cachestorage")
-  if l_0_131 ~= nil and l_0_132 ~= nil then
+  l_0_132, l_0_133 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\microsoftwindows.client_cw5n1h2txyewy\\appdata\\cachestorage")
+  if l_0_132 ~= nil and l_0_133 ~= nil then
     return 1
   end
 end
 if l_0_20 == "notepad.exe" then
-  local l_0_133, l_0_134 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\windowsapps\\microsoft.windowsnotepad_([^\\]*)__8wekyb3d8bbwe\\notepad\\notepad.exe$")
-  if l_0_133 ~= nil then
-    local l_0_135, l_0_136 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\microsoft.windowsnotepad_8wekyb3d8bbwe\\localstate\\tabstate\\")
-    if l_0_135 == l_0_133 and l_0_136 ~= nil then
+  local l_0_134, l_0_135 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\windowsapps\\microsoft.windowsnotepad_([^\\]*)__8wekyb3d8bbwe\\notepad\\notepad.exe$")
+  if l_0_134 ~= nil then
+    local l_0_136, l_0_137 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\packages\\microsoft.windowsnotepad_8wekyb3d8bbwe\\localstate\\tabstate\\")
+    if l_0_136 == l_0_134 and l_0_137 ~= nil then
       return 1
     end
-    local l_0_137, l_0_138 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\windowsapps\\microsoft.windowsnotepad_([^\\]*)__8wekyb3d8bbwe\\notepadxamlui\\")
-    if l_0_137 == l_0_133 and l_0_138 == l_0_134 then
+    local l_0_138, l_0_139 = l_0_12:match("^\\device\\harddiskvolume(.*)\\program files\\windowsapps\\microsoft.windowsnotepad_([^\\]*)__8wekyb3d8bbwe\\notepadxamlui\\")
+    if l_0_138 == l_0_134 and l_0_139 == l_0_135 then
       return 1
     end
   end
 end
 if (l_0_20 == "_conda.exe" or l_0_20 == "python.exe" or l_0_20 == "pythonw.exe") and not l_0_3(l_0_17) and not l_0_39 then
-  local l_0_139, l_0_140 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\miniconda%d")
-  if l_0_139 ~= nil and l_0_140 ~= nil then
-    local l_0_141, l_0_142 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\miniconda%d\\")
-    if l_0_141 == l_0_139 and l_0_142 == l_0_140 then
+  local l_0_140, l_0_141 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\miniconda%d")
+  if l_0_140 ~= nil and l_0_141 ~= nil then
+    local l_0_142, l_0_143 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\miniconda%d\\")
+    if l_0_142 == l_0_140 and l_0_143 == l_0_141 then
       return 1
     end
   end
-  l_0_139, l_0_140 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\anaconda%d")
-  if l_0_139 ~= nil and l_0_140 ~= nil then
-    local l_0_143, l_0_144 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\anaconda%d\\")
-    if l_0_143 == l_0_139 and l_0_144 == l_0_140 then
+  l_0_140, l_0_141 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\anaconda%d")
+  if l_0_140 ~= nil and l_0_141 ~= nil then
+    local l_0_144, l_0_145 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\anaconda%d\\")
+    if l_0_144 == l_0_140 and l_0_145 == l_0_141 then
       return 1
     end
   end
-  l_0_139 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\miniconda%d")
-  if l_0_139 ~= nil then
-    local l_0_145 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\miniconda%d")
-    if l_0_145 == l_0_139 then
+  l_0_140 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\miniconda%d")
+  if l_0_140 ~= nil then
+    local l_0_146 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\miniconda%d")
+    if l_0_146 == l_0_140 then
       return 1
     end
   end
-  l_0_139 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\anaconda%d")
-  if l_0_139 ~= nil then
-    local l_0_146 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\anaconda%d")
-    if l_0_146 == l_0_139 then
+  l_0_140 = l_0_21:match("^\\device\\harddiskvolume(.*)\\programdata\\anaconda%d")
+  if l_0_140 ~= nil then
+    local l_0_147 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata\\anaconda%d")
+    if l_0_147 == l_0_140 then
       return 1
     end
   end
@@ -674,63 +678,63 @@ if (l_0_20 == "postgres.exe" or l_0_20 == "postgresinstanceagentrunnerhost.exe")
   return 1
 end
 if l_0_20 == "javaw.exe" or l_0_20 == "java.exe" or l_0_20 == "javac.exe" then
-  local l_0_147, l_0_148, l_0_149 = l_0_21:match("^\\device\\harddiskvolume(.*)\\(.*)\\java\\jdk([^\\]*)\\bin")
-  if l_0_147 ~= nil and l_0_148 ~= nil and l_0_149 ~= nil then
-    local l_0_150, l_0_151 = l_0_12:match("^\\device\\harddiskvolume(.*)\\(.*)\\eclipse\\%d+.%d+\\")
-    if l_0_150 == l_0_147 and l_0_151 == l_0_148 then
+  local l_0_148, l_0_149, l_0_150 = l_0_21:match("^\\device\\harddiskvolume(.*)\\(.*)\\java\\jdk([^\\]*)\\bin")
+  if l_0_148 ~= nil and l_0_149 ~= nil and l_0_150 ~= nil then
+    local l_0_151, l_0_152 = l_0_12:match("^\\device\\harddiskvolume(.*)\\(.*)\\eclipse\\%d+.%d+\\")
+    if l_0_151 == l_0_148 and l_0_152 == l_0_149 then
       return 1
     end
-    local l_0_152, l_0_153 = l_0_12:match("^\\device\\harddiskvolume(.*)\\(.*)\\java\\gwdlso\\")
-    if l_0_152 == l_0_147 and l_0_153 == l_0_148 then
+    local l_0_153, l_0_154 = l_0_12:match("^\\device\\harddiskvolume(.*)\\(.*)\\java\\gwdlso\\")
+    if l_0_153 == l_0_148 and l_0_154 == l_0_149 then
       return 1
     end
   end
 end
 if l_0_20 == "svchost.exe" or l_0_20 == "lsass.exe" or l_0_20 == "services.exe" or l_0_20 == "taskhostw.exe" then
-  local l_0_154 = l_0_21:match("^\\\\%?\\volume(.*)\\windows\\system32")
-  if l_0_154 ~= nil then
-    local l_0_155 = l_0_12:match("^\\device\\vhdharddisk(.*)\\windows")
-    if l_0_155 == l_0_154 then
+  local l_0_155 = l_0_21:match("^\\\\%?\\volume(.*)\\windows\\system32")
+  if l_0_155 ~= nil then
+    local l_0_156 = l_0_12:match("^\\device\\vhdharddisk(.*)\\windows")
+    if l_0_156 == l_0_155 then
       return 1
     end
-    local l_0_156 = l_0_12:match("^\\device\\vhdharddisk(.*)\\programdata")
-    if l_0_156 == l_0_154 then
+    local l_0_157 = l_0_12:match("^\\device\\vhdharddisk(.*)\\programdata")
+    if l_0_157 == l_0_155 then
       return 1
     end
-    local l_0_157 = l_0_12:match("^\\device\\harddiskvolume(.*)\\windows")
-    if l_0_157 ~= nil then
-      return 1
-    end
-    local l_0_158 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata")
+    local l_0_158 = l_0_12:match("^\\device\\harddiskvolume(.*)\\windows")
     if l_0_158 ~= nil then
+      return 1
+    end
+    local l_0_159 = l_0_12:match("^\\device\\harddiskvolume(.*)\\programdata")
+    if l_0_159 ~= nil then
       return 1
     end
   end
 end
 if l_0_20 == "fusion360.exe" then
-  local l_0_159, l_0_160 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\autodesk\\webdeploy\\production")
-  if l_0_159 ~= nil and l_0_160 ~= nil then
-    local l_0_161, l_0_162 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\autodesk\\webdeploy\\production\\")
-    if l_0_161 == l_0_159 and l_0_162 == l_0_160 then
+  local l_0_160, l_0_161 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\autodesk\\webdeploy\\production")
+  if l_0_160 ~= nil and l_0_161 ~= nil then
+    local l_0_162, l_0_163 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\autodesk\\webdeploy\\production\\")
+    if l_0_162 == l_0_160 and l_0_163 == l_0_161 then
       return 1
     end
-    l_0_161, l_0_162 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\fusionstreamer\\")
-    if l_0_161 == l_0_159 and l_0_162 == l_0_160 then
+    l_0_162, l_0_163 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\fusionstreamer\\")
+    if l_0_162 == l_0_160 and l_0_163 == l_0_161 then
       return 1
     end
   end
 end
 if l_0_20 == "node.exe" and not l_0_2(l_0_17) then
-  local l_0_163 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\")
-  if l_0_163 == nil then
-    l_0_163 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files(x86)\\")
+  local l_0_164 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\")
+  if l_0_164 == nil then
+    l_0_164 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files(x86)\\")
   end
-  if l_0_163 ~= nil then
+  if l_0_164 ~= nil then
     return 1
   end
 end
 
-local function l_0_164()
+local function l_0_165()
   if l_0_8 ~= skip.SCANREASON_ONOPEN and l_0_8 ~= skip.SCANREASON_ONMODIFIEDHANDLECLOSE or skip.get_contextdata(skip.CONTEXT_DATA_OPEN_CREATEPROCESS_HINT) or l_0_8 == skip.SCANREASON_ONMODIFIEDHANDLECLOSE and skip.IsHipsRuleEnabled("56a863a9-875e-4185-98a7-b882c64b5ce5") then
     return false
   end
@@ -859,73 +863,73 @@ local function l_0_164()
   return false
 end
 
-if versioning.IsSampled(5000, false, false, true) and l_0_164() then
+if versioning.IsSampled(10000, false, false, true) and l_0_165() then
   return 1
 end
 if l_0_20 == "irsetup.exe" and l_0_17 == "ultraedit setup log.txt" then
-  local l_0_165, l_0_166, l_0_167 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\([^\\]*)")
-  if l_0_165 ~= nil and l_0_166 ~= nil and l_0_167 ~= nil then
-    local l_0_168, l_0_169 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
-    if l_0_168 == l_0_165 and l_0_169 == l_0_166 then
+  local l_0_166, l_0_167, l_0_168 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\([^\\]*)")
+  if l_0_166 ~= nil and l_0_167 ~= nil and l_0_168 ~= nil then
+    local l_0_169, l_0_170 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp")
+    if l_0_169 == l_0_166 and l_0_170 == l_0_167 then
       return 1
     end
   end
 end
 if l_0_17 == "update.log" and (l_0_20 == "blackdesertlauncher.exe" or l_0_20 == "blackdesertpatcher32.pae") then
-  local l_0_170 = l_0_21:match("^\\device\\harddiskvolume(.*)\\pearlabyss\\blackdesert")
-  if l_0_170 ~= nil then
-    local l_0_171 = l_0_12:match("^\\device\\harddiskvolume(.*)\\pearlabyss\\blackdesert")
-    if l_0_171 == l_0_170 then
+  local l_0_171 = l_0_21:match("^\\device\\harddiskvolume(.*)\\pearlabyss\\blackdesert")
+  if l_0_171 ~= nil then
+    local l_0_172 = l_0_12:match("^\\device\\harddiskvolume(.*)\\pearlabyss\\blackdesert")
+    if l_0_172 == l_0_171 then
       return 1
     end
   end
 end
 if l_0_20 == "dismhost.exe" then
-  local l_0_172 = l_0_21:match("^\\device\\harddiskvolume(.*)\\$winreagent")
-  if l_0_172 ~= nil then
-    local l_0_173 = l_0_12:match("^\\device\\harddiskvolume(.*)\\$winreagent")
-    if l_0_173 == l_0_172 then
+  local l_0_173 = l_0_21:match("^\\device\\harddiskvolume(.*)\\$winreagent")
+  if l_0_173 ~= nil then
+    local l_0_174 = l_0_12:match("^\\device\\harddiskvolume(.*)\\$winreagent")
+    if l_0_174 == l_0_173 then
       return 1
     end
   end
 end
 if l_0_20 == "resharper.backend64c.exe" or l_0_20 == "ext-services64.exe" or l_0_20 == "jetbrains.platform.stackcapturer64c.exe" or l_0_20 == "jetbrains.dpa.protocol.backend.exe" then
-  local l_0_174, l_0_175, l_0_176 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\jetbrains\\([^\\]*)")
-  if l_0_174 == nil or l_0_175 == nil or l_0_176 == nil then
-    l_0_174, l_0_175, l_0_176 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\jetbrains\\([^\\]*)")
+  local l_0_175, l_0_176, l_0_177 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\jetbrains\\([^\\]*)")
+  if l_0_175 == nil or l_0_176 == nil or l_0_177 == nil then
+    l_0_175, l_0_176, l_0_177 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\temp\\jetbrains\\([^\\]*)")
   end
-  if l_0_174 ~= nil and l_0_175 ~= nil and l_0_176 ~= nil then
-    local l_0_177, l_0_178 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\jetbrains")
-    if l_0_177 == l_0_174 and l_0_178 == l_0_175 then
+  if l_0_175 ~= nil and l_0_176 ~= nil and l_0_177 ~= nil then
+    local l_0_178, l_0_179 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\jetbrains")
+    if l_0_178 == l_0_175 and l_0_179 == l_0_176 then
       return 1
     end
-    l_0_177, l_0_178 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\source")
-    if l_0_177 == l_0_174 and l_0_178 == l_0_175 then
+    l_0_178, l_0_179 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\source")
+    if l_0_178 == l_0_175 and l_0_179 == l_0_176 then
       return 1
     end
-    l_0_177, l_0_178 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.nuget")
-    if l_0_177 == l_0_174 and l_0_178 == l_0_175 then
+    l_0_178, l_0_179 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.nuget")
+    if l_0_178 == l_0_175 and l_0_179 == l_0_176 then
       return 1
     end
   end
 end
 if l_0_20 == "pycharm64.exe" then
-  local l_0_179, l_0_180, l_0_181 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\programs\\pycharm([^\\]*)\\bin")
-  if l_0_179 ~= nil and l_0_180 ~= nil and l_0_181 ~= nil then
-    local l_0_182, l_0_183 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\jetbrains")
-    if l_0_182 == l_0_179 and l_0_183 == l_0_180 then
+  local l_0_180, l_0_181, l_0_182 = l_0_21:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\programs\\pycharm([^\\]*)\\bin")
+  if l_0_180 ~= nil and l_0_181 ~= nil and l_0_182 ~= nil then
+    local l_0_183, l_0_184 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\appdata\\local\\jetbrains")
+    if l_0_183 == l_0_180 and l_0_184 == l_0_181 then
       return 1
     end
   end
 end
 if l_0_20 == "dotnet.exe" or l_0_20 == "vbcscompiler.exe" or l_0_20 == "csc.exe" or l_0_20 == "vbc.exe" or l_0_20 == "dotnet-format.exe" then
-  local l_0_184 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\dotnet\\")
-  if l_0_184 == nil then
-    l_0_184 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files(x86)\\dotnet\\")
+  local l_0_185 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files\\dotnet\\")
+  if l_0_185 == nil then
+    l_0_185 = l_0_21:match("^\\device\\harddiskvolume(.*)\\program files(x86)\\dotnet\\")
   end
-  if l_0_184 ~= nil then
-    local l_0_185, l_0_186 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.copilot")
-    if l_0_185 == l_0_184 and l_0_186 ~= nil then
+  if l_0_185 ~= nil then
+    local l_0_186, l_0_187 = l_0_12:match("^\\device\\harddiskvolume(.*)\\users\\([^\\]*)\\.copilot")
+    if l_0_186 == l_0_185 and l_0_187 ~= nil then
       return 1
     end
   end
