@@ -783,7 +783,8 @@
             "SkipDDVLastAccessTimeOnRead": true,
             "SkipDDVStorageWriteOperations": true,
             "SkipDDVUpdateTimeOnDataSet": true,
-            "SkipMultipleAppInvCollectionPerDay": true
+            "SkipMultipleAppInvCollectionPerDay": true,
+            "SkipRedisCacheForWindowsClientVersions": true
         }
     },
     "SVC_DeviceConfigV2": {

@@ -1047,6 +1047,7 @@
         "EnableRefactorForRetrievePurchasedServicePlans": true,
         "EnableRefactorUserServiceGetUsersApi": true,
         "EnableRefactoredLicenseRemoveNotifyFunc": true,
+        "EnableRefreshDelayByBatchSize_UX": true,
         "EnableRefreshRegionSubscriptionInformation": true,
         "EnableRegionPhysicalInfoScanner": true,
         "EnableRegionRelocation": true,

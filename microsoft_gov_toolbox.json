@@ -1442,9 +1442,11 @@
         "name": "PowerShell",
         "publisher": "Microsoft",
         "publisherType": "Microsoft",
-        "version": "7.7.0",
+        "version": "7.7.1",
         "versions": [
+            "7.7.1",
             "7.7.0",
+            "7.6.11",
             "7.6.10",
             "7.6.9",
             "7.6.8",
