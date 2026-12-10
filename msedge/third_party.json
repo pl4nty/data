@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9711386,
+    "size": 9713583,
     "file_count": 354
   },
   {
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 34736401,
-    "file_count": 4109
+    "size": 34800803,
+    "file_count": 4112
   },
   {
     "name": "boringssl",
@@ -86,7 +86,7 @@
   },
   {
     "name": "breakpad",
-    "size": 18032184,
+    "size": 18051919,
     "file_count": 1010
   },
   {
@@ -151,8 +151,8 @@
   },
   {
     "name": "dawn",
-    "size": 128518023,
-    "file_count": 19411
+    "size": 128544330,
+    "file_count": 19417
   },
   {
     "name": "dbus",
@@ -166,13 +166,13 @@
   },
   {
     "name": "devscripts",
-    "size": 65504,
+    "size": 65565,
     "file_count": 8
   },
   {
     "name": "devtools-frontend",
-    "size": 4887966,
-    "file_count": 51
+    "size": 8922174,
+    "file_count": 58
   },
   {
     "name": "dom_distiller_js",
@@ -206,8 +206,8 @@
   },
   {
     "name": "eigen3",
-    "size": 26056343,
-    "file_count": 2506
+    "size": 26425265,
+    "file_count": 2522
   },
   {
     "name": "entity_extraction",
@@ -241,7 +241,7 @@
   },
   {
     "name": "ffmpeg",
-    "size": 101818919,
+    "size": 101811021,
     "file_count": 11907
   },
   {
@@ -266,7 +266,7 @@
   },
   {
     "name": "fuzztest",
-    "size": 166716,
+    "size": 170366,
     "file_count": 8
   },
   {
@@ -276,8 +276,8 @@
   },
   {
     "name": "glslang",
-    "size": 47329570,
-    "file_count": 3947
+    "size": 47330469,
+    "file_count": 3949
   },
   {
     "name": "googletest",
@@ -291,7 +291,7 @@
   },
   {
     "name": "grpc",
-    "size": 31320420,
+    "size": 31320918,
     "file_count": 3480
   },
   {
@@ -316,7 +316,7 @@
   },
   {
     "name": "hunspell",
-    "size": 3929623,
+    "size": 3929846,
     "file_count": 87
   },
   {
@@ -326,7 +326,7 @@
   },
   {
     "name": "hyphenation-patterns",
-    "size": 3091486,
+    "size": 3091509,
     "file_count": 290
   },
   {
@@ -391,7 +391,7 @@
   },
   {
     "name": "lens_server_proto",
-    "size": 75618,
+    "size": 77017,
     "file_count": 47
   },
   {
@@ -401,8 +401,8 @@
   },
   {
     "name": "libc++",
-    "size": 12773165,
-    "file_count": 1832
+    "size": 12790634,
+    "file_count": 1831
   },
   {
     "name": "libc++abi",
@@ -436,8 +436,8 @@
   },
   {
     "name": "liblouis",
-    "size": 72616,
-    "file_count": 28
+    "size": 74583,
+    "file_count": 26
   },
   {
     "name": "libphonenumber",
@@ -486,12 +486,12 @@
   },
   {
     "name": "litert",
-    "size": 137668,
-    "file_count": 42
+    "size": 141088,
+    "file_count": 43
   },
   {
     "name": "llvm-build",
-    "size": 411016148,
+    "size": 411021268,
     "file_count": 387
   },
   {
@@ -521,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19633131,
+    "size": 19724267,
     "file_count": 19
   },
   {
@@ -536,7 +536,7 @@
   },
   {
     "name": "mutter",
-    "size": 28307085,
+    "size": 28308018,
     "file_count": 2149
   },
   {
@@ -571,7 +571,7 @@
   },
   {
     "name": "omnibox_proto",
-    "size": 90083,
+    "size": 93435,
     "file_count": 38
   },
   {
@@ -591,8 +591,8 @@
   },
   {
     "name": "openscreen",
-    "size": 1277131,
-    "file_count": 299
+    "size": 1073157,
+    "file_count": 280
   },
   {
     "name": "openxr",
@@ -606,7 +606,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4943510,
+    "size": 4950143,
     "file_count": 649
   },
   {
@@ -686,8 +686,8 @@
   },
   {
     "name": "skia",
-    "size": 3496258,
-    "file_count": 1218
+    "size": 3497243,
+    "file_count": 1219
   },
   {
     "name": "speech-dispatcher",
@@ -701,7 +701,7 @@
   },
   {
     "name": "spirv-headers",
-    "size": 568829,
+    "size": 569135,
     "file_count": 15
   },
   {
@@ -731,12 +731,12 @@
   },
   {
     "name": "tflite",
-    "size": 2005227,
-    "file_count": 569
+    "size": 2011783,
+    "file_count": 571
   },
   {
     "name": "tflite_support",
-    "size": 89373,
+    "size": 89273,
     "file_count": 65
   },
   {
@@ -761,7 +761,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 25233730,
+    "size": 25233996,
     "file_count": 55
   },
   {
@@ -771,12 +771,12 @@
   },
   {
     "name": "usb_ids",
-    "size": 733716,
+    "size": 734027,
     "file_count": 8
   },
   {
     "name": "vulkan-headers",
-    "size": 1551771,
+    "size": 1556152,
     "file_count": 24
   },
   {
@@ -786,12 +786,12 @@
   },
   {
     "name": "vulkan-utility-libraries",
-    "size": 2827940,
+    "size": 2833277,
     "file_count": 11
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8107109,
+    "size": 8118424,
     "file_count": 214
   },
   {
@@ -831,7 +831,7 @@
   },
   {
     "name": "win_build_output",
-    "size": 29263790,
+    "size": 29551596,
     "file_count": 623
   },
   {

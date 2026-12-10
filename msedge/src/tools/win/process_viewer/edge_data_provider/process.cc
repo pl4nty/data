@@ -8,6 +8,8 @@
 
 #include <srpapi.h>
 
+#include "base/files/file_path.h"
+#include "base/process/process_handle.h"
 #include "base/stl_util.h"
 #include "tools/win/process_viewer/edge_data_provider/ntdefs.h"
 
@@ -260,12 +262,7 @@ Process::Process(ULONG process_id,
   HANDLE handle = process_handle();
   if (handle) {
     // We assume this data doesn't change for the lifetime of the process.
-    wchar_t full_image_name[MAX_PATH];
-    DWORD full_image_name_length = std::size(full_image_name);
-    if (QueryFullProcessImageName(handle, 0, full_image_name,
-                                  &full_image_name_length)) {
-      full_image_name_ = full_image_name;
-    }
+    full_image_name_ = base::GetProcessExecutablePath(handle).value();
 
     enterprise_ids_ = GetProcessEnterpriseIds(handle);
   }
