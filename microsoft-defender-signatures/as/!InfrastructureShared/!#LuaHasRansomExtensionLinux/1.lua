@@ -17,6 +17,7 @@ if l_0_2 ~= "" then
   local l_0_3 = {
     ["._locked"] = true,
     [".akira"] = true,
+    [".akiranew"] = true,
     [".avos"] = true,
     [".avos2"] = true,
     [".avoslinux"] = true,

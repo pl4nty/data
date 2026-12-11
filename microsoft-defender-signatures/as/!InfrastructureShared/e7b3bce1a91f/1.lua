@@ -32,23 +32,26 @@ if r0_0 ~= nil and r0_0 ~= "" then
     for r0_5 in string.gmatch(r0_1.command_line, "[^;|&\r\n]+") do
       if not r0_4 then
         local r0_6 = " " .. string.gsub(r0_5, "[%(%)]", " ") .. " "
-        local r0_7 = string
-        r0_7 = r0_7.find
-        r0_7 = r0_7(r0_6, "[%s\"'=<]/etc/shadow[%s\"'<>]")
-        r0_7 = r0_7 ~= nil
-          or string.find(r0_6, "[%s\"'=<]/etc/gshadow[%s\"'<>]") ~= nil
-          or string.find(r0_6, "[%s\"'=<]/[^%s\"'<>]*%.pgpass[%s\"'<>]") ~= nil
-        if r0_7 then
-          local r0_8 = r0_3
-            or string.find(r0_6, "[%s\"'/]cat[%s<]") ~= nil
-            or string.find(r0_6, "[%s\"'/]head[%s<]") ~= nil
-            or string.find(r0_6, "[%s\"'/]tail[%s<]") ~= nil
-            or string.find(r0_6, "[%s\"'/]less[%s<]") ~= nil
-            or string.find(r0_6, "[%s\"'/]grep[%s<]") ~= nil
-            or string.find(r0_6, "[%s\"'/]dd[%s<]") ~= nil
-            or string.find(r0_6, "[%s\"'/]cp[%s<]") ~= nil
-            or string.find(r0_6, "[%s\"'/]base64[%s<]") ~= nil
-          if r0_8 then
+        local r0_7 = string.gsub(r0_6, '>+[ \t]*"[^"]+"', " ")
+        r0_7 = string.gsub(r0_7, ">+[ \t]*'[^']+'", " ")
+        r0_7 = string.gsub(r0_7, ">+[ \t]*[^%s\"'<>]+", " ")
+        local r0_8 = string.find
+        local r0_9 = r0_7
+        r0_8 = r0_8(r0_9, "[%s\"'=<]/etc/shadow[%s\"'<>]")
+        r0_8 = r0_8 ~= nil
+          or string.find(r0_7, "[%s\"'=<]/etc/gshadow[%s\"'<>]") ~= nil
+          or string.find(r0_7, "[%s\"'=<]/[^%s\"'<>]*%.pgpass[%s\"'<>]") ~= nil
+        if r0_8 then
+          local r0_10 = r0_3
+            or string.find(r0_7, "[%s\"'/]cat[%s<]") ~= nil
+            or string.find(r0_7, "[%s\"'/]head[%s<]") ~= nil
+            or string.find(r0_7, "[%s\"'/]tail[%s<]") ~= nil
+            or string.find(r0_7, "[%s\"'/]less[%s<]") ~= nil
+            or string.find(r0_7, "[%s\"'/]grep[%s<]") ~= nil
+            or string.find(r0_7, "[%s\"'/]dd[%s<]") ~= nil
+            or string.find(r0_7, "[%s\"'/]cp[%s<]") ~= nil
+            or string.find(r0_7, "[%s\"'/]base64[%s<]") ~= nil
+          if r0_10 then
             r0_4 = true
           end
         end

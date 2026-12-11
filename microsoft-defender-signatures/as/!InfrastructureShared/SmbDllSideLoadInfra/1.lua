@@ -25,7 +25,7 @@ local function l_0_2()
 end
 
 local function l_0_3()
-  return "SmbDllFiles_v1"
+  return "SmbDllFiles_v2"
 end
 
 local function l_0_4()
@@ -69,11 +69,13 @@ local function l_0_10(l_12_0, l_12_1)
 end
 
 local function l_0_11(l_13_0, l_13_1, l_13_2)
-  if not pcall(MpCommon.RollingQueueCreate, l_13_0, l_0_1(), l_0_0(), 1) then
+  local l_13_3, l_13_4 = pcall(MpCommon.RollingQueueCreate, l_13_0, l_0_1(), l_0_0(), 1)
+  if not l_13_3 or l_13_4 == false then
     l_0_7("QueueCreateFailed")
     return false
   end
-  if not pcall(MpCommon.RollingQueueAppend, l_13_0, l_13_1, l_13_2, l_0_0()) then
+  l_13_3, l_13_4 = pcall(MpCommon.RollingQueueAppend, l_13_0, l_13_1, l_13_2, l_0_0())
+  if not l_13_3 or l_13_4 == false then
     l_0_7("QueueAppendFailed")
     return false
   end
@@ -248,61 +250,73 @@ end
 
 function Infrastructure_ObserveSmbDllFile()
   local l_22_0 = mp.get_contextdata(mp.CONTEXT_DATA_SCANREASON)
-  if l_22_0 ~= mp.SCANREASON_ONOPEN and l_22_0 ~= mp.SCANREASON_ONMODIFIEDHANDLECLOSE then
-    return mp.CLEAN
-  end
-  mp.set_mpattribute("MpDisableCaching")
-  local l_22_1 = l_0_13()
-  local l_22_2 = l_0_8(mp.getfilename(mp.FILEPATH_QUERY_FULL))
-  if not l_22_1 or not l_22_2 then
+  local l_22_2 = l_22_0 == mp.SCANREASON_ONMODIFIEDHANDLECLOSE
+  if not l_22_2 and l_22_0 ~= mp.SCANREASON_ONOPEN then
     return mp.CLEAN
   end
   local l_22_4 = mp.get_mpattribute("BM_MZ_DLL") == true
+  if not l_22_2 and (l_22_4 or mp.get_contextdata(mp.CONTEXT_DATA_OPEN_CREATEPROCESS_HINT) ~= true) then
+    return mp.CLEAN
+  end
   if not l_22_4 and mp.get_mpattribute("pea_isexe") ~= true then
     return mp.CLEAN
   end
-  local l_22_5 = l_0_9(l_22_2)
-  local l_22_6 = l_0_18(l_0_10(l_0_3(), l_22_5), l_22_1)
-  if l_22_4 and l_22_0 == mp.SCANREASON_ONOPEN and (not l_22_6 or l_22_6.dropped == 0) then
+  local l_22_5 = l_0_13()
+  local l_22_6 = l_0_8(mp.getfilename(mp.FILEPATH_QUERY_FULL))
+  if not l_22_5 or not l_22_6 then
     return mp.CLEAN
   end
-  if not l_22_4 and (l_22_0 ~= mp.SCANREASON_ONOPEN or mp.get_contextdata(mp.CONTEXT_DATA_OPEN_CREATEPROCESS_HINT) ~= true) then
+  local l_22_7 = l_22_6:match("^(.*)\\[^\\]+$")
+  if not l_22_7 then
     return mp.CLEAN
   end
-  local l_22_7
-  if l_22_4 and l_22_0 == mp.SCANREASON_ONMODIFIEDHANDLECLOSE and mp.get_contextdata(mp.CONTEXT_DATA_PROCESS_ID) == 4 then
-    l_22_7 = l_0_16(mp.get_contextdata(mp.CONTEXT_DATA_REMOTE_SESSION_IP), mp.get_contextdata(mp.CONTEXT_DATA_REMOTE_SESSION_DOMAINNAME), mp.get_contextdata(mp.CONTEXT_DATA_REMOTE_SESSION_USERNAME))
-  end
-  if not l_0_11(l_0_3(), l_22_5, "invalid") then
-    return mp.CLEAN
-  end
-  if l_22_4 and l_22_0 == mp.SCANREASON_ONMODIFIEDHANDLECLOSE and not l_22_7 then
-    return mp.CLEAN
-  end
-  if l_22_4 and l_22_7 and (l_22_2:match("([^\\]+)$") or "") ~= "utilsdll.dll" then
-    local l_22_8 = l_22_2:lower()
-    if l_22_8:sub(-4) ~= ".dll" then
+  local l_22_8 = "SmbDllStageDirs_v1"
+  if not l_22_2 then
+    local l_22_9 = tonumber(l_0_10(l_22_8, l_0_9(l_22_7)))
+    if not rmmAgeInteger(l_22_9) or l_22_9 <= 0 or l_22_5 < l_22_9 or l_22_5 - l_22_9 > l_0_0() then
       return mp.CLEAN
     end
-    if l_22_8:find("\\[^\\]*backup[^\\]*\\") or l_22_8:find("\\windows\\btexecservice", 1, true) or l_22_8:find("\\windows\\rbexecservice", 1, true) then
+  end
+  local l_22_10 = l_0_9(l_22_6)
+  local l_22_11 = l_0_18(l_0_10(l_0_3(), l_22_10), l_22_5)
+  local l_22_12
+  if l_22_4 and l_22_2 and mp.get_contextdata(mp.CONTEXT_DATA_PROCESS_ID) == 4 then
+    l_22_12 = l_0_16(mp.get_contextdata(mp.CONTEXT_DATA_REMOTE_SESSION_IP), mp.get_contextdata(mp.CONTEXT_DATA_REMOTE_SESSION_DOMAINNAME), mp.get_contextdata(mp.CONTEXT_DATA_REMOTE_SESSION_USERNAME))
+  end
+  if l_22_2 then
+    if (l_22_11 or l_22_12) and not l_0_11(l_0_3(), l_22_10, "invalid") then
+      return mp.CLEAN
+    end
+    if not l_22_12 then
+      return mp.CLEAN
+    end
+  end
+  local l_22_14 = l_22_12 and l_22_6:match("([^\\]+)$") == "utilsdll.dll"
+  local l_22_15 = "0"
+  if l_22_12 and not l_22_14 then
+    local l_22_16 = l_22_6:lower()
+    if l_22_16:sub(-4) ~= ".dll" then
+      return mp.CLEAN
+    end
+    if l_22_16:find("\\[^\\]*backup[^\\]*\\") or l_22_16:find("\\windows\\btexecservice", 1, true) or l_22_16:find("\\windows\\rbexecservice", 1, true) then
       return mp.CLEAN
     end
     if mp.get_mpattribute("Lua:TopLevelUnsigned") ~= true then
       return mp.CLEAN
     end
-    local l_22_9, l_22_10 = pcall(mp.IsKnownFriendlyFile, l_22_2, true, false)
-    if not l_22_9 or l_22_10 == true then
+    local l_22_17, l_22_18 = pcall(mp.IsKnownFriendlyFile, l_22_6, true, false)
+    if not l_22_17 or l_22_18 == true then
       return mp.CLEAN
     end
-    local l_22_11, l_22_12 = pcall(mp.IsTrustedFile, true, false)
-    if not l_22_11 then
+    local l_22_19, l_22_20 = pcall(mp.IsTrustedFile, true, false)
+    if not l_22_19 then
       l_0_7("TrustCheckUnavailable")
       return mp.CLEAN
     end
-    if l_22_12 ~= false or mp.get_mpattribute("MpTrustChecked") ~= true or mp.get_mpattribute("MpTrustCheck_NotDigitallySigned") ~= true then
+    if l_22_20 ~= false or mp.get_mpattribute("MpTrustChecked") ~= true or mp.get_mpattribute("MpTrustCheck_NotDigitallySigned") ~= true then
       return mp.CLEAN
     end
-    for l_22_13, l_22_14 in ipairs({
+    for l_22_21, l_22_22 in ipairs({
       "MpTrustCheck_CatalogSigned",
       "MpTrustCheck_TrustedViaCodeIntegrity",
       "MpTrustCheck_HasValidSignature",
@@ -310,61 +324,68 @@ function Infrastructure_ObserveSmbDllFile()
       "MpTrustCheck_HasUnsupportedSignature",
       "MpTrustCheck_Corrupt"
     }) do
-      if mp.get_mpattribute(l_22_14) == true then
+      if mp.get_mpattribute(l_22_22) == true then
         return mp.CLEAN
       end
     end
+    l_22_15 = "1"
   end
-  local l_22_15, l_22_16 = l_0_17(l_22_2)
-  if not l_22_15 then
+  local l_22_23, l_22_24 = l_0_17(l_22_6)
+  if not l_22_23 then
     return mp.CLEAN
   end
-  local l_22_17 = mp.get_contextdata(mp.CONTEXT_DATA_FILE_AGE)
-  local l_22_18 = 0
-  if rmmAgeInteger(l_22_17) and l_22_1 > l_22_17 then
-    l_22_18 = l_22_1 - l_22_17
+  local l_22_25 = mp.get_contextdata(mp.CONTEXT_DATA_FILE_AGE)
+  local l_22_26 = 0
+  if rmmAgeInteger(l_22_25) and l_22_5 > l_22_25 then
+    l_22_26 = l_22_5 - l_22_25
+  end
+  if not l_22_14 and (l_22_26 == 0 or l_22_12 and 300 < l_22_25) then
+    return mp.CLEAN
+  end
+  if not l_22_2 and l_22_11 and l_22_11.dropped == 0 and 0 < l_22_26 and 0 < l_22_11.created and l_22_11.created >= l_22_26 - 1 and l_22_11.created <= l_22_26 + 1 and l_22_11.written == l_22_23 and l_22_11.size == l_22_24 then
+    return mp.CLEAN
+  end
+  if not l_22_2 and l_22_11 and not l_0_11(l_0_3(), l_22_10, "invalid") then
+    return mp.CLEAN
   end
   mp.readprotection(false)
-  local l_22_19, l_22_20 = pcall(mp.readfile, 0, l_22_16)
+  local l_22_27, l_22_28 = pcall(mp.readfile, 0, l_22_24)
   mp.readprotection(true)
-  if not l_22_19 or type(l_22_20) ~= "string" or #l_22_20 ~= l_22_16 then
+  if not l_22_27 or type(l_22_28) ~= "string" or #l_22_28 ~= l_22_24 then
     l_0_7("ScanReadUnavailable")
     return mp.CLEAN
   end
-  local l_22_21 = l_0_9(l_22_20)
-  local l_22_22, l_22_23 = l_0_17(l_22_2)
-  if l_22_22 ~= l_22_15 or l_22_23 ~= l_22_16 then
+  local l_22_29 = l_0_9(l_22_28)
+  local l_22_30, l_22_31 = l_0_17(l_22_6)
+  if l_22_30 ~= l_22_23 or l_22_31 ~= l_22_24 then
     return mp.CLEAN
   end
-  local l_22_24 = "0"
-  if l_22_4 and mp.get_mpattribute("Lua:TopLevelUnsigned") == true then
-    local l_22_25, l_22_26 = pcall(mp.IsTrustedFile, true, false)
-    if not l_22_25 then
+  if l_22_14 and mp.get_mpattribute("Lua:TopLevelUnsigned") == true then
+    local l_22_32, l_22_33 = pcall(mp.IsTrustedFile, true, false)
+    if not l_22_32 then
       l_0_7("TrustCheckUnavailable")
     end
-    if l_22_25 and l_22_26 == false and mp.get_mpattribute("MpTrustChecked") == true and mp.get_mpattribute("MpTrustCheck_NotDigitallySigned") == true and mp.get_mpattribute("MpTrustCheck_CatalogSigned") ~= true and mp.get_mpattribute("MpTrustCheck_TrustedViaCodeIntegrity") ~= true and mp.get_mpattribute("MpTrustCheck_HasValidSignature") ~= true and mp.get_mpattribute("MpTrustCheck_HasInvalidSignature") ~= true and mp.get_mpattribute("MpTrustCheck_HasUnsupportedSignature") ~= true and mp.get_mpattribute("MpTrustCheck_Corrupt") ~= true then
-      l_22_24 = "1"
+    if l_22_32 and l_22_33 == false and mp.get_mpattribute("MpTrustChecked") == true and mp.get_mpattribute("MpTrustCheck_NotDigitallySigned") == true and mp.get_mpattribute("MpTrustCheck_CatalogSigned") ~= true and mp.get_mpattribute("MpTrustCheck_TrustedViaCodeIntegrity") ~= true and mp.get_mpattribute("MpTrustCheck_HasValidSignature") ~= true and mp.get_mpattribute("MpTrustCheck_HasInvalidSignature") ~= true and mp.get_mpattribute("MpTrustCheck_HasUnsupportedSignature") ~= true and mp.get_mpattribute("MpTrustCheck_Corrupt") ~= true then
+      l_22_15 = "1"
     end
   end
-  local l_22_27 = 0
-  local l_22_28 = "-"
-  local l_22_29 = false
-  local l_22_31 = l_22_6 and (l_22_6.created == l_22_18 or 0 < l_22_6.created and 0 < l_22_18 and l_22_6.created - l_22_18 >= -1 and 1 >= l_22_6.created - l_22_18)
-  if l_22_6 and l_22_6.digest == l_22_21 and l_22_6.written == l_22_15 and l_22_6.size == l_22_16 and l_22_31 and l_22_0 == mp.SCANREASON_ONOPEN then
-    l_22_18 = l_22_6.created
-    l_22_27, l_22_28 = l_22_6.dropped, l_22_6.identity
+  local l_22_34 = 0
+  local l_22_35 = "-"
+  local l_22_37 = l_22_11 and l_22_11.dropped ~= 0 and l_22_11.digest == l_22_29 and l_22_11.size == l_22_24
+  if l_22_12 then
+    l_22_34, l_22_35 = l_22_5, l_22_12
   end
-  local l_22_33 = l_22_6 and l_22_6.dropped ~= 0 and l_22_6.digest == l_22_21 and l_22_6.size == l_22_16
-  if l_22_7 then
-    l_22_27, l_22_28, l_22_29 = l_22_1, l_22_7, true
-  end
-  local l_22_34 = string.format("%.0f:%.0f:%s:%.0f:%s:%s:%.0f:%s", l_22_18, l_22_1, l_22_15, l_22_16, l_22_21, l_22_24, l_22_27, l_22_28)
-  if not l_0_11(l_0_3(), l_22_5, l_22_34) then
+  local l_22_38 = string.format("%.0f:%.0f:%s:%.0f:%s:%s:%.0f:%s", l_22_26, l_22_5, l_22_23, l_22_24, l_22_29, l_22_15, l_22_34, l_22_35)
+  if not l_0_11(l_0_3(), l_22_10, l_22_38) then
     return mp.CLEAN
   end
-  if l_22_29 and not l_22_33 then
+  local l_22_40 = l_22_12 and l_22_15 == "1" and 0 < l_22_26 and l_22_5 - l_22_26 <= 300
+  if l_22_40 then
+    l_0_11(l_22_8, l_0_9(l_22_7), tostring(l_22_5))
+  end
+  if l_22_12 and not l_22_37 then
     mp.set_mpattribute("Lua:SmbDllStaged")
-    if l_22_2:match("([^\\]+)$") == "utilsdll.dll" or l_22_24 == "1" and 0 < l_22_18 and l_22_1 - l_22_18 <= 300 then
+    if l_22_14 or l_22_40 then
       return mp.INFECTED
     end
   end

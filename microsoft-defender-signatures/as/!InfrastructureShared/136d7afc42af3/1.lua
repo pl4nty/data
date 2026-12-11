@@ -28,7 +28,7 @@ if l_0_0 ~= nil then
   if l_0_3[l_0_2] then
     return mp.CLEAN
   end
-  if l_0_1:find("\\daragent\\", 1, true) then
+  if l_0_1:find("\\daragent\\", 1, true) or l_0_1:find("\\infra\\kiban\\bat\\kohaku\\", 1, true) then
     return mp.CLEAN
   end
 end
