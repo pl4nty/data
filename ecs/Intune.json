@@ -193,6 +193,7 @@
         "2B87161D-55D5-49C4-AFE4-768F4FFDD2CF": true,
         "2D062A81-8516-4E3D-9AA8-3E225BEB85D8": true,
         "7B61C7F6-5DDE-400E-871C-E527B4C7BD9C": true,
+        "8F9E53B2-B133-4151-BA50-163D0644BFF7": true,
         "A554C1B5-A457-4997-B3F3-41C8887B5ED3": true,
         "BD100D70-4964-478D-9C57-1EDE1E59E888": true,
         "C1CA68D5-5B8E-4AEE-8BC3-ABDCE76FE603": true,
@@ -608,6 +609,7 @@
             "StatelessPartnerTenantProviderUseLooseVersioning": true,
             "TreatMissingOsVersionAsApplicableInMTD": true,
             "UpdateDCTV1ToV2": true,
+            "UpdateWHAV1ToV2": true,
             "UseUpdatedDeviceAndPolicyPivotComplianceReports": true,
             "WSLCompliancePolicyFlighting": true
         }
@@ -784,6 +786,7 @@
             "SkipDDVStorageWriteOperations": true,
             "SkipDDVUpdateTimeOnDataSet": true,
             "SkipMultipleAppInvCollectionPerDay": true,
+            "SkipPolicyCacheForIMEAgent": true,
             "SkipRedisCacheForWindowsClientVersions": true
         }
     },
@@ -1014,6 +1017,7 @@
             "DigiCert_SMIME": true,
             "DisableDeviceDailyDriftDetection": true,
             "EnableAndroidPfxCreateV2FlightingV2": true,
+            "EnableAndroidPfxImportV2FlightingV2": true,
             "EnableAndroidScepV2FlightingV2": true,
             "EnableAppleVpnDeviceRouting": true,
             "EnableConnectorHealthRead": true,
@@ -1157,7 +1161,6 @@
             "EnableAOSPReferencedAppUX": true,
             "EnableAppsInstallStatusReportExplorer": true,
             "EnableDdmVppAppsUX": true,
-            "EnableDeviceInstallStatusReportExplorer": true,
             "EnableEvergreenApps": true,
             "EnableIosDdmReqApps": true,
             "EnableNewAppPicker": true,

@@ -36,6 +36,18 @@
         "x5t": "i65MunI1gao7pz6iN-vOMXkb6HM"
     },
     {
+        "cloud_instance_name": "microsoftonline.com",
+        "e": "AQAB",
+        "kid": "EgDOU3OcVpxY7QWXKDiGesdZig0",
+        "kty": "RSA",
+        "n": "2lg2LYdbQSNyoz8Lt6SFv_91ZnCL9Wt7pB92VPggqIEtG_vmh1GkbkiHWF1NIIbI9Gv1Fyi5UVoG2dtPVWvfgHX5JUbUSwu2NPS-P-O6Yz7SzCvRqItOG-Nx0X2BzNEAP63M1dkRMDsYOJFltj2bREL8R2-6xYyu_pF0_-tsdmefhTh9-WOfYNWZ9wzv-MscJSQ998i481zNV21ZlVKzTWjiwMA9kRKTVHkoFptrPo8yRRy74s0ei2btHNQ6WOj3FMylDLfrKstE9wlxVhOPZriCFtG_6lRI3lXhc3_k2-TB5hAb4opXhAzHoYRcoebwgP1LrENCR7U0YqhhN8RwWQ",
+        "use": "sig",
+        "x5c": [
+            "MIIC/jCCAeagAwIBAgIJAPd+Cq0++9MGMA0GCSqGSIb3DQEBCwUAMC0xKzApBgNVBAMTImFjY291bnRzLmFjY2Vzc2NvbnRyb2wud2luZG93cy5uZXQwHhcNMjYxMjA1MTkwMjI5WhcNMzExMjA1MTkwMjI5WjAtMSswKQYDVQQDEyJhY2NvdW50cy5hY2Nlc3Njb250cm9sLndpbmRvd3MubmV0MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2lg2LYdbQSNyoz8Lt6SFv/91ZnCL9Wt7pB92VPggqIEtG/vmh1GkbkiHWF1NIIbI9Gv1Fyi5UVoG2dtPVWvfgHX5JUbUSwu2NPS+P+O6Yz7SzCvRqItOG+Nx0X2BzNEAP63M1dkRMDsYOJFltj2bREL8R2+6xYyu/pF0/+tsdmefhTh9+WOfYNWZ9wzv+MscJSQ998i481zNV21ZlVKzTWjiwMA9kRKTVHkoFptrPo8yRRy74s0ei2btHNQ6WOj3FMylDLfrKstE9wlxVhOPZriCFtG/6lRI3lXhc3/k2+TB5hAb4opXhAzHoYRcoebwgP1LrENCR7U0YqhhN8RwWQIDAQABoyEwHzAdBgNVHQ4EFgQUb9oTk9deA3HxABJ4bP3FR7DesxcwDQYJKoZIhvcNAQELBQADggEBAF9N9OnvlnBlQ54oOh/lrSh5bpf2Lo7Lv2bNeJgLsZJe6VwysDoK4eVWvQNdb+yFNv6yJZVophouyL5uxELw4ukrWGv/ORMBs+t+WHIo6L17+F9QjIiAwrBbl8N4vn6qq7O7/tjGz7bjhI6RD6RA9Qrh/mrcPBiHttM6Oq1jNlozmYRZBg3YGDh9hiAE7gjner8cYYqg/ULyWL6vx6rCqKT9vcdPIBxFgDFAGiG8KnYk2n9fjlpE5OD654Yg1BB60JtkgNg1/eU6C18/mMobQ5VTgWitVuvBdNuH2L8paj5nA4jQueo2Wa+A2H3l7GsASX7+ddQUQudHrXDDtNpTYUM="
+        ],
+        "x5t": "EgDOU3OcVpxY7QWXKDiGesdZig0"
+    },
+    {
         "cloud_instance_name": "microsoftonline.us",
         "e": "AQAB",
         "kid": "OnajO4j25jF_mMcNhZW42zC7TdA",

@@ -253,15 +253,29 @@
     "LLMProxy": {
         "ConsumerMeteringScenarioBySku": "{\"FREE\":\"1edf4515-5db6-4f0b-b300-65079bfff4ab\",\"CFQ7TTC0TS2G\":\"93737c31-a5f8-4051-923b-191b44e67ecf\",\"CFQ7TTC0TS2G_Family\":\"04e53322-f8b3-468c-b277-b524b4d285d7\",\"CFQ7TTC125M7\":\"ef8774dd-aef9-492d-9e54-8c7fbbb13d65\",\"CFQ7TTC0MNTQ\":\"ef8774dd-aef9-492d-9e54-8c7fbbb13d65\",\"CFQ7TTBZZ8RD\":\"50a75b37-b542-4efd-a5c5-519ffbfaed59\"}",
         "ConsumerMeteringSkill": "LlmProxyConsumer",
+        "ConsumerNeptuneBillingWorkflows": {
+            "CodeTab": {
+                "product": "Copilot Code",
+                "scenarioId": "bf62943c-7414-46be-83c5-0e6a16acee7a",
+                "serviceId": "7bc9e539-2406-4cb9-a4f5-04e5f9b6ab03",
+                "tags": {
+                    "deviceType": "Desktop",
+                    "feature": "CodeTab",
+                    "os": "Windows"
+                }
+            }
+        },
         "EnableLlmProxyAgentObservability": true,
         "EnableLlmProxyApiVersionHeaderRequirement": true,
         "EnableLlmProxyAuto": true,
         "EnableLlmProxyAutoRemoteRanker": false,
         "EnableLlmProxyConsumerMetering": true,
+        "EnableLlmProxyConsumerNeptune": true,
         "EnableLlmProxyConsumerServing": true,
+        "EnableLlmProxyEnterpriseQuota": true,
         "EnableLlmProxyEnterpriseUsage": true,
         "EnableLlmProxyForConsumerUsers": true,
-        "EnableLlmProxyGeographyAuthorization": true,
+        "EnableLlmProxyForEnterpriseUsers": true,
         "EnableLlmProxyGeographyFallback": true,
         "EnableLlmProxyLabelCatalogResolution": true,
         "EnableLlmProxyModelProviderFiltering": true,
@@ -277,6 +291,7 @@
                     "anthropic"
                 ],
                 "max_output_tokens": 128000,
+                "model_picker_enabled": false,
                 "name": "Claude Opus 5",
                 "publisher": "Anthropic",
                 "reasoning_efforts": [
@@ -317,6 +332,7 @@
                     "anthropic"
                 ],
                 "max_output_tokens": 128000,
+                "model_picker_enabled": false,
                 "name": "Claude Sonnet 5",
                 "publisher": "Anthropic",
                 "reasoning_efforts": [
@@ -372,50 +388,6 @@
             },
             {
                 "context_window": 1050000,
-                "id": "gpt-5.6-sol",
-                "inferenceProviders": [
-                    "microsoft"
-                ],
-                "max_output_tokens": 128000,
-                "model_picker_enabled": false,
-                "name": "GPT-5.6 Sol",
-                "publisher": "OpenAI",
-                "reasoning_efforts": [
-                    "none",
-                    "low",
-                    "medium",
-                    "high",
-                    "xhigh",
-                    "max"
-                ],
-                "supported_endpoints": [
-                    "/responses"
-                ]
-            },
-            {
-                "context_window": 1050000,
-                "id": "gpt-5.6-luna",
-                "inferenceProviders": [
-                    "OpenAI"
-                ],
-                "max_output_tokens": 128000,
-                "model_picker_enabled": false,
-                "name": "GPT-5.6 Luna",
-                "publisher": "OpenAI",
-                "reasoning_efforts": [
-                    "none",
-                    "low",
-                    "medium",
-                    "high",
-                    "xhigh",
-                    "max"
-                ],
-                "supported_endpoints": [
-                    "/responses"
-                ]
-            },
-            {
-                "context_window": 1050000,
                 "id": "gpt-6-luna",
                 "inferenceProviders": [
                     "OpenAI",
@@ -465,7 +437,28 @@
                     "microsoft"
                 ],
                 "max_output_tokens": 128000,
+                "model_picker_enabled": false,
                 "name": "GPT-6.1 Sol",
+                "publisher": "OpenAI",
+                "reasoning_efforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                ],
+                "supported_endpoints": [
+                    "/responses"
+                ]
+            },
+            {
+                "context_window": 1050000,
+                "id": "gpt-6.2-sol",
+                "inferenceProviders": [
+                    "microsoft"
+                ],
+                "max_output_tokens": 128000,
+                "name": "GPT-6.2 Sol",
                 "publisher": "OpenAI",
                 "reasoning_efforts": [
                     "low",
@@ -501,98 +494,373 @@
         ],
         "KnownToolCallBuckets": {
             "categories": {
+                "app-building": "category-15",
+                "app-publish": "category-16",
+                "artifacts": "category-21",
+                "audio-generation": "category-20",
+                "azure-devops": "category-10",
+                "business-data": "category-17",
                 "codetab-app": "category-05",
-                "dataverse-read": "tool-dataverse-read-v1",
+                "copilot-studio-authoring": "category-18",
+                "dataverse": "category-13",
+                "dynamics": "category-06",
+                "github": "category-09",
+                "ide": "category-07",
+                "image-generation": "tool-image-gen-v1",
                 "local": "category-01",
+                "m365-direct": "category-14",
+                "powerbi-fabric": "category-11",
+                "provider-internal": "category-08",
+                "vision-analysis": "category-19",
                 "web": "tool-web-search-v1",
-                "workiq-api": "tool-graph-api-v1",
-                "workiq-ask": "category-03",
-                "workiq-metadata": "category-02",
-                "workiq-retrieve": "category-04"
+                "workiq": "category-12"
             },
             "tools": {
-                "WebGrounding-browse": "web",
-                "WebGrounding-web": "web",
-                "WorkIQ-ask": "workiq-ask",
-                "WorkIQ-call_function": "workiq-api",
-                "WorkIQ-create_entity": "workiq-api",
-                "WorkIQ-delete_entity": "workiq-api",
-                "WorkIQ-do_action": "workiq-api",
-                "WorkIQ-fetch": "workiq-api",
-                "WorkIQ-fetch_blob": "workiq-api",
-                "WorkIQ-get_schema": "workiq-metadata",
-                "WorkIQ-list_agents": "workiq-metadata",
-                "WorkIQ-retrieve": "workiq-retrieve",
-                "WorkIQ-search_paths": "workiq-api",
-                "WorkIQ-update_entity": "workiq-api",
+                "AnalyzeImage": "vision-analysis",
+                "AppBuild*": "app-building",
+                "AppDelete*": "app-building",
+                "AppGet*": "app-building",
+                "AppList*": "app-building",
+                "AppLoad*": "app-building",
+                "AppPreview*": "app-building",
+                "AppPublish": "app-publish",
+                "AppPublish*": "app-publish",
+                "AppShare*": "app-building",
+                "Bing*": "web",
+                "Connection*": "app-building",
+                "Connector*": "app-building",
+                "DataSource*": "app-building",
+                "DataverseSchema*": "app-building",
+                "ExecuteSql": "business-data",
+                "FlowSchema*": "app-building",
+                "ImageGenerate": "image-generation",
+                "ImageGenerate*": "image-generation",
+                "PodcastGenerate": "audio-generation",
                 "add_pr_review_comment": "codetab-app",
+                "advisor": "provider-internal",
                 "annotate_diff_line": "codetab-app",
+                "appbuilder-*": "app-building",
+                "appbuilder-AppPublish": "app-publish",
+                "appbuilder-AppPublish*": "app-publish",
                 "apply_patch": "local",
+                "archive_session": "codetab-app",
                 "ask_user": "local",
                 "bash": "local",
+                "bing_*": "web",
+                "browser__search": "web",
+                "business_data-*": "business-data",
+                "catalog_search": "local",
+                "catalog_select": "local",
                 "clear_widget": "codetab-app",
+                "click_element": "ide",
+                "cloud-handoff-*": "codetab-app",
                 "complete_workspace_file_draft_resolution": "codetab-app",
+                "context_board": "local",
+                "copilot_getNotebookSummary": "ide",
                 "create": "local",
+                "create_and_run_task": "ide",
+                "create_directory": "ide",
+                "create_file": "ide",
                 "create_issue": "codetab-app",
+                "create_issue_artifact": "codetab-app",
+                "create_new_jupyter_notebook": "ide",
+                "create_new_workspace": "ide",
                 "create_project": "codetab-app",
                 "create_pull_request": "codetab-app",
                 "create_session": "codetab-app",
-                "dataverse-describe_table": "dataverse-read",
-                "dataverse-fetch": "dataverse-read",
-                "dataverse-list_orgs": "dataverse-read",
-                "dataverse-list_tables": "dataverse-read",
-                "dataverse-read_aggregate": "dataverse-read",
-                "dataverse-read_query": "dataverse-read",
-                "dataverse-search": "dataverse-read",
+                "d365_*": "dynamics",
+                "dataverse-*": "dataverse",
+                "delete_issue_artifact": "codetab-app",
                 "delete_item": "codetab-app",
                 "discover_widgets": "codetab-app",
+                "drag_element": "ide",
+                "dynamic_workflows_manage": "local",
+                "dynamics_sales-*": "dynamics",
+                "dynamicsax-*": "dynamics",
                 "edit": "local",
+                "edit_notebook_file": "ide",
                 "edit_pr_review_comment": "codetab-app",
+                "execution_subagent": "ide",
                 "exit_plan_mode": "local",
+                "explore_subagent": "ide",
+                "extensions_*": "codetab-app",
+                "fetch_copilot_cli_documentation": "local",
+                "fetch_webpage": "ide",
+                "file_search": "ide",
+                "fork_session": "codetab-app",
+                "generate_image*": "image-generation",
+                "generic_tool_search": "local",
+                "get_changed_files": "ide",
                 "get_changes_overview": "codetab-app",
+                "get_code_review_labeling_evidence": "codetab-app",
+                "get_code_review_outcomes": "codetab-app",
+                "get_context_remaining": "local",
+                "get_errors": "ide",
+                "get_main_session_transcript": "codetab-app",
                 "get_session": "codetab-app",
+                "get_session_automation": "codetab-app",
+                "get_task_output": "ide",
+                "get_terminal_output": "ide",
+                "get_vscode_api": "ide",
+                "github-mcp-server-*": "github",
+                "github_repo": "ide",
+                "github_text_search": "ide",
                 "glob": "local",
+                "graph-*": "m365-direct",
                 "grep": "local",
+                "grep_search": "ide",
+                "handle_dialog": "ide",
+                "host-AppBuild*": "app-building",
+                "host-AppDelete*": "app-building",
+                "host-AppGet*": "app-building",
+                "host-AppList*": "app-building",
+                "host-AppLoad*": "app-building",
+                "host-AppPreview*": "app-building",
+                "host-AppPublish*": "app-publish",
+                "host-AppShare*": "app-building",
+                "host-Bing*": "web",
+                "host-Connection*": "app-building",
+                "host-Connector*": "app-building",
+                "host-CopyArtifact": "artifacts",
+                "host-CreateArtifact": "artifacts",
+                "host-DataSource*": "app-building",
+                "host-DataverseSchema*": "app-building",
+                "host-DeleteArtifact": "artifacts",
+                "host-EditArtifact": "artifacts",
+                "host-FlowSchema*": "app-building",
+                "host-ImageGenerate": "image-generation",
+                "host-ImageGenerate*": "image-generation",
+                "host-bing_*": "web",
+                "host-image_search": "web",
+                "host-pair_with_teams": "m365-direct",
+                "host-search_images": "web",
+                "host-web_*": "web",
+                "hover_element": "ide",
+                "image_generation*": "image-generation",
+                "image_search*": "web",
+                "insert_edit_into_file": "ide",
+                "install_extension": "ide",
+                "invoke_canvas_action": "codetab-app",
+                "kill_terminal": "ide",
+                "lexical_code_search": "local",
                 "list_agents": "local",
                 "list_bash": "local",
+                "list_canvas_capabilities": "codetab-app",
+                "list_code_review_labeling_targets": "codetab-app",
+                "list_dir": "ide",
                 "list_powershell": "local",
                 "list_projects": "codetab-app",
                 "list_sessions_and_chats": "codetab-app",
                 "list_workflows": "codetab-app",
+                "lsp": "local",
+                "m365_copilot-*": "m365-direct",
+                "m365_search-*": "m365-direct",
+                "m365_teams-*": "m365-direct",
+                "manage_schedule": "local",
+                "manage_todo_list": "ide",
+                "mcp__appbuilder_*": "app-building",
+                "mcp__appbuilder__AppPublish": "app-publish",
+                "mcp__appbuilder__AppPublish*": "app-publish",
+                "mcp__appbuilder_deferred__AppPublish": "app-publish",
+                "mcp__appbuilder_deferred__AppPublish*": "app-publish",
+                "mcp__business_data_*": "business-data",
+                "mcp__calendar__*": "m365-direct",
+                "mcp__copilot__*": "m365-direct",
+                "mcp__core__*": "local",
+                "mcp__core__bing_*": "web",
+                "mcp__core__image_search": "web",
+                "mcp__core__search_images": "web",
+                "mcp__core__web_*": "web",
+                "mcp__dataverse_*": "dataverse",
+                "mcp__designer__*": "m365-direct",
+                "mcp__dynamics_sales_*": "dynamics",
+                "mcp__generic__*": "m365-direct",
+                "mcp__graph_*": "m365-direct",
+                "mcp__host__AnalyzeImage": "vision-analysis",
+                "mcp__host__AppBuild*": "app-building",
+                "mcp__host__AppDelete*": "app-building",
+                "mcp__host__AppGet*": "app-building",
+                "mcp__host__AppList*": "app-building",
+                "mcp__host__AppLoad*": "app-building",
+                "mcp__host__AppPreview*": "app-building",
+                "mcp__host__AppPublish": "app-publish",
+                "mcp__host__AppPublish*": "app-publish",
+                "mcp__host__AppShare*": "app-building",
+                "mcp__host__Bing*": "web",
+                "mcp__host__Connection*": "app-building",
+                "mcp__host__Connector*": "app-building",
+                "mcp__host__CopyArtifact": "artifacts",
+                "mcp__host__CreateArtifact": "artifacts",
+                "mcp__host__DataSource*": "app-building",
+                "mcp__host__DataverseSchema*": "app-building",
+                "mcp__host__DeleteArtifact": "artifacts",
+                "mcp__host__DiffCopilotStudio*": "copilot-studio-authoring",
+                "mcp__host__EditArtifact": "artifacts",
+                "mcp__host__FlowSchema*": "app-building",
+                "mcp__host__GetArtifactModel": "artifacts",
+                "mcp__host__GetCopilotStudio*": "copilot-studio-authoring",
+                "mcp__host__ImageGenerate": "image-generation",
+                "mcp__host__ImageGenerate*": "image-generation",
+                "mcp__host__PodcastGenerate": "audio-generation",
+                "mcp__host__PublishCopilotStudio*": "copilot-studio-authoring",
+                "mcp__host__PullCopilotStudio*": "copilot-studio-authoring",
+                "mcp__host__PushCopilotStudio*": "copilot-studio-authoring",
+                "mcp__host__RunCopilotStudio*": "copilot-studio-authoring",
+                "mcp__host__ValidateCopilotStudio*": "copilot-studio-authoring",
+                "mcp__host__bing_*": "web",
+                "mcp__host__image_search": "web",
+                "mcp__host__pair_with_teams": "m365-direct",
+                "mcp__host__search_images": "web",
+                "mcp__host__web_*": "web",
+                "mcp__host_deferred__*": "app-building",
+                "mcp__host_deferred__AppPublish": "app-publish",
+                "mcp__host_deferred__AppPublish*": "app-publish",
+                "mcp__m365_copilot_*": "m365-direct",
+                "mcp__m365_search_*": "m365-direct",
+                "mcp__m365_teams_*": "m365-direct",
+                "mcp__mail__*": "m365-direct",
+                "mcp__me_profile_*": "m365-direct",
+                "mcp__meetings__*": "m365-direct",
+                "mcp__onenote__*": "m365-direct",
+                "mcp__outlook_*": "m365-direct",
+                "mcp__pbi_*": "powerbi-fabric",
+                "mcp__people__*": "m365-direct",
+                "mcp__sales__*": "m365-direct",
+                "mcp__search__*": "m365-direct",
+                "mcp__sharepoint__*": "m365-direct",
+                "mcp__sharepoint_onedrive_*": "m365-direct",
+                "mcp__teams__*": "m365-direct",
+                "mcp__webgrounding_*": "web",
+                "mcp__workiq_*": "workiq",
+                "me_profile-*": "m365-direct",
+                "memory": "ide",
+                "mos3-azure-devops-*": "azure-devops",
+                "mos3-business-eb52988a27da-*": "workiq",
+                "mos3-dynamics-365-*": "dynamics",
+                "mos3-github-*": "github",
+                "mos3-work-iq-mcp-*": "workiq",
+                "multi_replace_string_in_file": "ide",
+                "navigate_page": "ide",
                 "navigate_to": "codetab-app",
+                "new_context": "local",
+                "open_browser_page": "ide",
+                "open_canvas": "codetab-app",
                 "open_issue_session": "codetab-app",
                 "open_pr_session": "codetab-app",
+                "outlook-*": "m365-direct",
+                "outlook_calendar-*": "m365-direct",
+                "pair_with_teams": "m365-direct",
+                "pbi-*": "powerbi-fabric",
+                "pbi_fabricaihub-*": "powerbi-fabric",
+                "plan_business_write": "business-data",
                 "powershell": "local",
+                "projectsophia-*": "dynamics",
+                "propose_code_review_prompt_update": "codetab-app",
+                "query_business_data": "business-data",
+                "query_code_review_outcomes": "codetab-app",
                 "read_agent": "local",
                 "read_bash": "local",
+                "read_file": "ide",
+                "read_inbox": "local",
+                "read_memories": "local",
+                "read_notebook_cell_output": "ide",
+                "read_page": "ide",
                 "read_powershell": "local",
+                "read_project_structure": "ide",
                 "read_workspace_file_draft_conflict": "codetab-app",
+                "record_code_review_comment_assessments": "codetab-app",
+                "record_code_review_target_status": "codetab-app",
                 "remove_pr_review_comment": "codetab-app",
                 "rename_branch": "codetab-app",
                 "rename_session": "codetab-app",
                 "render_widget": "codetab-app",
+                "replace_string_in_file": "ide",
                 "reply_and_resolve_review_thread": "codetab-app",
                 "reply_to_comment": "codetab-app",
+                "resolve_memory_file_uri": "ide",
                 "respond_to_session_plan": "codetab-app",
                 "rg": "local",
+                "runSubagent": "ide",
+                "runTests": "ide",
+                "run_dynamic_workflow": "local",
+                "run_in_terminal": "ide",
+                "run_notebook_cell": "ide",
+                "run_playwright_code": "ide",
+                "run_task": "ide",
+                "run_vscode_command": "ide",
                 "run_workflow": "codetab-app",
+                "sample_code_review_activity": "codetab-app",
+                "save_session_automation": "codetab-app",
                 "save_workflow": "codetab-app",
+                "screenshot_page": "ide",
+                "search_code_subagent": "local",
+                "search_images*": "web",
+                "search_subagent": "ide",
+                "search_workspace_symbols": "ide",
+                "semantic_code_search": "local",
+                "semantic_search": "ide",
+                "send_inbox": "local",
                 "send_session_message": "codetab-app",
+                "send_to_terminal": "ide",
+                "session_artifacts": "local",
+                "session_history": "local",
+                "session_store_sql": "ide",
+                "share_extension": "codetab-app",
+                "sharepoint_onedrive-*": "m365-direct",
                 "skill": "local",
                 "sql": "local",
                 "stop_bash": "local",
                 "stop_powershell": "local",
+                "store_memory": "local",
+                "str_replace_editor": "local",
+                "submit_security_review_scope": "local",
+                "switch_agent": "ide",
                 "task": "local",
                 "task_complete": "local",
-                "undocked-terminal-read_terminal": "local",
-                "undocked-terminal-run_terminal": "local",
+                "terminal_last_command": "ide",
+                "terminal_selection": "ide",
+                "testFailure": "ide",
+                "test_search": "ide",
+                "tool_search": "ide",
+                "tool_search_tool": "local",
+                "tool_search_tool_regex": "provider-internal",
+                "type_in_page": "ide",
+                "undocked-terminal-*": "local",
+                "update_business_records": "business-data",
+                "update_issue_artifact": "codetab-app",
                 "update_pull_request": "codetab-app",
+                "update_todo": "local",
                 "view": "local",
-                "web_fetch": "web",
-                "web_search": "web",
+                "view_image": "ide",
+                "vote_memory": "local",
+                "vscode_*": "ide",
+                "web_*": "web",
+                "webgrounding-*": "web",
+                "workiq*": "workiq",
                 "write_agent": "local"
             },
-            "version": 2
+            "version": 3
+        },
+        "LlmProxyAccessBlockPolicy": {
+            "rules": [
+                {
+                    "resources": {
+                        "all": true
+                    },
+                    "subjects": {
+                        "userIds": [
+                            "06c7296d-530e-4b78-b97b-ec2e18184f80",
+                            "7f2905d8-3415-4cba-bf94-7ef802c63134",
+                            "20ba859f-d978-4ead-97c1-3c86cb4ce351",
+                            "0967289e-af0f-44bd-b3ec-dcb5aabbf05c",
+                            "8f153ef5-b37a-47ef-9645-703453a7cc66",
+                            "b820ebba-168f-4695-811f-d8c0c9f17007",
+                            "990c84bd-45eb-4174-af23-5b5fd5025545"
+                        ]
+                    }
+                }
+            ],
+            "version": 1
         },
         "LlmProxyAgentObservabilityPolicy": {
             "IncludeCallerObjectId": true,
@@ -685,6 +953,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ],
                     "enterprise": [
@@ -696,6 +965,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ]
                 }
@@ -711,6 +981,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ],
                     "enterprise": [
@@ -722,6 +993,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ]
                 }
@@ -737,6 +1009,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ],
                     "enterprise": [
@@ -748,6 +1021,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ]
                 }
@@ -763,6 +1037,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ],
                     "enterprise": [
@@ -774,6 +1049,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ]
                 }
@@ -789,6 +1065,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ],
                     "enterprise": [
@@ -800,6 +1077,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ]
                 }
@@ -815,6 +1093,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ],
                     "enterprise": [
@@ -826,6 +1105,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ]
                 }
@@ -841,6 +1121,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ],
                     "enterprise": [
@@ -852,6 +1133,7 @@
                         "gpt-6-luna",
                         "gpt-6-sol",
                         "gpt-61-sol",
+                        "gpt-6.2-sol",
                         "gpt-6-astra"
                     ]
                 }
@@ -879,18 +1161,6 @@
                 "runtime_id": "anthropic-claude-haiku-5-5"
             },
             {
-                "id": "gpt-5.6-sol",
-                "runtime_id": "gpt-56-reasoning-sol"
-            },
-            {
-                "id": "gpt-5.6-luna",
-                "runtime_id": "gpt-56-reasoning-nano-luna"
-            },
-            {
-                "id": "gpt-5.5",
-                "runtime_id": "gpt-55-reasoning"
-            },
-            {
                 "id": "gpt-6-luna",
                 "runtime_id": "gpt-6-luna"
             },
@@ -901,6 +1171,10 @@
             {
                 "id": "gpt-61-sol",
                 "runtime_id": "gpt-61-sol"
+            },
+            {
+                "id": "gpt-6.2-sol",
+                "runtime_id": "gpt-6.2-sol"
             },
             {
                 "id": "gpt-6-astra",
@@ -960,12 +1234,14 @@
             }
         ],
         "chat_default": [
+            "gpt-6.2-sol",
             "gpt-61-sol",
             "gpt-6-sol"
         ],
         "chat_default_mini": [
             "gpt-6-luna",
             "claude-haiku-5.5",
+            "gpt-6.2-sol",
             "gpt-61-sol"
         ],
         "chat_fallback": [
@@ -2891,6 +3167,7 @@
         "EnableConsumptiveBillingCreditRequestScenarios": true,
         "EnableConsumptiveBillingIrisContent": false,
         "PLGSDKApprovedCreditRequestHold": true,
+        "PLGSDKConsumptionAddOnEntitlement": true,
         "PLGSDKConsumptiveBilling": true,
         "PLGSDKConsumptiveBillingOlsLive": true,
         "PLGSDKCreditRequestCustomPolicy": true,

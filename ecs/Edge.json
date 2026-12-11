@@ -147,6 +147,22 @@
                 "ExtensionBrowserNamespaceAlternative"
             ]
         },
+        "KillswitchUpsellMobileEmailSending": {
+            "disableFeatures": [
+                "msFeatureMmxUpsellOnEmailAnimationAFSearch",
+                "msFeatureMmxUpsellOnEmailAnimationAFNews",
+                "msFeatureMmxUpsellOnEmailAnimationAFVideo",
+                "msFeatureMmxUpsellOnEmailAnimationAFShopping",
+                "msFeatureMmxUpsellOnEmailAnimationAFMicrosoftService",
+                "msFeatureMmxUpsellOnEmailAnimationAFOther",
+                "msFeatureMmxUpsellOnEmailAnimationAFGeneralExtension",
+                "msFeatureMmxUpsellOnEmailAnimationAFPwdAutofill",
+                "msFeatureMmxUpsellOnEmailAnimationAFGeneralExtensionT1",
+                "msFeatureMmxUpsellOnEmailAnimationAFPdfFlyout",
+                "msFeatureMmxUpsellRewardsReferral",
+                "msFeatureMmxUpsellRewards1MLottery"
+            ]
+        },
         "OverrideEvents": {
             "enableFeatures": [
                 "msEventsAllowList"
@@ -546,6 +562,218 @@
                 {
                     "applied_policy": "OptOut",
                     "domain": "script.google.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "cloud.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "www.google.*"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "images.google.*"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "www.baidu.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "image.baidu.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "hao123.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "duckduckgo.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "ecosia.org"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "search.brave.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "so.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "ya.ru"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "search.naver.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "search.yahoo.co.jp"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "doubao.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "ask-chat.ai"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "use.ai"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "qianwen.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "tongyi.aliyun.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "wenxin.baidu.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "kimi.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "workbuddy.cn"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "yuanbao.tencent.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "notebook.google.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "notebooklm.google.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "chatbot.app"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "grok.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "chatbotapp.ai"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "glean.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "chat-box.ai"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "coze.cn"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "leena.ai"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "metaso.cn"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "alice.yandex.ru"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "chatglm.cn"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "giga.chat"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "programiz.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "online-python.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "studio.code.org"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "codehs.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "coder.csuk.io"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "pintia.cn"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "educoder.net"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "editor.raspberrypi.org"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "edublocks.org"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "groklearning.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "create.withcode.uk"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "luogu.com.cn"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "app.codemonkey.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "gocodeit.online"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "matlab-3b.mathworks.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "noteable.edina.ac.uk"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "aistudio.google.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "ojtime.com"
                 }
             ],
             "policies": [

@@ -1,5 +1,432 @@
 [
     {
+        "created": "2026-12-11T00:15:29",
+        "description": "<p>Outlook for iOS and Android will support multiple Intune-managed government accounts in a single app experience. This removes the previous single-account limitation for government tenants, allowing users to add and use more than one managed government account on the same mobile device while continuing to enforce existing Intune and mailbox policy protections.</p>",
+        "id": 583170,
+        "locale": null,
+        "modified": "2026-12-11T00:15:29",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
+            },
+            {
+                "tagName": "Android"
+            },
+            {
+                "tagName": "iOS"
+            },
+            {
+                "tagName": "Outlook"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Android"
+                },
+                {
+                    "tagName": "iOS"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Outlook"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Outlook: Multiple Intune Account Support for Government Accounts on Mobile"
+    },
+    {
+        "created": "2026-12-11T00:03:54",
+        "description": "<p>Microsoft 365 Copilot Chat is now embedded directly in Dynamics 365 finance and operations, giving users a conversational way to navigate, understand, and act on ERP data. Instead of searching through menus or drilling across multiple pages, users can ask questions in natural language \u2013 such as \"Why is this account balance high?\" or \"Show the latest status of this requisition.\" \u2013 and Copilot opens the right pages, applies filters, and summarizes key insights.</p>\n<p>This experience combines ERP intelligence from Dynamics 365 with workplace intelligence from Microsoft 365. Users can connect financial tasks with the broader business context from emails, meetings, documents, and Teams conversations, helping them resolve issues faster and make more informed decisions.</p>\n<p>Copilot also accelerates common Dynamics 365 finance and operations workflows by retrieving balances, summarizing vouchers, highlighting anomalies, tracing document chains, and identifying approval blockers \u2013 cutting manual clicks and speeding up investigations. Because the assistant respects security roles and organizational permissions, customers get accurate answers grounded in live ERP data.</p>\n<p>The experience lives in a side pane inside finance and operations and respects existing security roles and environment boundaries. Admins retain control over rollout and access using standard environment governance. Enablement and licensing details will be documented on Microsoft Learn at release.</p>",
+        "id": 582070,
+        "locale": null,
+        "modified": "2026-12-11T00:03:54",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "July CY2027",
+        "publicPreviewDate": "December CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "Dynamics 365 Finance and Operations cross-app"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                },
+                {
+                    "tagName": "Dynamics 365 Finance and Operations cross-app"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions"
+    },
+    {
+        "created": "2026-12-11T00:04:00",
+        "description": "<p>We're introducing Invoke computer use in public preview, a new Power Automate for desktop action that enables UI automation using AI-powered Computer Use Agent (CUA) models.</p>\n<p>Makers can describe a task in natural language and let the AI model determine and perform the necessary UI interactions. This expands automation opportunities, particularly for dynamic or complex interfaces where traditional UI automation can be challenging.</p>\n<p><strong>What's new</strong></p>\n<ul>\n<li><strong>Natural language-driven automation:</strong> Describe the desired outcome instead of manually defining every UI interaction.</li>\n<li><strong>Bring your own model:</strong> Connect through Microsoft Foundry or a compatible OpenAI API endpoint. Models can run in the cloud, on-premises, or directly on compatible devices.</li>\n<li><strong>Flexible execution modes:</strong> Choose between Pure vision, which uses the model's visual capabilities, and Automation framework, which leverages Power Automate for desktop's built-in automation capabilities for faster execution and lower token consumption.</li>\n<li><strong>Attended and unattended execution:</strong> Incorporate computer use into attended or unattended desktop flows, with UI interactions performed on the machine running the flow.</li>\n<li><strong>Built-in testing and prompt gallery:</strong> Test and refine instructions directly within the action without running the entire flow, and explore sample prompts to get started.</li>\n</ul>\n<p>Combine computer use with traditional desktop flow actions to balance AI-driven flexibility with deterministic execution.</p>\n<p><strong>Supported models and requirements</strong><br>\nThe initial public preview supports:</p>\n<ul>\n<li><strong>Microsoft Foundry:</strong> Supported OpenAI models from the GPT-5.6, GPT-6, GPT-6.1, and GPT-6.2 families. Customers need their own Foundry deployment.</li>\n<li><strong>OpenAI-compatible API endpoints:</strong> Connect to compatible computer-use models hosted locally, on-premises, or in the cloud.<br>\nTo get started, configure a model endpoint and credentials, select a compatible model, and provide task instructions.</li>\n</ul>\n<p><strong>Licensing and costs</strong><br>\nThe action introduces no additional Power Automate for desktop licensing charges. Customers are responsible for model consumption and associated infrastructure or hosting costs.</p>",
+        "id": 582056,
+        "locale": null,
+        "modified": "2026-12-11T00:04:00",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "April CY2027",
+        "publicPreviewDate": "January CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Power Automate"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Power Automate"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": " Power Automate: Power Automate for desktop: Invoke computer use action in public preview"
+    },
+    {
+        "created": "2026-12-11T00:03:28",
+        "description": "<p>We are adding PDF page-management capabilities to the OneDrive app on iOS devices. Users will be able to add blank pages, reorder existing pages and delete pages directly within a PDF, reducing the need to switch to a separate editing app.</p>",
+        "id": 582960,
+        "locale": null,
+        "modified": "2026-12-11T00:03:28",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "iOS"
+            },
+            {
+                "tagName": "OneDrive"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "iOS"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "OneDrive"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "OneDrive: Add blank pages, reorder and delete pages in PDFs on iOS devices"
+    },
+    {
+        "created": "2026-12-11T00:03:07",
+        "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi\u2011turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+        "id": 583087,
+        "locale": null,
+        "modified": "2026-12-11T00:03:07",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "SharePoint"
+            },
+            {
+                "tagName": "SharePoint Syntex"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "GCC High"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "SharePoint"
+                },
+                {
+                    "tagName": "SharePoint Syntex"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint"
+    },
+    {
+        "created": "2026-12-11T00:03:07",
+        "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi\u2011turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+        "id": 583086,
+        "locale": null,
+        "modified": "2026-12-11T00:03:07",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "SharePoint"
+            },
+            {
+                "tagName": "SharePoint Syntex"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "GCC"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "SharePoint"
+                },
+                {
+                    "tagName": "SharePoint Syntex"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint"
+    },
+    {
+        "created": "2026-12-11T00:02:46",
+        "description": "<p>Salesforce in Microsoft Copilot, also known as Copilotforce, is available in public preview. It brings live Salesforce data into supported Microsoft Copilot experiences.</p>",
+        "id": 583107,
+        "locale": null,
+        "modified": "2026-12-11T00:02:46",
+        "moreInfoLink": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Copilot (Microsoft 365): Copilotforce -  Salesforce Plugin launched in Microsoft 365 Copilot"
+    },
+    {
         "created": "2026-12-10T00:09:47",
         "description": "<p>When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and clearly formatted numbers. If your organization or site already provides its own design skill or instructions, Copilot uses those instead. No admin action is required.</p>",
         "id": 583106,
@@ -2526,7 +2953,7 @@
         "description": "<p>Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to continue consuming paused content. When you're ready, resume sharing from the sharing toolbar.</p>",
         "id": 582049,
         "locale": null,
-        "modified": "2026-12-09T00:12:07",
+        "modified": "2026-12-11T00:04:54",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "January CY2027",
@@ -2541,6 +2968,9 @@
             },
             {
                 "tagName": "Mac"
+            },
+            {
+                "tagName": "Web"
             },
             {
                 "tagName": "Microsoft Teams"
@@ -2564,6 +2994,9 @@
                 },
                 {
                     "tagName": "Mac"
+                },
+                {
+                    "tagName": "Web"
                 }
             ],
             "products": [
@@ -20372,9 +20805,9 @@
         "description": "<p>Network analytics updates are rolling out in Microsoft Viva Engage, giving corporate communicators and network admins more flexibility to analyze activity and engagement across their organization.</p>\n<p>With this update, network analytics includes custom date ranges, faster activity data refreshes, updated dashboard and metric table designs, expanded organizational filters with search, and new people-manager filters for viewing direct reports or full reporting hierarchies. These enhancements make it easier to explore trends, understand audience engagement, and measure communications impact across the network.</p>",
         "id": 576274,
         "locale": null,
-        "modified": "2026-10-29T23:01:00",
+        "modified": "2026-12-11T00:05:21",
         "moreInfoLink": "https://learn.microsoft.com/en-us/viva/engage/analytics-organizational-data-filtering",
-        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -21203,12 +21636,12 @@
         "description": "<p>The Chat experience in the Copilot app will suggest a better-fit mode based on the user's prompt, if applicable. For example, it will suggest Cowork or other supported modes as they become available. Users will see a suggestion card after they send a prompt in Chat, with an explanation of the better-fit mode and an option for the user to switch to the suggested mode. Their chat conversation will be attached to the prompt in the new mode to maintain context.</p>",
         "id": 577841,
         "locale": null,
-        "modified": "2026-12-08T00:18:46",
+        "modified": "2026-12-11T00:05:10",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -39670,9 +40103,9 @@
         "description": "<p>Microsoft Purview Adaptive Scopes will provide administrators with explicit control over lifecycle-state evaluation for recipients and site owners, helping ensure policy targeting and scope membership remain aligned with organizational requirements.</p>",
         "id": 572676,
         "locale": null,
-        "modified": "2026-10-14T23:01:02",
+        "modified": "2026-12-11T00:06:28",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "July CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -39859,12 +40292,12 @@
         "description": "<p>Microsoft Purview Data Loss Prevention is extending Administrative Units support to Microsoft 365 Copilot, Copilot Chat, and Cowork. This enables organizations to delegate management of supported Copilot DLP policies to administrators within their assigned Administrative Units, supporting regional, departmental, and regulatory boundaries without granting tenant-wide policy-management permissions. Existing tenant-wide policies continue to apply, and configuration is optional for organizations choosing to use Administrative Unit (AU)-scoped management.</p>",
         "id": 575287,
         "locale": null,
-        "modified": "2026-10-13T23:01:05",
+        "modified": "2026-12-11T00:05:32",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -39914,12 +40347,12 @@
         "description": "<p>Microsoft Purview server-side auto-labeling will support legacy Microsoft Office file formats, including Word (.doc), Excel (.xls), and PowerPoint (.ppt). Organizations can automatically evaluate and apply sensitivity labels to these files in SharePoint and OneDrive.</p>",
         "id": 574363,
         "locale": null,
-        "modified": "2026-11-25T00:10:31",
+        "modified": "2026-12-11T00:05:46",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "November CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -41550,9 +41983,9 @@
         "description": "<p>Connect with more attendees than ever before with Teams Events, now supporting up to 20,000 registrations for organizers with valid Attendee packs.</p>",
         "id": 574110,
         "locale": null,
-        "modified": "2026-11-30T23:56:15",
+        "modified": "2026-12-11T00:05:59",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -41965,12 +42398,12 @@
         "description": "<p>With this new capability, users of Copilot in SharePoint will be able to view saved and unsaved preview content side by side with chat.  Users will also be able to interact with created HTML forms and confirm responses to send to chat.</p>",
         "id": 574106,
         "locale": null,
-        "modified": "2026-10-08T23:04:12",
+        "modified": "2026-12-11T00:06:08",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -42118,10 +42551,10 @@
         "description": "<p>Event group chat, the private chat for organizers, co-organizers, and presenters in an event or structured meeting, will support external presenters.</p>",
         "id": 573706,
         "locale": null,
-        "modified": "2026-11-19T00:53:06",
+        "modified": "2026-12-11T00:06:18",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "March CY2027",
-        "publicPreviewDate": "",
+        "publicPreviewDate": "February CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
         "tags": [
@@ -42147,7 +42580,7 @@
                 "tagName": "General Availability"
             },
             {
-                "tagName": "Targeted Release"
+                "tagName": "Preview"
             }
         ],
         "tagsContainer": {
@@ -42180,7 +42613,7 @@
                     "tagName": "General Availability"
                 },
                 {
-                    "tagName": "Targeted Release"
+                    "tagName": "Preview"
                 }
             ]
         },
@@ -63245,15 +63678,15 @@
     },
     {
         "created": "2026-07-14T22:41:38",
-        "description": "Copilot in SharePoint now supports plugins from your enterprise store. A plugin can bundle skills, MCP servers, and other capabilities that extend what Copilot can do. Any plugin made available to your organization, whether installed tenant-wide by an admin or added by you, works directly in Copilot in SharePoint, all governed by your M365 admin.\n\nFor example, your organization can publish a company-wide accessibility plugin once and have it work consistently across all agentic products, including Copilot in SharePoint, so everyone gets the same accessible experience wherever they work.\n\n",
+        "description": "<p>Copilot in SharePoint now supports plugins from your enterprise store. A plugin can bundle skills, MCP servers, and other capabilities that extend what Copilot can do. Any plugin made available to your organization, whether installed tenant-wide by an admin or added by you, works directly in Copilot in SharePoint, all governed by your M365 admin.</p>\n<p>For example, your organization can publish a company-wide accessibility plugin once and have it work consistently across all agentic products, including Copilot in SharePoint, so everyone gets the same accessible experience wherever they work.</p>",
         "id": 567669,
         "locale": null,
-        "modified": "2026-07-14T22:41:38",
+        "modified": "2026-12-11T00:12:13",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "August CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -63300,15 +63733,15 @@
     },
     {
         "created": "2026-07-14T22:41:38",
-        "description": "Create your own personal skills in Copilot in SharePoint and use them anywhere you work. Personal skills travel with you across SharePoint sites and OneDrive\u2014so a skill like document generation works everywhere without recreating it per site. You own your skills, saved as a markdown file in your OneDrive.",
+        "description": "<p>Create your own personal skills in Copilot in SharePoint and use them anywhere you work. Personal skills travel with you across SharePoint sites and OneDrive\u2014so a skill like document generation works everywhere without recreating it per site. You own your skills, saved as a markdown file in your OneDrive.</p>",
         "id": 567668,
         "locale": null,
-        "modified": "2026-07-14T22:41:38",
+        "modified": "2026-12-11T00:12:21",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "August CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -65288,7 +65721,7 @@
         "description": "<p>You can now create a rule that automatically replies to incoming messages with a template you've set up. Set the conditions you care about and pick the template, and Outlook handles the response for you. It's a simple way to send consistent replies without typing the same thing over and over. #newoutlookforwindows</p>",
         "id": 567318,
         "locale": null,
-        "modified": "2026-12-08T00:18:46",
+        "modified": "2026-12-11T00:16:36",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "",
@@ -65306,9 +65739,6 @@
             },
             {
                 "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
             }
         ],
         "tagsContainer": {
@@ -65330,9 +65760,6 @@
             "releasePhase": [
                 {
                     "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
                 }
             ]
         },
@@ -74771,7 +75198,7 @@
         "description": "<p>Teams meetings automatically create a corresponding Planner plan to capture meeting tasks. However, when teams use meetings as their primary collaboration surface for long-running initiatives, tasks from the same project can become scattered across multiple auto-generated plans. With this capability, users can now connect Teams meetings to existing Planner plans, so all related tasks across meetings can be tracked in one place.</p>",
         "id": 561490,
         "locale": null,
-        "modified": "2026-12-02T23:58:27",
+        "modified": "2026-12-11T00:13:26",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "March CY2027",
         "publicPreviewDate": "",
@@ -74795,9 +75222,6 @@
             },
             {
                 "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
             }
         ],
         "tagsContainer": {
@@ -74825,9 +75249,6 @@
             "releasePhase": [
                 {
                     "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
                 }
             ]
         },
@@ -82902,7 +83323,7 @@
         "description": "<p>Facilitator now automatically detects open questions raised during a Teams meeting and offers to help answer them using web search. When a participant asks a question (e.g., \u201cWhat is an LLM?\u201d) and no one answers, Facilitator posts a prompt offering to find an answer. Participants can select \u201cYes\u201d to have the agent retrieve and share the information.</p>",
         "id": 558341,
         "locale": null,
-        "modified": "2026-11-13T19:41:44",
+        "modified": "2026-12-11T00:14:03",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "",
@@ -82935,9 +83356,6 @@
             },
             {
                 "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
             }
         ],
         "tagsContainer": {
@@ -82974,9 +83392,6 @@
             "releasePhase": [
                 {
                     "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
                 }
             ]
         },
@@ -83167,15 +83582,15 @@
     },
     {
         "created": "2026-03-31T23:15:47",
-        "description": "Introduce an AI-powered capability leveraging Microsoft Security Copilot to automatically generate natural language explanations of changes made to DLP policies after each update within Microsoft Purview. This feature will analyze policy version deltas (pre-update vs. post-update) and produce a structured, human-readable summary that clearly explains: What changed Where the change occurred (rule, condition, action, location, etc.) The impact of the change The potential enforcement implications The goal is to eliminate manual policy diff analysis, reduce configuration ambiguity, and improve governance transparency for compliance and security administrators.",
+        "description": "<p>Introduce an AI-powered capability leveraging Microsoft Security Copilot to automatically generate natural language explanations of changes made to DLP policies after each update within Microsoft Purview. This feature will analyze policy version deltas (pre-update vs. post-update) and produce a structured, human-readable summary that clearly explains: What changed Where the change occurred (rule, condition, action, location, etc.) The impact of the change The potential enforcement implications The goal is to eliminate manual policy diff analysis, reduce configuration ambiguity, and improve governance transparency for compliance and security administrators. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
         "id": 559106,
         "locale": null,
-        "modified": "2026-07-28T22:43:45",
+        "modified": "2026-12-11T00:13:55",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "September CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -97915,12 +98330,12 @@
     },
     {
         "created": "2026-01-27T00:01:00",
-        "description": "Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.",
+        "description": "<p>Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>",
         "id": 551195,
         "locale": null,
-        "modified": "2026-06-22T23:00:47",
+        "modified": "2026-12-11T00:14:16",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -99206,61 +99621,6 @@
             ]
         },
         "title": "Outlook: Open and Send Outlook File Templates"
-    },
-    {
-        "created": "2026-01-16T00:31:01",
-        "description": "Viva Glint Reporting users like managers and leaders will be able to retrace their navigation flow i.e. drill down and drill up in reports rather than lose their navigation flow within reports. Navigation improvements will replace \"Go Back\" to Reporting home page with an alternative clickable UX to enable users to go back to the last page of reporting they were in. In other words, this feature will cater to Back navigation improvements in Reporting.",
-        "id": 547836,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Viva Glint - Navigation improvements in Reporting"
     },
     {
         "created": "2026-01-15T00:15:15",
@@ -105460,55 +105820,6 @@
         "title": "Microsoft Copilot (Microsoft 365): Use Copilot to Share with Summary for OneDrive files in Windows"
     },
     {
-        "created": "2025-11-25T00:15:23",
-        "description": "Customers can now connect Microsoft 365 Copilot to Bitbucket with Copilot connectors to query knowledge base content and pull requests.",
-        "id": 515163,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Microsoft Copilot (Microsoft 365): Query Bitbucket Pull Requests with Copilot Connectors"
-    },
-    {
         "created": "2025-10-22T23:15:17",
         "description": "Task chat lets team members collaborate directly on tasks using rich text, formatting, and mentions - making it easier to discuss work and notify teammates on what needs attention. Updated April 23, 2026: We are still rolling out this feature. We apologize for any inconvenience. ",
         "id": 512432,
@@ -106702,61 +107013,6 @@
             ]
         },
         "title": "Microsoft Teams: Troubleshoot meetings and calls with automatic issue identification and recommendations"
-    },
-    {
-        "created": "2025-11-18T17:15:10",
-        "description": "We\u2019re expanding the Interpreter agent in Microsoft Teams to include real-time speech-to-speech interpretation for Teams calls. This brings the same functionality previously available in meetings to calls, enabling users to speak and listen in up to nine supported languages. Interpreter helps eliminate language barriers and fosters seamless collaboration across global teams. For a more inclusive experience, users can also opt to have Interpreter simulate their personal voice.",
-        "id": 526777,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: Interpreter in Microsoft Teams calls"
     },
     {
         "created": "2025-11-18T17:15:10",
@@ -108003,61 +108259,6 @@
         "title": "SharePoint: Microsoft designed dark themes for SharePoint Sites"
     },
     {
-        "created": "2025-11-14T01:15:08",
-        "description": "ServiceNow Tickets Copilot connector did not use to correctly update the ticket status because of not ingesting inactive tickets. But now, the connector updates the change in ticket status more frequently. Additionally, users can now edit the data query filter to include inactive tickets even for existing connections. By default, copilot connectors now ingest both active & inactive tickets to ensure better quality responses in Copilot connectors.",
-        "id": 505437,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "December CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Ticket Status updates more frequently in ServiceNow Tickets Copilot Connector"
-    },
-    {
         "created": "2025-11-13T00:15:06",
         "description": "Microsoft Purview Data Loss Prevention end-user email notification is getting advanced incident remediation capabilities: actionable email notifications. This new feature allows end users to take remediation actions directly from their mailbox, streamlining the remediation process. The end users will be able take remediation actions on files on OneDrive and SharePoint that caused a policy match. Key actions now available in our email notifications include - stop sharing file, delete file, apply label, override the policy, report false positive and unable to take action.",
         "id": 527831,
@@ -108309,79 +108510,6 @@
     },
     {
         "created": "2025-11-12T00:30:39",
-        "description": "We\u2019re bringing the power of Microsoft 365 Copilot directly into your daily file management experience in macOS. With this update, users can interact with Copilot in Finder to ask questions about their OneDrive files.\n",
-        "id": 527839,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "OneDrive"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Mac"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "OneDrive"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Use Copilot with OneDrive files in Finder"
-    },
-    {
-        "created": "2025-11-12T00:30:39",
         "description": "Agent Mode lets you build and edit workbooks side by side with Copilot. When you're updating budgets, creating financial models, or analyzing data, Agent Mode uses Excel's most powerful tools like tables, charts, PivotTables, and formulas to help you get the job done.",
         "id": 527835,
         "locale": null,
@@ -108434,128 +108562,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Agent Mode in Excel"
-    },
-    {
-        "created": "2025-11-12T00:30:39",
-        "description": "Currently you can create Purview Endpoint DLP policy and assign to specific users or user groups. This feature will allow you to create and assign policy based on both users and machines. You can use this feature to achieve different policies for same user on different Mac devices.",
-        "id": 526792,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Endpoint Data Loss Prevention- Mac device and device group-based policy scoping support for Endpoint DLP"
-    },
-    {
-        "created": "2025-11-12T00:30:39",
-        "description": "Administrator can monitor which locations and users across their organization are facing meeting quality issues due to unoptimized VDI.",
-        "id": 526781,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: VDI optimization monitoring in Best practice configurations dashboard"
     },
     {
         "created": "2025-11-08T00:00:04",
@@ -108955,61 +108961,6 @@
         "title": "Microsoft Edge: v.145 - Securely enable AI generated applications"
     },
     {
-        "created": "2025-11-06T00:00:20",
-        "description": "<p>This feature in Purview Compliance Manager shall enable customers to convert complex regulations from PDF documents to actionable controls and actions in multi cloud environment. Customers can use the converted regulatory templates to create assessments and identify compliance gaps, understand and implement controls to improve their compliance posture. Updated December 4, 2026: We are removing this item from Roadmap and Message center at this time. We apologize for any inconvenience.</p>",
-        "id": 523209,
-        "locale": null,
-        "modified": "2026-12-04T23:13:24",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Compliance Manager - AI Powered Regulatory Templates"
-    },
-    {
         "created": "2025-11-05T00:00:26",
         "description": "Microsoft Purview introduces the Classifier Simulation Mode, the first phase of the broader Classifier Health Monitoring Platform. \n \nThis capability enables you to test, analyze, and optimize custom classifiers on production data before publishing them, hence offering a reliable means of verifying the effectiveness of classifiers before committing them to live environments.  \n\nCustom classifiers are powerful tools but can sometimes include inefficient regex patterns or overly broad logic, leading to Noisy classifier due to high matches, False positives and High scanning latency \n\nSimulation Mode mitigates these risks by allowing you to validate classifier quality and performance before publishing, helping ensure healthy, performant, and more precise classification outcomes. ",
         "id": 523201,
@@ -109210,61 +109161,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): [Copilot Chat] Apply your brand kit and style to visual creations"
-    },
-    {
-        "created": "2025-11-04T00:00:10",
-        "description": "AI and IT admins in Microsoft Admin Center can 1) gain visibility around oversharing risks and drive remediations 2) Understand how much of sensitive copilot interactions are protected and turn on Purview DLP for M365 Copilot right from there. Enables secure adoption of Copilot.",
-        "id": 523212,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview compliance portal: Purview in Microsoft Admin Center"
     },
     {
         "created": "2025-11-04T00:00:10",
@@ -110434,61 +110330,6 @@
     },
     {
         "created": "2025-10-29T23:00:59",
-        "description": "Admins can now configure policies for Edge for Business across macOS, iOS, and Android devices on top of their existing Windows configurations in the Edge management service.",
-        "id": 522536,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Edge"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Edge"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Edge: Cross-platform policies in the Edge management service"
-    },
-    {
-        "created": "2025-10-29T23:00:59",
         "description": "<p>The sharing panel in today\u2019s meetings is the default place for content discoverability and sharing.  New sharing panel UI is crafted with intent of modernising and simplifying default tasks such as window sharing, but also for easier discovery of sharing options and more discoverable file sharing.</p>",
         "id": 502520,
         "locale": null,
@@ -110675,116 +110516,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Floating Copilot icon in File Previewer for OneDrive"
-    },
-    {
-        "created": "2025-10-28T23:15:02",
-        "description": "Inline protections for text and file uploads, directly integrated into for Edge for Business, can be applied to more unmanaged consumer GenAI apps. Admins can now apply Purview collection policies and Purview DLP policies to detect and protect inline against sensitive data sharing in the Edge browser by users on Intune-managed Windows devices to a selection of new unmanaged app locations.  ",
-        "id": 518643,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Inline data security controls (DLP) for more unmanaged GenAI apps in Edge for Business"
-    },
-    {
-        "created": "2025-10-28T23:15:02",
-        "description": "Inline protections for file upload protection are directly integrated into for Edge for Business to help prevent data leakage when users upload files to consumer GenAI apps in the browser. In addition to existing text upload controls in Purview collection and DLP policies, Admins can now detect and enforce inline protections on file uploads. Policies can target file-specific conditions such as file size, file type, and sensitive information types, enabling organizations to audit or block activities for users in Edge on Intune-managed Windows devices.",
-        "id": 518642,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview: Inline data security controls (DLP) for file uploads to unmanaged GenAI apps in Edge for Business"
     },
     {
         "created": "2025-10-28T23:15:02",
@@ -111313,55 +111044,6 @@
     },
     {
         "created": "2025-10-24T22:00:49",
-        "description": "Customers can now connect Microsoft 365 Copilot to Miro with Copilot connectors to query visual boards and diagrams.",
-        "id": 515166,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Query Miro Visuals with Microsoft 365 Copilot Connectors"
-    },
-    {
-        "created": "2025-10-24T22:00:49",
         "description": "Customers can now connect Microsoft 365 Copilot to Coda with Copilot connectors to query collaborative documents and wikis.\n",
         "id": 515165,
         "locale": null,
@@ -111457,55 +111139,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Microsoft 365 Copilot Integrates with Adobe Experience Manager"
-    },
-    {
-        "created": "2025-10-24T22:00:49",
-        "description": "Customers can now connect Microsoft 365 Copilot to GitLab with Copilot connectors to query knowledge base content and merge requests",
-        "id": 515162,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Query GitLab Merge Requests and Content with Copilot"
     },
     {
         "created": "2025-10-24T22:00:49",
@@ -111653,55 +111286,6 @@
             ]
         },
         "title": "Microsoft Viva: Copilot Analytics - Onboarding emails for Leaders"
-    },
-    {
-        "created": "2025-10-24T22:00:49",
-        "description": "We're adding support in Microsoft Graph to read and write users' Working Hours and Location #MicrosoftPlaces",
-        "id": 503315,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft 365 app"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft 365 app"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft 365 app: Graph API support for Working Hours and Location"
     },
     {
         "created": "2025-10-24T22:00:49",
@@ -111955,55 +111539,6 @@
     },
     {
         "created": "2025-10-23T23:00:40",
-        "description": "Customers can connect M365 Copilot with Shortcut to manage agile development workflows with Copilot Connector.",
-        "id": 515178,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with Shortcut to manage agile development workflows with Copilot Connector"
-    },
-    {
-        "created": "2025-10-23T23:00:40",
         "description": "Customers can connect M365 Copilot with Monday.com to track work and team progress with Copilot Connector.",
         "id": 515177,
         "locale": null,
@@ -112246,55 +111781,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with 15Five to surface team priorities and recognition with Copilot Connector "
-    },
-    {
-        "created": "2025-10-23T23:00:40",
-        "description": "Customers can connect M365 Copilot with Aha! to manage product features and customer ideas with Copilot Connector.",
-        "id": 515159,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with Aha! to manage product features and customer ideas with Copilot Connector "
     },
     {
         "created": "2025-10-23T23:00:40",
@@ -113983,67 +113469,6 @@
     },
     {
         "created": "2025-10-16T23:15:52",
-        "description": "Theme moderation in Engage will soon offer an option to block message creation if content aligns with a theme. This change expands on the previous release to monitor and mute content based on themes.\n\nWhen a theme is blocked, users will see a message explaining why their message can't be published. Users can edit or discard the message. \n\nAdmins and corporate communicators can control where blocks happen across storylines and communities. Leaders, corporate communicators, and network/verified/Engage admins cannot be blocked regardless of theme.",
-        "id": 513277,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Android"
-            },
-            {
-                "tagName": "iOS"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Android"
-                },
-                {
-                    "tagName": "iOS"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Block posts with theme moderation"
-    },
-    {
-        "created": "2025-10-16T23:15:52",
         "description": "Your Viva Engage communities will now be available in Teams along side teams, chats and channels. Engage communities in Microsoft Teams make it simple to connect, share, and learn across your organization. This new experience brings discoverable, asynchronous conversations and leadership engagement into Teams\u2014helping employees explore ideas and perspectives beyond project-based collaboration.",
         "id": 513274,
         "locale": null,
@@ -114517,12 +113942,12 @@
         "description": "<p>Align the community feeds default experience with expected user behaviors; support triage and content review for users who want to read every message in a community.</p>",
         "id": 513275,
         "locale": null,
-        "modified": "2026-10-30T22:08:34",
+        "modified": "2026-12-11T00:14:25",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -116100,91 +115525,6 @@
             ]
         },
         "title": "Microsoft Viva: Copilot Analytics - Agent Dashboard."
-    },
-    {
-        "created": "2025-10-01T23:01:01",
-        "description": "Search for images by message content, people, or where they were shared. See results as you type, filter to show only images, or explore them in the dedicated Images tab \u2014 all from the search bar.",
-        "id": 505443,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Mac"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: Search for images"
     },
     {
         "created": "2025-10-01T23:01:01",
@@ -120715,61 +120055,6 @@
     },
     {
         "created": "2025-08-19T23:15:40",
-        "description": "We are expanding the access to Diagnostics beyond Global Admin to: Compliance Administrator, Security Administrator and Organization Management.",
-        "id": 500894,
-        "locale": null,
-        "modified": "2026-02-10T00:15:36",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2026",
-        "publicPreviewDate": "October CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Purview"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Purview"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Purview compliance portal: Data Loss Prevention - Expanding access to Diagnostics to Compliance Administrator, Security Administrator and Organization Management"
-    },
-    {
-        "created": "2025-08-19T23:15:40",
         "description": "Documents that have been electronically signed will now be automatically recognized and tagged as \u201cSigned\u201d upon upload to SharePoint. This enhancement also applies retroactively as existing e-signed files will be updated with the appropriate tags. To give users more visibility and control, we\u2019re introducing two optional metadata columns for document libraries: Electronically Signed \u2013 Indicates whether a document has been eSigned. Signature Provider \u2013 Displays the service used for the eSignature. This feature is available exclusively to tenants with eSignature enabled, helping streamline compliance tracking and document management.",
         "id": 500873,
         "locale": null,
@@ -123926,91 +123211,6 @@
             ]
         },
         "title": "Microsoft Teams: New VDI solution for Teams optimization in Amazon WorkSpaces"
-    },
-    {
-        "created": "2025-07-16T23:00:54",
-        "description": "Users without a Microsoft 365 Copilot license can now easily summarize emails in a single click, using Copilot chat. Users must have access to Copilot chat and pinning enabled to utilize. This change is coming to both Classic and New Outlook for Windows #newoutlookforwindows",
-        "id": 498320,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "August CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Android"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "iOS"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Outlook"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Android"
-                },
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "iOS"
-                },
-                {
-                    "tagName": "Mac"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Outlook"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Summarize email with Copilot chat in Outlook"
     },
     {
         "created": "2025-07-15T23:00:46",
@@ -134917,55 +134117,6 @@
         "title": "SharePoint: SharePoint agents in Teams Mobile"
     },
     {
-        "created": "2025-02-14T23:15:12",
-        "description": "Authors of Viva Engage posts will be able to add multiple manually written translations to a single post.",
-        "id": 478924,
-        "locale": null,
-        "modified": "2026-02-11T00:15:04",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "July CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Viva Engage - Multi-language posts"
-    },
-    {
         "created": "2025-02-14T00:15:58",
         "description": "<p>Explore how your employees used key SharePoint agent features over a given time period and understand the ROI. #copilotcontrolsystem Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
         "id": 480726,
@@ -143644,61 +142795,6 @@
             ]
         },
         "title": "Microsoft Purview compliance portal : Insider Risk Management \u2013 Bring your own detections"
-    },
-    {
-        "created": "2024-05-08T23:45:39",
-        "description": "<p>When generating goals, users will be able to add more than one file from context IQ suggestions as references in their prompts to Copilot.</p>",
-        "id": 396287,
-        "locale": null,
-        "modified": "2026-12-04T23:11:46",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "April CY2025",
-        "publicPreviewDate": "January CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Cancelled",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Viva"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Viva"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Viva: Copilot assisted goal authoring with Context IQ grounding"
     },
     {
         "created": "2023-11-10T00:18:04",
