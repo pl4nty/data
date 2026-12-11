@@ -113,6 +113,7 @@ function Find-LnvBiosInfo
             {
                 Write-Output $_
                 Write-Output -InputObject "Catalog for $MachineType not found for Win10 either."
+                return
             }
         }
 

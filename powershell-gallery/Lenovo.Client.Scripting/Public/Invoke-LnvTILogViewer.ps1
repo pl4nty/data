@@ -23,10 +23,10 @@
     Suppress color output (useful for redirected output).
 
 .EXAMPLE
-    .\TI-LogFileViewer.ps1 -LogFile "C:\Logs\Update_log_250221164004.txt"
+    Invoke-LnvTILogViewer -LogFile "C:\Logs\Update_log_250221164004.txt"
 
 .EXAMPLE
-    .\TI-LogFileViewer.ps1 -LogDirectory "C:\Logs" -OutputFile "C:\Logs\summary.txt"
+    Invoke-LnvTILogViewer -LogDirectory "C:\Logs" -OutputFile "C:\Logs\summary.txt"
 
 .NOTES
     Version: 1.0

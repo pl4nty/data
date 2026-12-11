@@ -26,7 +26,7 @@ has been advised of the possibility of such damages.
 RootModule = 'Lenovo.Client.Scripting.psm1'
 
 # Version number of this module.
-ModuleVersion = '2.4.2'
+ModuleVersion = '2.5.0'
 
 # Supported PSEditions
 # CompatiblePSEditions = @()
@@ -84,7 +84,6 @@ Description = 'Collection of cmdlets to simplify the management and support of L
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
 FunctionsToExport = @(
-    "Add-LnvMTOS",
     "Add-LnvSUCommandLine",
     "Add-LnvSULogging",
     "Export-LnvUpdateRetrieverConfig",
@@ -92,6 +91,8 @@ FunctionsToExport = @(
     "Find-LnvBiosInfo",
     "Find-LnvDockModel",
     "Find-LnvDriverPack",
+    "Find-LnvEoS",
+    "Find-LnvGFXPack",
     "Find-LnvHSAPack",
     "Find-LnvMachineType",
     "Find-LnvModel",
@@ -108,16 +109,13 @@ FunctionsToExport = @(
     "Get-LnvDriverPack",
     "Get-LnvMachineType",
     "Get-LnvModelName",
-    "Get-LnvMTOSList",
     "Get-LnvProductNumber",
     "Get-LnvSerial",
     "Get-LnvSystemFirmwareVersion",
-    "Get-LnvUpdatesNotification",
     "Get-LnvWarranty",
     "Get-LnvWUFriendlyName",
     "Invoke-LnvCVLogViewer",
     "Invoke-LnvTILogViewer",
-    "Remove-LnvMTOS",
     "Show-LnvApplicableUpdate",
     "Show-LnvUpdatesHistory"
 )
@@ -158,7 +156,19 @@ PSData = @{
 # IconUri = ''
 
 # ReleaseNotes of this module
-# ReleaseNotes = ''
+ReleaseNotes = '
+2.5.0
+
+Added:
+- Find-LnvEoS: Returns the End of Support date for a machine type, or for the running Lenovo system when no machine type is specified.
+- Find-LnvGFXPack: Returns the available graphics driver packs for a machine type. Use -Latest to return only the newest pack.
+
+Changed:
+- Get-LnvBatteryInfo: Added HealthPercent (full charge capacity / design capacity) and ChargePercent (remaining capacity / full charge capacity), plus LCV_* properties from Lenovo Commercial Vantage when it is installed on a single-battery system. Capacity, voltage and rate properties are now numbers instead of strings, and PowerOnline, Charging and Discharging are now booleans instead of strings; a property is $null when its value could not be read. Scripts that treat these properties as text may need to be updated. Errors are now reported as warnings instead of being included in the output.
+
+Removed:
+- Add-LnvMTOS, Get-LnvMTOSList, Get-LnvUpdatesNotification and Remove-LnvMTOS. These cmdlets managed the local updates database file (lnvUpdatesDatabase.json) and are no longer part of the module. Scripts that call them must be updated.
+'
 
 } # End of PSData hashtable
 
