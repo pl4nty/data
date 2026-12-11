@@ -493,6 +493,11 @@ BASE_DECLARE_FEATURE(kEncryptPaymentsWithAsterKey);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE(kEncryptCookiesWithAsterKey);
 
+// Kill switch to stop importing Edge (Anaheim) cookies into the Copilot app.
+// Unified Copilot only.
+COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
+BASE_DECLARE_COPILOT_FEATURE(kAnaheimCookieImport);
+
 // One-time recovery import for passwords broken during Chrome's App-Bound
 // encryption rollout (~Aug 2024). Overrides the CI timestamp to re-import
 // missed rows.

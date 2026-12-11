@@ -145348,6 +145348,27 @@
     "platform": "Windows x86"
   },
   {
+    "name": "Microsoft Edge/156.0.4314.140-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "156.0.4314.140-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/156.0.4314.140-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "156.0.4314.140-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/156.0.4314.140-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "156.0.4314.140-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
     "name": "Microsoft Edge/156.0.4314.15-NA/Linux x64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "156.0.4314.15-NA",
@@ -149800,6 +149821,20 @@
     "platform": "Windows arm64"
   },
   {
+    "name": "Microsoft Edge/159.0.4402.55-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.55-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/159.0.4402.55-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "159.0.4402.55-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
     "name": "Microsoft Edge/159.0.4402.56-NA/iOS arm64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "159.0.4402.56-NA",
@@ -150920,6 +150955,34 @@
     "platform": "Windows x86"
   },
   {
+    "name": "Microsoft Edge/160.0.4443.11-NA/iOS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.11-NA",
+    "dependency": "chromium",
+    "platform": "iOS arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.11-beta/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.11-beta",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.11-beta/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.11-beta",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
+    "name": "Microsoft Edge/160.0.4443.12-NA/iOS arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "160.0.4443.12-NA",
+    "dependency": "chromium",
+    "platform": "iOS arm64"
+  },
+  {
     "name": "Microsoft Edge/160.0.4443.7-NA/iOS arm64/chromium.tar",
     "product": "Microsoft Edge",
     "release": "160.0.4443.7-NA",
@@ -151245,6 +151308,76 @@
     "name": "Microsoft Edge/161.0.4456.0-NA/Windows x86/chromium.zip",
     "product": "Microsoft Edge",
     "release": "161.0.4456.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4457.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4457.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4457.0-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4457.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4457.0-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4457.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4457.0-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4457.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4457.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4457.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4457.0-canary/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4457.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4458.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4458.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4458.0-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4458.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4458.0-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4458.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4458.0-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "161.0.4458.0-NA",
     "dependency": "chromium",
     "platform": "Windows x86"
   },

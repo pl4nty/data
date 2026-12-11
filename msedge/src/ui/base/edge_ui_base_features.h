@@ -214,19 +214,6 @@ BASE_DECLARE_FEATURE(kTouchbarRing0WithSearch);
 // Supports command line enabling of high contrast controls for PiP
 COMPONENT_EXPORT(UI_BASE_FEATURES) BASE_DECLARE_FEATURE(kHighContrastForPip);
 
-#if !BUILDFLAG(IS_ANDROID)
-// If enabled, will use the Picture in Picture UI which is more closely
-// aligned with the upstream UI.
-COMPONENT_EXPORT(UI_BASE_FEATURES)
-BASE_DECLARE_FEATURE(kEdgePipAlignedUI);
-#endif  // !BUILDFLAG(IS_ANDROID)
-
-// Returns true when the Edge PiP aligned UI feature is enabled.
-// When |trigger_usage| is true, also activates the associated field trial
-// so that ECS can produce CFR retention scorecards for this feature.
-COMPONENT_EXPORT(UI_BASE_FEATURES)
-bool IsEdgePipAlignedUiEnabled(bool trigger_usage = false);
-
 // If enabled, domain actions for Enhanced Copy Paste will be parsed and applied
 // to the relevant domains.
 COMPONENT_EXPORT(UI_BASE_FEATURES)

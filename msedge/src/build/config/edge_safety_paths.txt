@@ -79,7 +79,7 @@ $../../
 
 # --- Opt-in: Copilot app code (any directory named copilot_app) ---
 # Copilot code isolation keeps Edge-authored Copilot code in copilot_app
-# directories (chrome/browser/edge_copilot_app/docs/copilot_code_isolation.md),
+# directories (chrome/browser/copilot_app/docs/copilot_code_isolation.md),
 # whose paths need not contain "edge". The pattern is shorter than
 # "_nocompile.nc" so that nocompile tests stay excluded.
 ~+copilot_app/

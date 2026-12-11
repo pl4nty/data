@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9713583,
+    "size": 9729041,
     "file_count": 354
   },
   {
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 34800803,
-    "file_count": 4112
+    "size": 34840560,
+    "file_count": 4113
   },
   {
     "name": "boringssl",
@@ -86,8 +86,8 @@
   },
   {
     "name": "breakpad",
-    "size": 18051919,
-    "file_count": 1010
+    "size": 18066200,
+    "file_count": 1012
   },
   {
     "name": "cast_core",
@@ -151,8 +151,8 @@
   },
   {
     "name": "dawn",
-    "size": 128544330,
-    "file_count": 19417
+    "size": 128614752,
+    "file_count": 19429
   },
   {
     "name": "dbus",
@@ -171,7 +171,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 8922174,
+    "size": 8922158,
     "file_count": 58
   },
   {
@@ -206,8 +206,8 @@
   },
   {
     "name": "eigen3",
-    "size": 26425265,
-    "file_count": 2522
+    "size": 26443249,
+    "file_count": 2524
   },
   {
     "name": "entity_extraction",
@@ -266,7 +266,7 @@
   },
   {
     "name": "fuzztest",
-    "size": 170366,
+    "size": 169914,
     "file_count": 8
   },
   {
@@ -316,7 +316,7 @@
   },
   {
     "name": "hunspell",
-    "size": 3929846,
+    "size": 3934834,
     "file_count": 87
   },
   {
@@ -376,7 +376,7 @@
   },
   {
     "name": "jni_zero",
-    "size": 29589,
+    "size": 29766,
     "file_count": 2
   },
   {
@@ -401,8 +401,8 @@
   },
   {
     "name": "libc++",
-    "size": 12790634,
-    "file_count": 1831
+    "size": 12822751,
+    "file_count": 1836
   },
   {
     "name": "libc++abi",
@@ -521,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19724267,
+    "size": 19724779,
     "file_count": 19
   },
   {
@@ -606,7 +606,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4950143,
+    "size": 4950381,
     "file_count": 649
   },
   {
@@ -676,7 +676,7 @@
   },
   {
     "name": "sentencepiece",
-    "size": 16731,
+    "size": 15816,
     "file_count": 5
   },
   {
@@ -686,7 +686,7 @@
   },
   {
     "name": "skia",
-    "size": 3497243,
+    "size": 3497319,
     "file_count": 1219
   },
   {
@@ -731,8 +731,8 @@
   },
   {
     "name": "tflite",
-    "size": 2011783,
-    "file_count": 571
+    "size": 2012390,
+    "file_count": 572
   },
   {
     "name": "tflite_support",
@@ -761,7 +761,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 25233996,
+    "size": 9536290,
     "file_count": 55
   },
   {
@@ -791,7 +791,7 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8118424,
+    "size": 8122580,
     "file_count": 214
   },
   {
@@ -831,8 +831,8 @@
   },
   {
     "name": "win_build_output",
-    "size": 29551596,
-    "file_count": 623
+    "size": 29537331,
+    "file_count": 614
   },
   {
     "name": "wp.client",

@@ -125,7 +125,6 @@ VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kAdpf);
 VIZ_COMMON_EXPORT extern const base::FeatureParam<std::string>
     kADPFSocManufacturerAllowlist;
 VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kEnableADPFRendererMain);
-VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kEnableADPFSeparateRendererMainSession);
 VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kEnableADPFWorkloadReset);
 VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kEnableADPFScrollNoRendererMain);
 VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE_PARAM(
@@ -219,6 +218,10 @@ VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kSoftwareReadbackIntoBlitDestination);
 
 VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(
     kUseSrcOverForFirstQuadInTransparentPass);
+
+VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kSnapThrottledBeginFrameInterval);
+
+VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kExplicitThrottleOverridesSimpleCadence);
 
 VIZ_COMMON_EXPORT int DrawQuadSplitLimit();
 VIZ_COMMON_EXPORT bool IsRenderPassDrawQuadCullingOptimizationEnabled();

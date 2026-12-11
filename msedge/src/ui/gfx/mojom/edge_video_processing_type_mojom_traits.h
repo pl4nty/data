@@ -25,10 +25,6 @@ struct EnumTraits<gfx::mojom::VideoProcessingType, gfx::VideoProcessingType> {
         return gfx::mojom::VideoProcessingType::kLanczos;
       case gfx::VideoProcessingType::kCAS:
         return gfx::mojom::VideoProcessingType::kCAS;
-      case gfx::VideoProcessingType::kFSR:
-        return gfx::mojom::VideoProcessingType::kFSR;
-      case gfx::VideoProcessingType::kmsSuperResolution:
-        return gfx::mojom::VideoProcessingType::kmsSuperResolution;
       case gfx::VideoProcessingType::kmsGraphicsDriverEnhancement:
         return gfx::mojom::VideoProcessingType::kmsGraphicsDriverEnhancement;
     }
@@ -46,10 +42,6 @@ struct EnumTraits<gfx::mojom::VideoProcessingType, gfx::VideoProcessingType> {
         return gfx::VideoProcessingType::kLanczos;
       case gfx::mojom::VideoProcessingType::kCAS:
         return gfx::VideoProcessingType::kCAS;
-      case gfx::mojom::VideoProcessingType::kFSR:
-        return gfx::VideoProcessingType::kFSR;
-      case gfx::mojom::VideoProcessingType::kmsSuperResolution:
-        return gfx::VideoProcessingType::kmsSuperResolution;
       case gfx::mojom::VideoProcessingType::kmsGraphicsDriverEnhancement:
         return gfx::VideoProcessingType::kmsGraphicsDriverEnhancement;
     }

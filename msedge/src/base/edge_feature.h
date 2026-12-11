@@ -206,9 +206,16 @@ class LOGICALLY_CONST EdgeFeature : public Feature {
   //    wrappers with a coincidental state offset.
   static EdgeFeatureTraits GetTraits(const Feature& feature,
                                      void* tagged_state) {
+#if defined(__clang__) || defined(__GNUC__)
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Winvalid-offsetof"
+#endif
     static constexpr uintptr_t kHeaderOffset = offsetof(EdgeFeature, header_);
     static constexpr uintptr_t kStateOffset =
         offsetof(EdgeFeature, edge_state_);
+#if defined(__clang__) || defined(__GNUC__)
+#pragma GCC diagnostic pop
+#endif
 
     // Ensures `header_` sits in the mapped memory between `Feature` and
     // `edge_state_` and keeps `kStateOffset` distinct from `DynamicFeature`.

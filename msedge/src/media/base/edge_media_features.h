@@ -171,15 +171,15 @@ bool IsMediaFoundationHwH264EncodingEnabled();
 #endif  // BUILDFLAG(IS_WIN)
 
 #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
+// Gates the Enhance videos setting and CAS candidacy.
 COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
 BASE_DECLARE_FEATURE(kVideoSuperResolutionUI);
 
 COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
 bool IsVideoSuperResolutionUIEnabled();
 
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<int> kVideoSuperResolutionMaxResolution;
-
+// Gates the video hover overlay button for candidates (also requires
+// kVideoSuperResolutionUI).
 COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
 BASE_DECLARE_FEATURE(kVideoSuperResolutionOverlayButton);
 
