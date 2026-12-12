@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 187b3bb77f41c
 -- Type: 21
--- Includes: BMLuaLib
+-- Includes: BMLuaLib, WebContainment
 
 local l_0_0, l_0_1, l_0_2, l_0_3, l_0_4
 if this_sigattrlog[1].matched then
@@ -43,13 +43,19 @@ if l_0_0 ~= nil then
       if l_0_17 then
         bm.add_related_string("webshellpaths", l_0_17, bm.RelatedStringBMReport)
       end
+      local l_0_18, l_0_19 = pcall(Infrastructure_RecordWebContainmentSeed, {
+        "BM:THREAT:Behavior:Win32/FollowWebshell.A"
+      }, l_0_4)
+      if not l_0_18 then
+        bm.add_related_string("WebContainmentSeedError", tostring(l_0_19), bm.RelatedStringBMReport)
+      end
       mp.ReportLowfi(l_0_4, 2156904378)
       mp.ReportLowfi(l_0_0, 630796932)
       bm.add_threat_file(l_0_4)
       bm.add_threat_file(l_0_0)
-      local l_0_18, l_0_19 = pcall(reportBmInfo)
-      if not l_0_18 and l_0_19 then
-        bm.add_related_string("bmInfoFailReason", tostring(l_0_19), bm.RelatedStringBMReport)
+      local l_0_20, l_0_21 = pcall(reportBmInfo)
+      if not l_0_20 and l_0_21 then
+        bm.add_related_string("bmInfoFailReason", tostring(l_0_21), bm.RelatedStringBMReport)
       end
       return mp.INFECTED
     end

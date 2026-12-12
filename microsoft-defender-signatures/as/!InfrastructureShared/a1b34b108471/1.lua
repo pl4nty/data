@@ -3,7 +3,7 @@
 -- Type: 21
 
 local l_0_0 = this_sigattrlog[5]
-if not (l_0_0 ~= nil and l_0_0.matched) or l_0_0.utf8p2 == nil then
+if not (type(l_0_0) == "table" and l_0_0.matched) or type(l_0_0.utf8p2) ~= "string" then
   return mp.CLEAN
 end
 local l_0_1 = string.lower(l_0_0.utf8p2)
