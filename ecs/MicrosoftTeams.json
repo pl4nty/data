@@ -387,7 +387,7 @@
             "previewAppDefinitions": {
                 "sourceType": "CDN",
                 "sources": [
-                    "https://res.cdn.office.net/teamsappdata/ais_prod_v1/app-assets/override_preview.json"
+                    "https://res.cdn.office.net/teamsappdata/ais_prod_v2/app-assets/override_preview.json"
                 ]
             },
             "storeAppDefinitions": {
@@ -3342,7 +3342,7 @@
         }
     },
     "TeamsGraphService": {
-        "buildVersion": "2026120802"
+        "buildVersion": "2026120701"
     },
     "TeamsInfoProtectionAuditService": {
         "rootSettingConfig": {

@@ -603,6 +603,7 @@
             "NoFallback_MSGraphGetUserAsync": true,
             "NoFallback_OnAllException": true,
             "NotificationPagination_GetAllPages": true,
+            "PartnerDeviceUseMessageAadAccountId": true,
             "RefreshPCWithDifferentAADDeviceId": true,
             "RequireIsManagedForGraphDeviceIsCompliantPatch": true,
             "SearchCompliancePartnerTenantItem": true,
