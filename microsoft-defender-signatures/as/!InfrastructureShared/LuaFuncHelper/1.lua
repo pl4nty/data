@@ -4398,6 +4398,8 @@ function L23_1(A0_2)
   L1_2[".garden"] = true
   L1_2[".christmas"] = true
   L1_2[".fit"] = true
+  L1_2[".beer"] = true
+  L1_2[".tattoo"] = true
   L2_2 = L1_2[A0_2]
   return L2_2
 end
