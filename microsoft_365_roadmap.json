@@ -1,5 +1,378 @@
 [
     {
+        "created": "2026-12-11T23:02:19",
+        "description": "<p>Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine.</p>",
+        "id": 583104,
+        "locale": null,
+        "modified": "2026-12-11T23:02:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Mac"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Mac"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows"
+    },
+    {
+        "created": "2026-12-11T23:02:19",
+        "description": "<p>Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you\u2019re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it.</p>",
+        "id": 582951,
+        "locale": null,
+        "modified": "2026-12-11T23:02:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Mac"
+            },
+            {
+                "tagName": "Microsoft Teams"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Mac"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Teams"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Teams: Refresh your deck without resharing"
+    },
+    {
+        "created": "2026-12-11T23:02:19",
+        "description": "<p>Introducing a faster, more reliable recording experience that feels like a natural part of the Clipchamp editor. The new inline recorder makes it easier to capture your screen, camera, or audio while staying connected to your editing Introducing an updated recording experience that feels like a natural part of the Clipchamp editor. The new inline recorder makes it easy to capture your screen, camera, or audio while staying connected to the editing workflow. With the new voiceover recording feature, you can now play videos and other content on your timeline while recording narration, simplifying the process to add verbal context to what\u2019s happening on screen. Some camera effects are available through post-recording editor functions or through the camera experience on the Clipchamp homepage to keep recording focused and reliable. With improved recording stability and greater flexibility to apply visual effects during editing, you can focus on creating great content without interruptions. Whether you\u2019re creating tutorials, presentations, or training videos, the new recorder makes the entire experience smoother and more intuitive.</p>",
+        "id": 581722,
+        "locale": null,
+        "modified": "2026-12-11T23:02:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Clipchamp"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Clipchamp"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Clipchamp: A seamless new recording experience with voiceovers in Clipchamp"
+    },
+    {
+        "created": "2026-12-11T23:02:19",
+        "description": "<p>Brings contract information, invoice lines, and billable transactions together in a more streamlined project invoice experience. Billing teams can review financial information and make supported line-detail adjustments with less navigation, helping them prepare invoices more efficiently and spot issues before confirmation.</p>",
+        "id": 580476,
+        "locale": null,
+        "modified": "2026-12-11T23:02:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Project Operations"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Project Operations"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Project Operations: Optimize Project Operations - Modern Invoicing"
+    },
+    {
+        "created": "2026-12-11T23:02:19",
+        "description": "<p>Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom SITs. Existing Copilot DLP policy setup in Microsoft Purview is reused, and matches are recorded in audit and Activity Explorer.</p>",
+        "id": 580459,
+        "locale": null,
+        "modified": "2026-12-11T23:02:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "January CY2027",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Purview"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Purview"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search"
+    },
+    {
+        "created": "2026-12-11T23:02:19",
+        "description": "<p>We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.</p>",
+        "id": 579901,
+        "locale": null,
+        "modified": "2026-12-11T23:02:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Work IQ"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Work IQ"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Work IQ: Enterprise profiles in Work IQ"
+    },
+    {
+        "created": "2026-12-11T23:02:19",
+        "description": "<p>Match to production lets administrators temporarily match a sandbox environment's database configuration to that of a typical production environment for up to 72 hours. This enables more realistic performance testing and migration validation without requiring a production environment. The sandbox automatically returns to its standard configuration after the temporary period ends.</p>",
+        "id": 574127,
+        "locale": null,
+        "modified": "2026-12-11T23:02:19",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2027",
+        "publicPreviewDate": "October CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Business Central"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Business Central"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Business Central: Governance & Administration - Match sandbox database configuration to production"
+    },
+    {
         "created": "2026-12-11T00:15:29",
         "description": "<p>Outlook for iOS and Android will support multiple Intune-managed government accounts in a single app experience. This removes the previous single-account limitation for government tenants, allowing users to add and use more than one managed government account on the same mobile device while continuing to enforce existing Intune and mailbox policy protections.</p>",
         "id": 583170,
@@ -10215,9 +10588,9 @@
         "description": "<p>Enable agents to select and use the most relevant skills dynamically for each request.</p>",
         "id": 570869,
         "locale": null,
-        "modified": "2026-11-17T20:22:13",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -22799,12 +23172,12 @@
     },
     {
         "created": "2026-10-23T23:10:38",
-        "description": "<p>Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments while meeting their applicable compliance and data-boundary requirements.</p>\n<p>Admins and makers enable and configure row summaries for users in their model-driven apps.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2612.2</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>",
+        "description": "<p>Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments while meeting their applicable compliance and data-boundary requirements.</p>\n<p>Admins and makers enable and configure row summaries for users in their model-driven apps.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>",
         "id": 576279,
         "locale": null,
-        "modified": "2026-11-19T23:44:17",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -23999,9 +24372,9 @@
         "description": "<p>The Power Pages plugin for GitHub Copilot CLI and Claude Code now supports creating and editing traditional (non-SPA) Power Pages sites. Developers can use natural-language prompts in their AI coding agent to create a new traditional site or download, inspect, and update existing site metadata such as web pages, web templates, content snippets, basic and multistep forms, lists, table permissions, web roles, and site settings, then upload changes back to their environment using the Power Platform CLI.</p>",
         "id": 577900,
         "locale": null,
-        "modified": "2026-10-23T21:59:27",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -24347,9 +24720,9 @@
         "description": "<p>Makers can bring data from Power Platform connectors into generative pages. After creating and authenticating a connection and adding a connection reference to the environment, you select the connector data and describe how the generated page should use it. Connector data can be incorporated while working in the Maker Studio generative page designer or through the generative pages AI plugin.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>Gen page v302</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
         "id": 576283,
         "locale": null,
-        "modified": "2026-10-23T21:59:27",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": "https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages",
-        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "September CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -27011,9 +27384,9 @@
         "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
         "id": 577399,
         "locale": null,
-        "modified": "2026-12-10T00:09:47",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "January CY2027",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -27981,9 +28354,9 @@
         "description": "<p>Makers can have a generative page call a Dataverse custom API to run server-side business logic, such as approving an order, recalculating a price, or validating a transaction. From either the Maker Studio generative page designer or the generative pages AI plugin, makers select a prepared API and describe when the page should call it, which input values to provide, and how to use the response.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>Gen page v307</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
         "id": 576284,
         "locale": null,
-        "modified": "2026-10-21T23:02:10",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": "https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages#run-server-side-business-logic-with-a-custom-api-preview ",
-        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -28045,12 +28418,12 @@
     },
     {
         "created": "2026-10-21T23:02:10",
-        "description": "<p>Admins and developers can monitor published generative pages with Application Insights. When an administrator configures Application Insights data export for an environment, Power Apps automatically exports completed page loads, unhandled errors, supported Data API operations, and navigation initiated from generative pages without requiring telemetry code, the Application Insights JavaScript SDK, or a connection string on the page.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2608.5</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
+        "description": "<p>Admins and developers can monitor published generative pages with Application Insights. When an administrator configures Application Insights data export for an environment, Power Apps automatically exports completed page loads, unhandled errors, supported Data API operations, and navigation initiated from generative pages without requiring telemetry code, the Application Insights JavaScript SDK, or a connection string on the page. Makers can also include custom telemetry markers in generative pages to capture page-specific signals.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2608.5</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
         "id": 576282,
         "locale": null,
-        "modified": "2026-10-21T23:02:10",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": "https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages#monitor-a-generative-page-with-application-insights-preview",
-        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "September CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -29245,7 +29618,7 @@
         "description": "<p>AI Interpreter for Events brings real-time, AI-powered audio interpretation to Teams Town Halls and Webinars, helping global audiences follow events in their preferred language. Organizers can configure supported languages for their event, giving attendees a more natural and engaging multilingual experience beyond translated captions.</p>",
         "id": 576711,
         "locale": null,
-        "modified": "2026-11-19T00:53:06",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "",
@@ -29275,9 +29648,6 @@
             },
             {
                 "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
             }
         ],
         "tagsContainer": {
@@ -29311,9 +29681,6 @@
             "releasePhase": [
                 {
                     "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
                 }
             ]
         },
@@ -40994,12 +41361,12 @@
         "description": "<p>Enable agents to use supported REST endpoints as tools through governed Work IQ integrations.</p>",
         "id": 570868,
         "locale": null,
-        "modified": "2026-10-13T23:01:05",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -41293,12 +41660,12 @@
         "description": "<p>Enables auto\u2011labeling of existing SharePoint files to match the default sensitivity label configured on their document library. This helps organizations close labeling gaps for data at rest and ensure consistent, secure\u2011by\u2011default protection across SharePoint libraries\u2014without relying on manual user labeling.</p>",
         "id": 575283,
         "locale": null,
-        "modified": "2026-11-26T00:16:54",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "GCC"
@@ -49835,12 +50202,12 @@
         "description": "<p>Expand Context IQ so users can discover and select additional agents, skills, and content sources while composing prompts.</p>",
         "id": 570854,
         "locale": null,
-        "modified": "2026-09-29T23:05:21",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "October CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -51208,9 +51575,9 @@
         "description": "<p>Model-driven apps now support configurable display density settings that let users choose how information is spaced throughout the application. Users can select from three density options:</p>\n<ul>\n<li>Comfortable (default)</li>\n<li>Cozy</li>\n<li>Compact<br>\n\u200b</li>\n</ul>\n<p>Each density setting adjusts layout spacing while maintaining accessibility target-size requirements. Administrators and makers can configure default density settings at the environment and app level, while individual users can personalize the experience by selecting their preferred density. User preferences take precedence over administrator-configured defaults.<br>\n\u200b<br>\nDisplay density requires the Header and Navigation Refresh experience to be enabled, and will be enabled by default for apps that have Header and Navigation Refresh enabled. Makers can disable display density for their apps using the app setting if needed.<br>\n\u200b<br>\nSome controls and components may not yet support display density. These controls will continue to render using their standard spacing regardless of the selected density setting. Custom component developers can add support for display density by adopting Fluent design spacing tokens. Learn more in the documentation.<br>\n\u200b<br>\nAvailability</p>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Release channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2609.1</td>\n</tr>\n<tr>\n<td>Dependencies</td>\n<td>Header and navigation refresh enabled</td>\n</tr>\n<tr>\n<td>Feature scope</td>\n<td>Users (enabled by default)</td>\n</tr>\n</tbody>\n</table>",
         "id": 572682,
         "locale": null,
-        "modified": "2026-10-13T23:01:05",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": "https://learn.microsoft.com/en-us/power-apps/user/appearance-settings",
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "September CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -54338,12 +54705,12 @@
         "description": "<p>You can now customize the classic ribbon in New Outlook for Windows and Outlook on the Web by right-clicking the ribbon and choosing which commands and groups appear on the Home and View tabs. #newoutlookforwindows</p>",
         "id": 570664,
         "locale": null,
-        "modified": "2026-10-06T22:56:31",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -58432,9 +58799,9 @@
         "description": "<p>Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user\u2019s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.</p>",
         "id": 569212,
         "locale": null,
-        "modified": "2026-11-11T00:52:46",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -71838,12 +72205,12 @@
         "description": "<p>The All-Accounts view, also known as Unified Inbox, lets you see emails from multiple accounts in a single inbox view in the new Outlook for Windows, without merging your mailboxes.   Each account's inbox stays separate; the view brings them together so you can triage in one place.  Users can read, delete, move, archive, and mark messages across accounts without switching between mailboxes.   The experience integrates with Copilot for AI-assisted email workflows and supports Immersive Search for finding messages across your primary account.   Advanced scenarios such as cross-account search and shared mailbox support will follow in later releases.</p>",
         "id": 564609,
         "locale": null,
-        "modified": "2026-10-29T23:01:00",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "August CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -79415,15 +79782,15 @@
     },
     {
         "created": "2026-04-21T23:00:01",
-        "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br>\n#copilotcontrolsystem</p>",
+        "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br>\n#copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.</p>",
         "id": 560538,
         "locale": null,
-        "modified": "2026-12-09T00:12:07",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "May CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -99496,61 +99863,6 @@
     },
     {
         "created": "2026-01-16T00:31:01",
-        "description": "People Skills is expanding AI powered skill inferencing to include Microsoft 365 E3 and E5 licensed users. Previously, AI powered skill inferencing was available only to Microsoft 365 Copilot and Microsoft Viva licensed users. With this update, admins will have the option to turn on AI powered skill inferencing for Microsoft 365 E3 / E5 licensed users directly in the Microsoft 365 admin center. AI powered skill inferencing uses AI to automatically identify and update skills on users\u2019 Microsoft 365 profiles based on their work activity from the Microsoft Graph. This control will be available to tenants with Copilot licenses.\n",
-        "id": 548643,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): People Skills - Expanded AI inferencing for E3/E5 users "
-    },
-    {
-        "created": "2026-01-16T00:31:01",
         "description": "We're introducing the ability to open and send OFT files (Outlook File Templates) on mobile. This feature allows users to view and open OFT files as a draft message, so users can easily resue their Outlook email templates. ",
         "id": 548642,
         "locale": null,
@@ -101671,73 +101983,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Recommended Notebooks in Copilot Notebooks"
-    },
-    {
-        "created": "2025-12-19T00:15:46",
-        "description": "Available for Microsoft 365 subscribers without a Microsoft 365 Copilot license. Agent Mode is releasing to Copilot in Excel for the web, Windows and Mac, enabling users to build and edit workbooks with Copilot using multi-step workflows. When you're updating budgets, creating financial models, or analyzing data, Agent Mode uses Excel's most powerful tools like tables, charts, PivotTables, and formulas to help you get the job done.",
-        "id": 543242,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Excel"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Mac"
-                },
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Excel"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): [Copilot Chat] Agent Mode in Excel"
     },
     {
         "created": "2025-12-19T00:15:46",
@@ -108851,61 +109096,6 @@
         "title": "Outlook: Updated Compose Actions in Outlook Mobile"
     },
     {
-        "created": "2025-11-07T00:30:39",
-        "description": "Earlier admins had to create new connections to adopt to the hierarchical permissions for ServiceNow Knowledge & Catalog Copilot Connectors as the edit capability was missing. Now, admins can easily edit their existing connections to switch between the permission handling option i.e. Simple vs Advanced to quickly adopt to the hierarchical permission feature.",
-        "id": 505438,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Edit capability for selecting permission reading option for existing ServiceNow Knowledge & Catalog Connections"
-    },
-    {
         "created": "2025-11-06T00:00:20",
         "description": "Leverage the latest AI advancements to build prototypes, learning applications or interactive reports using your favorite tools in Edge without worrying about your data. This extension enables apps to leverage some new security improvements for safely executing AI generated code.",
         "id": 525366,
@@ -115241,55 +115431,6 @@
     },
     {
         "created": "2025-10-02T23:15:34",
-        "description": "New Create module within M365 Copilot App to access Word, Excel and PPT templates.",
-        "id": 506847,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "GCC High"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): New Create module with Word, Excel and PPT templates"
-    },
-    {
-        "created": "2025-10-02T23:15:34",
         "description": "Track user sentiment of Microsoft 365 Copilot. Understand how users perceive Copilot value by analyzing the breakdown of thumbs up and thumbs down ratings after Copilot interactions.  See trends over time and breakdowns by group.",
         "id": 496655,
         "locale": null,
@@ -115467,15 +115608,15 @@
     },
     {
         "created": "2025-10-01T23:01:01",
-        "description": "<p>Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem</p>",
+        "description": "<p>Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.</p>",
         "id": 506749,
         "locale": null,
-        "modified": "2026-10-05T23:03:05",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "February CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -117701,12 +117842,12 @@
     },
     {
         "created": "2025-09-10T23:15:44",
-        "description": "Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message.",
+        "description": "<p>Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message.</p>",
         "id": 501201,
         "locale": null,
-        "modified": "2026-08-18T23:05:00",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicDisclosureAvailabilityDate": "May CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -117737,9 +117878,6 @@
             },
             {
                 "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
             }
         ],
         "tagsContainer": {
@@ -117776,9 +117914,6 @@
             "releasePhase": [
                 {
                     "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
                 }
             ]
         },
@@ -124276,55 +124411,6 @@
     },
     {
         "created": "2025-07-02T23:15:48",
-        "description": "Users will be able to search for and select Teams Channels in the Context IQ menu to help ground their prompts when using Copilot Chat.",
-        "id": 429645,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Teams Channels in Context IQ"
-    },
-    {
-        "created": "2025-07-02T23:15:48",
         "description": "Users will be able to search for and select SharePoint Lists through the Context IQ menu to help ground their prompts when using Copilot Chat.",
         "id": 422308,
         "locale": null,
@@ -124841,61 +124927,6 @@
             ]
         },
         "title": "Microsoft Viva: Viva Engage supports 14 more languages"
-    },
-    {
-        "created": "2025-06-24T23:15:51",
-        "description": "Copilot Chat can automatically create and open a Page side-by-side when it detects a relevant scenario, enabling instant editing, steering, and sharing.",
-        "id": 497161,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft 365 app"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft 365 app"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Copilot (Microsoft 365): Increased efficiency with auto-generated Copilot Pages"
     },
     {
         "created": "2025-06-24T23:15:51",
@@ -131125,104 +131156,6 @@
         "title": "Microsoft Excel: Extending support for Insights Services to GCC-H and DoD sovereign clouds"
     },
     {
-        "created": "2025-04-02T21:15:43",
-        "description": "Camera in our editor will be updated to a newer version with improved recording controls and command bar options.",
-        "id": 488100,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "May CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Clipchamp"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Clipchamp"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Clipchamp: Camera Update"
-    },
-    {
-        "created": "2025-04-02T21:15:43",
-        "description": "With Microsoft Clipchamp Windows widget, Windows 11 users will have a quick way to launch screen recording, camera recording and create video projects.",
-        "id": 488099,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "May CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Microsoft Clipchamp"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Clipchamp"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Clipchamp: Windows Widget"
-    },
-    {
         "created": "2025-04-01T23:15:44",
         "description": "To give admins control over whether agent makers can publish advanced agents (agents with actions) for their tenants, we are introducing a new control in the M365 admin center. This control specifically applies to advanced agents created from Teams Toolkit. #copilotcontrolsystem",
         "id": 487847,
@@ -132751,12 +132684,12 @@
     },
     {
         "created": "2025-03-07T01:00:51",
-        "description": "The Advanced Review Set Explorer empowers reviewers to harness the power of real-time big data analytics on their review set data leveraging. This tool enhances data analysis by offering insights such as identifying top item types, spotting patterns, and trends within the review set. Reviewers can utilize powerful Kusto query constructs like complex filtering, pattern-based text extraction, and data format parsing to analyze and find key information specific to their case or organization. The results can then be visualized using various flexible charting solutions, providing a comprehensive understanding of the data's story. ",
+        "description": "<p>The Advanced Review Set Explorer empowers reviewers to harness the power of real-time big data analytics on their review set data leveraging. This tool enhances data analysis by offering insights such as identifying top item types, spotting patterns, and trends within the review set. Reviewers can utilize powerful Kusto query constructs like complex filtering, pattern-based text extraction, and data format parsing to analyze and find key information specific to their case or organization. The results can then be visualized using various flexible charting solutions, providing a comprehensive understanding of the data's story.</p>",
         "id": 484086,
         "locale": null,
-        "modified": "2026-08-14T21:56:10",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicDisclosureAvailabilityDate": "December CY2027",
         "publicPreviewDate": "February CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -135338,12 +135271,12 @@
     },
     {
         "created": "2025-01-08T00:15:04",
-        "description": "The first release of Priority cleanup enables admins to create a recurring exception to delete items under a broader retention policy and/or legal hold on Exchange workload. Creating a Priority cleanup will require a separate security role, multiple approvers, and will have a complete audit trail",
+        "description": "<p>The first release of Priority cleanup enables admins to create a recurring exception to delete items under a broader retention policy and/or legal hold on Exchange workload. Creating a Priority cleanup will require a separate security role, multiple approvers, and will have a complete audit trail</p>",
         "id": 473493,
         "locale": null,
-        "modified": "2026-06-18T23:00:06",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2026",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
@@ -138263,79 +138196,6 @@
             ]
         },
         "title": "Microsoft Intune: Intune Suite - Endpoint Privilege Management on single session Azure Virtual Desktop"
-    },
-    {
-        "created": "2024-09-12T00:00:50",
-        "description": "We are adding support for sort by flag status, flag due date and flag start date.",
-        "id": 416091,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "November CY2025",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Outlook"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Preview"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Mac"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Outlook"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Preview"
-                }
-            ]
-        },
-        "title": "Outlook: Sort by Flag option"
     },
     {
         "created": "2024-09-16T23:30:04",
@@ -141834,15 +141694,15 @@
     },
     {
         "created": "2022-06-02T23:05:14",
-        "description": "<div>Out-of-the-box reports that contain information about all legal holds associated with eDiscovery cases in the Microsoft Purview compliance portal. Sort and filter your view based on various criteria and download the aggregated information for further analysis. </div>",
+        "description": "<p>Out-of-the-box reports that contain information about all legal holds associated with eDiscovery cases in the Microsoft Purview compliance portal. Sort and filter your view based on various criteria and download the aggregated information for further analysis. Updated December 11, 2026: We have paused rollout of this feature at this time. We will communicate via a future Roadmap item when we are ready to proceed. We apologize for any inconvenience.</p>",
         "id": 93269,
         "locale": null,
-        "modified": "2026-11-25T00:10:31",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "May CY2027",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "GCC"
@@ -141895,15 +141755,15 @@
     },
     {
         "created": "2022-06-02T23:05:12",
-        "description": "Out-of-the-box reports that contain information about all legal holds associated with eDiscovery cases in the Microsoft Purview compliance portal. Sort and filter your view based on various criteria and download the aggregated information for further analysis. Note: The status and release month has been updated to reflect the current state. We apologize for any inconvenience this may cause.",
+        "description": "<p>Out-of-the-box reports that contain information about all legal holds associated with eDiscovery cases in the Microsoft Purview compliance portal. Sort and filter your view based on various criteria and download the aggregated information for further analysis. Updated December 11, 2026: We have paused rollout of this feature at this time. We will communicate via a future Roadmap item when we are ready to proceed. We apologize for any inconvenience.</p>",
         "id": 93268,
         "locale": null,
-        "modified": "2026-08-17T22:52:47",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "December CY2023",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -141947,61 +141807,6 @@
             ]
         },
         "title": "Microsoft Purview compliance portal:  eDiscovery (Premium) \u2013 Hold reports"
-    },
-    {
-        "created": "2024-05-02T23:15:25",
-        "description": "Auto-Expanding Archives are a component that provides customers the ability to grow their mailbox archives over the normal 100 GB quota limit.",
-        "id": 395793,
-        "locale": null,
-        "modified": "2026-02-12T00:15:53",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "March CY2026",
-        "publicPreviewDate": "February CY2026",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Outlook"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC High"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Mac"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Outlook"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Outlook: Support for Auto-Expanding Archives"
     },
     {
         "created": "2024-05-06T23:45:36",
@@ -142356,12 +142161,12 @@
         "description": "<p>Organizers, co-organizers, and presenters can chat privately in a separate chat from attendees. This chat is available to access before, during, and after the event.</p>",
         "id": 392328,
         "locale": null,
-        "modified": "2026-10-22T22:58:40",
+        "modified": "2026-12-11T23:02:19",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
