@@ -4,7 +4,7 @@
 
 -- Fallback: local variables were not recovered, registers are shown instead
 
-local L0_1, L1_1, L2_1, L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1, L32_1, L33_1, L34_1
+local L0_1, L1_1, L2_1, L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1, L32_1, L33_1, L34_1, L35_1, L36_1, L37_1, L38_1, L39_1, L40_1
 
 function L0_1(A0_2)
   local L1_2, L2_2
@@ -7810,3 +7810,773 @@ function L34_1(A0_2)
 end
 
 NormalizeClickFixCommand = L34_1
+
+function L34_1(A0_2)
+  local L1_2, L2_2, L3_2
+  L1_2 = type
+  L2_2 = A0_2
+  L1_2 = L1_2(L2_2)
+  if L1_2 == "string" then
+    L1_2 = #A0_2
+    if L1_2 ~= 0 then
+      L1_2 = #A0_2
+      if not (131072 < L1_2) then
+        goto lbl_14
+      end
+    end
+  end
+  L1_2 = ""
+  do return L1_2 end
+  ::lbl_14::
+  L1_2 = string
+  L1_2 = L1_2.lower
+  L2_2 = A0_2
+  L1_2 = L1_2(L2_2)
+  A0_2 = L1_2
+  L1_2 = string
+  L1_2 = L1_2.match
+  L2_2 = A0_2
+  L3_2 = "^(/[^\r\n%z]*)$"
+  L1_2 = L1_2(L2_2, L3_2)
+  if not L1_2 then
+    L1_2 = string
+    L1_2 = L1_2.match
+    L2_2 = A0_2
+    L3_2 = "^https?://[^/?#%s]+(/[^\r\n%z#]*)$"
+    L1_2 = L1_2(L2_2, L3_2)
+    if not L1_2 then
+      L1_2 = ""
+    end
+  end
+  return L1_2
+end
+
+function L35_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2
+  L1_2 = string
+  L1_2 = L1_2.sub
+  L2_2 = A0_2
+  L3_2 = 1
+  L4_2 = 1
+  L1_2 = L1_2(L2_2, L3_2, L4_2)
+  if L1_2 ~= "u" then
+    L1_2 = string
+    L1_2 = L1_2.sub
+    L2_2 = A0_2
+    L3_2 = 1
+    L4_2 = 1
+    L1_2 = L1_2(L2_2, L3_2, L4_2)
+    if L1_2 ~= "U" then
+      L1_2 = string
+      L1_2 = L1_2.char
+      L2_2 = tonumber
+      L3_2 = string
+      L3_2 = L3_2.sub
+      L4_2 = A0_2
+      L5_2 = 1
+      L6_2 = 2
+      L3_2 = L3_2(L4_2, L5_2, L6_2)
+      L4_2 = 16
+      L2_2, L3_2, L4_2, L5_2, L6_2 = L2_2(L3_2, L4_2)
+      L1_2 = L1_2(L2_2, L3_2, L4_2, L5_2, L6_2)
+      L2_2 = string
+      L2_2 = L2_2.sub
+      L3_2 = A0_2
+      L4_2 = 3
+      L2_2 = L2_2(L3_2, L4_2)
+      L1_2 = L1_2 .. L2_2
+      return L1_2
+    end
+  end
+  L1_2 = #A0_2
+  if L1_2 ~= 5 then
+    L1_2 = "%"
+    L2_2 = A0_2
+    L1_2 = L1_2 .. L2_2
+    return L1_2
+  end
+  L1_2 = tonumber
+  L2_2 = string
+  L2_2 = L2_2.sub
+  L3_2 = A0_2
+  L4_2 = 2
+  L2_2 = L2_2(L3_2, L4_2)
+  L3_2 = 16
+  L1_2 = L1_2(L2_2, L3_2)
+  if 55296 <= L1_2 and L1_2 <= 57343 then
+    L2_2 = "%"
+    L3_2 = A0_2
+    L2_2 = L2_2 .. L3_2
+    return L2_2
+  end
+  if L1_2 < 128 then
+    L2_2 = string
+    L2_2 = L2_2.char
+    L3_2 = L1_2
+    return L2_2(L3_2)
+  end
+  if L1_2 < 2048 then
+    L2_2 = string
+    L2_2 = L2_2.char
+    L3_2 = L1_2 % 64
+    L3_2 = L1_2 - L3_2
+    L3_2 = L3_2 / 64
+    L3_2 = 192 + L3_2
+    L4_2 = L1_2 % 64
+    L4_2 = 128 + L4_2
+    return L2_2(L3_2, L4_2)
+  end
+  L2_2 = string
+  L2_2 = L2_2.char
+  L3_2 = L1_2 % 4096
+  L3_2 = L1_2 - L3_2
+  L3_2 = L3_2 / 4096
+  L3_2 = 224 + L3_2
+  L4_2 = L1_2 % 64
+  L4_2 = L1_2 - L4_2
+  L4_2 = L4_2 / 64
+  L4_2 = L4_2 % 64
+  L4_2 = 128 + L4_2
+  L5_2 = L1_2 % 64
+  L5_2 = 128 + L5_2
+  return L2_2(L3_2, L4_2, L5_2)
+end
+
+function L36_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2
+  L1_2 = 1
+  L2_2 = 2
+  L3_2 = 1
+  for L4_2 = L1_2, L2_2, L3_2 do
+    L5_2 = string
+    L5_2 = L5_2.gsub
+    L6_2 = A0_2
+    L7_2 = "%%([uU]?%x%x%x?%x?)"
+    L8_2 = L35_1
+    L5_2 = L5_2(L6_2, L7_2, L8_2)
+    A0_2 = L5_2
+  end
+  L1_2 = string
+  L1_2 = L1_2.lower
+  L2_2 = A0_2
+  return L1_2(L2_2)
+end
+
+function L37_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2
+  L1_2 = string
+  L1_2 = L1_2.find
+  L2_2 = A0_2
+  L3_2 = "[\128-\255]"
+  L1_2 = L1_2(L2_2, L3_2)
+  if not L1_2 then
+    L1_2 = #A0_2
+    return L1_2
+  end
+  L1_2 = pcall
+  L2_2 = mp
+  L2_2 = L2_2.utf8to16
+  L3_2 = A0_2
+  L1_2, L2_2 = L1_2(L2_2, L3_2)
+  if L1_2 then
+    L3_2 = type
+    L4_2 = L2_2
+    L3_2 = L3_2(L4_2)
+    if L3_2 == "string" then
+      L3_2 = #L2_2
+      if not (L3_2 < 2) then
+        L3_2 = #L2_2
+        L3_2 = L3_2 % 2
+        if L3_2 == 0 then
+          goto lbl_31
+        end
+      end
+    end
+  end
+  L3_2 = nil
+  do return L3_2 end
+  ::lbl_31::
+  L3_2 = #L2_2
+  L3_2 = L3_2 / 2
+  L4_2 = string
+  L4_2 = L4_2.sub
+  L5_2 = L2_2
+  L6_2 = -2
+  L4_2 = L4_2(L5_2, L6_2)
+  if L4_2 == "\000\000" then
+    L3_2 = L3_2 - 1
+  end
+  return L3_2
+end
+
+function L38_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2
+  L1_2 = {}
+  L2_2 = 0
+  L3_2 = string
+  L3_2 = L3_2.gmatch
+  L4_2 = string
+  L4_2 = L4_2.sub
+  L5_2 = A0_2
+  L6_2 = 1
+  L7_2 = -4
+  L4_2 = L4_2(L5_2, L6_2, L7_2)
+  L5_2 = "[^/]+"
+  L3_2, L4_2, L5_2 = L3_2(L4_2, L5_2)
+  for L6_2 in L3_2, L4_2, L5_2 do
+    if L6_2 == ".." then
+      if 0 < L2_2 then
+        L1_2[L2_2] = nil
+        L2_2 = L2_2 - 1
+      end
+    elseif L6_2 ~= "." then
+      L2_2 = L2_2 + 1
+      L1_2[L2_2] = L6_2
+    end
+  end
+  L3_2 = L1_2[L2_2]
+  return L3_2
+end
+
+function L39_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2, L9_2, L10_2, L11_2, L12_2, L13_2, L14_2, L15_2
+  L1_2 = L34_1
+  L2_2 = A0_2
+  L1_2 = L1_2(L2_2)
+  A0_2 = L1_2
+  if A0_2 == "" then
+    L1_2 = {}
+    return L1_2
+  end
+  L1_2 = string
+  L1_2 = L1_2.find
+  L2_2 = A0_2
+  L3_2 = "?"
+  L4_2 = 1
+  L5_2 = true
+  L1_2 = L1_2(L2_2, L3_2, L4_2, L5_2)
+  L2_2 = L36_1
+  if L1_2 then
+    L3_2 = string
+    L3_2 = L3_2.sub
+    L4_2 = A0_2
+    L5_2 = 1
+    L6_2 = L1_2 - 1
+    L3_2 = L3_2(L4_2, L5_2, L6_2)
+    if L3_2 then
+      goto lbl_28
+    end
+  end
+  L3_2 = A0_2
+  ::lbl_28::
+  L2_2 = L2_2(L3_2)
+  L3_2 = L36_1
+  if L1_2 then
+    L4_2 = string
+    L4_2 = L4_2.sub
+    L5_2 = A0_2
+    L6_2 = L1_2 + 1
+    L4_2 = L4_2(L5_2, L6_2)
+    if L4_2 then
+      goto lbl_40
+    end
+  end
+  L4_2 = ""
+  ::lbl_40::
+  L3_2 = L3_2(L4_2)
+  L4_2 = string
+  L4_2 = L4_2.gsub
+  L5_2 = L2_2
+  L6_2 = "\\"
+  L7_2 = "/"
+  L4_2 = L4_2(L5_2, L6_2, L7_2)
+  L2_2 = L4_2
+  L4_2 = string
+  L4_2 = L4_2.find
+  L5_2 = L2_2
+  L6_2 = "[\r\n%z]"
+  L4_2 = L4_2(L5_2, L6_2)
+  if not L4_2 then
+    L4_2 = string
+    L4_2 = L4_2.find
+    L5_2 = L3_2
+    L6_2 = "%z"
+    L4_2 = L4_2(L5_2, L6_2)
+    if not L4_2 then
+      goto lbl_64
+    end
+  end
+  L4_2 = {}
+  do return L4_2 end
+  ::lbl_64::
+  L4_2 = {}
+  L4_2.path = L2_2
+  L4_2.query = L3_2
+  L5_2 = L1_2 ~= nil
+  L4_2.has_query = L5_2
+  L4_2.variant = ""
+  L5_2 = string
+  L5_2 = L5_2.gmatch
+  L6_2 = L2_2
+  L7_2 = "[^/]+"
+  L5_2, L6_2, L7_2 = L5_2(L6_2, L7_2)
+  for L8_2 in L5_2, L6_2, L7_2 do
+    L9_2 = string
+    L9_2 = L9_2.match
+    L10_2 = L8_2
+    L11_2 = "^%b()$"
+    L9_2 = L9_2(L10_2, L11_2)
+    if L9_2 then
+      L9_2 = 2
+      while true do
+        L10_2 = #L8_2
+        if not (L9_2 < L10_2) then
+          break
+        end
+        L10_2 = string
+        L10_2 = L10_2.find
+        L11_2 = L8_2
+        L12_2 = "%a%b()"
+        L13_2 = L9_2
+        L10_2, L11_2 = L10_2(L11_2, L12_2, L13_2)
+        if L10_2 ~= L9_2 then
+          break
+        end
+        L12_2 = #L8_2
+        if L11_2 >= L12_2 then
+          break
+        end
+        L9_2 = L11_2 + 1
+      end
+      if 2 < L9_2 then
+        L10_2 = #L8_2
+        if L9_2 == L10_2 then
+          L4_2.has_token = true
+          break
+        end
+      end
+    end
+  end
+  if L1_2 then
+    L5_2 = L4_2.has_token
+    if L5_2 then
+      L5_2 = string
+      L5_2 = L5_2.sub
+      L6_2 = L2_2
+      L7_2 = -3
+      L5_2 = L5_2(L6_2, L7_2)
+      if L5_2 == "/.." then
+        goto lbl_126
+      end
+    end
+  end
+  do return L4_2 end
+  ::lbl_126::
+  L4_2.base_trigger = true
+  L5_2 = L38_1
+  L6_2 = L2_2
+  L5_2 = L5_2(L6_2)
+  L6_2 = L37_1
+  L7_2 = L3_2
+  L6_2 = L6_2(L7_2)
+  L7_2 = L5_2 or L7_2
+  if L5_2 then
+    L7_2 = L37_1
+    L8_2 = L5_2
+    L7_2 = L7_2(L8_2)
+  end
+  if L6_2 == nil or L5_2 and L7_2 == nil then
+    L8_2 = {}
+    return L8_2
+  end
+  L4_2.query_length = L6_2
+  L4_2.padding_length = L7_2
+  L8_2 = string
+  L8_2 = L8_2.gsub
+  L9_2 = L3_2
+  L10_2 = "\\"
+  L11_2 = "/"
+  L8_2 = L8_2(L9_2, L10_2, L11_2)
+  L9_2 = string
+  L9_2 = L9_2.match
+  L10_2 = L8_2
+  L11_2 = "^[^?]*"
+  L9_2 = L9_2(L10_2, L11_2)
+  L10_2 = string
+  L10_2 = L10_2.find
+  L11_2 = L9_2
+  L12_2 = "/%.%.+[/?:]"
+  L10_2 = L10_2(L11_2, L12_2)
+  if not L10_2 then
+    L10_2 = string
+    L10_2 = L10_2.find
+    L11_2 = L9_2
+    L12_2 = "/%.%.+$"
+    L10_2 = L10_2(L11_2, L12_2)
+  end
+  if L10_2 then
+    L11_2 = string
+    L11_2 = L11_2.find
+    L12_2 = L8_2
+    L13_2 = "?"
+    L14_2 = 1
+    L15_2 = true
+    L11_2 = L11_2(L12_2, L13_2, L14_2, L15_2)
+    if L11_2 then
+      L11_2 = string
+      L11_2 = L11_2.find
+      L12_2 = L9_2
+      L13_2 = "/webresource%.axd$"
+      L11_2 = L11_2(L12_2, L13_2)
+      if L11_2 then
+        L4_2.variant = "FormsAuthBypass"
+    end
+    else
+      L4_2.variant = "PathQueryTraversal"
+    end
+  elseif L7_2 and L6_2 < L7_2 then
+    L4_2.variant = "PathQueryOob"
+  end
+  return L4_2
+end
+
+Infrastructure_IISQueryDetails = L39_1
+
+function L39_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2, L9_2, L10_2, L11_2
+  L1_2 = string
+  L1_2 = L1_2.sub
+  L2_2 = A0_2
+  L3_2 = 1
+  L4_2 = 2
+  L1_2 = L1_2(L2_2, L3_2, L4_2)
+  if L1_2 ~= "\255\254" then
+    L1_2 = string
+    L1_2 = L1_2.byte
+    L2_2 = A0_2
+    L3_2 = 2
+    L1_2 = L1_2(L2_2, L3_2)
+    if L1_2 ~= 0 then
+      goto lbl_74
+    end
+    L1_2 = string
+    L1_2 = L1_2.byte
+    L2_2 = A0_2
+    L3_2 = 4
+    L1_2 = L1_2(L2_2, L3_2)
+    if L1_2 ~= 0 then
+      goto lbl_74
+    end
+  end
+  L1_2 = string
+  L1_2 = L1_2.sub
+  L2_2 = A0_2
+  L3_2 = 1
+  L4_2 = 2
+  L1_2 = L1_2(L2_2, L3_2, L4_2)
+  if L1_2 == "\255\254" then
+    L1_2 = string
+    L1_2 = L1_2.sub
+    L2_2 = A0_2
+    L3_2 = 3
+    L1_2 = L1_2(L2_2, L3_2)
+    A0_2 = L1_2
+  end
+  L1_2 = #A0_2
+  L1_2 = L1_2 % 2
+  if L1_2 ~= 0 then
+    L1_2 = ""
+    return L1_2
+  end
+  L1_2 = string
+  L1_2 = L1_2.sub
+  L2_2 = A0_2
+  L3_2 = -2
+  L1_2 = L1_2(L2_2, L3_2)
+  if L1_2 ~= "\000\000" then
+    L1_2 = A0_2
+    L2_2 = "\000\000"
+    A0_2 = L1_2 .. L2_2
+  end
+  L1_2 = pcall
+  L2_2 = mp
+  L2_2 = L2_2.utf16to8
+  L3_2 = A0_2
+  L1_2, L2_2 = L1_2(L2_2, L3_2)
+  if L1_2 then
+    L3_2 = type
+    L4_2 = L2_2
+    L3_2 = L3_2(L4_2)
+    if L3_2 == "string" then
+      goto lbl_67
+    end
+  end
+  L3_2 = ""
+  do return L3_2 end
+  ::lbl_67::
+  L3_2 = string
+  L3_2 = L3_2.gsub
+  L4_2 = L2_2
+  L5_2 = "%z+$"
+  L6_2 = ""
+  L3_2 = L3_2(L4_2, L5_2, L6_2)
+  A0_2 = L3_2
+  ::lbl_74::
+  L1_2 = string
+  L1_2 = L1_2.match
+  L2_2 = A0_2
+  L3_2 = "^[^\r\n]*"
+  L1_2 = L1_2(L2_2, L3_2)
+  L2_2 = string
+  L2_2 = L2_2.match
+  L3_2 = L1_2
+  L4_2 = "^(%a+) ([^%s]+) HTTP/1%.[01]$"
+  L2_2, L3_2 = L2_2(L3_2, L4_2)
+  if L2_2 then
+    L4_2 = #L2_2
+    if L4_2 <= 16 then
+      L4_2 = L34_1
+      L5_2 = L3_2
+      return L4_2(L5_2)
+    end
+  end
+  L4_2 = mp
+  L4_2 = L4_2.get_mpattribute
+  L5_2 = "MpIsSharePointAmsiScan"
+  L4_2 = L4_2(L5_2)
+  if L4_2 then
+    L4_2 = string
+    L4_2 = L4_2.match
+    L5_2 = A0_2
+    L6_2 = "^[Ss][Pp][Aa][Mm][Ss][Ii]_[Rr][Ll]:[ \t]*%a+[ \t]+()"
+    L4_2 = L4_2(L5_2, L6_2)
+    if L4_2 then
+      L5_2 = string
+      L5_2 = L5_2.find
+      L6_2 = A0_2
+      L7_2 = "[ \t\r\n]+[Ss][Pp][Aa][Mm][Ss][Ii]_[Hh][Dd]:"
+      L8_2 = L4_2
+      L5_2 = L5_2(L6_2, L7_2, L8_2)
+      if L5_2 then
+        L6_2 = L34_1
+        L7_2 = string
+        L7_2 = L7_2.match
+        L8_2 = string
+        L8_2 = L8_2.sub
+        L9_2 = A0_2
+        L10_2 = L4_2
+        L11_2 = L5_2 - 1
+        L8_2 = L8_2(L9_2, L10_2, L11_2)
+        L9_2 = "^%s*(.-)%s*$"
+        L7_2, L8_2, L9_2, L10_2, L11_2 = L7_2(L8_2, L9_2)
+        return L6_2(L7_2, L8_2, L9_2, L10_2, L11_2)
+      end
+    end
+  end
+  L4_2 = string
+  L4_2 = L4_2.match
+  L5_2 = L1_2
+  L6_2 = "^(%a+)%("
+  L4_2 = L4_2(L5_2, L6_2)
+  L2_2 = L4_2
+  if L2_2 then
+    L4_2 = #L2_2
+    if L4_2 <= 16 then
+      L4_2 = string
+      L4_2 = L4_2.find
+      L5_2 = L1_2
+      L6_2 = "%)[ \t]*[!#$%%&'*+%.%^_`|~%w%-]+:"
+      L7_2 = #L2_2
+      L7_2 = L7_2 + 2
+      L4_2 = L4_2(L5_2, L6_2, L7_2)
+      if L4_2 then
+        L5_2 = L34_1
+        L6_2 = string
+        L6_2 = L6_2.sub
+        L7_2 = L1_2
+        L8_2 = #L2_2
+        L8_2 = L8_2 + 2
+        L9_2 = L4_2 - 1
+        L6_2, L7_2, L8_2, L9_2, L10_2, L11_2 = L6_2(L7_2, L8_2, L9_2)
+        return L5_2(L6_2, L7_2, L8_2, L9_2, L10_2, L11_2)
+      end
+      L5_2 = string
+      L5_2 = L5_2.sub
+      L6_2 = L1_2
+      L7_2 = -1
+      L5_2 = L5_2(L6_2, L7_2)
+      if L5_2 == ")" then
+        L5_2 = #A0_2
+        L6_2 = #L1_2
+        if L5_2 == L6_2 then
+          L5_2 = L34_1
+          L6_2 = string
+          L6_2 = L6_2.sub
+          L7_2 = L1_2
+          L8_2 = #L2_2
+          L8_2 = L8_2 + 2
+          L9_2 = -2
+          L6_2, L7_2, L8_2, L9_2, L10_2, L11_2 = L6_2(L7_2, L8_2, L9_2)
+          return L5_2(L6_2, L7_2, L8_2, L9_2, L10_2, L11_2)
+        end
+      end
+    end
+  end
+  L4_2 = ""
+  return L4_2
+end
+
+function L40_1()
+  local L0_2, L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2
+  L0_2 = {}
+  L1_2 = mp
+  L1_2 = L1_2.get_contextdata
+  L2_2 = mp
+  L2_2 = L2_2.CONTEXT_DATA_SCANREASON
+  L1_2 = L1_2(L2_2)
+  L2_2 = mp
+  L2_2 = L2_2.SCANREASON_AMSI
+  if L1_2 ~= L2_2 then
+    return L0_2
+  end
+  L1_2 = mp
+  L1_2 = L1_2.get_mpattribute
+  L2_2 = "MpIsExchangeAmsiBodyScan"
+  L1_2 = L1_2(L2_2)
+  L2_2 = pcall
+  L3_2 = mp
+  L3_2 = L3_2.get_contextdata
+  L4_2 = mp
+  L4_2 = L4_2.CONTEXT_DATA_AMSI_CONTENTNAME
+  L2_2, L3_2 = L2_2(L3_2, L4_2)
+  if L2_2 then
+    L4_2 = type
+    L5_2 = L3_2
+    L4_2 = L4_2(L5_2)
+    if L4_2 == "string" then
+      L4_2 = string
+      L4_2 = L4_2.lower
+      L5_2 = string
+      L5_2 = L5_2.sub
+      L6_2 = L3_2
+      L7_2 = 1
+      L8_2 = 12
+      L5_2, L6_2, L7_2, L8_2 = L5_2(L6_2, L7_2, L8_2)
+      L4_2 = L4_2(L5_2, L6_2, L7_2, L8_2)
+      if L4_2 == "bodycontent;" then
+        L1_2 = true
+        L4_2 = string
+        L4_2 = L4_2.sub
+        L5_2 = L3_2
+        L6_2 = 13
+        L4_2 = L4_2(L5_2, L6_2)
+        L3_2 = L4_2
+      end
+      L4_2 = mp
+      L4_2 = L4_2.get_mpattribute
+      L5_2 = "MpIsSharePointAmsiScan"
+      L4_2 = L4_2(L5_2)
+      if L4_2 then
+        L4_2 = string
+        L4_2 = L4_2.lower
+        L5_2 = string
+        L5_2 = L5_2.sub
+        L6_2 = L3_2
+        L7_2 = 1
+        L8_2 = 26
+        L5_2, L6_2, L7_2, L8_2 = L5_2(L6_2, L7_2, L8_2)
+        L4_2 = L4_2(L5_2, L6_2, L7_2, L8_2)
+        if L4_2 == "sharepoint server request:" then
+          L4_2 = string
+          L4_2 = L4_2.match
+          L5_2 = string
+          L5_2 = L5_2.sub
+          L6_2 = L3_2
+          L7_2 = 27
+          L5_2 = L5_2(L6_2, L7_2)
+          L6_2 = "^[ \t]*(.-)[ \t]*$"
+          L4_2 = L4_2(L5_2, L6_2)
+          L3_2 = L4_2
+        end
+      end
+      L4_2 = type
+      L5_2 = L3_2
+      L4_2 = L4_2(L5_2)
+      if L4_2 ~= "string" then
+        return L0_2
+      end
+      L4_2 = string
+      L4_2 = L4_2.lower
+      L5_2 = string
+      L5_2 = L5_2.sub
+      L6_2 = L3_2
+      L7_2 = 1
+      L8_2 = 8
+      L5_2, L6_2, L7_2, L8_2 = L5_2(L6_2, L7_2, L8_2)
+      L4_2 = L4_2(L5_2, L6_2, L7_2, L8_2)
+      if L4_2 == "urlpath:" then
+        L4_2 = string
+        L4_2 = L4_2.match
+        L5_2 = L3_2
+        L6_2 = "^[^:]+:([^;]*)"
+        L4_2 = L4_2(L5_2, L6_2)
+        L3_2 = L4_2
+      end
+      L4_2 = L34_1
+      L5_2 = L3_2
+      L4_2 = L4_2(L5_2)
+      if L4_2 ~= "" then
+        L5_2 = #L0_2
+        L5_2 = L5_2 + 1
+        L0_2[L5_2] = L4_2
+      end
+    end
+  end
+  if L1_2 then
+    return L0_2
+  end
+  L4_2 = mp
+  L4_2 = L4_2.getfilesize
+  L4_2 = L4_2()
+  L5_2 = type
+  L6_2 = L4_2
+  L5_2 = L5_2(L6_2)
+  if L5_2 ~= "number" or L4_2 <= 0 then
+    return L0_2
+  end
+  if 262144 < L4_2 then
+    L4_2 = 262144
+  end
+  L5_2 = mp
+  L5_2 = L5_2.readprotection
+  L6_2 = false
+  L5_2(L6_2)
+  L5_2 = mp
+  L5_2 = L5_2.readfile
+  L6_2 = 0
+  L7_2 = L4_2
+  L5_2 = L5_2(L6_2, L7_2)
+  L6_2 = mp
+  L6_2 = L6_2.readprotection
+  L7_2 = true
+  L6_2(L7_2)
+  if L5_2 == nil then
+    return L0_2
+  end
+  L6_2 = L39_1
+  L7_2 = tostring
+  L8_2 = L5_2
+  L7_2, L8_2 = L7_2(L8_2)
+  L6_2 = L6_2(L7_2, L8_2)
+  if L6_2 ~= "" then
+    L7_2 = L0_2[1]
+    if L6_2 ~= L7_2 then
+      L7_2 = #L0_2
+      L7_2 = L7_2 + 1
+      L0_2[L7_2] = L6_2
+    end
+  end
+  return L0_2
+end
+
+Infrastructure_IISAmsiRequestTargets = L40_1

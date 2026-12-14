@@ -1,5 +1,5 @@
 -- Threat: !InfrastructureShared
--- Name: edb3e8abbc80
+-- Name: 173b3e61a5c7a
 -- Type: 21
 -- Includes: LuaFuncHelper
 
@@ -10,11 +10,11 @@ local function l_0_0(l_1_0)
   return nil
 end
 
-local l_0_1 = l_0_0(this_sigattrlog[1]) or l_0_0(this_sigattrlog[2])
+local l_0_1 = l_0_0(this_sigattrlog[1]) or l_0_0(this_sigattrlog[2]) or l_0_0(this_sigattrlog[3])
 if l_0_1 == nil then
   return mp.CLEAN
 end
-local l_0_2 = l_0_0(this_sigattrlog[3]) or l_0_0(this_sigattrlog[4])
+local l_0_2 = l_0_0(this_sigattrlog[4]) or l_0_0(this_sigattrlog[5]) or l_0_0(this_sigattrlog[6])
 if l_0_2 == nil then
   return mp.CLEAN
 end
@@ -26,8 +26,10 @@ local l_0_6 = {
   "tokens=",
   "for ",
   "/f ",
-  " in %(",
-  "%) do "
+  " in ?%(",
+  "%) ?do ",
+  "& ?start",
+  " /min"
 }
 local l_0_7 = str_count_match(l_0_3, l_0_6)
 local l_0_8 = str_count_match(l_0_4, l_0_6)
