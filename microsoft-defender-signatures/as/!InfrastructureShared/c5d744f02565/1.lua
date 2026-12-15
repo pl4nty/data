@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: c5d744f02565
 -- Type: 21
--- Includes: ResearchData, LuaFuncHelper
+-- Includes: ResearchData, LuaFuncHelper, AppomalyHelpers
 
 local l_0_0 = mp.GetScannedPPID()
 if l_0_0 == "" or l_0_0 == nil then
@@ -142,6 +142,7 @@ end
 l_0_9.Score = l_0_7
 l_0_9.ProcessAttribute = l_0_1
 l_0_9.Evidence = l_0_8
+l_0_9.AIActivity = GetAppomalyAIContext(l_0_7)
 
 local function l_0_28(l_1_0)
   if l_0_3 and (l_0_3[2].matched or l_0_3[5].matched or l_0_3[3].matched) then

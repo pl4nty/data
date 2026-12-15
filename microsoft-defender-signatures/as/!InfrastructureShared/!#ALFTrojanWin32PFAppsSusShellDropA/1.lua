@@ -160,6 +160,7 @@ if l_0_51 then
   l_0_14.ProcessAttribute = l_0_13
   l_0_14.FilePath = l_0_0
   l_0_14.Parents = add_parents_mp()
+  l_0_14.AIActivity = GetAppomalyAIContext(l_0_15)
   local l_0_57, l_0_58 = safeJsonSerialize(l_0_14, 150, nil, true)
   if l_0_57 then
     MpCommon.BmTriggerSig(l_0_2, "LUA:PFAppsSusShellDrop", l_0_57)

@@ -17,6 +17,7 @@ if this_sigattrlog[1].matched and this_sigattrlog[1].utf8p2 then
     l_0_1.InstalledExtensions = GetRollingQueueKeysAsString("InstalledExtensions_VSCode")
   end
   bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_1), bm.RelatedStringBMReport)
+  ReportAppomalyAIContext(l_0_1.Score)
   if l_0_1.Score and l_0_1.Score > 30 then
     local function l_0_3()
       local l_1_0 = 0

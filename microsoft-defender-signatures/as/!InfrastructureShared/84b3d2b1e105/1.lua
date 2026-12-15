@@ -257,6 +257,7 @@ local l_0_1 = {
   [".sifreli"] = true,
   [".silent"] = true,
   [".snake"] = true,
+  [".sorry"] = true,
   [".spora"] = true,
   [".stn"] = true,
   [".surprise"] = true,

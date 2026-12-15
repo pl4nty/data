@@ -36,5 +36,21 @@ local l_0_5 = string.match(l_0_4, "^artx_?i%d%d%d+_[%w_]+%.%w+$") or string.matc
 if not l_0_5 then
   return mp.CLEAN
 end
+local l_0_6 = string.match(l_0_4, "^artx%d%d%w*%.(%w+)$")
+if l_0_6 then
+  local l_0_7 = l_0_0:sub(1, #l_0_0 - #l_0_4)
+  if (l_0_6 == "post" or l_0_6 == "res") and l_0_7:find("\\temporary asp.net files\\", 1, true) and l_0_4:match("^artx%d+%a%a%.") then
+    return mp.CLEAN
+  end
+  if l_0_6 == "newcfg" and l_0_7:match("\\appdata\\local\\temp\\$") and l_0_4:match("^artx%d%d%d%a%.newcfg$") then
+    return mp.CLEAN
+  end
+  if l_0_6 == "zip" and l_0_7:match("\\aterm\\archive\\data\\out\\$") and #l_0_4 == 22 and l_0_4:match("^artx%d+%.zip$") then
+    return mp.CLEAN
+  end
+  if l_0_6 == "xml" and l_0_7:match("\\svc\\xml\\applicationresponse\\%d+\\$") and l_0_4:match("^artx(%d+)tx%1%.xml$") then
+    return mp.CLEAN
+  end
+end
 bm.add_related_string("ArtexArtifact", l_0_0, bm.RelatedStringBMReport)
 return mp.INFECTED

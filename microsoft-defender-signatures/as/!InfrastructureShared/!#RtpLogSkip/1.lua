@@ -863,7 +863,7 @@ local function l_0_165()
   return false
 end
 
-if versioning.IsSampled(10000, false, false, true) and l_0_165() then
+if versioning.IsSampled(20000, false, false, true) and l_0_165() then
   return 1
 end
 if l_0_20 == "irsetup.exe" and l_0_17 == "ultraedit setup log.txt" then

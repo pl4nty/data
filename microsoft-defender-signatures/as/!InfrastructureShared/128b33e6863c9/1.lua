@@ -82,5 +82,8 @@ local l_0_2 = {
 if l_0_2[l_0_1] or string.find(l_0_1, "torrent", 1, true) or string.find(l_0_1, "skype.async.urlp", 1, true) or string.find(l_0_0, "\\steamapps\\", 1, true) or string.find(l_0_0, "\\thunder network\\", 1, true) then
   return mp.CLEAN
 end
+if l_0_1 == "brooklyngatewayservice.exe" or l_0_1 == "com.docker.backend.exe" then
+  return mp.CLEAN
+end
 bm.add_related_string("ArtexInfraTier", "T1-inbound", bm.RelatedStringBMReport)
 return mp.INFECTED

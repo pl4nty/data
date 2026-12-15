@@ -129,6 +129,7 @@ if l_0_12.Score > 45 then
 end
 l_0_9.CommandlineTokens = {}
 l_0_12.CmdGradingInfo = l_0_9
+l_0_12.AIActivity = GetAppomalyAIContext(l_0_8)
 local l_0_42, l_0_43 = safeJsonSerialize(l_0_12, 150, nil, true)
 if not l_0_42 then
   set_research_data("Error", "Error Serializing Evidence Data" .. MpCommon.Base64Encode(l_0_43), false)

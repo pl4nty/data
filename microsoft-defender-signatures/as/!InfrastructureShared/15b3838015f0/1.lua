@@ -23,7 +23,21 @@ local l_0_2 = {
   ["qiyou.exe"] = true,
   ["ninjatrader.exe"] = true,
   ["thinkorswim.exe"] = true,
-  ["tradingview.exe"] = true
+  ["tradingview.exe"] = true,
+  ["chrome.exe"] = true,
+  ["msedge.exe"] = true,
+  ["firefox.exe"] = true,
+  ["browser.exe"] = true,
+  ["octo browser.exe"] = true,
+  ["ixbrowser.exe"] = true,
+  ["wechatappex.exe"] = true,
+  ["qykernel.exe"] = true,
+  ["qyclient.exe"] = true,
+  ["rave.exe"] = true,
+  ["proxyovation.exe"] = true,
+  ["kktproxy.exe"] = true,
+  ["xray.exe"] = true,
+  ["sing-box.exe"] = true
 }
 if l_0_2[l_0_1] then
   return mp.CLEAN

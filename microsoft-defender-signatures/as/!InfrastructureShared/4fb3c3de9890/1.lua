@@ -30,6 +30,33 @@ local l_0_7 = string.match(l_0_4, "^_?i%d%d%d+_") or string.match(l_0_4, "^%a+_i
 if not l_0_7 then
   return mp.CLEAN
 end
+
+local function l_0_8(l_1_0)
+  if type(l_1_0) ~= "string" then
+    return false
+  end
+  l_1_0 = string.lower(l_1_0)
+  return string.match(l_1_0, "\\ir_agent%.exe$") ~= nil or string.match(l_1_0, "\\arcgispro%.exe$") ~= nil
+end
+
+if l_0_8(bm.get_imagepath()) then
+  return mp.CLEAN
+end
+local l_0_9 = bm.get_current_process_startup_info()
+local l_0_10 = type(l_0_9) == "table" and l_0_9.ppid or nil
+for l_0_11 = 1, 2 do
+  if l_0_10 == nil then
+    break
+  end
+  local l_0_12, l_0_13 = pcall(mp.GetParentProcInfo, l_0_10)
+  if not l_0_12 or type(l_0_13) ~= "table" then
+    break
+  end
+  if l_0_8(l_0_13.image_path) then
+    return mp.CLEAN
+  end
+  l_0_10 = l_0_13.ppid
+end
 bm.add_related_file(l_0_0)
 bm.add_related_string("ArtexForkHive", l_0_5, bm.RelatedStringBMReport)
 TrackPidAndTechniqueBM("BM", "T1003.002", "ArtexForkHiveDumpArtifact")

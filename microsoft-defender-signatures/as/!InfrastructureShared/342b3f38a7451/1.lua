@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 342b3f38a7451
 -- Type: 21
--- Includes: WebContainment, LuaFuncHelper
+-- Includes: WebContainment, LuaFuncHelper, AppomalyHelpers
 
 local l_0_0
 for l_0_1, l_0_2 in ipairs({

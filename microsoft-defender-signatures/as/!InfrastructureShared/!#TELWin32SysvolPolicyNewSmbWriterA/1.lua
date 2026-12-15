@@ -40,7 +40,6 @@ end
 if not l_0_6 then
   return mp.CLEAN
 end
-mp.set_mpattribute("MpDisableCaching")
 local l_0_8 = l_0_2 .. "\000" .. l_0_3 .. "\000" .. l_0_4
 local l_0_9 = crypto.Sha1Buffer(l_0_8, 0, #l_0_8)
 if not Infrastructure_IsNewSysvolWriter("SysvolSmbWriteHistory90d_v1", 7776000, l_0_9, "SysvolPolicyNewSmbWriterStatus") then

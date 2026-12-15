@@ -58,4 +58,5 @@ local l_0_14 = {}
 l_0_14.DetectorID = l_0_7
 l_0_14.InterestingCommands = l_0_9
 IncreaseProcessAnomalyScore(l_0_0.ppid, 5, l_0_13, "PFApp_Parent", l_0_14)
+ReportAppomalyAIContext(5)
 return mp.INFECTED

@@ -65,6 +65,7 @@ if l_0_12.Evidence_L1 and (l_0_12.Evidence_L1.MultilayerEncoding or l_0_12.Evide
     end
   end
   if not l_0_14 then
+    l_0_12.AIActivity = GetAppomalyAIContext(l_0_12.Score)
     local l_0_16, l_0_17 = safeJsonSerialize(l_0_12, 150, nil, true)
     local l_0_18 = l_0_12.Evidence_L1.MultilayerEncoding and "Appomaly_MultilayerEncoded_Tracked" or "Appomaly_Encoded_Obfuscated_Tracked"
     MpCommon.BmTriggerSig(l_0_2.ppid, l_0_18, l_0_16 or l_0_17)
@@ -177,6 +178,7 @@ for l_0_42, l_0_43 in ipairs(l_0_1.Parents) do
 end
 l_0_1.RecentlyDroppedParents = l_0_40
 l_0_1.ParentScore = l_0_41
+l_0_1.AIActivity = GetAppomalyAIContext(l_0_12.Score)
 local l_0_47, l_0_48 = safeJsonSerialize(l_0_1, 150, nil, true)
 if l_0_47 then
   set_research_data("Evidence", MpCommon.Base64Encode(l_0_47), false)

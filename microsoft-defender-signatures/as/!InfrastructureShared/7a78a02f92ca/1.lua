@@ -6,7 +6,7 @@ if mp.get_mpattribute("PEPCODE:HasDigitalSignature") then
   return mp.CLEAN
 end
 local l_0_0 = mp.getfilesize()
-if l_0_0 < 90000 or 250000 < l_0_0 then
+if l_0_0 < 90000 or 500000 < l_0_0 then
   return mp.CLEAN
 end
 local l_0_1 = mp.getfilename(mp.FILEPATH_QUERY_FULL)

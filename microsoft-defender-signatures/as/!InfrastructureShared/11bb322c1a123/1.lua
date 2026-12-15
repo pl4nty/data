@@ -300,6 +300,7 @@ if r0_0 then
             end
             bm.add_related_string("Additional_Info", r0_90 or r0_91 or "", bm.RelatedStringBMReport)
             bm.add_related_string("Score", r0_15, bm.RelatedStringBMReport)
+            ReportAppomalyAIContext(r0_15)
             bm.add_related_file(r0_2)
             return mp.INFECTED
           end

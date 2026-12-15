@@ -60,6 +60,7 @@ if versioning.IsSampled(100000, true, true, true) then
   if l_0_12 and not l_0_13 then
     l_0_9.processAttrib = l_0_2
     l_0_9.AnomalyTableInfo = l_0_14
+    ReportAppomalyAIContext()
     bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_9), bm.RelatedStringBMReport)
     return mp.INFECTED
   end
@@ -91,6 +92,7 @@ else
       l_0_9.minutes_elapsed = l_0_19
       l_0_9.isTest = "false"
       l_0_9.processAttrib = l_0_2
+      ReportAppomalyAIContext()
       bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_9), bm.RelatedStringBMReport)
       return mp.INFECTED
     else

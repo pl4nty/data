@@ -4,7 +4,7 @@
 
 -- Fallback: local variables were not recovered, registers are shown instead
 
-local L0_1, L1_1, L2_1, L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1
+local L0_1, L1_1, L2_1, L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1
 L0_1 = this_sigattrlog
 L0_1 = L0_1[1]
 L1_1 = type
@@ -67,8 +67,8 @@ L2_1 = L1_1
 L3_1 = L0_1.utf8p1
 L4_1 = L3_1
 L3_1 = L3_1.lower
-L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1 = L3_1(L4_1)
-L2_1 = L2_1(L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1)
+L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1 = L3_1(L4_1)
+L2_1 = L2_1(L3_1, L4_1, L5_1, L6_1, L7_1, L8_1, L9_1, L10_1, L11_1, L12_1, L13_1, L14_1, L15_1, L16_1, L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1)
 if L2_1 ~= "cmd" and L2_1 ~= "powershell" and L2_1 ~= "pwsh" and L2_1 ~= "curl" and L2_1 ~= "wget" then
   L3_1 = mp
   L3_1 = L3_1.CLEAN
@@ -454,148 +454,14 @@ end
 L16_1 = L1_1
 L18_1 = L15_1
 L17_1 = L15_1.lower
-L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1 = L17_1(L18_1)
-L16_1 = L16_1(L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1)
+L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1 = L17_1(L18_1)
+L16_1 = L16_1(L17_1, L18_1, L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1)
 if L16_1 ~= L2_1 then
   L10_1 = 1
 end
 L16_1 = L2_1
+L17_1 = false
 if L16_1 == "cmd" then
-  L17_1 = L13_1
-  L17_1 = L17_1()
-  if not L17_1 then
-    L17_1 = ""
-  end
-  L18_1 = L17_1
-  L17_1 = L17_1.lower
-  L17_1 = L17_1(L18_1)
-  L18_1 = 1
-  L19_1 = 3
-  L20_1 = 1
-  for L21_1 = L18_1, L19_1, L20_1 do
-    if L17_1 ~= "/d" and L17_1 ~= "/s" and L17_1 ~= "/q" then
-      break
-    end
-    L22_1 = L13_1
-    L22_1 = L22_1()
-    if not L22_1 then
-      L22_1 = ""
-    end
-    L23_1 = L22_1
-    L22_1 = L22_1.lower
-    L22_1 = L22_1(L23_1)
-    L17_1 = L22_1
-  end
-  if L17_1 ~= "/c" then
-    L18_1 = mp
-    L18_1 = L18_1.CLEAN
-    return L18_1
-  end
-  L18_1 = L14_1
-  L18_1()
-  L19_1 = L9_1
-  L18_1 = L9_1.sub
-  L20_1 = L10_1
-  L21_1 = L10_1
-  L18_1 = L18_1(L19_1, L20_1, L21_1)
-  if L18_1 == "(" then
-    L10_1 = L10_1 + 1
-  end
-  L18_1 = L1_1
-  L19_1 = L13_1
-  L19_1 = L19_1()
-  if not L19_1 then
-    L19_1 = ""
-  end
-  L20_1 = L19_1
-  L19_1 = L19_1.lower
-  L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1 = L19_1(L20_1)
-  L18_1 = L18_1(L19_1, L20_1, L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1)
-  L16_1 = L18_1
-  L18_1 = 1
-  L19_1 = 4
-  L20_1 = 1
-  for L21_1 = L18_1, L19_1, L20_1 do
-    if L16_1 ~= "echo" and L16_1 ~= "@echo" and L16_1 ~= "echo." then
-      break
-    end
-    L22_1 = false
-    L23_1 = false
-    while L11_1 >= L10_1 do
-      L25_1 = L9_1
-      L24_1 = L9_1.find
-      L26_1 = "[&|\"^]"
-      L27_1 = L10_1
-      L24_1 = L24_1(L25_1, L26_1, L27_1)
-      if not L24_1 or L11_1 < L24_1 then
-        L25_1 = mp
-        L25_1 = L25_1.CLEAN
-        return L25_1
-      end
-      L26_1 = L9_1
-      L25_1 = L9_1.sub
-      L27_1 = L24_1
-      L28_1 = L24_1
-      L25_1 = L25_1(L26_1, L27_1, L28_1)
-      L10_1 = L24_1 + 1
-      if L25_1 == "\"" then
-        L22_1 = not L22_1
-      elseif L25_1 == "^" and not L22_1 then
-        L10_1 = L10_1 + 1
-      elseif L25_1 == "|" and not L22_1 then
-        L26_1 = mp
-        L26_1 = L26_1.CLEAN
-        return L26_1
-      elseif L25_1 == "&" and not L22_1 then
-        L27_1 = L9_1
-        L26_1 = L9_1.sub
-        L28_1 = L24_1 - 1
-        L29_1 = L24_1 - 1
-        L26_1 = L26_1(L27_1, L28_1, L29_1)
-        if L26_1 ~= ">" then
-          L27_1 = L9_1
-          L26_1 = L9_1.sub
-          L28_1 = L10_1
-          L29_1 = L10_1
-          L26_1 = L26_1(L27_1, L28_1, L29_1)
-          if L26_1 == "&" then
-            L10_1 = L10_1 + 1
-          end
-          L23_1 = true
-          break
-        end
-      end
-    end
-    if not L23_1 then
-      L24_1 = mp
-      L24_1 = L24_1.CLEAN
-      return L24_1
-    end
-    L24_1 = L12_1
-    L24_1()
-    L25_1 = L9_1
-    L24_1 = L9_1.sub
-    L26_1 = L10_1
-    L27_1 = L10_1
-    L24_1 = L24_1(L25_1, L26_1, L27_1)
-    if L24_1 == "(" then
-      L10_1 = L10_1 + 1
-    end
-    L24_1 = L1_1
-    L25_1 = L13_1
-    L25_1 = L25_1()
-    if not L25_1 then
-      L25_1 = ""
-    end
-    L26_1 = L25_1
-    L25_1 = L25_1.lower
-    L25_1, L26_1, L27_1, L28_1, L29_1 = L25_1(L26_1)
-    L24_1 = L24_1(L25_1, L26_1, L27_1, L28_1, L29_1)
-    L16_1 = L24_1
-  end
-end
-L17_1 = L16_1 == "powershell" or L16_1 == "pwsh"
-if L17_1 then
   L18_1 = L13_1
   L18_1 = L18_1()
   if not L18_1 then
@@ -605,10 +471,10 @@ if L17_1 then
   L18_1 = L18_1.lower
   L18_1 = L18_1(L19_1)
   L19_1 = 1
-  L20_1 = 6
+  L20_1 = 3
   L21_1 = 1
   for L22_1 = L19_1, L20_1, L21_1 do
-    if L18_1 ~= "-noprofile" and L18_1 ~= "-nop" and L18_1 ~= "-nologo" and L18_1 ~= "-noninteractive" and L18_1 ~= "-noni" then
+    if L18_1 ~= "/d" and L18_1 ~= "/s" and L18_1 ~= "/q" then
       break
     end
     L23_1 = L13_1
@@ -621,16 +487,199 @@ if L17_1 then
     L23_1 = L23_1(L24_1)
     L18_1 = L23_1
   end
-  if L18_1 ~= "-c" and L18_1 ~= "-command" then
+  if L18_1 ~= "/c" then
     L19_1 = mp
     L19_1 = L19_1.CLEAN
     return L19_1
   end
+  L19_1 = L12_1
+  L19_1()
+  L20_1 = L9_1
+  L19_1 = L9_1.sub
+  L21_1 = L10_1
+  L22_1 = L10_1
+  L19_1 = L19_1(L20_1, L21_1, L22_1)
+  L20_1 = L9_1
+  L19_1 = L9_1.sub
+  L21_1 = L11_1 - 1
+  L22_1 = L11_1
+  L19_1 = L19_1(L20_1, L21_1, L22_1)
+  L20_1 = L9_1
+  L19_1 = L9_1.sub
+  L21_1 = L10_1
+  L22_1 = L11_1
+  L19_1 = L19_1(L20_1, L21_1, L22_1)
+  L20_1 = L19_1
+  L19_1 = L19_1.lower
+  L19_1 = L19_1 == "\"" and L19_1
+  L17_1 = L19_1 or L17_1
+  if L19_1 then
+    L21_1 = L19_1
+    L20_1 = L19_1.match
+    L22_1 = "^\"powershell%s+\"%$[%a_][%w_]*%s*="
+    L20_1 = L20_1(L21_1, L22_1)
+    L17_1 = L20_1
+  end
+  if not L17_1 then
+    if not L19_1 then
+      goto lbl_247
+    end
+    L21_1 = L19_1
+    L20_1 = L19_1.match
+    L22_1 = "^\"powershell%s+%-command%s+\"%$[%a_][%w_]*%s*="
+    L20_1 = L20_1(L21_1, L22_1)
+    if not L20_1 then
+      goto lbl_247
+    end
+  end
+  L10_1 = L10_1 + 1
+  L11_1 = L11_1 - 1
+  goto lbl_249
+  ::lbl_247::
+  L20_1 = L14_1
+  L20_1()
+  ::lbl_249::
+  L21_1 = L9_1
+  L20_1 = L9_1.sub
+  L22_1 = L10_1
+  L23_1 = L10_1
+  L20_1 = L20_1(L21_1, L22_1, L23_1)
+  if L20_1 == "(" then
+    L10_1 = L10_1 + 1
+  end
+  L20_1 = L1_1
+  L21_1 = L13_1
+  L21_1 = L21_1()
+  if not L21_1 then
+    L21_1 = ""
+  end
+  L22_1 = L21_1
+  L21_1 = L21_1.lower
+  L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1 = L21_1(L22_1)
+  L20_1 = L20_1(L21_1, L22_1, L23_1, L24_1, L25_1, L26_1, L27_1, L28_1, L29_1, L30_1, L31_1)
+  L16_1 = L20_1
+  L20_1 = 1
+  L21_1 = 4
+  L22_1 = 1
+  for L23_1 = L20_1, L21_1, L22_1 do
+    if L16_1 ~= "echo" and L16_1 ~= "@echo" and L16_1 ~= "echo." then
+      break
+    end
+    L24_1 = false
+    L25_1 = false
+    while L11_1 >= L10_1 do
+      L27_1 = L9_1
+      L26_1 = L9_1.find
+      L28_1 = "[&|\"^]"
+      L29_1 = L10_1
+      L26_1 = L26_1(L27_1, L28_1, L29_1)
+      if not L26_1 or L11_1 < L26_1 then
+        L27_1 = mp
+        L27_1 = L27_1.CLEAN
+        return L27_1
+      end
+      L28_1 = L9_1
+      L27_1 = L9_1.sub
+      L29_1 = L26_1
+      L30_1 = L26_1
+      L27_1 = L27_1(L28_1, L29_1, L30_1)
+      L10_1 = L26_1 + 1
+      if L27_1 == "\"" then
+        L24_1 = not L24_1
+      elseif L27_1 == "^" and not L24_1 then
+        L10_1 = L10_1 + 1
+      elseif L27_1 == "|" and not L24_1 then
+        L28_1 = mp
+        L28_1 = L28_1.CLEAN
+        return L28_1
+      elseif L27_1 == "&" and not L24_1 then
+        L29_1 = L9_1
+        L28_1 = L9_1.sub
+        L30_1 = L26_1 - 1
+        L31_1 = L26_1 - 1
+        L28_1 = L28_1(L29_1, L30_1, L31_1)
+        if L28_1 ~= ">" then
+          L29_1 = L9_1
+          L28_1 = L9_1.sub
+          L30_1 = L10_1
+          L31_1 = L10_1
+          L28_1 = L28_1(L29_1, L30_1, L31_1)
+          if L28_1 == "&" then
+            L10_1 = L10_1 + 1
+          end
+          L25_1 = true
+          break
+        end
+      end
+    end
+    if not L25_1 then
+      L26_1 = mp
+      L26_1 = L26_1.CLEAN
+      return L26_1
+    end
+    L26_1 = L12_1
+    L26_1()
+    L27_1 = L9_1
+    L26_1 = L9_1.sub
+    L28_1 = L10_1
+    L29_1 = L10_1
+    L26_1 = L26_1(L27_1, L28_1, L29_1)
+    if L26_1 == "(" then
+      L10_1 = L10_1 + 1
+    end
+    L26_1 = L1_1
+    L27_1 = L13_1
+    L27_1 = L27_1()
+    if not L27_1 then
+      L27_1 = ""
+    end
+    L28_1 = L27_1
+    L27_1 = L27_1.lower
+    L27_1, L28_1, L29_1, L30_1, L31_1 = L27_1(L28_1)
+    L26_1 = L26_1(L27_1, L28_1, L29_1, L30_1, L31_1)
+    L16_1 = L26_1
+  end
+end
+L18_1 = L16_1 == "powershell" or L16_1 == "pwsh"
+if L18_1 and L17_1 then
   L19_1 = L14_1
   L19_1()
+elseif L18_1 then
+  L19_1 = L13_1
+  L19_1 = L19_1()
+  if not L19_1 then
+    L19_1 = ""
+  end
+  L20_1 = L19_1
+  L19_1 = L19_1.lower
+  L19_1 = L19_1(L20_1)
+  L20_1 = 1
+  L21_1 = 6
+  L22_1 = 1
+  for L23_1 = L20_1, L21_1, L22_1 do
+    if L19_1 ~= "-noprofile" and L19_1 ~= "-nop" and L19_1 ~= "-nologo" and L19_1 ~= "-noninteractive" and L19_1 ~= "-noni" then
+      break
+    end
+    L24_1 = L13_1
+    L24_1 = L24_1()
+    if not L24_1 then
+      L24_1 = ""
+    end
+    L25_1 = L24_1
+    L24_1 = L24_1.lower
+    L24_1 = L24_1(L25_1)
+    L19_1 = L24_1
+  end
+  if L19_1 ~= "-c" and L19_1 ~= "-command" then
+    L20_1 = mp
+    L20_1 = L20_1.CLEAN
+    return L20_1
+  end
+  L20_1 = L14_1
+  L20_1()
 end
 
-function L18_1(A0_2, A1_2)
+function L19_1(A0_2, A1_2)
   local L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2, L9_2, L10_2, L11_2, L12_2, L13_2
   if not A1_2 and A0_2 ~= "curl" and A0_2 ~= "wget" then
     L2_2 = nil
@@ -821,7 +870,7 @@ function L18_1(A0_2, A1_2)
   return L3_2
 end
 
-function L19_1(A0_2)
+function L20_1(A0_2)
   local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2
   L2_2 = A0_2
   L1_2 = A0_2.match
@@ -903,15 +952,15 @@ function L19_1(A0_2)
   return L7_2
 end
 
-function L20_1()
+function L21_1()
   local L0_2, L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2, L9_2, L10_2, L11_2, L12_2, L13_2, L14_2, L15_2, L16_2
-  L0_2 = L17_1
+  L0_2 = L18_1
   if not L0_2 then
     L0_2 = 1
     L1_2 = 4
     L2_2 = 1
     for L3_2 = L0_2, L1_2, L2_2 do
-      L4_2 = L18_1
+      L4_2 = L19_1
       L5_2 = L16_1
       L6_2 = false
       L4_2 = L4_2(L5_2, L6_2)
@@ -1025,7 +1074,7 @@ function L20_1()
         L11_2 = L11_1
         L11_2 = L11_2 + 1
       end
-      L12_2 = L19_1
+      L12_2 = L20_1
       L14_2 = L0_2
       L13_2 = L0_2.sub
       L15_2 = L10_1
@@ -1047,7 +1096,7 @@ function L20_1()
       L13_2 = L11_2
       L12_2 = L12_2(L13_2)
       L13_2 = L12_2 == "irm" or L12_2 == "iwr" or L12_2 == "invoke-webrequest" or L12_2 == "invoke-restmethod" or L11_2 == "curl" or L11_2 == "wget"
-      L14_2 = L18_1
+      L14_2 = L19_1
       if L13_2 then
         L15_2 = "ps"
         if L15_2 then
@@ -1109,20 +1158,20 @@ function L20_1()
   return L1_2
 end
 
-L21_1 = L20_1
-L21_1 = L21_1()
-if not L21_1 then
-  L21_1 = mp
-  L21_1 = L21_1.CLEAN
-  return L21_1
+L22_1 = L21_1
+L22_1 = L22_1()
+if not L22_1 then
+  L22_1 = mp
+  L22_1 = L22_1.CLEAN
+  return L22_1
 end
-L21_1 = bm
-L21_1 = L21_1.add_related_string
-L22_1 = "ImdsTokenRequest"
-L23_1 = "iis-client-url"
-L24_1 = bm
-L24_1 = L24_1.RelatedStringBMReport
-L21_1(L22_1, L23_1, L24_1)
-L21_1 = mp
-L21_1 = L21_1.INFECTED
-return L21_1
+L22_1 = bm
+L22_1 = L22_1.add_related_string
+L23_1 = "ImdsTokenRequest"
+L24_1 = "iis-client-url"
+L25_1 = bm
+L25_1 = L25_1.RelatedStringBMReport
+L22_1(L23_1, L24_1, L25_1)
+L22_1 = mp
+L22_1 = L22_1.INFECTED
+return L22_1

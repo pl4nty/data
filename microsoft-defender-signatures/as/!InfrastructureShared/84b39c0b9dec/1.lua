@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 84b39c0b9dec
 -- Type: 21
--- Includes: LuaFuncHelper
+-- Includes: LuaFuncHelper, AppomalyHelpers
 
 local l_0_0 = bm.get_current_process_startup_info()
 if not l_0_0 or not l_0_0.ppid then
@@ -55,6 +55,7 @@ if not l_0_15 then
     l_0_12.minutes_elapsed = l_0_13
     l_0_12.isTest = "false"
     l_0_12.processAttrib = l_0_1
+    ReportAppomalyAIContext()
     bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_12), bm.RelatedStringBMReport)
     return mp.INFECTED
   else

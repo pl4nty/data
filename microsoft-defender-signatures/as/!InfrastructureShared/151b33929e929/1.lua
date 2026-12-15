@@ -85,6 +85,7 @@ if versioning.IsSampled(100000, true, true, true) then
       l_0_25.Key = l_0_18
       IncreaseProcessAnomalyScore(l_0_23.ppid, 5, l_0_24, "PFApp_Parent", l_0_25)
     end
+    ReportAppomalyAIContext(5)
     return mp.INFECTED
   end
 else
@@ -126,6 +127,7 @@ else
         l_0_37.Key = l_0_32
         IncreaseProcessAnomalyScore(l_0_35.ppid, 5, l_0_36, "PFApp_Parent", l_0_37)
       end
+      ReportAppomalyAIContext(5)
       return mp.INFECTED
     else
       MpCommon.AnomalyEventUpdate(l_0_26, l_0_32, 1, 1)

@@ -203,20 +203,28 @@ function IsWebmailDownloadUrlIoavAndMotwV1()
   return false
 end
 
-function IsEmailCachePath(l_8_0)
-  local l_8_1 = {
+function IsCssVerifyEmailDeployment(l_8_0, l_8_1, l_8_2)
+  if l_8_2 ~= "dll" or l_8_0:find(l_8_1, 1, true) ~= 1 then
+    return false
+  end
+  local l_8_3 = l_8_0:match("^[^\\]+\\appdata\\local\\temp\\deployment\\[^\\]+\\[^\\]+\\([^\\]+)$", #l_8_1 + 1)
+  return l_8_3 == "cssverifyemaillibcore.dll" or l_8_3 == "cssverifyemaillibcore.dll.crswap"
+end
+
+function IsEmailCachePath(l_9_0)
+  local l_9_1 = {
     ["outlook.exe"] = {
       "\\temporary internet files\\content.outlook\\",
       "\\inetcache\\content.outlook\\"
     }
   }
-  local l_8_2 = string.lower(mp.get_contextdata(mp.CONTEXT_DATA_PROCESSNAME))
-  local l_8_3 = l_8_1[l_8_2]
-  if l_8_3 == nil then
+  local l_9_2 = string.lower(mp.get_contextdata(mp.CONTEXT_DATA_PROCESSNAME))
+  local l_9_3 = l_9_1[l_9_2]
+  if l_9_3 == nil then
     return false
   end
-  for l_8_4, l_8_5 in pairs(l_8_3) do
-    if l_8_0:find(l_8_5, 1, true) ~= nil then
+  for l_9_4, l_9_5 in pairs(l_9_3) do
+    if l_9_0:find(l_9_5, 1, true) ~= nil then
       return true
     end
   end

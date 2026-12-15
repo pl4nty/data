@@ -48,7 +48,7 @@ local l_0_1 = versioning.GetPlatformRing()
 if l_0_1 >= versioning.PLATFORM_RING_0_INTERNAL and l_0_1 <= versioning.PLATFORM_RING_3_STAGED then
   database.LoadDBVar(database.DBVAR_DW, "DCO_MpFC_SCC_EnableEarlyInit", 1, 1, 1)
 end
-if l_0_1 == versioning.PLATFORM_RING_4_BROAD and versioning.IsSampled(10000, false, false, true) then
+if l_0_1 == versioning.PLATFORM_RING_4_BROAD and versioning.IsSampled(25000, false, false, true) then
   database.LoadDBVar(database.DBVAR_DW, "DCO_MpFC_SCC_EnableEarlyInit", 1, 1, 1)
 end
 if versioning.GetOsVersion() > 393216 and versioning.GetOsVersion() < 393219 then

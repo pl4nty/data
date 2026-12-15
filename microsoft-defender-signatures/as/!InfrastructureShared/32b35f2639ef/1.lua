@@ -63,6 +63,7 @@ if versioning.IsSampled(100000, true, true, true) then
     }
     local l_0_16 = l_0_15[string.lower(l_0_2)] or 0
     l_0_14.ProcNameWeight = l_0_16
+    ReportAppomalyAIContext(10)
     bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_14), bm.RelatedStringBMReport)
     local l_0_17 = GetPidFromParentImagePath(l_0_1)
     if l_0_17 then
@@ -107,6 +108,7 @@ else
         }
         local l_0_33 = l_0_32[string.lower(l_0_2)] or 0
         l_0_27.ProcNameWeight = l_0_33
+        ReportAppomalyAIContext(10)
         bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_27), bm.RelatedStringBMReport)
         local l_0_34 = GetPidFromParentImagePath(l_0_1)
         if l_0_34 then

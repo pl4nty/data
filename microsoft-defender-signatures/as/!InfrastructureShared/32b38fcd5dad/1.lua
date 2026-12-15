@@ -56,6 +56,7 @@ if versioning.IsSampled(100000, true, true, true) then
             return mp.CLEAN
           end
           l_0_8.Url_ScoringInfo = l_0_16
+          ReportAppomalyAIContext(10 + l_0_15)
           IncreaseProcessAnomalyScore(l_0_11.ppid, 10 + l_0_15, l_0_10, l_0_0.AttributeName, l_0_8)
         end
       end
@@ -118,6 +119,7 @@ else
               return mp.CLEAN
             end
             l_0_20.Url_ScoringInfo = l_0_35
+            ReportAppomalyAIContext(10 + l_0_34)
             IncreaseProcessAnomalyScore(l_0_28.ppid, 10 + l_0_34, l_0_27, l_0_0.AttributeName, l_0_20)
           end
         else

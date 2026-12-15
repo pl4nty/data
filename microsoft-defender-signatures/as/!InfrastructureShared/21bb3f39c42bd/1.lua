@@ -66,6 +66,7 @@ if l_0_7 and l_0_7.Count then
       }
       local l_0_22 = l_0_21[string.lower(l_0_5)] or 0
       l_0_15.ProcNameWeight = l_0_22
+      ReportAppomalyAIContext(l_0_22)
       bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_15), bm.RelatedStringBMReport)
       return mp.INFECTED
     else

@@ -363,7 +363,7 @@ local r0_16 = {
   ["hermes.exe"] = {
     {
       atid = "d35c32e8-71ba-a7cd-0603-7d8fd6aa1fb6", name = "hermes_agent", vendor = "nous_research",
-      check = r0_8("hermes-agent")
+      check = r0_12(r0_8("hermes-agent"), r0_8("\\WindowsApps\\NousResearch.HermesBundled_"))
     }
   },
   ["hermes agent.exe"] = {
@@ -438,7 +438,8 @@ local r0_16 = {
     {
       atid = "538c5848-9edb-7e10-f9ee-608f4c774f66", name = "oh_my_pi", vendor = "stencil",
       check = r0_12(r0_8("\\appdata\\local\\omp\\"),
-        r0_13(r0_5("Oven"), r0_1("Bun"), r0_6("Bun"), r0_3("bun.exe")))
+        r0_13(r0_5("Oven"), r0_1("Bun"), r0_6("Bun"), r0_3("bun.exe")),
+        r0_13(r0_5("Stencil Labs, Inc."), r0_1("omp")))
     }
   },
   ["buzz-desktop.exe"] = {

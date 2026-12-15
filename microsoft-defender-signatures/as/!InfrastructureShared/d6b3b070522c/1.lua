@@ -50,4 +50,5 @@ if l_0_0 then
   l_0_13.InterestingCommands = l_0_5
   IncreaseProcessAnomalyScore(l_0_0.ppid, 5, l_0_12, l_0_1, l_0_13)
 end
+ReportAppomalyAIContext(5)
 return mp.INFECTED

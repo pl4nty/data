@@ -107,6 +107,7 @@ if l_0_16 and l_0_17 then
 end
 l_0_0.Score = l_0_5
 if 10 <= l_0_5 then
+  l_0_0.AIActivity = GetAppomalyAIContext(l_0_5)
   local l_0_22, l_0_23 = safeJsonSerialize(l_0_0, 150, nil, true)
   MpCommon.BmTriggerSig(l_0_14.ppid, "APML_SuspRegsvr_D", l_0_22 or l_0_23)
 end

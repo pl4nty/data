@@ -47,6 +47,15 @@ for l_0_6 = 1, 4 do
   end
   local l_0_8 = string.match(string.lower(l_0_7.image_path), "([^\\]+)$")
   if l_0_8 ~= nil and l_0_4[l_0_8] then
+    if l_0_6 == 1 and l_0_8 == "java.exe" and l_0_2:find("\\toolbase\\_ldata\\", 1, true) then
+      local l_0_9 = l_0_2:match("^%s*\"([^\"]+)\"") or l_0_2:match("^%s*(%S+)")
+      if l_0_9 and not l_0_9:find("\\..\\", 1, true) and (l_0_9 == "c:\\toolbase\\_ldata\\hightec_ifx\\bin\\tricore-gcc.exe" or l_0_9:match("^c:\\toolbase\\_ldata\\hightec_ifx\\.+\\bin\\tricore%-gcc%.exe$") or l_0_9:match("^c:\\toolbase\\_ldata\\greenhills_arm\\[^\\]+\\ccarm%.exe$")) then
+        local l_0_10, l_0_11 = l_0_2:gsub("%f[%w_]i%d%d%d+_p%f[^%w]", " ")
+        if 0 < l_0_11 and not MpCommon.StringRegExpSearch(l_0_3, l_0_10) then
+          return mp.CLEAN
+        end
+      end
+    end
     return mp.INFECTED
   end
   if l_0_7.ppid == nil then

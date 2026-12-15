@@ -69,6 +69,7 @@ if versioning.IsSampled(100000, true, true, true) then
     }
     local l_0_16 = l_0_15[string.lower(l_0_2)] or 0
     l_0_5.ProcNameWeight = l_0_16
+    ReportAppomalyAIContext(l_0_16)
     bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_5), bm.RelatedStringBMReport)
     return mp.INFECTED
   end
@@ -111,6 +112,7 @@ else
         }
         local l_0_31 = l_0_30[string.lower(l_0_2)] or 0
         l_0_5.ProcNameWeight = l_0_31
+        ReportAppomalyAIContext(l_0_31)
         bm.add_related_string("AdditionalInfo", safeJsonSerialize(l_0_5), bm.RelatedStringBMReport)
         return mp.INFECTED
       else

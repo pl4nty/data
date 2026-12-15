@@ -52,7 +52,6 @@ local l_0_10 = Infrastructure_GetSysvolGpoGuid(l_0_7)
 if not l_0_10 then
   return mp.CLEAN
 end
-mp.set_mpattribute("MpDisableCaching")
 local l_0_11 = crypto.Sha1Buffer(l_0_3, 0, #l_0_3)
 local l_0_12 = crypto.Sha1Buffer(l_0_4, 0, #l_0_4)
 local l_0_13 = crypto.Sha1Buffer(l_0_5, 0, #l_0_5)

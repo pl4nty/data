@@ -9,7 +9,10 @@ function Infrastructure_IsAIAttackAttribute(l_1_0)
     
     "webshell",
     "offsecai",
-    "supsaspx.z!mtb"
+    "supsaspx.z!mtb",
+    "iismemleak",
+    "iisnemes",
+    "numberedwebpage"
   }
   return Contains_any_caseinsenstive(l_1_0, l_1_1)
 end
@@ -209,50 +212,27 @@ function Infrastructure_FindWebServerAncestor(l_5_0, l_5_1)
   return nil, nil
 end
 
-function Infrastructure_GetRecentAISeeds()
-  local l_6_0 = {}
-  local l_6_1 = 0
-  for l_6_2, l_6_3 in ipairs({
-    "AIBlocked",
-    "AIDetectionAll"
-  }) do
-    local l_6_4 = GetRollingQueueAsHashTable(l_6_3)
-    for l_6_5, l_6_6 in pairs(l_6_4 or {}) do
-      if type(l_6_6) == "string" then
-        local l_6_7 = safeJsonDeserialize(l_6_6)
-        if type(l_6_7) == "table" and type(l_6_7.Score) == "number" and type(l_6_7.Attributes) == "table" and next(l_6_7.Attributes) then
-          l_6_0[#l_6_0 + 1] = l_6_7
-          if l_6_1 < l_6_7.Score then
-            l_6_1 = l_6_7.Score
-          end
-        end
+function Infrastructure_GetWebContainmentSeeds(l_6_0)
+  local l_6_1 = l_0_0(l_6_0)
+  local l_6_2 = l_6_1 and l_6_1:match("^(.*\\)[^\\]+$")
+  local l_6_3 = {}
+  local l_6_4 = 0
+  local l_6_5 = false
+  if not l_6_2 then
+    return l_6_3, l_6_4, l_6_1
+  end
+  local l_6_6 = Infrastructure_GetRecentAISeeds()
+  for l_6_7, l_6_8 in ipairs(l_6_6) do
+    if l_6_8.Directory == l_6_2 and type(l_6_8.FilePath) == "string" then
+      l_6_3[#l_6_3 + 1] = l_6_8
+      if l_6_4 < l_6_8.Score then
+        l_6_4 = l_6_8.Score
       end
+      l_6_5 = l_6_5 or l_6_8.DirectoryEligible == true
     end
   end
-  return l_6_0, l_6_1
-end
-
-function Infrastructure_GetWebContainmentSeeds(l_7_0)
-  local l_7_1 = l_0_0(l_7_0)
-  local l_7_2 = l_7_1 and l_7_1:match("^(.*\\)[^\\]+$")
-  local l_7_3 = {}
-  local l_7_4 = 0
-  local l_7_5 = false
-  if not l_7_2 then
-    return l_7_3, l_7_4, l_7_1
+  if not l_6_5 then
+    return {}, 0, l_6_1
   end
-  local l_7_6 = Infrastructure_GetRecentAISeeds()
-  for l_7_7, l_7_8 in ipairs(l_7_6) do
-    if l_7_8.Directory == l_7_2 and type(l_7_8.FilePath) == "string" then
-      l_7_3[#l_7_3 + 1] = l_7_8
-      if l_7_4 < l_7_8.Score then
-        l_7_4 = l_7_8.Score
-      end
-      l_7_5 = l_7_5 or l_7_8.DirectoryEligible == true
-    end
-  end
-  if not l_7_5 then
-    return {}, 0, l_7_1
-  end
-  return l_7_3, l_7_4, l_7_1
+  return l_6_3, l_6_4, l_6_1
 end

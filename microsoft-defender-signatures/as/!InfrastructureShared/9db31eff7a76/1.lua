@@ -34,7 +34,8 @@ local function l_0_0(l_1_0)
     ["opencode-pty.exe"] = true,
     ["opencode-cli.exe"] = true,
     ["windowsterminal.exe"] = true,
-    ["apixo-code.exe"] = true
+    ["apixo-code.exe"] = true,
+    ["explodeservicehost.exe"] = true
   }
   if l_1_2[l_1_1] then
     return "dev"

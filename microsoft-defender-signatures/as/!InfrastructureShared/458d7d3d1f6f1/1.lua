@@ -182,6 +182,7 @@ if l_0_9 and (l_0_9[1].matched or l_0_9[2].matched or mp.HSTR_WEIGHT > 30) then
   end
   l_0_1.RecentlyDroppedParents = l_0_48
   l_0_1.ParentScore = l_0_49
+  l_0_1.AIActivity = GetAppomalyAIContext(l_0_1.Score)
   local l_0_55, l_0_56 = safeJsonSerialize(l_0_1, 150, nil, true)
   if l_0_55 then
     MpCommon.BmTriggerSig(l_0_14.ppid, "SuspDownload_BM_Capture", l_0_55)

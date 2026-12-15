@@ -2,7 +2,7 @@
 -- Name: !#LUA:AIDiscovery_opencode_json
 -- Type: 24
 -- Includes: BMLuaLib, LuaFuncHelper
--- MpAttributes: Lua:JSONExt
+-- MpAttributes: RPF:TopLevelFile
 
 local l_0_0 = mp.get_contextdata(mp.CONTEXT_DATA_SCANREASON)
 if l_0_0 ~= mp.SCANREASON_ONOPEN and l_0_0 ~= mp.SCANREASON_ONMODIFIEDHANDLECLOSE then

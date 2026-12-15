@@ -37,7 +37,6 @@ local function l_0_6(l_1_0)
   mp.set_mpattribute("MpInternal_researchdata=SysvolNewSmbPairStatus=" .. l_1_0)
 end
 
-mp.set_mpattribute("MpDisableCaching")
 local l_0_7 = MpCommon.GetCurrentTimeT()
 if type(l_0_7) ~= "number" or l_0_7 <= 0 or l_0_7 % 1 ~= 0 then
   l_0_6("InvalidObservationTime")

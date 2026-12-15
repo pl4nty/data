@@ -39,6 +39,12 @@ local l_0_6 = string.match(l_0_3, "^artx") or string.match(l_0_3, "^artex") or s
 if not l_0_6 then
   return mp.CLEAN
 end
+if l_0_4 == "php" then
+  local l_0_7 = l_0_3:match("^frses_([0-9a-v]+)%.php$") or l_0_3:match("^([0-9a-v]+)_cpoecontext%.php$")
+  if l_0_7 and #l_0_7 == 26 then
+    return mp.CLEAN
+  end
+end
 if sysio.IsFileExists(l_0_0) then
   bm.add_related_file(l_0_0)
 end
