@@ -855,7 +855,12 @@
                             "0967289e-af0f-44bd-b3ec-dcb5aabbf05c",
                             "8f153ef5-b37a-47ef-9645-703453a7cc66",
                             "b820ebba-168f-4695-811f-d8c0c9f17007",
-                            "990c84bd-45eb-4174-af23-5b5fd5025545"
+                            "990c84bd-45eb-4174-af23-5b5fd5025545",
+                            "3c8c61e4-0501-4ec8-937d-94369dddf66a",
+                            "7ea81390-8756-4896-bf03-9a56015a8ae9",
+                            "26b804b4-7603-4c07-8c12-2165afb3dd2c",
+                            "b86c420b-73c5-45ef-8503-526ab95f8bdb",
+                            "1ebad7d4-f51a-4417-9e56-254da564e6e1"
                         ]
                     }
                 }
@@ -3080,7 +3085,7 @@
             "streamPolicy": "searchux.suggestionProvider.streamPolicy.eager"
         },
         "searchux.allTabConnectorClusterViaAdminKnob": true,
-        "searchux.checkMRTConfigurations": true,
+        "searchux.checkMRTConfigurations": false,
         "searchux.cosmicThorEndpoint": "https://prod-config.thor.aesir.office.com",
         "searchux.enableCultureOnSubstrateRequestBody": true,
         "searchux.enableCustomRefiners": true,
@@ -3092,7 +3097,6 @@
         "searchux.enableQueryStringParam": true,
         "searchux.enableRPCCall": true,
         "searchux.enableRefinerValuesCap": true,
-        "searchux.enableSharePointResultsCustomization": true,
         "searchux.enableSharepointCustomVerticals": true,
         "searchux.enableTelemetryEventsForOobRefiners": true,
         "searchux.enableUserQualificationChecks": false,
@@ -3125,7 +3129,6 @@
         "siteadmin.EnableMultipleConnectionSupportForVerticals": true,
         "siteadmin.EnableOOBVerticalsinMicrosoftSearch": true,
         "siteadmin.EnableResultClusterForMicrosoftSearch": true,
-        "siteadmin.EnableSharePointAsAContentSource": true,
         "siteadmin.isResultCaptionsInResultTypesEnabled": true,
         "suspensionManagerParameters": {
             "dismissSuspensionDelaySeconds": 180

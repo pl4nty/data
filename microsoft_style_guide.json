@@ -6335,6 +6335,11 @@
                             "toc_title": "Microsoft OneLake"
                         },
                         {
+                            "href": "a_z_names_terms/m/microsoft-perception",
+                            "permissioned-type": "private",
+                            "toc_title": "Microsoft Perception"
+                        },
+                        {
                             "href": "a_z_names_terms/m/microsoft-power-platform",
                             "permissioned-type": "private",
                             "toc_title": "Microsoft Power Platform"
@@ -14692,7 +14697,7 @@
     "metadata": {
         "authorize_path": "~/authorize.md",
         "breadcrumb_path": "/product-style-guide-msft-internal/breadcrumb/toc.json",
-        "count_of_node_with_href": 2804,
+        "count_of_node_with_href": 2805,
         "feedback_system": "Standard",
         "hideScope": true,
         "open_to_public_contributors": false,

@@ -553,6 +553,7 @@
     },
     "SVC_Compliance": {
         "FlightingV2": {
+            "AadDeviceExtensionStoredOwnershipValidation": true,
             "AddAADDeviceIdToPolicyCompliance": true,
             "BypassDhaSettings404Error": true,
             "BypassDhaSettings404ErrorNewlyEnrolledOnly": true,
@@ -809,6 +810,7 @@
             "EnableW365AgentsBaseline": true,
             "Enable_ApplicationProperties_Settings": true,
             "Enable_DCv2ADMXInstall": true,
+            "Enable_ESimStatus_Settings": true,
             "Enable_LocalAiAgent_Settings": true,
             "Enable_RegistryInventory_Settings": true
         }
@@ -817,7 +819,11 @@
         "FlightingV2": {
             "EnableAppInventoryPrPMVR": true,
             "EnableCustomInventoryPrPMVR": true,
+            "EnableESimStatus": true,
+            "EnableESimStatusForExplorer": true,
+            "EnableESimStatusForMdq": true,
             "EnableLocalAiAgent": true,
+            "EnableTenantInventoryData": true,
             "EnableWindowsRegistryKeyForExternalTableCreation": true
         }
     },
@@ -1219,6 +1225,7 @@
             "AndroidDCv2AssignmentFilter": true,
             "AndroidDCv2ManagementModeFilter": true,
             "CanAccessSupportCentralWidget": true,
+            "EnableBTE25WPUX": true,
             "EnableCompliancePolicySettingsOrgReport": true,
             "EnableConnectorHealthStatus": true,
             "EnableDeviceExecutionStatusReportExportV2": true,
@@ -1267,6 +1274,7 @@
             "EnableDMTForAndroid": true,
             "EnableDeploymentPlans": true,
             "EnableMAASupportForDP": true,
+            "EnablePolicySetMaaBanner": true,
             "IsWindowsServerSKUValuesAllowed": true
         }
     },
