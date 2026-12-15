@@ -16,7 +16,6 @@
 #include "base/time/time.h"
 #include "build/branding_buildflags.h"
 #include "build/build_config.h"
-#include "third_party/speech_sdk/support/buildflags.h"
 
 #if BUILDFLAG(IS_WIN)
 #include "base/win/windows_types.h"
@@ -214,11 +213,6 @@ class DXVAVideoDecodeAccelerator;
 }
 #endif  // BUILDFLAG(IS_WIN)
 
-#if BUILDFLAG(SPEECH_RECOGNITION_AVAILABLE)
-namespace speech {
-class SpeechSdkWrapper;
-}
-#endif  // BUILDFLAG(SPEECH_RECOGNITION_AVAILABLE)
 
 namespace password_manager {
 class LoginDatabase;

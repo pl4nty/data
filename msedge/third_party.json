@@ -1,8 +1,8 @@
 [
   {
     "name": "abseil-cpp",
-    "size": 2219185,
-    "file_count": 190
+    "size": 2209991,
+    "file_count": 188
   },
   {
     "name": "android_build_tools",
@@ -11,7 +11,7 @@
   },
   {
     "name": "android_deps",
-    "size": 1190630,
+    "size": 1188775,
     "file_count": 48
   },
   {
@@ -36,8 +36,8 @@
   },
   {
     "name": "angle",
-    "size": 9729041,
-    "file_count": 354
+    "size": 9608715,
+    "file_count": 353
   },
   {
     "name": "anonymous_tokens",
@@ -76,7 +76,7 @@
   },
   {
     "name": "blink",
-    "size": 34840560,
+    "size": 34875895,
     "file_count": 4113
   },
   {
@@ -86,7 +86,7 @@
   },
   {
     "name": "breakpad",
-    "size": 18066200,
+    "size": 18068410,
     "file_count": 1012
   },
   {
@@ -96,8 +96,8 @@
   },
   {
     "name": "catapult",
-    "size": 4640145,
-    "file_count": 318
+    "size": 4246349,
+    "file_count": 273
   },
   {
     "name": "checkstyle",
@@ -106,8 +106,8 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 102191,
-    "file_count": 15
+    "size": 123238,
+    "file_count": 16
   },
   {
     "name": "cld_3",
@@ -161,7 +161,7 @@
   },
   {
     "name": "depot_tools",
-    "size": 5518309,
+    "size": 5518556,
     "file_count": 64
   },
   {
@@ -172,7 +172,7 @@
   {
     "name": "devtools-frontend",
     "size": 8922158,
-    "file_count": 58
+    "file_count": 56
   },
   {
     "name": "dom_distiller_js",
@@ -206,8 +206,8 @@
   },
   {
     "name": "eigen3",
-    "size": 26443249,
-    "file_count": 2524
+    "size": 26536984,
+    "file_count": 2528
   },
   {
     "name": "entity_extraction",
@@ -316,7 +316,7 @@
   },
   {
     "name": "hunspell",
-    "size": 3934834,
+    "size": 3934611,
     "file_count": 87
   },
   {
@@ -371,7 +371,7 @@
   },
   {
     "name": "jetstream",
-    "size": 412859476,
+    "size": 412859545,
     "file_count": 126
   },
   {
@@ -495,11 +495,6 @@
     "file_count": 387
   },
   {
-    "name": "logilab",
-    "size": 865613,
-    "file_count": 83
-  },
-  {
     "name": "lzma_sdk",
     "size": 15398,
     "file_count": 4
@@ -521,7 +516,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19724779,
+    "size": 19775467,
     "file_count": 19
   },
   {
@@ -571,7 +566,7 @@
   },
   {
     "name": "omnibox_proto",
-    "size": 93435,
+    "size": 93462,
     "file_count": 38
   },
   {
@@ -606,7 +601,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4950381,
+    "size": 4957044,
     "file_count": 649
   },
   {
@@ -640,11 +635,6 @@
     "file_count": 3
   },
   {
-    "name": "pylint",
-    "size": 600133,
-    "file_count": 47
-  },
-  {
     "name": "quic_trace",
     "size": 9631,
     "file_count": 4
@@ -666,7 +656,7 @@
   },
   {
     "name": "screen-ai",
-    "size": 5424748,
+    "size": 5359541,
     "file_count": 84
   },
   {
@@ -686,8 +676,8 @@
   },
   {
     "name": "skia",
-    "size": 3497319,
-    "file_count": 1219
+    "size": 3498658,
+    "file_count": 1222
   },
   {
     "name": "speech-dispatcher",
@@ -761,7 +751,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 9536290,
+    "size": 9535940,
     "file_count": 55
   },
   {
@@ -791,7 +781,7 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8122580,
+    "size": 8121168,
     "file_count": 214
   },
   {

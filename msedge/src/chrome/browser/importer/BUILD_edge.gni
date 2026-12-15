@@ -58,7 +58,6 @@ template("edge_overlay_source_set_impl") {
 
     deps += [
       "//chrome/browser:browser_process",
-      "//chrome/browser:edge_continuous_migration_utils",
       "//chrome/browser:edge_global_features",
       "//chrome/browser:edge_instrumentation_prefs",
       "//chrome/browser:edge_migration_features",
@@ -92,6 +91,7 @@ template("edge_overlay_source_set_impl") {
         "//chrome/browser:edge_importer_auto_ie_sites_win",
         "//chrome/browser/edge_continuous_migration",
         "//chrome/browser/edge_continuous_migration:edge_continuous_migration_importer",
+        "//chrome/browser/edge_continuous_migration:utils_headers",
         "//chrome/browser/importer/edge_china_browsers:china_importer_utils",
         "//components/edge_onramp:browser_name_enumeration",
         "//components/os_crypt/async/common",
@@ -159,7 +159,6 @@ template("edge_overlay_source_set_unit_tests") {
 
     deps += [
       "//chrome/browser:browser_process",
-      "//chrome/browser:edge_continuous_migration_utils",
       "//chrome/browser:shell_integration",
       "//chrome/browser/autofill",
       "//chrome/browser/edge_import:edge_import_dependencies",
@@ -173,7 +172,10 @@ template("edge_overlay_source_set_unit_tests") {
       "//mojo/public/cpp/test_support:test_utils",
     ]
     if (is_win) {
-      deps += [ "//chrome/browser/edge_continuous_migration" ]
+      deps += [
+        "//chrome/browser/edge_continuous_migration",
+        "//chrome/browser/edge_continuous_migration:utils_headers",
+      ]
     }
     if (is_mac) {
       sources += [ "edge_safari_zip_import_coordinator_mac_unittest.cc" ]

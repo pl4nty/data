@@ -648,6 +648,13 @@ NET_EXPORT BASE_DECLARE_FEATURE(kDeviceBoundSessionsConcurrentKeyRestore);
 NET_EXPORT BASE_DECLARE_FEATURE(
     kDeviceBoundSessionsProactiveRefreshImprovements);
 
+// Kill switch for ignoring DBSC operations (deferral, proactive refresh,
+// registration, challenge, and key generation) on requests carrying a nonced
+// `IsolationInfo` (e.g. credentialless iframes).
+//
+// TODO(crbug.com/577040284): Remove once this has shipped to Stable.
+NET_EXPORT BASE_DECLARE_FEATURE(kDeviceBoundSessionsIgnoreNoncedRequests);
+
 // Enables more checks when creating a SpdySession for proxy. These checks are
 // already applied to non-proxy SpdySession creations.
 // TODO(crbug.com/343519247): Remove this once we are sure that these checks are
@@ -1066,6 +1073,13 @@ NET_EXPORT BASE_DECLARE_FEATURE(kPermitTcpSocketPoolConnectBackupJobs);
 // permission.
 NET_EXPORT BASE_DECLARE_FEATURE(kLocalNetworkPermissionCheck);
 
+#if BUILDFLAG(IS_ANDROID)
+// If enabled, calls `android_getnetworkblockedreason()` via NDK weak-symbol
+// linking gated by `__builtin_available(android 37, *)` instead of
+// `dlopen()`/`dlsym()` to avoid dynamic linker lock contention during startup.
+NET_EXPORT BASE_DECLARE_FEATURE(kAvoidDlopenForNetworkBlockedReason);
+#endif  // BUILDFLAG(IS_ANDROID)
+
 // If enabled, QuicCryptoClientConfigOwner will ignore memory pressure events
 // for all network isolation partitions.
 NET_EXPORT BASE_DECLARE_FEATURE(kIgnoreQuicCryptoConfigMemoryPressure);
@@ -1295,10 +1309,35 @@ NET_EXPORT BASE_DECLARE_FEATURE(kWebSocketExtensionParserInRust);
 // verified safe.
 NET_EXPORT BASE_DECLARE_FEATURE(kCookieIgnoreMaxAgeWithLeadingPlus);
 
+// If enabled, fixes two bugs with scheme restrictions in
+// `SchemeHostPortMatcherIPBlockRule` (e.g., "http://10.0.0.0/8"):
+// * The scheme is lowercased, so rules with uppercase schemes match URLs with
+//   that scheme. When disabled, such rules never match any URL.
+// * `ToString()` includes the scheme. When disabled, the scheme is omitted, so
+//   rules lose their scheme restriction when serialized and then re-parsed
+//   (e.g., when sent over Mojo), and match URLs of all schemes.
+// Disabled by default while the change is announced, since some consumers may
+// depend on the old behavior.
+// TODO(crbug.com/593249508): Enable by default, and then remove the
+// `base::Feature` once it has been verified safe.
+NET_EXPORT BASE_DECLARE_FEATURE(kIPBlockRuleSchemeFixes);
+
 // When enabled, P-384 is preferred above other elliptic curve cryptography
 // (ECC) groups for key exchange in TLS, and a P-384 key share is sent in the
 // initial TLS 1.3 ClientHello.
 NET_EXPORT BASE_DECLARE_FEATURE(kTLSKeyExchangeECCPreferP384);
+
+// When enabled, AddressSorterAndroid is used to sort IP addresses via Android's
+// dnsproxyd instead of AddressSorterPosix. Only takes effect in builds where
+// `net::android::IsSortAddressesSupported()` is true (HttpEngine / Cronet in
+// AOSP); other Android builds continue using AddressSorterPosix.
+NET_EXPORT BASE_DECLARE_FEATURE(kOptimizedAndroidIPSorting);
+
+// If enabled, `SSLClientSocketImpl` suppresses TLS 1.2 False Start. This is a
+// killswitch for behavior that is enabled by default.
+// TODO(crbug.com/594371204): Clean up this killswitch after it is safely
+// deployed.
+NET_EXPORT BASE_DECLARE_FEATURE(kSuppressTLS12FalseStart);
 
 }  // namespace net::features
 
