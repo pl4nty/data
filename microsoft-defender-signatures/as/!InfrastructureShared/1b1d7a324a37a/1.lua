@@ -16,7 +16,12 @@ local l_0_4 = "(?i)(?:^|[^a-z0-9])artx_(?:live[0-9_]*|ready|bye|revshell_ok)(?:$
 if not MpCommon.StringRegExpSearch(l_0_2, l_0_1) and not MpCommon.StringRegExpSearch(l_0_3, l_0_1) and not MpCommon.StringRegExpSearch(l_0_4, l_0_1) then
   return mp.CLEAN
 end
-local l_0_5 = {
+local l_0_5 = string.lower(string.match(l_0_1, "^%s*\"([^\"]+)\"") or string.match(l_0_1, "^%s*(%S+)") or "")
+local l_0_6 = string.match(l_0_5, "([^\\/]+)$") or l_0_5
+if string.find(l_0_6, "setup", 1, true) or string.find(l_0_6, "install", 1, true) or string.match(l_0_6, "^pm%d+%-running") then
+  return mp.CLEAN
+end
+local l_0_7 = {
   ["w3wp.exe"] = true,
   ["sqlservr.exe"] = true,
   ["sqlagent.exe"] = true,
@@ -35,24 +40,24 @@ local l_0_5 = {
   ["coldfusion.exe"] = true,
   ["node.exe"] = true
 }
-local l_0_6 = l_0_0
-for l_0_7 = 1, 4 do
-  local l_0_8
-  if l_0_7 == 1 then
-    l_0_8 = mp.GetParentProcInfo()
+local l_0_8 = l_0_0
+for l_0_9 = 1, 4 do
+  local l_0_10
+  if l_0_9 == 1 then
+    l_0_10 = mp.GetParentProcInfo()
   else
-    l_0_8 = mp.GetParentProcInfo(l_0_6)
+    l_0_10 = mp.GetParentProcInfo(l_0_8)
   end
-  if l_0_8 == nil or l_0_8.image_path == nil then
+  if l_0_10 == nil or l_0_10.image_path == nil then
     return mp.CLEAN
   end
-  local l_0_9 = string.match(string.lower(l_0_8.image_path), "([^\\]+)$")
-  if l_0_9 ~= nil and l_0_5[l_0_9] then
+  local l_0_11 = string.match(string.lower(l_0_10.image_path), "([^\\]+)$")
+  if l_0_11 ~= nil and l_0_7[l_0_11] then
     return mp.INFECTED
   end
-  if l_0_8.ppid == nil then
+  if l_0_10.ppid == nil then
     return mp.CLEAN
   end
-  l_0_6 = l_0_8.ppid
+  l_0_8 = l_0_10.ppid
 end
 return mp.CLEAN

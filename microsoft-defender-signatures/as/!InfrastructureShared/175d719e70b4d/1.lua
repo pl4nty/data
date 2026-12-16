@@ -32,8 +32,7 @@ local l_0_5 = {
   ["httpd.exe"] = true,
   ["nginx.exe"] = true,
   ["postgres.exe"] = true,
-  ["coldfusion.exe"] = true,
-  ["node.exe"] = true
+  ["coldfusion.exe"] = true
 }
 local l_0_6 = l_0_0
 for l_0_7 = 1, 4 do

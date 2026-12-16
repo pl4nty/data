@@ -33,7 +33,7 @@ if type(r0_0) == "table" then
           or string.find(r0_7, "%.downloadstring%s*%(")
           or string.find(r0_7, "%.getresponse%s*%(")
         if r0_8 and (r0_5 or r0_9) then
-          if IsProcNameInParentProcessTree("cmdhstr", { "\\w3wp.exe", "/w3wp.exe" }, 2) then
+          if IsProcNameInParentProcessTree("cmdhstr", { "\\w3wp.exe" }, 2) then
             return mp.INFECTED
           end
           return mp.CLEAN

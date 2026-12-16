@@ -57,7 +57,8 @@ local l_0_9 = {
   fit = true,
   coupons = true,
   date = true,
-  pics = true
+  pics = true,
+  monster = true
 }
 if l_0_8 == nil or l_0_9[l_0_8] ~= true then
   return mp.CLEAN

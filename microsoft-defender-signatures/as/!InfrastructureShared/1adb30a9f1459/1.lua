@@ -49,6 +49,11 @@ if not (r0_4 < 32) and not (r0_4 > 259) then
     return mp.CLEAN
   end
   AppendToRollingQueue("IsFromWebClipWrite", r0_3, r0_5, 300)
+  local r0_7, r0_8, r0_9 = pcall(commandline_to_argv, r0_3)
+  if r0_7 and type(r0_8) == "number" and r0_8 >= 3 and type(r0_9) == "table" and next(r0_9) ~= nil then
+    local r0_10 = table.concat(r0_9, " ", 2)
+    AppendToRollingQueue("IsFromWebClipWriteArgs", r0_10, 1, 300)
+  end
   return mp.CLEAN
 end
 return mp.CLEAN

@@ -11,6 +11,27 @@ l_0_0 = string.lower(l_0_0)
 if l_0_0 ~= "9ee8ddb9-e98f-4b86-a160-fe3b96f39cc6" and versioning.IsSampled(15000, false, true, true) == false then
   return mp.CLEAN
 end
+local l_0_1 = mp.GetScannedPPID()
+if type(l_0_1) ~= "string" or l_0_1 == "" then
+  return mp.CLEAN
+end
+local l_0_2 = string.lower(mp.GetProcessCommandLine(l_0_1) or "")
+local l_0_3 = string.match(l_0_2, "^%s*\"([^\"]+)\"") or string.match(l_0_2, "^%s*(%S+)") or ""
+local l_0_4 = string.match(l_0_3, "([^\\/]+)$") or l_0_3
+local l_0_5 = {
+  ["net.exe"] = true,
+  ["net1.exe"] = true,
+  net = true,
+  net1 = true,
+  ["cmd.exe"] = true,
+  cmd = true,
+  ["powershell.exe"] = true,
+  powershell = true,
+  ["pwsh.exe"] = true
+}
+if not l_0_5[l_0_4] then
+  return mp.CLEAN
+end
 if not IsProcNameInParentProcessTree("CMDHSTR", {
   "picus.simulator.exe",
   "picus.agent.exe",

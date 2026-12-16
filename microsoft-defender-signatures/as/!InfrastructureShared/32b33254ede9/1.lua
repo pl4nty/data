@@ -17,6 +17,9 @@ local l_0_4 = string.lower(l_0_0.utf8p1 or "")
 if string.find(l_0_4, "/var/cache/pbuilder/", 1, true) or string.find(l_0_4, "/build/cow.", 1, true) then
   return mp.CLEAN
 end
+if string.find(" " .. l_0_0.utf8p2 .. " ", " -R ", 1, true) or string.find(l_0_1, " --root ", 1, true) then
+  return mp.CLEAN
+end
 local l_0_5 = {
   "run-qemu-in-docker",
   "pbuilder",
@@ -29,7 +32,19 @@ local l_0_5 = {
   "/actions-runner/",
   "dockerfile",
   "buildkit",
-  "kaniko"
+  "kaniko",
+  "/etc/s6-overlay/",
+  "s6-sudod",
+  "/run/s6/",
+  "/opt/cinc/",
+  "/opt/chef/",
+  "chef-solo",
+  "cinc-solo",
+  "docker_entrypoint",
+  "/workspaces/",
+  "/recipe-sysroot-native/",
+  "/pseudo",
+  "astral.sh/uv/install.sh"
 }
 
 local function l_0_6(l_1_0)
