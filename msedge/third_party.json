@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9600967,
+    "size": 9600488,
     "file_count": 353
   },
   {
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 34888342,
-    "file_count": 4113
+    "size": 34908583,
+    "file_count": 4116
   },
   {
     "name": "boringssl",
@@ -106,7 +106,7 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 95270,
+    "size": 95751,
     "file_count": 12
   },
   {
@@ -141,7 +141,7 @@
   },
   {
     "name": "crabbyavif",
-    "size": 54684,
+    "size": 54719,
     "file_count": 5
   },
   {
@@ -206,7 +206,7 @@
   },
   {
     "name": "eigen3",
-    "size": 26536984,
+    "size": 26568595,
     "file_count": 2528
   },
   {
@@ -516,7 +516,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19775467,
+    "size": 19837931,
     "file_count": 19
   },
   {
@@ -601,7 +601,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4957782,
+    "size": 4967338,
     "file_count": 649
   },
   {
@@ -621,8 +621,8 @@
   },
   {
     "name": "protobuf",
-    "size": 2704510,
-    "file_count": 646
+    "size": 2605564,
+    "file_count": 639
   },
   {
     "name": "protobuf-javascript",

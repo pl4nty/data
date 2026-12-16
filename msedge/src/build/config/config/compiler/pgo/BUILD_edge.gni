@@ -1,0 +1,805 @@
+# Copyright (C) Microsoft Corporation. All rights reserved.
+
+import("//build/config/chrome_build.gni")
+import("//build/config/clang/clang.gni")
+import("//build/config/compiler/compiler.gni")
+import("//build/config/compiler/pgo/pgo.gni")
+import("//build/config/coverage/coverage.gni")
+import("//build/config/features.gni")
+import("//build/config/rust.gni")
+import("//build/toolchain/toolchain.gni")
+
+# Match BUILD.gn's Rust PGO guard in the overlay's template scope.
+_use_rust_pgo = enable_rust_pgo && toolchain_has_rust &&
+                use_chromium_rust_toolchain && !use_clang_coverage
+not_needed([ "_use_rust_pgo" ])
+
+# Resolve Edge profiles before the upstream config body runs. Templates retain
+# the original pgo_data_path in their closure for renderer profile selection.
+edge_pgo_data_path = pgo_data_path
+if (chrome_pgo_phase == 2 && is_clang && is_a_target_toolchain) {
+  if (edge_pgo_data_path == "") {
+    if (is_win) {
+      edge_pgo_data_path = "//chrome/build/pgo/edge.$target_cpu.prof"
+    } else if (is_mac || (is_ios && use_blink)) {
+      # Blink iOS reuses the existing Edge macOS CIPD profiles.
+      if (target_cpu == "arm64e") {
+        edge_pgo_data_path = "//chrome/build/pgo/mac/edge.mac.arm64.prof"
+      } else {
+        edge_pgo_data_path = "//chrome/build/pgo/mac/edge.mac.$target_cpu.prof"
+      }
+    }
+  }
+  assert(edge_pgo_data_path != "",
+         "Please set pgo_data_path to point at the profile data")
+}
+
+template("edge_overlay_config_pgo_instrumentation_flags") {
+  config(target_name) {
+    forward_variables_from(invoker, "*", [])
+
+    if (chrome_pgo_phase == 1 && is_clang && is_a_target_toolchain) {
+      if (_use_rust_pgo) {
+        # Apply Edge's existing profile-runtime condition below.
+        configs = []
+      }
+      if (!defined(ldflags)) {
+        ldflags = []
+      }
+      if (is_win) {
+        if (thread_profile) {
+          cflags += [
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-pgo-thread-profile=true",
+          ]
+        }
+        if (pgo_instrument_entry) {
+          ldflags += [ "-mllvm:-pgo-instrument-entry" ]
+        }
+      } else if (is_mac) {
+        if (pgo_instrument_entry) {
+          ldflags += [ "-Wl,-mllvm,-pgo-instrument-entry" ]
+        }
+      }
+      if (pgo_instrument_entry) {
+        cflags += [
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-pgo-instrument-entry",
+        ]
+      } else if (_use_rust_pgo) {
+        # Targets with Rust objects and no C++ objects still need to pull in
+        # the profile runtime library on Windows.
+        configs = [ "//build/config/clang:compiler_profile" ]
+      }
+    }
+  }
+}
+
+template("edge_overlay_config_pgo_optimization_flags") {
+  config(target_name) {
+    forward_variables_from(invoker, "*", [])
+
+    if (chrome_pgo_phase == 2 && is_clang && is_a_target_toolchain) {
+      pgo_data_path = edge_pgo_data_path
+
+      # Edge profiles are supplied by CIPD or an explicit pgo_data_path; the
+      # upstream profile-selection text files are not inputs to this config.
+      inputs = []
+      inputs = [ pgo_data_path ]
+
+      # Preserve Edge's phase-2 flags. The upstream cold-function and extended
+      # TSP options are currently used only in Edge's CS-PGO optimization phase.
+      ldflags = []
+      if (_use_rust_pgo) {
+        # Preserve Edge's phase-2 behavior; Rust profile-use flags are applied
+        # by cspgo_optimization_flags.
+        rustflags = []
+      }
+      cflags = []
+      cflags = [
+        "-fprofile-use=" + rebase_path(pgo_data_path, root_build_dir),
+
+        # Reduce size cost of PGO by more aggressively marking code as cold
+        # and decreasing inlining in cold blocks/functions
+
+        # Threshold for a count to be considered cold. Parameter is a
+        # percentile value (multiplied by 10000). A count is cold if it is
+        # below the minimum count to reach this percentile of total counts
+        # Default: 999999
+        "-Xclang",
+        "-mllvm",
+        "-Xclang",
+        "-profile-summary-cutoff-cold=990000",
+
+        # It's possible to have some profile data legitimately missing,
+        # and at least some profile data always ends up being considered
+        # out of date, so make sure we don't error for those cases.
+        "-Wno-profile-instr-unprofiled",
+        "-Wno-profile-instr-out-of-date",
+
+        # Some hashing conflict results in a lot of warning like this when doing
+        # a PGO build:
+        #   warning: foo.cc: Function control flow change detected (hash mismatch)
+        #   [-Wbackend-plugin]
+        # See https://crbug.com/978401
+        "-Wno-backend-plugin",
+      ]
+
+      if (is_win || is_mac) {
+        if (target_cpu == "arm64") {
+          cflags += [
+            # Threshold for inlining functions with cold attribute
+            # Default: 45
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-cold-callsite-threshold=45",
+
+            # Threshold for inlining functions with warm attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-warm-callsite-threshold=175",
+
+            # Threshold for inlining foreground functions with hot attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-foreground-hot-callsite-threshold=4000",
+          ]
+        } else {
+          cflags += [
+            # Threshold for inlining functions with cold attribute
+            # Default: 45
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-cold-callsite-threshold=45",
+
+            # Threshold for inlining functions with warm attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-warm-callsite-threshold=175",
+
+            # Threshold for inlining foreground functions with hot attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-foreground-hot-callsite-threshold=4000",
+          ]
+        }
+      } else {
+        # Not Win or Mac
+        cflags += [
+          # Threshold for inlining functions with cold attribute
+          # Default: 45
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-inline-cold-callsite-threshold=45",
+
+          # Threshold for inlining functions with warm attribute
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-inline-warm-callsite-threshold=175",
+        ]
+      }
+
+      # Pass the same inline paramaters to the linker. NB: Keep them in sync!
+      if (is_win) {
+        if (target_cpu == "arm64") {
+          ldflags += [ "-mllvm:-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-mllvm:-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-mllvm:-foreground-hot-callsite-threshold=4000" ]
+        } else {
+          ldflags += [ "-mllvm:-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-mllvm:-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-mllvm:-foreground-hot-callsite-threshold=4000" ]
+        }
+      } else if (is_mac) {
+        if (target_cpu == "arm64") {
+          ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-Wl,-mllvm,-foreground-hot-callsite-threshold=4000" ]
+        } else {
+          ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-Wl,-mllvm,-foreground-hot-callsite-threshold=4000" ]
+        }
+      } else {
+        ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+        ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+      }
+    }
+  }
+}
+
+template("edge_overlay_config_pgo_renderer_optimization_flags") {
+  config(target_name) {
+    forward_variables_from(invoker, "*", [])
+
+    if (enable_separate_pgo && chrome_pgo_phase == 2 && is_clang &&
+        is_a_target_toolchain && pgo_data_path == "") {
+      # This template retains the original pgo_data_path from its import scope,
+      # before BUILD.gn supplies the Edge browser profile fallback.
+      # The Edge browser profile selected in BUILD.gn must not override the
+      # separate upstream renderer profile. An explicit pgo_data_path keeps
+      # the upstream behavior, including its _renderer.profdata substitution.
+      _renderer_pgo_path = pgo_data_path
+
+      # _pgo_target is declared inside the upstream renderer invocation block,
+      # so it is available through invoker, including its underscore prefix.
+      if (invoker._pgo_target != "") {
+        common_args = [
+          "--target",
+          invoker._pgo_target,
+          "--profile-type",
+          "renderer",
+        ]
+        if (pgo_override_filename != "") {
+          common_args += [
+            "--override-filename",
+            pgo_override_filename,
+          ]
+        }
+        _renderer_pgo_path = exec_script("//tools/update_pgo_profiles.py",
+                                         common_args + [ "get_profile_path" ],
+                                         "value")
+      }
+      assert(_renderer_pgo_path != "",
+             "No renderer PGO profile path for this platform. Set " +
+                 "pgo_data_path or disable enable_separate_pgo.")
+
+      inputs = []
+      inputs = [ _renderer_pgo_path ]
+      cflags = []
+      cflags =
+          [ "-fprofile-use=" + rebase_path(_renderer_pgo_path, root_build_dir) ]
+      if (_use_rust_pgo) {
+        rustflags = []
+        rustflags = [ "-Cprofile-use=" +
+                      rebase_path(_renderer_pgo_path, root_build_dir) ]
+      }
+    }
+  }
+}
+
+template("edge_overlay_config_default_pgo_flags") {
+  config(target_name) {
+    forward_variables_from(invoker, "*", [])
+
+    if (chrome_pgo_phase == 3) {
+      configs = [ ":cspgo_instrumentation_flags" ]
+    } else if (chrome_pgo_phase == 4) {
+      configs = [ ":cspgo_optimization_flags" ]
+    }
+  }
+
+  config("cspgo_instrumentation_flags") {
+    visibility = [ ":default_pgo_flags" ]
+
+    # Only add flags when chrome_pgo_phase == 3, so that variables we would use
+    # are not required to be defined when we're not actually using PGO.
+    if (chrome_pgo_phase == 3 && is_clang && use_lld && is_a_target_toolchain) {
+      _pgo_target = ""
+
+      if (is_win) {
+        _pgo_target = "//chrome/build/pgo/edge.$target_cpu.prof"
+      } else if (is_mac) {
+        _pgo_target = "//chrome/build/pgo/mac/edge.mac.$target_cpu.prof"
+      }
+
+      if (_pgo_target != "" && pgo_data_path == "") {
+        pgo_data_path = _pgo_target
+        inputs = [ pgo_data_path ]
+      }
+      assert(pgo_data_path != "",
+             "Please set pgo_data_path to point at the profile data")
+
+      # Add linker flags for CS instrumentation
+      if (is_win) {
+        ldflags = [ "-lto-cs-profile-generate" ]
+        if (thread_profile) {
+          ldflags += [ "-mllvm:-pgo-thread-profile=true" ]
+        }
+        if (pgo_instrument_entry) {
+          ldflags += [ "-mllvm:-pgo-instrument-entry" ]
+        }
+      } else if (is_mac) {
+        ldflags = [
+          "-Wl,--cs-profile-generate",
+
+          # Windows directly calls link.exe instead of the compiler driver when
+          # linking, and embeds the path to the profile runtime library as
+          # dependent library into each object file.
+          "-fcs-profile-generate",
+        ]
+        if (pgo_instrument_entry) {
+          ldflags += [ "-Wl,-mllvm,-pgo-instrument-entry" ]
+        }
+      } else if (is_android) {
+        ldflags = [
+          "-Wl,--lto-cs-profile-generate",
+
+          # Windows directly calls link.exe instead of the compiler driver when
+          # linking, and embeds the path to the profile runtime library as
+          # dependent library into each object file.
+          "-fcs-profile-generate",
+        ]
+        if (pgo_instrument_entry) {
+          ldflags += [ "-Wl,-mllvm,-pgo-instrument-entry" ]
+        }
+      }
+      cflags = [
+        "-fcs-profile-generate",
+        "-fprofile-use=" + rebase_path(pgo_data_path, root_build_dir),
+
+        # Note that the following flags affect inlining and so much match in the
+        # CS instrumentation and optimization passes. Differences in inlining
+        # between those passes will result in profile inconsistencies.
+
+        # Reduce size cost of PGO by more aggressively marking code as cold
+        # and decreasing inlining in cold blocks/functions
+
+        # Threshold for a count to be considered cold. Parameter is a
+        # percentile value (multiplied by 10000). A count is cold if it is
+        # below the minimum count to reach this percentile of total counts
+        # Default: 999999
+        "-Xclang",
+        "-mllvm",
+        "-Xclang",
+        "-profile-summary-cutoff-cold=990000",
+
+        # It's possible to have some profile data legitimately missing,
+        # and at least some profile data always ends up being considered
+        # out of date, so make sure we don't error for those cases.
+        "-Wno-profile-instr-unprofiled",
+        "-Wno-profile-instr-out-of-date",
+
+        # Some hashing conflict results in a lot of warning like this when doing
+        # a PGO build:
+        #   warning: foo.cc: Function control flow change detected (hash mismatch)
+        #   [-Wbackend-plugin]
+        # See https://crbug.com/978401
+        "-Wno-backend-plugin",
+      ]
+
+      if (is_win || is_mac) {
+        if (target_cpu == "arm64") {
+          cflags += [
+            # Threshold for inlining functions with cold attribute
+            # Default: 45
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-cold-callsite-threshold=45",
+
+            # Threshold for inlining functions with warm attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-warm-callsite-threshold=175",
+
+            # Threshold for inlining foreground functions with hot attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-foreground-hot-callsite-threshold=4000",
+          ]
+        } else {
+          cflags += [
+            # Threshold for inlining functions with cold attribute
+            # Default: 45
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-cold-callsite-threshold=45",
+
+            # Threshold for inlining functions with warm attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-warm-callsite-threshold=175",
+
+            # Threshold for inlining foreground functions with hot attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-foreground-hot-callsite-threshold=4000",
+          ]
+        }
+      } else {
+        # Not Win or Mac
+        cflags += [
+          # Threshold for inlining functions with cold attribute
+          # Default: 45
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-inline-cold-callsite-threshold=45",
+
+          # Threshold for inlining functions with warm attribute
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-inline-warm-callsite-threshold=175",
+        ]
+      }
+
+      # Pass the same inline paramaters to the linker. NB: Keep them in sync!
+      if (is_win) {
+        if (target_cpu == "arm64") {
+          ldflags += [ "-mllvm:-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-mllvm:-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-mllvm:-foreground-hot-callsite-threshold=4000" ]
+        } else {
+          ldflags += [ "-mllvm:-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-mllvm:-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-mllvm:-foreground-hot-callsite-threshold=4000" ]
+        }
+      } else if (is_mac) {
+        if (target_cpu == "arm64") {
+          ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-Wl,-mllvm,-foreground-hot-callsite-threshold=4000" ]
+        } else {
+          ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-Wl,-mllvm,-foreground-hot-callsite-threshold=4000" ]
+        }
+      } else {
+        ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+        ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+      }
+
+      if (pgo_instrument_entry) {
+        cflags += [
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-pgo-instrument-entry",
+        ]
+      }
+    }
+  }
+
+  config("cspgo_optimization_flags") {
+    visibility = [ ":default_pgo_flags" ]
+
+    if (chrome_pgo_phase == 4 && is_clang && is_a_target_toolchain) {
+      _pgo_target = ""
+      inputs = []
+
+      if (is_android) {
+        # Use |current_cpu| and not |target_cpu|; for Android we may built both.
+        if (current_cpu == "arm64") {
+          _pgo_target = "android-arm64"
+        } else {
+          _pgo_target = "android-arm32"
+        }
+      }
+
+      if (is_win) {
+        _pgo_target = "//chrome/build/pgo/edge.$target_cpu.prof"
+      } else if (is_mac) {
+        _pgo_target = "//chrome/build/pgo/mac/edge.mac.$target_cpu.prof"
+      } else if (_pgo_target == "android-arm32") {
+        inputs = [ "//chrome/build/android-arm32.pgo.txt" ]
+      } else if (_pgo_target == "android-arm64") {
+        inputs = [ "//chrome/build/android-arm64.pgo.txt" ]
+      } else if (_pgo_target == "android-desktop-x64") {
+        inputs = [ "//chrome/build/android-desktop-x64.pgo.txt" ]
+      }
+
+      if (_pgo_target != "" && pgo_data_path == "") {
+        if (_pgo_target == "android-arm32" || _pgo_target == "android-arm64") {
+          common_args = [
+            "--target",
+            _pgo_target,
+          ]
+          if (pgo_override_filename != "") {
+            common_args += [
+              "--override-filename",
+              pgo_override_filename,
+            ]
+
+            # This is slow but it is only expected to be run on the orderfile
+            # bots that require this special step.
+            exec_script(
+                "//tools/update_pgo_profiles.py",
+                common_args + [
+                      "update",
+                      "--gs-url-base=$pgo_gs_bucket/$pgo_gs_bucket_path",
+                    ])
+          }
+          pgo_data_path = exec_script("//tools/update_pgo_profiles.py",
+                                      common_args + [ "get_profile_path" ],
+                                      "value")
+        } else {
+          pgo_data_path = _pgo_target
+          inputs = [ pgo_data_path ]
+        }
+      }
+      assert(pgo_data_path != "",
+             "Please set pgo_data_path to point at the profile data")
+
+      _rebased_pgo_data_path = rebase_path(pgo_data_path, root_build_dir)
+
+      # Add linker flags for CS instrumentation
+      if (is_win) {
+        ldflags = [
+          "-lto-cs-profile-file:$_rebased_pgo_data_path",
+
+          # There are expected control-flow mismatches between the instrumented
+          # and optimized builds.
+          "-lto-pgo-warn-mismatch:no",
+        ]
+        if (thread_phasing) {
+          ldflags += [ "-mllvm:-pgo-thread-phasing=true" ]
+        }
+        if (pgo_stale_coff) {
+          ldflags += [ "-mllvm:-pgo-stale-coff-groups=true" ]
+        }
+        if (divergence_report || divergence_detail) {
+          if (divergence_detail) {
+            ldflags += [ "-mllvm:-divergence-detail" ]
+          } else {
+            ldflags += [ "-mllvm:-divergence-report" ]
+          }
+        }
+        if (!pgo_stale_hot_cold) {
+          ldflags += [ "-mllvm:-pgo-stale-hot-cold=false" ]
+        }
+
+        if (split_machine_functions) {
+          ldflags += [ "-mllvm:-function-splitting=all" ]  # edge-only
+          if (split_dead_only) {
+            ldflags += [ "-mllvm:-split-dead-only" ]
+          }
+          if (split_personality) {
+            ldflags += [ "-mllvm:-split-personality" ]
+          }
+        }
+      } else if (is_mac) {
+        ldflags = [
+          "-Wl,--cs-profile-path=$_rebased_pgo_data_path",
+
+          # There are expected control-flow mismatches between the instrumented
+          # and optimized builds.
+          "-Wl,--no-pgo-warn-mismatch",
+        ]
+        if (divergence_report || divergence_detail) {
+          if (divergence_detail) {
+            ldflags += [ "-Wl,-mllvm,-divergence-detail" ]
+          } else {
+            ldflags += [ "-Wl,-mllvm,-divergence-report" ]
+          }
+        }
+
+        if (!pgo_stale_hot_cold) {
+          ldflags += [ "-Wl,-mllvm,-pgo-stale-hot-cold=false" ]
+        }
+      } else if (is_android) {
+        ldflags = [
+          "-Wl,--lto-cs-profile-file=$_rebased_pgo_data_path",
+
+          # There are expected control-flow mismatches between the instrumented
+          # and optimized builds.
+          "-Wl,--no-lto-pgo-warn-mismatch",
+        ]
+        if (divergence_report || divergence_detail) {
+          if (divergence_detail) {
+            ldflags += [ "-Wl,-mllvm,-divergence-detail" ]
+          } else {
+            ldflags += [ "-Wl,-mllvm,-divergence-report" ]
+          }
+        }
+
+        if (!pgo_stale_hot_cold) {
+          ldflags += [ "-Wl,-mllvm,-pgo-stale-hot-cold=false" ]
+        }
+      }
+
+      # Ensure that the actual PGO profile that is used in the build is also
+      # listed in inputs in addition to any sha1 .txt files. This way the object
+      # files are rebuilt whenever the .txt files change or whenever the actual
+      # profile changes.
+      inputs += [ pgo_data_path ]
+
+      cflags = [
+        "-fprofile-use=$_rebased_pgo_data_path",
+
+        # Note that the following flags affect inlining and so much match in the
+        # CS instrumentation and optimization passes. Differences in inlining
+        # between those passes will result in profile inconsistencies.
+
+        # Reduce size cost of PGO by more aggressively marking code as cold
+        # and decreasing inlining in cold blocks/functions
+
+        # Threshold for a count to be considered cold. Parameter is a
+        # percentile value (multiplied by 10000). A count is cold if it is
+        # below the minimum count to reach this percentile of total counts
+        # Default: 999999
+        "-Xclang",
+        "-mllvm",
+        "-Xclang",
+        "-profile-summary-cutoff-cold=990000",
+
+        # It's possible to have some profile data legitimately missing,
+        # and at least some profile data always ends up being considered
+        # out of date, so make sure we don't error for those cases.
+        "-Wno-profile-instr-unprofiled",
+        "-Wno-profile-instr-out-of-date",
+
+        # Some hashing conflict results in a lot of warning like this when doing
+        # a PGO build:
+        #   warning: foo.cc: Function control flow change detected (hash mismatch)
+        #   [-Wbackend-plugin]
+        # See https://crbug.com/978401
+        "-Wno-backend-plugin",
+      ]
+
+      if (_use_rust_pgo) {
+        rustflags = [
+          "-Cprofile-use=" + rebase_path(pgo_data_path, root_build_dir),
+
+          # Like -Wno-backend-plugin above: stale profiles are expected between
+          # profile rolls, so do not print a warning for every changed function.
+          "-Cllvm-args=-no-pgo-warn-mismatch",
+        ]
+      }
+
+      if (is_win || is_mac) {
+        if (target_cpu == "arm64") {
+          cflags += [
+            # Threshold for inlining functions with cold attribute
+            # Default: 45
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-cold-callsite-threshold=45",
+
+            # Threshold for inlining functions with warm attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-warm-callsite-threshold=175",
+
+            # Threshold for inlining foreground functions with hot attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-foreground-hot-callsite-threshold=4000",
+          ]
+        } else {
+          cflags += [
+            # Threshold for inlining functions with cold attribute
+            # Default: 45
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-cold-callsite-threshold=45",
+
+            # Threshold for inlining functions with warm attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-inline-warm-callsite-threshold=175",
+
+            # Threshold for inlining foreground functions with hot attribute
+            "-Xclang",
+            "-mllvm",
+            "-Xclang",
+            "-foreground-hot-callsite-threshold=4000",
+          ]
+        }
+      } else {
+        # Not Win or Mac
+        cflags += [
+          # Threshold for inlining functions with cold attribute
+          # Default: 45
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-inline-cold-callsite-threshold=45",
+
+          # Threshold for inlining functions with warm attribute
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-inline-warm-callsite-threshold=175",
+        ]
+      }
+
+      # Pass the same inline paramaters to the linker. NB: Keep them in sync!
+      if (is_win) {
+        if (target_cpu == "arm64") {
+          ldflags += [ "-mllvm:-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-mllvm:-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-mllvm:-foreground-hot-callsite-threshold=4000" ]
+        } else {
+          ldflags += [ "-mllvm:-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-mllvm:-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-mllvm:-foreground-hot-callsite-threshold=4000" ]
+        }
+      } else if (is_mac) {
+        if (target_cpu == "arm64") {
+          ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-Wl,-mllvm,-foreground-hot-callsite-threshold=4000" ]
+        } else {
+          ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+          ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+          ldflags += [ "-Wl,-mllvm,-foreground-hot-callsite-threshold=4000" ]
+        }
+      } else {
+        ldflags += [ "-Wl,-mllvm,-inline-cold-callsite-threshold=45" ]
+        ldflags += [ "-Wl,-mllvm,-inline-warm-callsite-threshold=175" ]
+      }
+
+      # TODO(crbug.com/383537825): Try enabling on all platforms.
+      # Note: rustc hardcodes PGOOptions::ColdFuncOpt::Default and has no
+      # equivalent of -pgo-cold-func-opt=minsize (see crbug.com/593610928).
+      if (is_android || is_fuchsia) {
+        cflags += [
+          "-mllvm",
+          "-pgo-cold-func-opt=minsize",
+        ]
+      }
+
+      # Enable basic block layout based on the extended TSP problem. This aims
+      # to improve icache utilization and reduce the binary size.
+      if (use_thin_lto) {
+        if (is_win) {
+          ldflags += [ "-mllvm:-enable-ext-tsp-block-placement=1" ]
+        } else {
+          ldflags += [ "-Wl,-mllvm,-enable-ext-tsp-block-placement=1" ]
+        }
+      } else {
+        cflags += [
+          "-mllvm",
+          "-enable-ext-tsp-block-placement=1",
+        ]
+      }
+      if (!pgo_stale_hot_cold) {
+        cflags += [
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-pgo-stale-hot-cold=false",
+        ]
+      }
+      if (adjust_function_align) {
+        cflags += [
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-adjust-function-align=true",
+        ]
+      }
+      if (inline_log) {
+        cflags += [
+          "-Xclang",
+          "-mllvm",
+          "-Xclang",
+          "-inline-log",
+        ]
+        if (is_win) {
+          ldflags += [ "-mllvm:-inline-log" ]
+        } else if (is_mac || is_android) {
+          ldflags += [ "-Wl,-mllvm,-inline-log" ]
+        }
+      }
+      if (_use_rust_pgo &&
+          (!use_thin_lto || !toolchain_supports_rust_thin_lto)) {
+        rustflags += [ "-Cllvm-args=-enable-ext-tsp-block-placement=1" ]
+      }
+    }
+  }
+}

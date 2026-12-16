@@ -86,6 +86,8 @@ VIZ_COMMON_EXPORT extern const base::FeatureParam<double>
     kCalculateDeadlineDerivedIntervalSnapToleranceParam;
 VIZ_COMMON_EXPORT extern const base::FeatureParam<bool>
     kCalculateDeadlineDerivedIntervalSnapToOsProvidedParam;
+VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(
+    kAndroidSubsampleVsyncForDisplayRefreshRate);
 #endif
 VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kUseMultipleOverlays);
 VIZ_COMMON_EXPORT extern const char kMaxOverlaysParam[];
@@ -227,6 +229,10 @@ VIZ_COMMON_EXPORT BASE_DECLARE_FEATURE(kExplicitThrottleOverridesSimpleCadence);
 VIZ_COMMON_EXPORT int DrawQuadSplitLimit();
 VIZ_COMMON_EXPORT bool IsRenderPassDrawQuadCullingOptimizationEnabled();
 VIZ_COMMON_EXPORT bool IsDelegatedCompositingEnabled();
+// Returns whether Viz expects compositor resources to use GPU memory buffers.
+// TODO(crbug.com/324460866): `is_for_ui` is used for partial delegation on Win.
+VIZ_COMMON_EXPORT bool ShouldEnableGpuMemoryBufferCompositorResources(
+    bool is_for_ui);
 VIZ_COMMON_EXPORT bool IsVizDirectCompositorThreadIpcNonRootEnabled();
 VIZ_COMMON_EXPORT bool IsVizDirectCompositorThreadIpcFrameSinkManagerEnabled();
 VIZ_COMMON_EXPORT bool IsVizWithIoMessagePumpEnabled();
