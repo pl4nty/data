@@ -440,7 +440,7 @@ extern bool IsEnabledFeatureGroupRevisitationHoldout(
     bool trigger_usage_on_check = false);
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 extern void TriggerUsageFeatureGroupRevisitationHoldout(
-    const base::Feature& feature);
+    const base::EdgeTrigger& trigger);
 
 // EdgeMT Holdout Feature Flags and Triggers.
 COMPONENT_EXPORT(UI_BASE_FEATURES)

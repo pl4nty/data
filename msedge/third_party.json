@@ -11,7 +11,7 @@
   },
   {
     "name": "android_deps",
-    "size": 1188775,
+    "size": 1188887,
     "file_count": 48
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9608715,
+    "size": 9600967,
     "file_count": 353
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "name": "blink",
-    "size": 34875895,
+    "size": 34888342,
     "file_count": 4113
   },
   {
@@ -106,8 +106,8 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 123238,
-    "file_count": 16
+    "size": 95270,
+    "file_count": 12
   },
   {
     "name": "cld_3",
@@ -171,7 +171,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 8922158,
+    "size": 8905910,
     "file_count": 56
   },
   {
@@ -401,7 +401,7 @@
   },
   {
     "name": "libc++",
-    "size": 12822751,
+    "size": 12826686,
     "file_count": 1836
   },
   {
@@ -566,7 +566,7 @@
   },
   {
     "name": "omnibox_proto",
-    "size": 93462,
+    "size": 95235,
     "file_count": 38
   },
   {
@@ -586,8 +586,8 @@
   },
   {
     "name": "openscreen",
-    "size": 1073157,
-    "file_count": 280
+    "size": 1119589,
+    "file_count": 286
   },
   {
     "name": "openxr",
@@ -601,7 +601,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4957044,
+    "size": 4957782,
     "file_count": 649
   },
   {
@@ -621,8 +621,8 @@
   },
   {
     "name": "protobuf",
-    "size": 2605564,
-    "file_count": 639
+    "size": 2704510,
+    "file_count": 646
   },
   {
     "name": "protobuf-javascript",
@@ -676,7 +676,7 @@
   },
   {
     "name": "skia",
-    "size": 3498658,
+    "size": 3498958,
     "file_count": 1222
   },
   {
@@ -791,7 +791,7 @@
   },
   {
     "name": "wayland-protocols",
-    "size": 30510,
+    "size": 30540,
     "file_count": 7
   },
   {

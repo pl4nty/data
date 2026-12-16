@@ -484,6 +484,36 @@ static_assert(std::is_trivially_destructible_v<EdgeTrigger>);
 // Temporary alias while call sites migrate to `base::EdgeTrigger`.
 using EdgeTriggerFeature = EdgeTrigger;
 
+// Non-owning reference to either a `base::Feature` or a `base::EdgeTrigger`
+// for APIs that only record trigger usage (e.g. holdout/group wrappers).
+// The referenced descriptor must outlive this view. Intentionally does not
+// convert back to `const Feature&` so `IsEnabled()` cannot be called through
+// it.
+class EdgeTriggerableRef {
+ public:
+  // Implicit on purpose so callers pass feature or trigger constants directly.
+  constexpr EdgeTriggerableRef(  // NOLINT(google-explicit-constructor)
+      const Feature& feature LIFETIME_BOUND)
+      : feature_(&feature) {}
+  constexpr EdgeTriggerableRef(  // NOLINT(google-explicit-constructor)
+      const EdgeTrigger& trigger LIFETIME_BOUND)
+      : trigger_(&trigger) {}
+  EdgeTriggerableRef(const Feature&&) = delete;
+  EdgeTriggerableRef(const EdgeTrigger&&) = delete;
+
+  constexpr const char* name() const {
+    return feature_ ? feature_->name : trigger_->name;
+  }
+  constexpr const Feature* as_feature() const { return feature_; }
+  constexpr const EdgeTrigger* as_trigger() const { return trigger_; }
+
+ private:
+  // Non-owning parameter-passing view over static feature/trigger constants.
+  RAW_PTR_EXCLUSION const Feature* feature_ = nullptr;
+  RAW_PTR_EXCLUSION const EdgeTrigger* trigger_ = nullptr;
+};
+static_assert(std::is_trivially_copyable_v<EdgeTriggerableRef>);
+
 // Makes name-based feature construction explicit when no suitable static
 // feature definition exists, such as for runtime-supplied names or test
 // descriptors.
