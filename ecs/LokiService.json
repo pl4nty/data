@@ -860,7 +860,23 @@
                             "7ea81390-8756-4896-bf03-9a56015a8ae9",
                             "26b804b4-7603-4c07-8c12-2165afb3dd2c",
                             "b86c420b-73c5-45ef-8503-526ab95f8bdb",
-                            "1ebad7d4-f51a-4417-9e56-254da564e6e1"
+                            "1ebad7d4-f51a-4417-9e56-254da564e6e1",
+                            "02e5ef57-f407-41f6-a4cf-0df2f9aa5aca",
+                            "2f745328-9df1-423f-ba6d-4935462b221b",
+                            "188e1d3f-2cf2-4dfa-8fa9-29049cf40167",
+                            "439a82ac-d7af-40bc-8aaf-795d1572f122",
+                            "a067db37-4795-433b-8053-8328a9f8d8d2",
+                            "2195d8c4-867b-4553-a4dd-ef787bd78844",
+                            "bdf5b143-10a1-43f3-a21a-e14c9a3614d1",
+                            "d5fd409b-9a91-47ab-9bb3-6ed7f16bc531",
+                            "76afcc53-9434-4189-a6d8-8536923c1747",
+                            "8ac51d8b-3692-4733-9a5e-e006be8a1ba3",
+                            "c944e963-ebdf-4aec-ab0d-b19e47033d9b",
+                            "ac011ed9-1757-45a9-8cae-34deb09e5fba",
+                            "790e8684-888a-407a-9845-172f92fc8347",
+                            "1c0d9da0-329e-43c3-b03f-9eed751d40f2",
+                            "597b0535-41a2-4f07-ac70-e98f97883f9e",
+                            "7fe86a4f-786e-478c-8d6b-8ab79c4f9198"
                         ]
                     }
                 }
@@ -1251,7 +1267,7 @@
         ],
         "chat_fallback": [
             "claude-opus-5.5",
-            "claude-opus-5"
+            "claude-sonnet-5.5"
         ]
     },
     "LivePeopleCards": {

@@ -27,6 +27,7 @@
         "EnableHttpAuthOriginDisplay": true,
         "EnableWebViewMultipleWindows": false,
         "ForceBrokerDiscoveryEnabledForIntune": true,
+        "RejectAuthenticatorWpjRequests": true,
         "RejectUpdateCredentialsWpjRequests": true,
         "TelemetrySamplingRate": 0.25,
         "TrustAuthenticatorAsFociApp": false,

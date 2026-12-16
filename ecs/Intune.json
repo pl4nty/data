@@ -23,6 +23,7 @@
     "CLI_DeviceInventory": {
         "FlightingV2": {
             "21905c5c-e701-48c9-875f-f4297d97fe6e": true,
+            "7d8e76ff-2ddf-44be-9f03-1a2471dbbcb3": true,
             "87edd1e8-ac28-431e-ac12-d086cd44dc56": true,
             "8b36e72f-0d48-4b6d-bc46-760349ccf3f2": true,
             "a7f23d81-9c14-4e6b-b8a5-1d37e5f28c09": true,
@@ -767,7 +768,7 @@
         "FlightingV2": {
             "AutopilotTimeOutUserEsp": true,
             "DeferMMPCEnrollmentDuringAPv2Provisioning": true,
-            "DevicePlatformValidationMode": 1,
+            "DevicePlatformValidationMode": 2,
             "DisableAppProcessingForAfwDevices": true,
             "EnableAFDeviceNameWhatIfEvaluation": true,
             "EnableAdditionalFilteringForCSPAppStoreNode": true,
@@ -1043,6 +1044,7 @@
             "EnableSharedIPadChannelApplicabilityCheckForWiFi": true,
             "EnableSldmSubjectVariableTelemetry": true,
             "EnableSubjectVariableTelemetry": true,
+            "EnableSubjectVariableTelemetryForGPS": true,
             "EnableWindowsPfxRollbackReferenceRecovery": true,
             "ImportPFXRemediation": true,
             "NewAsyncRequestOnEncryptionCertMismatch": true,
