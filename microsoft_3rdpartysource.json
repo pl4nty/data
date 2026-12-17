@@ -6783,6 +6783,97 @@
     "platform": null
   },
   {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_errwrap@v1.1.0.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_errwrap@v1.1.0",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-cleanhttp@v0.5.2.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-cleanhttp@v0.5.2",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-multierror@v1.1.1.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-multierror@v1.1.1",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-retryablehttp@v0.7.8.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-retryablehttp@v0.7.8",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-rootcerts@v1.0.2.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-rootcerts@v1.0.2",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-secure-stdlib_cryptoutil@v0.1.1.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-secure-stdlib_cryptoutil@v0.1.1",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-secure-stdlib_parseutil@v0.2.0.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-secure-stdlib_parseutil@v0.2.0",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-secure-stdlib_strutil@v0.1.2.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-secure-stdlib_strutil@v0.1.2",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-sockaddr@v1.0.7.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-sockaddr@v1.0.7",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_go-uuid@v1.0.3.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_go-uuid@v1.0.3",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_hcl@v1.0.1-vault-7.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_hcl@v1.0.1-vault-7",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_vault_api@v1.23.0.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_vault_api@v1.23.0",
+    "platform": null
+  },
+  {
+    "name": "Automatic cluster-local CA rotation for Certificate Management extension/0.1.22/github.com_hashicorp_vault_sdk@v0.25.1.zip",
+    "product": "Automatic cluster-local CA rotation for Certificate Management extension",
+    "release": "0.1.22",
+    "dependency": "github.com_hashicorp_vault_sdk@v0.25.1",
+    "platform": null
+  },
+  {
     "name": "Automatic cluster-local CA rotation for cert-manager for Arc-enabled Kubernetes/0.1.14/github.com_hashicorp_errwrap@v1.1.0.zip",
     "product": "Automatic cluster-local CA rotation for cert-manager for Arc-enabled Kubernetes",
     "release": "0.1.14",
@@ -151760,6 +151851,34 @@
     "platform": "Android arm64"
   },
   {
+    "name": "Microsoft Edge/162.0.4470.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "162.0.4470.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
+    "name": "Microsoft Edge/162.0.4470.0-NA/Windows arm64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "162.0.4470.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows arm64"
+  },
+  {
+    "name": "Microsoft Edge/162.0.4470.0-NA/Windows x64/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "162.0.4470.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x64"
+  },
+  {
+    "name": "Microsoft Edge/162.0.4470.0-NA/Windows x86/chromium.zip",
+    "product": "Microsoft Edge",
+    "release": "162.0.4470.0-NA",
+    "dependency": "chromium",
+    "platform": "Windows x86"
+  },
+  {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "74.1.96.24",
@@ -198853,6 +198972,27 @@
     "product": "Microsoft Electron",
     "release": "45.7.0@381a8ca3",
     "dependency": "microsoft-electron-v45.7.0-381a8ca3cecfd370a2091df5255cc4d75aa0f75f-mac",
+    "platform": "macOS"
+  },
+  {
+    "name": "Microsoft Electron/45.8.1@3289001f/Linux/microsoft-electron-v45.8.1-3289001fb0fc9fba11754098caeb9b14ded21932-linux.tgz",
+    "product": "Microsoft Electron",
+    "release": "45.8.1@3289001f",
+    "dependency": "microsoft-electron-v45.8.1-3289001fb0fc9fba11754098caeb9b14ded21932-linux",
+    "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/45.8.1@3289001f/Windows/microsoft-electron-v45.8.1-3289001fb0fc9fba11754098caeb9b14ded21932-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "45.8.1@3289001f",
+    "dependency": "microsoft-electron-v45.8.1-3289001fb0fc9fba11754098caeb9b14ded21932-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/45.8.1@3289001f/macOS/microsoft-electron-v45.8.1-3289001fb0fc9fba11754098caeb9b14ded21932-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "45.8.1@3289001f",
+    "dependency": "microsoft-electron-v45.8.1-3289001fb0fc9fba11754098caeb9b14ded21932-mac",
     "platform": "macOS"
   },
   {
