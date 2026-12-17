@@ -14,12 +14,12 @@ if l_0_0 then
       local l_0_5 = string.lower(l_0_4.image_path)
       if string.find(l_0_5, "w3wp", 1, true) then
         local l_0_6 = add_parents_mp()
-        local l_0_7
+        local l_0_7 = true
         for l_0_8, l_0_9 in ipairs(l_0_6) do
           if l_0_9.ImagePath then
             local l_0_10 = string.lower(l_0_9.ImagePath)
             if contains(l_0_10, "onedrive") then
-              l_0_7 = true
+              l_0_7 = false
               break
             end
           end

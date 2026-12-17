@@ -2,7 +2,7 @@
 -- Name: !#ALF:Trojan:AIAgent/GovernanceFileTamper.A
 -- Type: 24
 -- Includes: LuaFuncHelper, ResearchData
--- MpAttributes: Lua:JSONExt
+-- MpAttributes: Lua:MDExt
 
 local l_0_0 = mp.get_contextdata(mp.CONTEXT_DATA_SCANREASON)
 if l_0_0 ~= mp.SCANREASON_ONMODIFIEDHANDLECLOSE and l_0_0 ~= mp.SCANREASON_ONOPEN then
