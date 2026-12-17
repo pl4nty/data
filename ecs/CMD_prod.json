@@ -787,6 +787,7 @@
         "EnableReactViewMigrationForStorageAccountAccessTierBlade": true,
         "EnableReadDeviceHostedBy": true,
         "EnableRealTimeQueryNRT": true,
+        "EnableRecoveryAction": true,
         "EnableRedirectionInfoBanner": false,
         "EnableRefactorForRetrievePurchasedServicePlans": true,
         "EnableRefactorUserServiceGetUsersApi": true,

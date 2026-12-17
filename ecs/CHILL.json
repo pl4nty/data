@@ -3208,6 +3208,78 @@
                 }
             }
         },
+        "Floodgate_Campaign_SharePoint.27619166-96b0-43d8-a547-5c52c618eac5": {
+            "CampaignId": "27619166-96b0-43d8-a547-5c52c618eac5",
+            "EndTimeUtc": "2027-03-31T07:00:00Z",
+            "GovernedChannelType": 0,
+            "NominationScheme": {
+                "CooldownPeriod": {
+                    "IntervalSeconds": 1814400,
+                    "Type": 0
+                },
+                "FallbackSurveyDurationSeconds": 0,
+                "NominationPeriod": {
+                    "IntervalSeconds": 1814400,
+                    "Type": 0
+                },
+                "PercentageDenominator": 100,
+                "PercentageNumerator": 100,
+                "Type": 0
+            },
+            "PrimaryPriority": 3,
+            "StartTimeUtc": "2026-12-15T08:00:00Z",
+            "SurveyTemplate": {
+                "ActivationEvent": {
+                    "Sequence": [
+                        {
+                            "Activity": "KnowledgeBaseSurveyEligible",
+                            "Count": 1,
+                            "IsAggregate": false,
+                            "Type": 0
+                        }
+                    ],
+                    "Type": 1
+                },
+                "PreferredLaunchType": 0,
+                "Type": 2,
+                "UxSchema": {
+                    "branchingRules": [],
+                    "pages": [
+                        {
+                            "displayName": "Vertical Rating with Verbatim Question",
+                            "id": "050beaf0-2c8a-4234-b496-4df00c79a563",
+                            "isFinalPage": false,
+                            "questions": [
+                                {
+                                    "availableOptions": [
+                                        "1 - Very dissatisfied",
+                                        "2 - Dissatisfied",
+                                        "3 - Neither satisfied nor dissatisfied",
+                                        "4 - Satisfied",
+                                        "5 - Very satisfied"
+                                    ],
+                                    "id": "singleselect1",
+                                    "questionLabel": "Overall, how satisfied are you with the SharePoint knowledge base experience?",
+                                    "required": true,
+                                    "type": "SingleSelect",
+                                    "visible": true
+                                },
+                                {
+                                    "id": "comment1",
+                                    "questionLabel": "Please tell us more. Why did you choose that answer?",
+                                    "required": false,
+                                    "type": "Comment",
+                                    "visible": true
+                                }
+                            ],
+                            "title": "Microsoft would love your perspective"
+                        }
+                    ],
+                    "uiStringsUrl": "https://res.cdn.office.net/fg2uxschema/27619166-96b0-43d8-a547-5c52c618eac5/b5677896-e188-4d3b-a5af-453433a68c65/Web-SharePoint/",
+                    "variables": {}
+                }
+            }
+        },
         "Floodgate_Campaign_SharePoint.583fcd85-b4a3-41b2-9372-b8da8ed7a3d5": {
             "CampaignId": "583fcd85-b4a3-41b2-9372-b8da8ed7a3d5",
             "EndTimeUtc": "2027-02-25T18:30:00Z",

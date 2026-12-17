@@ -301,10 +301,6 @@
                 },
                 {
                     "applied_policy": "OptOut",
-                    "domain": "cloud.microsoft"
-                },
-                {
-                    "applied_policy": "OptOut",
                     "domain": "live.net"
                 },
                 {
@@ -766,6 +762,42 @@
                 {
                     "applied_policy": "OptOut",
                     "domain": "ojtime.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "m365.cloud.microsoft"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "copilot.cloud.microsoft"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "cr.m365copilotapp.svc.cloud.microsoft"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "cr.m365copilotapp.svc.usgovcloud.microsoft"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "copilotstudio.microsoft.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "web.powerva.microsoft.com"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "gcc.powerva.microsoft.us"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "high.powerva.microsoft.us"
+                },
+                {
+                    "applied_policy": "OptOut",
+                    "domain": "securitycopilot.microsoft.com"
                 }
             ],
             "policies": [
