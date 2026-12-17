@@ -1,7 +1,7 @@
 [
   {
     "name": "abseil-cpp",
-    "size": 2209991,
+    "size": 2209870,
     "file_count": 188
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9600488,
+    "size": 9665521,
     "file_count": 353
   },
   {
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 34908583,
-    "file_count": 4116
+    "size": 34944626,
+    "file_count": 4119
   },
   {
     "name": "boringssl",
@@ -121,7 +121,7 @@
   },
   {
     "name": "cloud_authenticator",
-    "size": 147841,
+    "size": 147928,
     "file_count": 4
   },
   {
@@ -141,7 +141,7 @@
   },
   {
     "name": "crabbyavif",
-    "size": 54719,
+    "size": 55692,
     "file_count": 5
   },
   {
@@ -151,8 +151,8 @@
   },
   {
     "name": "dawn",
-    "size": 128614752,
-    "file_count": 19429
+    "size": 128622463,
+    "file_count": 19430
   },
   {
     "name": "dbus",
@@ -206,8 +206,8 @@
   },
   {
     "name": "eigen3",
-    "size": 26568595,
-    "file_count": 2528
+    "size": 26799534,
+    "file_count": 2538
   },
   {
     "name": "entity_extraction",
@@ -236,8 +236,8 @@
   },
   {
     "name": "federated_compute",
-    "size": 453505,
-    "file_count": 158
+    "size": 461230,
+    "file_count": 160
   },
   {
     "name": "ffmpeg",
@@ -276,8 +276,8 @@
   },
   {
     "name": "glslang",
-    "size": 47330469,
-    "file_count": 3949
+    "size": 47336149,
+    "file_count": 3957
   },
   {
     "name": "googletest",
@@ -376,7 +376,7 @@
   },
   {
     "name": "jni_zero",
-    "size": 29766,
+    "size": 29809,
     "file_count": 2
   },
   {
@@ -401,8 +401,8 @@
   },
   {
     "name": "libc++",
-    "size": 12826686,
-    "file_count": 1836
+    "size": 12838125,
+    "file_count": 1839
   },
   {
     "name": "libc++abi",
@@ -466,7 +466,7 @@
   },
   {
     "name": "libwebp",
-    "size": 115818,
+    "size": 116433,
     "file_count": 12
   },
   {
@@ -476,7 +476,7 @@
   },
   {
     "name": "libxslt",
-    "size": 412464,
+    "size": 412656,
     "file_count": 18
   },
   {
@@ -586,7 +586,7 @@
   },
   {
     "name": "openscreen",
-    "size": 1119589,
+    "size": 1119591,
     "file_count": 286
   },
   {
@@ -601,7 +601,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4967338,
+    "size": 4968301,
     "file_count": 649
   },
   {
@@ -621,8 +621,8 @@
   },
   {
     "name": "protobuf",
-    "size": 2605564,
-    "file_count": 639
+    "size": 2704510,
+    "file_count": 646
   },
   {
     "name": "protobuf-javascript",
@@ -676,7 +676,7 @@
   },
   {
     "name": "skia",
-    "size": 3498958,
+    "size": 3501935,
     "file_count": 1222
   },
   {
@@ -721,8 +721,8 @@
   },
   {
     "name": "tflite",
-    "size": 2012390,
-    "file_count": 572
+    "size": 2018675,
+    "file_count": 574
   },
   {
     "name": "tflite_support",
@@ -766,7 +766,7 @@
   },
   {
     "name": "vulkan-headers",
-    "size": 1556152,
+    "size": 1566423,
     "file_count": 24
   },
   {
@@ -776,12 +776,12 @@
   },
   {
     "name": "vulkan-utility-libraries",
-    "size": 2833277,
+    "size": 2864913,
     "file_count": 11
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8121168,
+    "size": 8121611,
     "file_count": 214
   },
   {

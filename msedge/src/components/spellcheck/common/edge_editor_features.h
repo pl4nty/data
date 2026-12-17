@@ -13,6 +13,9 @@
 namespace features {
 namespace edge {
 
+COMPONENT_EXPORT(EDGE_EDITOR_FEATURES)
+BASE_DECLARE_FEATURE(kSpellcheckCorrectionsCardUseMenu);
+
 // If enabled, edge uses DLP check to determine whether to use remote
 // spellchecking service.
 COMPONENT_EXPORT(EDGE_EDITOR_FEATURES)

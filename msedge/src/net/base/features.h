@@ -64,16 +64,6 @@ NET_EXPORT BASE_DECLARE_FEATURE_PARAM(
     size_t,
     kAddressSorterConnectCacheMaxPredictionsPerPartition);
 
-// Support for altering the parameters used for DNS transaction timeout. See
-// ResolveContext::SecureTransactionTimeout().
-NET_EXPORT BASE_DECLARE_FEATURE(kDnsTransactionDynamicTimeouts);
-// Multiplier applied to current fallback periods in determining a transaction
-// timeout.
-NET_EXPORT extern const base::FeatureParam<double>
-    kDnsTransactionTimeoutMultiplier;
-NET_EXPORT extern const base::FeatureParam<base::TimeDelta>
-    kDnsMinTransactionTimeout;
-
 // Enables fail-fast and retry behavior for DNS_PLATFORM queries.
 NET_EXPORT BASE_DECLARE_FEATURE(kDnsPlatformFailFastAndRetry);
 NET_EXPORT extern const base::FeatureParam<bool>
@@ -421,6 +411,12 @@ NET_EXPORT BASE_DECLARE_FEATURE(kTcpPortRandomizationWin);
 NET_EXPORT BASE_DECLARE_FEATURE_PARAM(int,
                                       kTcpPortRandomizationWinVersionMinimum);
 
+// Retry Winsock connect() on WSAENOBUFS when SO_RANDOMIZE_PORT is enabled
+// (crbug.com/572515601).
+NET_EXPORT BASE_DECLARE_FEATURE(kRetryRandomPortConnectWin);
+NET_EXPORT BASE_DECLARE_FEATURE_PARAM(size_t,
+                                      kRetryRandomPortConnectWinMaxAttempts);
+
 // Whether or not TCP port reuse timing metrics are recorded.
 // See crbug.com/40744069 for more details.
 NET_EXPORT BASE_DECLARE_FEATURE(kTcpPortReuseMetricsWin);
@@ -621,6 +617,11 @@ NET_EXPORT BASE_DECLARE_FEATURE(kDeviceBoundSessionsPersistExpiryOnRefresh);
 // Controls whether DBSC includes the 'aud' (audience) claim in registration
 // and refresh JWT payloads.
 NET_EXPORT BASE_DECLARE_FEATURE(kDeviceBoundSessionsIncludeAudienceClaim);
+
+// Controls whether DBSC accepts "ES384" (ECDSA with P-384 and SHA-384) in the
+// list of algorithms a server offers for session keys. Sessions are only bound
+// to an ES384 key if the platform's key provider supports it.
+NET_EXPORT BASE_DECLARE_FEATURE(kDeviceBoundSessionsEs384);
 
 // Kill switch for draining a session's deferred requests queue when every
 // request in it is destroyed while the session's binding key is being restored.
@@ -858,12 +859,6 @@ NET_EXPORT BASE_DECLARE_FEATURE(kUseCertTransparencyAwareApiForOsCertVerify);
 // Enables a special interstitial for self signed cert errors in local network
 // URLs.
 NET_EXPORT BASE_DECLARE_FEATURE(kSelfSignedLocalNetworkInterstitial);
-
-#if BUILDFLAG(CHROME_ROOT_STORE_SUPPORTED)
-// If enabled, server certificates that successfully verify and that identify
-// as QWACs will be verified against the 1-QWAC specification as well.
-NET_EXPORT BASE_DECLARE_FEATURE(kVerifyQWACs);
-#endif
 
 // Finch-controlled list of ports that should be blocked due to ongoing abuse.
 NET_EXPORT BASE_DECLARE_FEATURE(kRestrictAbusePorts);
