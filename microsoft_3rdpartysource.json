@@ -151746,6 +151746,20 @@
     "platform": "Windows x86"
   },
   {
+    "name": "Microsoft Edge/161.0.4469.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4469.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/161.0.4469.0-canary/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "161.0.4469.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "74.1.96.24",
@@ -197516,6 +197530,27 @@
     "product": "Microsoft Electron",
     "release": "43.1.1@07d0ab1e",
     "dependency": "microsoft-electron-v43.1.1-07d0ab1e4f047e76dfd52ae4ca048b7b72e27e89-mac",
+    "platform": "macOS"
+  },
+  {
+    "name": "Microsoft Electron/43.10.0@a5f0b753/Linux/microsoft-electron-v43.10.0-a5f0b753e6a6b80d8542e325a267176f2a87600f-linux.tgz",
+    "product": "Microsoft Electron",
+    "release": "43.10.0@a5f0b753",
+    "dependency": "microsoft-electron-v43.10.0-a5f0b753e6a6b80d8542e325a267176f2a87600f-linux",
+    "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/43.10.0@a5f0b753/Windows/microsoft-electron-v43.10.0-a5f0b753e6a6b80d8542e325a267176f2a87600f-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "43.10.0@a5f0b753",
+    "dependency": "microsoft-electron-v43.10.0-a5f0b753e6a6b80d8542e325a267176f2a87600f-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/43.10.0@a5f0b753/macOS/microsoft-electron-v43.10.0-a5f0b753e6a6b80d8542e325a267176f2a87600f-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "43.10.0@a5f0b753",
+    "dependency": "microsoft-electron-v43.10.0-a5f0b753e6a6b80d8542e325a267176f2a87600f-mac",
     "platform": "macOS"
   },
   {
