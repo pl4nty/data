@@ -152,6 +152,7 @@
         "DisableSupportDataDisk": true,
         "DisableTargetAssignmentCosmosDbTrigger": true,
         "DisableUserSettingsCreation": true,
+        "DisableUserSettingsEditing": true,
         "DisplayCopilotPlusStatusOnIntuneDeviceBlade": true,
         "EUA_Enable_BuildAbsoluteScaleUnitUri": true,
         "EUDB_IWP": true,

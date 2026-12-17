@@ -771,8 +771,9 @@
         "name": "BicepCLI",
         "publisher": "Microsoft",
         "publisherType": "Microsoft",
-        "version": "0.49.2",
+        "version": "0.50.24",
         "versions": [
+            "0.50.24",
             "0.49.2",
             "0.48.1",
             "0.47.16",
@@ -1541,8 +1542,9 @@
         "name": "SqlPackage",
         "publisher": "Microsoft",
         "publisherType": "Microsoft",
-        "version": "162.5.57",
+        "version": "170.6.60",
         "versions": [
+            "170.6.60",
             "162.5.57",
             "162.4.92"
         ]

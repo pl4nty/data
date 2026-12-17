@@ -830,6 +830,7 @@
     },
     "SVC_DeviceDirectory": {
         "FlightingV2": {
+            "EnableValidateAADDeviceOwnerForAndroidAuditMode": true,
             "ProcessDeviceCategoryChangeInDDS": true
         }
     },

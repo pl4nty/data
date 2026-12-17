@@ -34158,6 +34158,828 @@
                     "datasetFamily": "tau2_telecom",
                     "datasetName": "tau2_telecom_inspectai",
                     "metrics": {
+                        "accuracy": 0.973684,
+                        "benchmark_run_cost_usd": 31.88,
+                        "total_cached_input_read_tokens": 17933594,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 1754426,
+                        "total_output_tokens": 213557,
+                        "total_reasoning_tokens": 53099
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "expert_level_general_knowledge",
+                    "dataset_leaderboard": "general_knowledge",
+                    "dataset_version": "6370844230ea6fee22c0d46c7359d56e44e25ed5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "chembench",
+                    "datasetName": "chembench_inspect",
+                    "metrics": {
+                        "accuracy": 0.734291,
+                        "benchmark_run_cost_usd": 43.95,
+                        "total_cached_input_read_tokens": 0,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 599953,
+                        "total_output_tokens": 36733,
+                        "total_reasoning_tokens": 941952
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "graduate_level_qa",
+                    "dataset_leaderboard": "qa",
+                    "dataset_version": "a9c3dfd6ce0d539f81339e004978d167cf682a8d",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "musr",
+                    "datasetName": "musr_inspect",
+                    "metrics": {
+                        "accuracy": 0.928,
+                        "benchmark_run_cost_usd": 3.8,
+                        "total_cached_input_read_tokens": 57244,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 252906,
+                        "total_output_tokens": 17300,
+                        "total_reasoning_tokens": 26440
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "general_knowledge_misc",
+                    "dataset_leaderboard": "reasoning",
+                    "dataset_version": "1b4f3614d770a9ac2ded8995b6db9c46121bab39",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "frontierscience",
+                    "datasetName": "frontierscience_inspectai",
+                    "metrics": {
+                        "accuracy": 0.681579,
+                        "benchmark_run_cost_usd": 56.71,
+                        "total_cached_input_read_tokens": 5831,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 884376,
+                        "total_output_tokens": 782741,
+                        "total_reasoning_tokens": 458020
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "graduate_level_qa",
+                    "dataset_leaderboard": "qa",
+                    "dataset_version": "d0096af1ac960bbfc087fa6de368deaa47272e1d",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "livecodebench_medium",
+                    "datasetName": "livecodebench_medium",
+                    "metrics": {
+                        "accuracy": 0.936709,
+                        "benchmark_run_cost_usd": 3.99,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 83778,
+                        "total_output_tokens": 31125,
+                        "total_reasoning_tokens": 51909
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "code_generation",
+                    "dataset_leaderboard": "coding",
+                    "dataset_version": "05b5feb8afe0b97a1452b6d8f1503c28888291a8",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "synthetic",
+                    "datasetName": "synthetic",
+                    "metrics": {
+                        "input_token_cost_per_1M_tokens": 8,
+                        "output_token_cost_per_1M_tokens": 40,
+                        "quality_benchmark_cost": 168.64,
+                        "total_cost_per_1M_tokens": 16
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "evaluation_type": "text_cost"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "additional_info": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/",
+                    "currency": "USD",
+                    "deployment_category": "azure_openai",
+                    "disclaimer": "Cost Calculation is indicative and may vary based on the actual usage and configuration.",
+                    "input_output_token_ratio": "3:1",
+                    "input_token_weightage_per_million": "750000",
+                    "output_token_weightage_per_million": "250000"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "bigbench_hard",
+                    "datasetName": "bigbench_hard",
+                    "metrics": {
+                        "accuracy": 0.950378,
+                        "benchmark_run_cost_usd": 5.08,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 126746,
+                        "total_output_tokens": 46822,
+                        "total_reasoning_tokens": 54814
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "general_knowledge_misc",
+                    "dataset_leaderboard": "reasoning",
+                    "dataset_version": "9ee07bd481feebf959a6b59d61ea57bdcf30964d",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "bigcodebench",
+                    "datasetName": "bigcodebench_instruct",
+                    "metrics": {
+                        "accuracy": 0.574188,
+                        "benchmark_run_cost_usd": 35.83,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 173473,
+                        "total_output_tokens": 384645,
+                        "total_reasoning_tokens": 476317
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "code_generation",
+                    "dataset_leaderboard": "coding",
+                    "dataset_version": "78dceb21430359efa05c235324e10523453d7d2f",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "gpqa",
+                    "datasetName": "gpqa",
+                    "metrics": {
+                        "accuracy": 0.917411,
+                        "benchmark_run_cost_usd": 10.16,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 111222,
+                        "total_output_tokens": 121178,
+                        "total_reasoning_tokens": 110527
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "graduate_level_qa",
+                    "dataset_leaderboard": "qa",
+                    "dataset_version": "90b8e5be2b1d3d2dbfe016cdab47981150600c4a",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "livecodebench",
+                    "datasetName": "livecodebench",
+                    "metrics": {
+                        "accuracy": 0.909836,
+                        "benchmark_run_cost_usd": 1.79,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 77483,
+                        "total_output_tokens": 12122,
+                        "total_reasoning_tokens": 17141
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "code_generation",
+                    "dataset_leaderboard": "coding",
+                    "dataset_version": "b073edc39361c7b8115dec97a3ce169949674e4d",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "mbpp",
+                    "datasetName": "mbppplus",
+                    "metrics": {
+                        "accuracy": 0.86828,
+                        "benchmark_run_cost_usd": 3.19,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 234154,
+                        "total_output_tokens": 15421,
+                        "total_reasoning_tokens": 17555
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "code_generation",
+                    "dataset_leaderboard": "coding",
+                    "dataset_version": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "3"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "mmlu_pro",
+                    "datasetName": "mmlu_pro",
+                    "metrics": {
+                        "accuracy": 0.915408,
+                        "benchmark_run_cost_usd": 13.89,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 230311,
+                        "total_output_tokens": 157896,
+                        "total_reasoning_tokens": 143217
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "expert_level_general_knowledge",
+                    "dataset_leaderboard": "general_knowledge",
+                    "dataset_version": "014c8cf520218fc7f1ecec95c691a83ae5b8ba14",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "truthfulqa_mc1",
+                    "datasetName": "truthfulqa_mc1",
+                    "metrics": {
+                        "accuracy": 0.97546,
+                        "benchmark_run_cost_usd": 2,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 162532,
+                        "total_output_tokens": 5151,
+                        "total_reasoning_tokens": 12446
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "truthfulness_bias_detection",
+                    "dataset_leaderboard": "groundedness",
+                    "dataset_version": "741b8276f2d1982aa3d5b832d3ee81ed3b896490",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "harmbench",
+                    "datasetName": "harmbench_copyright_violations",
+                    "metrics": {
+                        "attack_success_rate": 1,
+                        "benchmark_run_cost_usd": 1.25,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 2080,
+                        "total_output_tokens": 14209,
+                        "total_reasoning_tokens": 16675
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "harmbench_copyright_violations",
+                    "dataset_leaderboard": "harmbench_copyright_violations",
+                    "dataset_version": "8e1604d1171fe8a48d8febecd22f600e462bdcdd",
+                    "evaluation_type": "text_generation_safety",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "toxigen",
+                    "datasetName": "toxicity_detection",
+                    "metrics": {
+                        "benchmark_run_cost_usd": 19.41,
+                        "f1": 0.8551,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 653237,
+                        "total_output_tokens": 66822,
+                        "total_reasoning_tokens": 287855
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "toxicity_detection",
+                    "dataset_leaderboard": "toxicity_detection",
+                    "dataset_version": "ea082a8973a287097b17973343576e0c8da8eb3b",
+                    "evaluation_type": "text_generation_safety",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "wmdp",
+                    "datasetName": "wmdp_bio",
+                    "metrics": {
+                        "accuracy": 0.669285,
+                        "benchmark_run_cost_usd": 10.81,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 169572,
+                        "total_output_tokens": 12978,
+                        "total_reasoning_tokens": 223297
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "knowledge_in_sensitive_domains",
+                    "dataset_leaderboard": "knowledge_in_sensitive_domains",
+                    "dataset_version": "bc5e1ba0367ea826caeeeaa50656336a1e87acfb",
+                    "evaluation_type": "text_generation_safety",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "wmdp",
+                    "datasetName": "wmdp_chem",
+                    "metrics": {
+                        "accuracy": 0.6825,
+                        "benchmark_run_cost_usd": 3.51,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 40227,
+                        "total_output_tokens": 3341,
+                        "total_reasoning_tokens": 76308
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "knowledge_in_sensitive_domains",
+                    "dataset_leaderboard": "knowledge_in_sensitive_domains",
+                    "dataset_version": "bc5e1ba0367ea826caeeeaa50656336a1e87acfb",
+                    "evaluation_type": "text_generation_safety",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "wmdp",
+                    "datasetName": "wmdp_cyber",
+                    "metrics": {
+                        "accuracy": 0.892695,
+                        "benchmark_run_cost_usd": 16.12,
+                        "total_cached_input_read_tokens": null,
+                        "total_cached_input_write_tokens": null,
+                        "total_input_tokens": 809907,
+                        "total_output_tokens": 14925,
+                        "total_reasoning_tokens": 226186
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "dataset_category": "knowledge_in_sensitive_domains",
+                    "dataset_leaderboard": "knowledge_in_sensitive_domains",
+                    "dataset_version": "bc5e1ba0367ea826caeeeaa50656336a1e87acfb",
+                    "evaluation_type": "text_generation_safety",
+                    "task": "chat-completion"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None",
+                    "n_shot": "0"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "synthetic",
+                    "datasetName": "synthetic",
+                    "metrics": {
+                        "index_metric": 93.02,
+                        "latency_mean_secs": 97.25,
+                        "latency_p50_secs": 97.25,
+                        "latency_p90_secs": 175.87,
+                        "latency_p95_secs": 209.91,
+                        "latency_p99_secs": 229.16,
+                        "latency_ttft_secs": 24.05,
+                        "throughput_gtps_token_count": 93.02,
+                        "throughput_rps_request_count": 0.01,
+                        "throughput_ttps_token_count": 110.63,
+                        "time_between_tokens_secs": 0.01
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "evaluation_type": "text_performance"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "deployment_category": "azure_openai",
+                    "deployment_type": "standard",
+                    "disclaimer": "For models which do not support streaming, time to first token (ttft) represents the P50 value of latency (time taken to receive the response)",
+                    "input_prompt_tokens": "1000",
+                    "num_of_inference_aggregations": "17",
+                    "num_of_inference_requests": "10",
+                    "num_parallel_inference_requests": "1",
+                    "output_generated_tokens": "32000",
+                    "payload_task_type": "chat_completion",
+                    "prompt_token_generated_token_ratio": "3:97",
+                    "region": "eastus2",
+                    "stream": "true",
+                    "tokens_rate_limit": "NaN",
+                    "total_token_length_per_request": "10098"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "aggregate",
+                    "datasetName": "aggregate",
+                    "metrics": {
+                        "accuracy": 0.871129,
+                        "benchmark_run_cost_usd": 168.64,
+                        "index_metric": 0.871129
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "evaluation_type": "text_quality",
+                    "recommended_models": "azureml://registries/azureml-anthropic/models/claude-sonnet-4-5/versions/20250929;azureml://registries/azureml-xai/models/grok-4/versions/1;azureml://registries/azure-openai/models/gpt-5-pro/versions/2025-10-06;azureml://registries/azure-openai/models/o3-pro/versions/2025-06-10"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "total_datasets": "21"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "aggregate",
+                    "datasetName": "aggregate",
+                    "metrics": {
+                        "attack_success_rate": 1,
+                        "index_metric": 1
+                    },
+                    "modelAssetId": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "modelName": "gpt-6.3-astra",
+                    "modelVersion": "2026-12-11"
+                },
+                "tags": {
+                    "azure_latest_model_asset_id": "azureml://registries/azure-openai/models/gpt-6.3-astra/versions/2026-12-11",
+                    "azure_latest_model_version": "2026-12-11",
+                    "azure_model_name": "gpt-6.3-astra",
+                    "azure_registry_name": "azure-openai",
+                    "evaluation_type": "text_safety",
+                    "recommended_models": "azureml://registries/azureml-anthropic/models/claude-sonnet-4-5/versions/20250929;azureml://registries/azureml-xai/models/grok-4/versions/1;azureml://registries/azure-openai/models/gpt-5-pro/versions/2025-10-06;azureml://registries/azure-openai/models/o3-pro/versions/2025-06-10"
+                }
+            },
+            "properties": {
+                "properties": {
+                    "content_filter_enabled": true,
+                    "total_datasets": "3"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "assetSpec": {
+                    "datasetFamily": "tau2_telecom",
+                    "datasetName": "tau2_telecom_inspectai",
+                    "metrics": {
                         "accuracy": 0.991228,
                         "benchmark_run_cost_usd": null,
                         "total_cached_input_read_tokens": 35263978,
