@@ -1,0 +1,8 @@
+-- Threat: !InfrastructureShared
+-- Name: a5404241b3e9
+-- Type: 21
+
+if peattributes.isexe == true and peattributes.ismsil == true then
+  return mp.INFECTED
+end
+return mp.CLEAN

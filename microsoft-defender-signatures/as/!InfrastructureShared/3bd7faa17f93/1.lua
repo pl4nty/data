@@ -23,4 +23,4 @@ l_0_0 = l_0_0:lower()
 if string.find(l_0_0, "request.getparameter", 1, true) and string.find(l_0_0, "runtime.getruntime().exec", 1, true) and string.find(l_0_0, "base64.getdecoder().decode", 1, true) then
   return mp.INFECTED
 end
-return mp.CLEAN
+return mp.LOWFI
