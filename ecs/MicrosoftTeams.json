@@ -6356,6 +6356,9 @@
         "ActivityFeedDelete": {
             "Enabled": true
         },
+        "B2BCollabGuest": {
+            "Enabled": false
+        },
         "BotEditMessage": {
             "Enabled": "true",
             "EnabledBotIds": [

@@ -434,6 +434,7 @@
             "EnableAndroidDeviceGatewayService": true,
             "EnableAndroidDeviceGatewayServiceForByodWp": true,
             "EnableAndroidEsimReporting": true,
+            "EnableAndroidRdnInjectionPreventionEnforcement": true,
             "EnableAndroidSyncCredentialProviderProcessing": true,
             "EnableAndroidWPDeviceMigrationPolicyPreprocessing": true,
             "EnableAndroidWpDeviceMigrationFinalization": true,
@@ -835,6 +836,7 @@
     },
     "SVC_DeviceDirectory": {
         "FlightingV2": {
+            "EnableValidateAADDeviceOwnerForAndroid": true,
             "EnableValidateAADDeviceOwnerForAndroidAuditMode": true,
             "ProcessDeviceCategoryChangeInDDS": true
         }
@@ -1046,6 +1048,7 @@
             "EnableDeleteProfileInstanceEarlyReturn": true,
             "EnableIOSWiredNetwork": true,
             "EnableQuotedOnPremDnCertificateEvaluation": true,
+            "EnableRdnInjectionPreventionEnforcement": true,
             "EnableScepComplianceFailedRequestReconciliation": true,
             "EnableSharedIPadChannelApplicabilityCheckForWiFi": true,
             "EnableSldmSubjectVariableTelemetry": true,

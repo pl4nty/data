@@ -3138,6 +3138,7 @@
         "siteadmin.EnableMultipleConnectionSupportForVerticals": true,
         "siteadmin.EnableOOBVerticalsinMicrosoftSearch": true,
         "siteadmin.EnableResultClusterForMicrosoftSearch": true,
+        "siteadmin.EnableSharePointAsAContentSource": true,
         "siteadmin.isResultCaptionsInResultTypesEnabled": true,
         "suspensionManagerParameters": {
             "dismissSuspensionDelaySeconds": 180

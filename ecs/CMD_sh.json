@@ -714,6 +714,7 @@
         "EnableFlexHibernateFailureDeallocationFallback": true,
         "EnableFlexMultiPhaseResume": true,
         "EnableFlexReduceResume": false,
+        "EnableFlexStopConsistencyCheckerHibernateFailureFallback": true,
         "EnableFlexWindowsUpdateCOGSV2": true,
         "EnableFlsPoolMigrationDiscovery": true,
         "EnableFlsPoolOperationReadiness": true,
