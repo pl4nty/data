@@ -152012,6 +152012,20 @@
     "platform": "Windows x86"
   },
   {
+    "name": "Microsoft Edge/162.0.4471.0-canary/Android arm/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "162.0.4471.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm"
+  },
+  {
+    "name": "Microsoft Edge/162.0.4471.0-canary/Android arm64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "162.0.4471.0-canary",
+    "dependency": "chromium",
+    "platform": "Android arm64"
+  },
+  {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "74.1.96.24",
@@ -198622,6 +198636,27 @@
     "product": "Microsoft Electron",
     "release": "44.12.2@ee37f9b7",
     "dependency": "microsoft-electron-v44.12.2-ee37f9b7873e1117bcb1ad2bb01d896a7b7a187f-mac",
+    "platform": "macOS"
+  },
+  {
+    "name": "Microsoft Electron/44.13.2@c902b188/Linux/microsoft-electron-v44.13.2-c902b1883ef0b4e605e3e4036039250a1c591a83-linux.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.13.2@c902b188",
+    "dependency": "microsoft-electron-v44.13.2-c902b1883ef0b4e605e3e4036039250a1c591a83-linux",
+    "platform": "Linux"
+  },
+  {
+    "name": "Microsoft Electron/44.13.2@c902b188/Windows/microsoft-electron-v44.13.2-c902b1883ef0b4e605e3e4036039250a1c591a83-windows.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.13.2@c902b188",
+    "dependency": "microsoft-electron-v44.13.2-c902b1883ef0b4e605e3e4036039250a1c591a83-windows",
+    "platform": "Windows"
+  },
+  {
+    "name": "Microsoft Electron/44.13.2@c902b188/macOS/microsoft-electron-v44.13.2-c902b1883ef0b4e605e3e4036039250a1c591a83-mac.tgz",
+    "product": "Microsoft Electron",
+    "release": "44.13.2@c902b188",
+    "dependency": "microsoft-electron-v44.13.2-c902b1883ef0b4e605e3e4036039250a1c591a83-mac",
     "platform": "macOS"
   },
   {
@@ -281914,6 +281949,34 @@
     "name": "cirrus-otel-collector/0.167.0/linux-arm64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
     "product": "cirrus-otel-collector",
     "release": "0.167.0",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "cirrus-otel-collector/0.167.1/linux-amd64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.167.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "cirrus-otel-collector/0.167.1/linux-amd64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.167.1",
+    "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
+    "platform": "linux-amd64"
+  },
+  {
+    "name": "cirrus-otel-collector/0.167.1/linux-arm64/github.com_hashicorp_go-version_v1.9.0.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.167.1",
+    "dependency": "github.com_hashicorp_go-version_v1.9.0",
+    "platform": "linux-arm64"
+  },
+  {
+    "name": "cirrus-otel-collector/0.167.1/linux-arm64/github.com_hashicorp_golang-lru_v2_v2.0.7.zip",
+    "product": "cirrus-otel-collector",
+    "release": "0.167.1",
     "dependency": "github.com_hashicorp_golang-lru_v2_v2.0.7",
     "platform": "linux-arm64"
   },
