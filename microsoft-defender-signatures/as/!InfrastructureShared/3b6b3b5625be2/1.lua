@@ -60,10 +60,39 @@ local l_0_11 = Infrastructure_FindWebServerAncestor(l_0_10, l_0_9.ppid)
 if not l_0_11 then
   return mp.CLEAN
 end
+local l_0_12, l_0_13 = safeJsonSerialize(l_0_6, 200)
+if type(l_0_12) ~= "string" or l_0_12 == "" then
+  bm.add_related_string("WebWriteEvidenceError", l_0_13 or "Failed to serialize seed evidence", bm.RelatedStringBMReport)
+  return mp.CLEAN
+end
+local l_0_14 = false
+for l_0_15, l_0_16 in ipairs(l_0_6) do
+  if l_0_16.Queue == "AIBlocked" then
+    l_0_14 = true
+    break
+  end
+end
+if not l_0_14 then
+  local l_0_17, l_0_18 = safeJsonSerialize({
+    FilePath = l_0_3,
+    WouldBlockFile = l_0_8,
+    Writer = l_0_10,
+    ServerAncestor = l_0_11,
+    SeedEvidence = l_0_12,
+    SeedScore = tostring(l_0_7),
+    Mode = "TelemetryOnly;WindowDays=3;SameDirectory=true;Event=BM_CreateFile"
+  })
+  if type(l_0_17) ~= "string" or l_0_17 == "" then
+    bm.add_related_string("WebWriteEvidenceError", l_0_18 or "Failed to serialize lowfi payload", bm.RelatedStringBMReport)
+    return mp.CLEAN
+  end
+  bm.trigger_sig("PostCompromiseWebWriteLowfi", l_0_17)
+  return mp.CLEAN
+end
 bm.add_related_string("WouldBlockFile", l_0_8, bm.RelatedStringBMReport)
 bm.add_related_string("Writer", l_0_10, bm.RelatedStringBMReport)
 bm.add_related_string("ServerAncestor", l_0_11, bm.RelatedStringBMReport)
-bm.add_related_string("SeedEvidence", safeJsonSerialize(l_0_6), bm.RelatedStringBMReport)
+bm.add_related_string("SeedEvidence", l_0_12, bm.RelatedStringBMReport)
 bm.add_related_string("SeedScore", tostring(l_0_7), bm.RelatedStringBMReport)
 bm.add_related_string("Mode", "TelemetryOnly;WindowDays=3;SameDirectory=true;Event=BM_CreateFile", bm.RelatedStringBMReport)
 bm.add_related_file(l_0_3)

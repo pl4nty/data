@@ -19,6 +19,7 @@ function Infrastructure_GetRecentAISeeds()
           and type(r1_7.Score) == "number"
           and type(r1_7.Attributes) == "table"
           and next(r1_7.Attributes) then
+          r1_7.Queue = r1_3
           r1_0[#r1_0 + 1] = r1_7
           if r1_7.Score > r1_1 then
             r1_1 = r1_7.Score
