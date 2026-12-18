@@ -58,6 +58,9 @@ namespace internal {
 // non-Edge wrapper happens to place its state at `EdgeFeature`'s state offset.
 inline constexpr uint32_t kEdgeHeaderCookie = 0x45444745;
 
+// Restricts `base::EdgeTrigger` construction to `BASE_FEATURE_TRIGGER`.
+enum class EdgeTriggerMacroHandshake { kSecret };
+
 struct EdgeHeader {
   uint32_t cookie = kEdgeHeaderCookie;
   EdgeFeatureTraits traits{};
@@ -312,9 +315,7 @@ class LOGICALLY_CONST EdgeFeatureWithHoldoutBase : public EdgeFeature {
 };
 
 // Shared base for holdout feature types. New holdout feature types
-// should inherit from this and `using`-inherit its constructors so
-// they share holdout validation (such as rejecting
-// `BASE_FEATURE_TRIGGER` holdouts).
+// should inherit from this and `using`-inherit its constructors.
 template <EdgeFeatureKind Kind>
 class LOGICALLY_CONST TypedEdgeFeatureWithHoldoutBase
     : public EdgeFeatureWithHoldoutBase {
@@ -328,16 +329,6 @@ class LOGICALLY_CONST TypedEdgeFeatureWithHoldoutBase
                                    Kind,
                                    holdout_feature,
                                    handshake) {}
-
-  // A `BASE_FEATURE_TRIGGER` is always `DISABLED_BY_DEFAULT` and only records
-  // trigger events; using it as a holdout would silently force the gated
-  // feature off. Use a regular `BASE_FEATURE` for the holdout instead.
-  template <typename HoldoutFeature>
-    requires std::is_same_v<HoldoutFeature, EdgeTrigger>
-  TypedEdgeFeatureWithHoldoutBase(const char* feature_name,
-                                  FeatureState feature_default_state,
-                                  const HoldoutFeature* holdout_feature,
-                                  FeatureMacroHandshake handshake) = delete;
 };
 
 // Edge features are passed to `FeatureList` as `const Feature&` and inspected
@@ -407,7 +398,7 @@ inline const Feature* GetEdgeFeatureHoldout(const Feature& feature) {
 // - EdgeFeatureWithHoldout: ordinary features gated by a group holdout.
 // - EdgeRuntimeFeatureWithHoldout: runtime features gated by a group holdout.
 // - EdgeFirstRunFeatureWithHoldout: first-run features with a group holdout.
-// - EdgeTrigger: experiment trigger recording; disabled by default.
+// - EdgeTrigger: standalone trigger-only descriptor for experiment recording.
 //
 // Prefer Feature for general use; reserve these types for category-specific
 // feature declarations and definitions.
@@ -473,16 +464,19 @@ struct LOGICALLY_CONST EdgeFirstRunFeatureWithHoldout final
   using TypedEdgeFeatureWithHoldoutBase::TypedEdgeFeatureWithHoldoutBase;
 };
 
-struct EdgeTrigger final : Feature {
-  constexpr EdgeTrigger(const char* feature_name,
-                        void* feature_tagged_state,
-                        internal::FeatureMacroHandshake handshake)
-      : Feature(feature_name, feature_tagged_state, handshake) {}
+// Standalone immutable experiment trigger descriptor.
+struct EdgeTrigger final {
+  constexpr EdgeTrigger(const char* trigger_name,
+                        internal::EdgeTriggerMacroHandshake)
+      : name(trigger_name) {}
+
+  EdgeTrigger(const EdgeTrigger&) = delete;
+  EdgeTrigger& operator=(const EdgeTrigger&) = delete;
+
+  const char* const name;
 };
 static_assert(std::is_trivially_destructible_v<EdgeTrigger>);
-
-// Temporary alias while call sites migrate to `base::EdgeTrigger`.
-using EdgeTriggerFeature = EdgeTrigger;
+static_assert(!std::is_base_of_v<Feature, EdgeTrigger>);
 
 // Non-owning reference to either a `base::Feature` or a `base::EdgeTrigger`
 // for APIs that only record trigger usage (e.g. holdout/group wrappers).
@@ -563,13 +557,14 @@ class DynamicFeature final : public Feature {
     return std::string_view(#feature).substr(1).data(); \
   }()
 
-// Unlike `BASE_FEATURE` and `BASE_FEATURE_TRIGGER` (which store mutable state
-// in a separate `static` variable and place the immutable `Feature` descriptor
-// in `BASE_FEATURE_SECTION`), `BASE_EDGE_FEATURE_INTERNAL_DEFINE` defines
-// `EdgeFeature` subclasses that embed `mutable edge_state_` directly inside the
-// object. It therefore omits `BASE_FEATURE_SECTION`, which on ELF maps to
-// `.data.rel.ro..cr_features` (remapped read-only after startup relocations)
-// and would fault when `FeatureList` writes the cached state at runtime.
+// Unlike `BASE_FEATURE` (which stores mutable state in a separate `static`
+// variable) and `BASE_FEATURE_TRIGGER` (which has no mutable state at all),
+// both of which place immutable descriptors in `BASE_FEATURE_SECTION`,
+// `BASE_EDGE_FEATURE_INTERNAL_DEFINE` defines `EdgeFeature` subclasses that
+// embed `mutable edge_state_` directly inside the object. It therefore omits
+// `BASE_FEATURE_SECTION`, which on ELF maps to `.data.rel.ro..cr_features`
+// (remapped read-only after startup relocations) and would fault when
+// `FeatureList` writes the cached state at runtime.
 #define BASE_EDGE_FEATURE_INTERNAL_DEFINE(Type, feature, name, default_state, \
                                           ...)                                \
   constinit const base::Type feature(                                         \
@@ -876,9 +871,12 @@ class DynamicFeature final : public Feature {
 // you can use feature trigger to create a feature flag solely for recording
 // trigger events.
 //
-// Unlike `BASE_FEATURE`, a feature trigger is always `DISABLED_BY_DEFAULT` and
-// is solely for recording trigger events via `base::FeatureList::TriggerUsage`
+// Unlike `BASE_FEATURE`, a feature trigger has no enabled/default state and is
+// solely for recording trigger events via `base::FeatureList::TriggerUsage`
 // -- not for gating behavior, attaching `FeatureParam`s, or use as a holdout.
+// Calling `TriggerUsage` before `FeatureList` registration (or on an
+// early-access instance that does not allowlist the trigger name) records an
+// early-access diagnostic and does not activate or replay the trial.
 //
 // Provides a forward declaration for `kFeature` feature trigger in a header
 // file, e.g.
@@ -915,12 +913,9 @@ class DynamicFeature final : public Feature {
 //
 // Features triggers should *not* be defined in header files; do not use this
 // macro in header files.
-#define BASE_FEATURE_TRIGGER_INTERNAL_2_ARGS(feature, name)                 \
-  BASE_FEATURE_SECTION constinit const base::EdgeTrigger feature(           \
-      name,                                                                 \
-      BASE_FEATURE_INTERNAL_STATE(false, base::FEATURE_DISABLED_BY_DEFAULT, \
-                                  !base::IsCountrySpecificFeatureState),    \
-      base::internal::FeatureMacroHandshake::kSecret)
+#define BASE_FEATURE_TRIGGER_INTERNAL_2_ARGS(feature, name)       \
+  BASE_FEATURE_SECTION constinit const base::EdgeTrigger feature( \
+      name, base::internal::EdgeTriggerMacroHandshake::kSecret)
 
 #define BASE_FEATURE_TRIGGER_INTERNAL_1_ARGS(feature) \
   BASE_FEATURE_TRIGGER_INTERNAL_2_ARGS(               \
