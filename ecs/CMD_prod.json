@@ -563,6 +563,8 @@
         "EnableGAScopeFo3TierRegion": true,
         "EnableGAScopeForApexUX": false,
         "EnableGalleryImageMajorVersionRollout": true,
+        "EnableGalleryImageReferenceIdForFLS": true,
+        "EnableGalleryImageReferenceIdForPolicy": true,
         "EnableGeoReporting": true,
         "EnableGeographicLocationTypeRemap": true,
         "EnableGetActionHistoryByExtendedModel": true,

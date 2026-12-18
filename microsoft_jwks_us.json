@@ -2,18 +2,6 @@
     {
         "cloud_instance_name": "microsoftonline.us",
         "e": "AQAB",
-        "kid": "5Lv7JCXnOYJEwk1xM6Txigj6OT4",
-        "kty": "RSA",
-        "n": "lNd9xXbOS58TdPRvnuXojV-HIR5AnsNmSb4OZan0xIUPF59PQxkkYoP3xn8tam2Q4PsGSCjfAul94tRoo22-1xXOPpUL3VNrIBTtODAIveb7rMfzu4nWkK0M0UuyNDmPcgOXnIizDlIPGDiTE5dn0_qc6T-iYWnh9gOHQT23hNR4d-w0_3xUDusSPNCdcMMfq4G27sa-0bGoiuCxXZ1R9pEG1FMnMMNKh7d9PthsAosbemlWZqs9N3KlDv3m48yZLOZ-bdGvLhKIaLHU2Vg4gZ5lRUpgh7k6GvAdkmyeaJVU__kqTnrh-AE9O4bA6wsiyku-d_ukQ_Gvr330lPjjBQ",
-        "use": "sig",
-        "x5c": [
-            "MIIC6jCCAdKgAwIBAgIJAKBVpVzguxJ6MA0GCSqGSIb3DQEBCwUAMCMxITAfBgNVBAMTGGxvZ2luLm1pY3Jvc29mdG9ubGluZS51czAeFw0yNjExMTYyMzMwNTZaFw0zMTExMTYyMzMwNTZaMCMxITAfBgNVBAMTGGxvZ2luLm1pY3Jvc29mdG9ubGluZS51czCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAJTXfcV2zkufE3T0b57l6I1fhyEeQJ7DZkm+DmWp9MSFDxefT0MZJGKD98Z/LWptkOD7Bkgo3wLpfeLUaKNtvtcVzj6VC91TayAU7TgwCL3m+6zH87uJ1pCtDNFLsjQ5j3IDl5yIsw5SDxg4kxOXZ9P6nOk/omFp4fYDh0E9t4TUeHfsNP98VA7rEjzQnXDDH6uBtu7GvtGxqIrgsV2dUfaRBtRTJzDDSoe3fT7YbAKLG3ppVmarPTdypQ795uPMmSzmfm3Rry4SiGix1NlYOIGeZUVKYIe5OhrwHZJsnmiVVP/5Kk564fgBPTuGwOsLIspLvnf7pEPxr6999JT44wUCAwEAAaMhMB8wHQYDVR0OBBYEFF8uPhI61pakx8MB/Co64fGIQqdoMA0GCSqGSIb3DQEBCwUAA4IBAQCPd/Pu1iaCrVdgJeCM2gxDmZqoyXeYYYW+OO2zd9wmhJEsBaj8/UAQeOuwJg/ojQTjdAEiYT0oDeg5G+/SlGHLNhpLtRThUiF30oE4LKrce78QFT5QCnGL4CtCwH2M5mBPHznzyXqQNvdXk1TUZIzXnoGNsx1PHem47QpXaaMpRMisaY5uCMwhLjpHFUJe1dSkwb0RQKCkgO2/6n5wlvMNZSVC8yzM0juRi6yUOuW6gaiNQoRkQUSFE/fwrc8A2F01jSP5dfJhih2vdoDqSe9TOiq7DBxlLnJ/rHxSoqS1pYR9V1q6hTxgw7Lq0S+dHlzSAbTjPn5rE3efDrBnypj9"
-        ],
-        "x5t": "5Lv7JCXnOYJEwk1xM6Txigj6OT4"
-    },
-    {
-        "cloud_instance_name": "microsoftonline.us",
-        "e": "AQAB",
         "kid": "OnajO4j25jF_mMcNhZW42zC7TdA",
         "kty": "RSA",
         "n": "vLhkOyxrBWtME0nbJ6b7jSbNISF6sVnH1oSLVKzreSQYDwBV2pIYrZqV07iSWdOypdiZgZ1Fyu4CNIlMHkIC1JAmsaZhNuY8WPHNseQ26dRSd1-7lX82KTgX8KhYcni3tnjEMQTQ1lapjevT0_P1Hon_1MTlrg0n0P9lek8Q4BD9aGs1NpFIU5fezk_VlEGk9J5YBqLPXFl9jgWYEbFS6KUaBdU2VMixgaU2PO_fNFA2DZErq9AkjriUX37NCpYXBtWk5Q17Td7Zfnp5JH4ukBrmTLqN7m_81VOkyLJJnrNSXyGG-tu3dtoePuBdljP89WWZz1dTvOAhYLvTD1S9pw",

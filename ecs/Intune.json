@@ -583,6 +583,8 @@
             "EnableDeleteStalePartners": true,
             "EnableDeviceCleanupPtiDeletion": true,
             "EnableExtendedAppleBuildVersion": true,
+            "EnablePartnerComplianceGraphPatchForMicrosoftSense": true,
+            "EnablePartnerDeviceGraphCheckFailurePropagation": true,
             "EnablePartnerDeviceHealthComplianceAggregator2": true,
             "EnableProcessingFromMessageBus": true,
             "EnablePtiApiRoleBackfill": true,

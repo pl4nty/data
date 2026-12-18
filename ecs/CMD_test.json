@@ -130,6 +130,7 @@
         "CogsV2WorkflowHostWorkspaceNotificationActions": true,
         "CollectWindowsUpdateProgressInventory": true,
         "CommonPostProvisioningPluginEnabled": true,
+        "CompassEnableDynamicReasoning": true,
         "CompassUseGpt62SolDefaultModel": true,
         "CompassUseSubstratePassport": true,
         "ConsumeEmailEventFunction": true,

@@ -715,6 +715,7 @@
         "EnableFlexMultiPhaseResume": true,
         "EnableFlexReduceResume": false,
         "EnableFlexWindowsUpdateCOGSV2": true,
+        "EnableFlsPoolMigrationDiscovery": true,
         "EnableFlsPoolOperationReadiness": true,
         "EnableFlsTargetUserDedup": true,
         "EnableFluUpdateAllotmentName": true,
