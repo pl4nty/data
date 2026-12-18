@@ -18,6 +18,7 @@
         "terms.termspage.enabled": true
     },
     "CLI_DesktopMAM": {
+        "924da161-897f-4061-ad83-eca72d58a16e_0": true,
         "DesktopMAM_Canary": 1
     },
     "CLI_DeviceInventory": {
@@ -1050,6 +1051,7 @@
             "EnableQuotedOnPremDnCertificateEvaluation": true,
             "EnableRdnInjectionPreventionEnforcement": true,
             "EnableScepComplianceFailedRequestReconciliation": true,
+            "EnableScepSubjectValidationDefenseInDepth": true,
             "EnableSharedIPadChannelApplicabilityCheckForWiFi": true,
             "EnableSldmSubjectVariableTelemetry": true,
             "EnableSubjectVariableTelemetry": true,
