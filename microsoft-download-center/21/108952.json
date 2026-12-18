@@ -1,0 +1,48 @@
+{
+    "error": "",
+    "downloadTitle": "SQL Server Database Copy (SQLDBCopy) Utility",
+    "downloadDescription": "Utility to copy SQL Server databases between different versions of SQL (Box, Azure SQL DB/HS/MI)",
+    "downloadFile": [
+        {
+            "isPrimary": "True",
+            "name": "SQLDBCopyV3.1.6.zip",
+            "url": "https://download.microsoft.com/download/775e46eb-686b-4e1d-be7c-57a579b8e4c4/SQLDBCopyV3.1.6.zip",
+            "size": "80573810",
+            "version": "3.1.6",
+            "datePublished": "12/18/2026 8:14:15 PM"
+        }
+    ],
+    "localeDropdown": [
+        {
+            "cultureCode": "en-us",
+            "name": "English"
+        }
+    ],
+    "detailsSection": "A parallel copy utility, similar to SmartBulkCopy, but with more options and flexibility. It will also copy most schema and schema objects as well as users and many of the permissions. Parallel copy can be between tables and either using physical partitions or logical partitions to copy a table in parallel. Indexes can be created before or after the copy operation. The same with foreign keys (tables can be copied in dependency order to allow PKs to be left in place).",
+    "detailsSection_kbArticles": {
+        "link": "http://support.microsoft.com/kb/",
+        "name": ""
+    },
+    "detailsSection_securityBulletins": {
+        "link": "http://technet.microsoft.com/en-us/security/Bulletin/",
+        "name": ""
+    },
+    "detailsSection_file_version": "3.1.6",
+    "detailsSection_file_name": [
+        "SQLDBCopyV3.1.6.zip"
+    ],
+    "detailsSection_file_size": [
+        "76.8 MB"
+    ],
+    "detailsSection_file_date": "12/18/2026",
+    "systemRequirementsSection": "<UL>\n<li>Download the zip file to a Windows machine and unzip it into a local folder. Edit the app.config and run the utility. </li>\n</UL>",
+    "systemRequirementsSection_supportedOS": [
+        "Misc"
+    ],
+    "installInstructionSection": "<ol>\n<li>Choose the <b>Download</b> button on this page to start the download.</li>\n<li>Do the following:</li>\n<ul>To copy the download to your computer for installation at a later time, choose Save or Save this program to disk.</ul>\n</ol>",
+    "relatedResourcesSection": [],
+    "locale": "en-us",
+    "detailsId": "108952",
+    "downloadPreload": true,
+    "enableMorayDropdown": false
+}
