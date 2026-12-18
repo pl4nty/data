@@ -57,6 +57,7 @@ if l_0_4 and sysio.IsFileExists(l_0_4) then
       bm.add_related_string("webshellpaths", l_0_17, bm.RelatedStringBMReport)
     end
     mp.ReportLowfi(l_0_4, 3343198717)
+    bm.trigger_sig("ImplantWebAppPath", l_0_4)
     bm.add_threat_file(l_0_4)
     local l_0_18, l_0_19 = pcall(reportBmInfo)
     if not l_0_18 and l_0_19 then

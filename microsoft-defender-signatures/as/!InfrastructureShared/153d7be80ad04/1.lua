@@ -56,6 +56,25 @@ if (string.find(l_0_2, "azureprofile.json", 1, true) or string.find(l_0_2, "toke
   return mp.INFECTED
 end
 if 45 <= #l_0_1 and (string.find(l_0_2, " -c powershell", 1, true) or string.find(l_0_2, " -command powershell", 1, true)) and not MpCommon.StringRegExpSearch("(?i)^\\s*\"?(?:[a-z]:\\\\windows\\\\system32\\\\)?conhost\\.exe\"?\\s+--headless\\b", l_0_1) and MpCommon.StringRegExpSearch("(?i)powershell(?:\\.exe)?\"?\\s+-(?:c|command)\\s+powershell(?:\\.exe)?\\s+-(?:e|ec|enc|encodedcommand)\\s+[a-z0-9+/=]{20,}", l_0_1) then
+  if MpCommon.StringRegExpSearch("(?i)^\\s*\"?[a-z]:\\\\windows\\\\system32\\\\cmd\\.exe\"?\\s+/c\\s+\"*c:\\\\xbvt\\\\tools\\\\psexecshim\\.cmd\"?\\s+powershell\\.exe\\s+-command\\s+\"?powershell\\.exe\\s+-encodedcommand\\s+[a-z0-9+/=]+(?:\\s+\\*>\\s+\\$env:temp\\\\[a-z0-9]{6,12}\\.[a-z0-9]{2,4})?\"*\\s*$", l_0_1) or MpCommon.StringRegExpSearch("(?i)^\\s*\"?[a-z]:\\\\batch\\\\tasks\\\\applications\\\\testvalidator[0-9a-z_-]+\\\\tools\\\\psexec\\.exe\"?\\s+\\\\\\\\[^\\r\\n\\s&|;<>]+\\s+-accepteula\\s+[^\\r\\n&|;<>]+\\bc:\\\\xbvt\\\\tools\\\\psexecshim\\.cmd\"?\\s+powershell\\.exe\\s+-command\\s+\"?powershell\\.exe\\s+-encodedcommand\\s+[a-z0-9+/=]+(?:\\s+\\*>\\s+\\$env:temp\\\\[a-z0-9]{6,12}\\.[a-z0-9]{2,4})?\"*\\s*$", l_0_1) then
+    return mp.CLEAN
+  end
+  if MpCommon.StringRegExpSearch("(?i)^\\s*\"?(?:[a-z]:\\\\[^\"\\s&|;<>]*\\\\)?powershell\\.exe\"?\\s+-command\\s+\"?powershell\\.exe\\s+-encodedcommand\\s+(?:qwa6afwaeabiahyadabcahqabwbvagwacwbc|jgagaccaqwa6afwaeabiahyadabcahqabwbvagwacwbc)[a-z0-9+/=]+(?:\\s+\\*>\\s+\\$env:temp\\\\[a-z0-9]{6,12}\\.[a-z0-9]{2,4})?\"?\\s*$", l_0_1) then
+    local function l_0_9(l_2_0)
+      return type(l_2_0) == "table" and type(l_2_0.image_path) == "string" and l_2_0.image_path ~= "" and type(l_2_0.ppid) == "string" and l_2_0.ppid ~= ""
+    end
+    
+    local l_0_10, l_0_11 = pcall(mp.GetParentProcInfo)
+    if not l_0_10 or not l_0_9(l_0_11) then
+      l_0_10, l_0_11 = pcall(mp.GetParentProcInfo, l_0_0)
+    end
+    if l_0_10 and l_0_9(l_0_11) and string.match(string.lower(l_0_11.image_path), "([^\\/]+)$") == "cmd.exe" then
+      local l_0_12 = mp.GetProcessCommandLine(l_0_11.ppid)
+      if type(l_0_12) == "string" and string.find(string.lower(l_0_12), "c:\\xbvt\\tools\\psexecshim.cmd", 1, true) then
+        return mp.CLEAN
+      end
+    end
+  end
   return mp.INFECTED
 end
 return mp.CLEAN

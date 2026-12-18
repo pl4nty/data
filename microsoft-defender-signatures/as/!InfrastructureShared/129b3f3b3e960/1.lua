@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 129b3f3b3e960
 -- Type: 21
--- Includes: BMLuaLib, HvaLookupHelpers, WebContainment
+-- Includes: BMLuaLib, HvaLookupHelpers, WebContainment, TechniqueTracker
 
 local l_0_0 = 0
 
@@ -98,7 +98,10 @@ for l_0_17, l_0_18 in ipairs(l_0_12) do
       for l_0_26, l_0_27 in pairs(l_0_25) do
         if string.find(l_0_27, "\\owa\\auth\\errorFE.aspx", 1, true) == nil and string.find(l_0_27, "\\ecp\\auth\\TimeoutLogout.aspx", 1, true) == nil then
           l_0_1(l_0_27)
-          mp.ReportLowfi(l_0_27, 2037457591)
+          if checkFileLastWriteTime(l_0_27, 900) == false then
+            bm.trigger_sig("ImplantWebAppPath", l_0_27)
+            mp.ReportLowfi(l_0_27, 2037457591)
+          end
         end
       end
     end

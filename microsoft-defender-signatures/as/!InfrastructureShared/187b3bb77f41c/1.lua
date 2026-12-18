@@ -51,6 +51,7 @@ if l_0_0 ~= nil then
       end
       mp.ReportLowfi(l_0_4, 2156904378)
       mp.ReportLowfi(l_0_0, 630796932)
+      bm.trigger_sig("ImplantWebAppPath", l_0_4)
       bm.add_threat_file(l_0_4)
       bm.add_threat_file(l_0_0)
       local l_0_20, l_0_21 = pcall(reportBmInfo)

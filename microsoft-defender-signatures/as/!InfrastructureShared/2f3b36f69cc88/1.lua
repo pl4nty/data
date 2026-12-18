@@ -61,6 +61,7 @@ if l_0_7 and sysio.IsFileExists(l_0_7) then
       bm.add_related_string("webshellpaths", l_0_21, bm.RelatedStringBMReport)
     end
     mp.ReportLowfi(l_0_7, 2714789737)
+    bm.trigger_sig("ImplantWebAppPath", l_0_7)
     return mp.INFECTED
   end
 end

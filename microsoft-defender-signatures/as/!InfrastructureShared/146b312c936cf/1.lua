@@ -32,6 +32,15 @@ local function l_0_0(l_1_0, l_1_1)
     if l_1_6:find("^chmod %-h %d+ /Library/Caches/com%.adobe%.acrobat%.updater/adobe%." .. l_1_2 .. "%.noindex/") then
       return true
     end
+    if l_1_6:find("^chmod 755 /Library/LaunchDaemons/uk%.co%.moofpatch%.notify%.plist$") or l_1_6:find("^chmod 755 /Library/LaunchDaemons/uk%.co%.moofmacos%.info%.plist$") or l_1_6:find("^chmod 755 /Library/LaunchDaemons/uk%.co%.moof%.helper%.plist$") then
+      return true
+    end
+    if l_1_6:find("^chmod %-R ug%+w,o%-w " .. l_1_4 .. "munki%-[^ ]+$") or l_1_6:find("^chmod %-R o%-w,go%+rX " .. l_1_4 .. "munki%-[^ ]+$") then
+      return true
+    end
+    if l_1_6:find("^chmod %d+ /Library/Managed Installs/ConditionalItems%.plist$") then
+      return true
+    end
   elseif l_1_0:find("/[Pp]ython[%d%.]*$") then
     if l_1_1:find(" %-I " .. l_1_5 .. " %-%-pkg%-version [%d%.]+$") then
       return true
@@ -39,6 +48,14 @@ local function l_0_0(l_1_0, l_1_1)
     if l_1_1:find("^/Library/MonitoringClient/python3 /Library/MonitoringClient/Client/beacon %-%-once$") then
       return true
     end
+    if l_1_1:find("^/Library/MonitoringClient/python3 /Library/MonitoringClient/Client/monitoring_client_error_logger$") then
+      return true
+    end
+    if l_1_1:find("^/usr/local/[%w_%-]+/python[%d%.]* /Library/[%w_%-]+/Scripts/ACTGOVDynamicLogger%.py$") then
+      return true
+    end
+  elseif l_1_0:find("/munkireport%-python[%d%.]*$") and l_1_1:find("^/usr/local/munkireport/munkireport%-python3 /usr/local/munkireport/scripts/inventory_add_plugins%.py auto$") then
+    return true
   end
   return false
 end
