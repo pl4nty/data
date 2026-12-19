@@ -1,5 +1,243 @@
 [
     {
+        "created": "2026-12-18T23:15:16",
+        "description": "<p>Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to follow the site to be notified.</p>",
+        "id": 583626,
+        "locale": null,
+        "modified": "2026-12-18T23:15:16",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "GCC"
+            },
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "DoD"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "SharePoint"
+            },
+            {
+                "tagName": "Microsoft Viva"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                },
+                {
+                    "tagName": "GCC"
+                },
+                {
+                    "tagName": "GCC High"
+                },
+                {
+                    "tagName": "DoD"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "SharePoint"
+                },
+                {
+                    "tagName": "Microsoft Viva"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "SharePoint: Target news notifications to a specific audience"
+    },
+    {
+        "created": "2026-12-18T23:15:16",
+        "description": "<p>Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time.</p>\n<p>When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.</p>\n<p>This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.</p>",
+        "id": 583361,
+        "locale": null,
+        "modified": "2026-12-18T23:15:16",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Edge"
+            },
+            {
+                "tagName": "Microsoft Copilot (Microsoft 365)"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Edge"
+                },
+                {
+                    "tagName": "Microsoft Copilot (Microsoft 365)"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Edge: Separate Copilot conversations across browser tabs"
+    },
+    {
+        "created": "2026-12-18T23:15:16",
+        "description": "<p>The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime.</p>\n<p>This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on:</p>\n<ul>\n<li>If the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license.</li>\n<li>Users covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release.</li>\n<li>This change applies only to app launches. Building apps on Copilot Managed Runtime isn't affected.</li>\n</ul>\n<p>The change happens automatically. No admin action is required.</p>",
+        "id": 583236,
+        "locale": null,
+        "modified": "2026-12-18T23:15:16",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Power Platform governance and administration"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Power Platform governance and administration"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches"
+    },
+    {
+        "created": "2026-12-18T23:07:57",
+        "description": "<p>The localized version for Finland is available as a set of extensions on the W1 base app. This version includes a data upgrade feature to simplify the transition from the previous localization. This release moves the product closer to full delocalization, so ISVs can reach a wider market. Some features move to the base app or become global apps, while others stay specific to the Finish market.</p>",
+        "id": 573622,
+        "locale": null,
+        "modified": "2026-12-18T23:07:57",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "December CY2026",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Business Central"
+            },
+            {
+                "tagName": "General Availability"
+            },
+            {
+                "tagName": "Preview"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Business Central"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                },
+                {
+                    "tagName": "Preview"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Business Central: Finland - Install Finland localization as an extension to the base app"
+    },
+    {
         "created": "2026-12-17T00:15:34",
         "description": "<p>Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they\u2019ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.</p>\n<p>This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.</p>\n<p>Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.</p>",
         "id": 583238,
@@ -16678,12 +16916,12 @@
         "description": "<p>Teams administrators can use meeting policies to control who can start recording and transcription, helping organizations apply consistent meeting settings. Administrators can restrict these permissions to organizers and co-organizers or extend them to presenters. They can also determine whether meeting organizers can modify these settings or whether they are enforced by policy.</p>",
         "id": 579860,
         "locale": null,
-        "modified": "2026-11-11T00:56:01",
+        "modified": "2026-12-18T23:07:22",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -37697,12 +37935,12 @@
         "description": "<p>The header and navigation refresh feature delivers a modern, intuitive, and efficient model app experience across the app shell, form pages, and view pages. This update improves visual clarity, reduces vertical space usage, and aligns with modern Microsoft 365 design patterns.</p>\n<p>As the feature transitions to general availability (GA), the refreshed experience remains opt-in, allowing makers to control adoption and validate the experience at their own pace. Makers can switch between the classic and refreshed experience using the <strong>Header and navigation refresh</strong> app setting:</p>\n<ul>\n<li><strong>Auto (default)</strong>: The new experience is off for apps, except those apps created using Plans.</li>\n<li><strong>Yes</strong>: Turns on the new header and navigation experience.</li>\n<li><strong>No</strong>: Keeps the classic header and navigation experience.</li>\n</ul>\n<p>Key aspects include:</p>\n<ul>\n<li><strong>Modern app header</strong>: A simplified header layout with improved spacing and icons that align with modern Microsoft 365 design patterns and enhance brand coherence across apps.</li>\n<li><strong>Streamlined sitemap</strong>: A cleaner, more readable sitemap structure that helps you find what you need faster.</li>\n<li><strong>More working space on forms</strong>: The command bar is now the only element fixed at the top of the page \u2014 the summary area and form header scroll off with the rest of the form, giving users more room to work. When the form header scrolls out of view, a <strong>condensed sticky header</strong> attaches below the command bar so the record is always identifiable.</li>\n<li><strong>More responsive form header</strong>: The form header adapts more gracefully across window sizes and content densities.</li>\n<li><strong>Tighter spacing and margins</strong>: Targeted adjustments across the app improve consistency, readability, and overall page density.</li>\n<li><strong>New command ordering</strong>: Injected system commands like <strong>Show As</strong> and <strong>Show Chart</strong> now appear in the third position, after <strong>New</strong> and <strong>Delete</strong>.</li>\n</ul>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2609.1</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>\n<p>Business Value:</p>\n<p>The refreshed header and navigation experience provides a cleaner, more efficient layout across the app shell, forms, and views. These updates help you work efficiently by increasing your working area on forms and views, reducing the time you spend navigating pages, and aligning the experience with the latest Microsoft 365 design patterns.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
         "id": 576781,
         "locale": null,
-        "modified": "2026-10-16T19:08:59",
+        "modified": "2026-12-18T23:08:36",
         "moreInfoLink": "https://learn.microsoft.com/en-us/power-apps/user/modern-fluent-design#header-and-navigation-refresh",
         "publicDisclosureAvailabilityDate": "September CY2026",
         "publicPreviewDate": "May CY2025",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -46445,12 +46683,12 @@
         "description": "<p>Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins.</p>",
         "id": 571400,
         "locale": null,
-        "modified": "2026-11-04T23:59:50",
+        "modified": "2026-12-18T23:08:53",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "December CY2026",
         "publicPreviewDate": "November CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -61465,12 +61703,12 @@
         "description": "<p>Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.</p>",
         "id": 569208,
         "locale": null,
-        "modified": "2026-11-11T00:52:46",
+        "modified": "2026-12-18T23:09:14",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "October CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -76711,15 +76949,15 @@
     },
     {
         "created": "2026-05-12T23:00:33",
-        "description": "<p>When users are signed in with a work account, some Microsoft 365 sites (for example, microsoft.com, cloud.microsoft, and microsoft365.com) may open authentication pop-up windows to Microsoft sign-in endpoints such as login.microsoftonline.com, login.live.com, or login.microsoft.com. These pop-ups are required to complete sign-in. Microsoft Edge now allows authentication pop-up windows from Microsoft first party services by default. Admins can control availability to this feature using the M365AuthPopupsInWorkEnabled policy.</p>",
+        "description": "<p>When users are signed in with a work account, some Microsoft 365 sites (for example, microsoft.com, cloud.microsoft, and microsoft365.com) may open authentication pop-up windows to Microsoft sign-in endpoints such as login.microsoftonline.com, login.live.com, or login.microsoft.com. These pop-ups are required to complete sign-in. Microsoft Edge now allows authentication pop-up windows from Microsoft first party services by default. Admins can control availability to this feature using the M365AuthPopupsInWorkEnabled policy. Note: We have made the decision to cancel this planned release. We apologize for any inconvenience this may cause.</p>",
         "id": 561035,
         "locale": null,
-        "modified": "2026-09-08T22:57:21",
+        "modified": "2026-12-18T23:09:34",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Cancelled",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -111782,12 +112020,12 @@
         "description": "<p>A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered response patterns over time, along with detailed user-level connectors adoption data. With these analytics, admins can monitor adoption, identify usage patterns, and optimize Copilot experiences to drive greater value across their organization. #copilotcontrolsystem</p>",
         "id": 519571,
         "locale": null,
-        "modified": "2026-11-05T00:00:11",
+        "modified": "2026-12-18T23:09:58",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "November CY2026",
         "publicPreviewDate": "June CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "Rolling out",
+        "status": "Launched",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"

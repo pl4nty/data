@@ -138,6 +138,9 @@
         "azureml://registries/azureml-meta/models/llama-3.3-70b-instruct",
         "azureml://registries/azureml-meta/models/llama-4-scout-17b-16e-instruct",
         "azureml://registries/azureml-meta/models/llama-4-maverick-17b-128e-instruct-fp8",
+        "azureml://registries/azureml-meta/models/muse-spark-1.3",
+        "azureml://registries/azureml-meta/models/muse-ember-1.1",
+        "azureml://registries/azureml-meta/models/muse-wonder-1.0",
         "azureml://registries/azureml-staging/models/llama-3.2-1b",
         "azureml://registries/azureml-staging/models/llama-3.2-3b",
         "azureml://registries/azureml-staging/models/llama-3.2-11b-vision",
@@ -459,6 +462,9 @@
         "mai-thinking-1",
         "mai-code-1.1-flash",
         "mai-code-2-flash",
+        "muse-spark-1.3",
+        "muse-ember-1.1",
+        "muse-wonder-1.0",
         "mistral-large-4-latest"
     ],
     "supportedModels": {
@@ -541,6 +547,9 @@
             "gpt-chat-latest",
             "deepseek-v4.1-flash",
             "deepseek-v4.1-flash-1017",
+            "muse-spark-1.3",
+            "muse-ember-1.1",
+            "muse-wonder-1.0",
             "mistral-large-4-latest"
         ],
         "supportedChatModels": [
@@ -611,6 +620,9 @@
             "mai-thinking-1",
             "mai-code-1.1-flash",
             "mai-code-2-flash",
+            "muse-spark-1.3",
+            "muse-ember-1.1",
+            "muse-wonder-1.0",
             "mistral-large-4-latest"
         ],
         "supportedCompletionModels": [
