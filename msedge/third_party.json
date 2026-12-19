@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9664284,
+    "size": 9666100,
     "file_count": 353
   },
   {
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 34979975,
-    "file_count": 4119
+    "size": 35033995,
+    "file_count": 4120
   },
   {
     "name": "boringssl",
@@ -86,8 +86,8 @@
   },
   {
     "name": "breakpad",
-    "size": 18068410,
-    "file_count": 1012
+    "size": 18061098,
+    "file_count": 1010
   },
   {
     "name": "cast_core",
@@ -106,7 +106,7 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 99855,
+    "size": 112362,
     "file_count": 13
   },
   {
@@ -141,7 +141,7 @@
   },
   {
     "name": "crabbyavif",
-    "size": 55692,
+    "size": 55739,
     "file_count": 5
   },
   {
@@ -151,8 +151,8 @@
   },
   {
     "name": "dawn",
-    "size": 128622463,
-    "file_count": 19430
+    "size": 128631343,
+    "file_count": 19434
   },
   {
     "name": "dbus",
@@ -171,7 +171,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 8905910,
+    "size": 8905909,
     "file_count": 56
   },
   {
@@ -206,7 +206,7 @@
   },
   {
     "name": "eigen3",
-    "size": 26906932,
+    "size": 26926688,
     "file_count": 2542
   },
   {
@@ -401,7 +401,7 @@
   },
   {
     "name": "libc++",
-    "size": 12838125,
+    "size": 12838207,
     "file_count": 1839
   },
   {
@@ -516,7 +516,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19836395,
+    "size": 19865579,
     "file_count": 19
   },
   {
@@ -561,7 +561,7 @@
   },
   {
     "name": "oak",
-    "size": 15206868,
+    "size": 16195959,
     "file_count": 153
   },
   {
@@ -601,7 +601,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4971776,
+    "size": 4973514,
     "file_count": 649
   },
   {
@@ -676,7 +676,7 @@
   },
   {
     "name": "skia",
-    "size": 3501935,
+    "size": 3502104,
     "file_count": 1222
   },
   {
@@ -751,7 +751,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 9550186,
+    "size": 9316568,
     "file_count": 55
   },
   {
@@ -831,7 +831,7 @@
   },
   {
     "name": "wpt_tools",
-    "size": 207557,
+    "size": 212770,
     "file_count": 13
   },
   {

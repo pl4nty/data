@@ -382,6 +382,10 @@ NET_EXPORT BASE_DECLARE_FEATURE(kCookieSameSiteConsidersRedirectChain);
 // Controls whether static key pinning is enforced.
 NET_EXPORT BASE_DECLARE_FEATURE(kStaticKeyPinningEnforcement);
 
+// Controls whether preloaded strong public key requirements are enforced in
+// certificate verification, connection pooling, and fatal SSL error checks.
+NET_EXPORT BASE_DECLARE_FEATURE(kEnforceStrongKeysPreloadList);
+
 // When enabled, cookies with a non-ASCII domain attribute will be rejected.
 NET_EXPORT BASE_DECLARE_FEATURE(kCookieDomainRejectNonASCII);
 
@@ -1340,6 +1344,19 @@ NET_EXPORT BASE_DECLARE_FEATURE(kOptimizedAndroidIPSorting);
 // TODO(crbug.com/594371204): Clean up this killswitch after it is safely
 // deployed.
 NET_EXPORT BASE_DECLARE_FEATURE(kSuppressTLS12FalseStart);
+
+#if BUILDFLAG(IS_ANDROID)
+// When enabled, UDPSocketPosix::Close() offloads close(fd) for
+// non-explicitly-bound sockets to base::ThreadPool after detaching FD watchers
+// so the network thread does not block on synchronous IPC or socket teardown.
+NET_EXPORT BASE_DECLARE_FEATURE(kAsyncCloseUDPSocket);
+#endif  // BUILDFLAG(IS_ANDROID)
+
+// When enabled, `NetworkAnonymizationKey::FromValue()` rejects legacy 2-element
+// keys and non-canonical single-element kGeneral keys.
+// TODO(crbug.com/594266604): Clean up this feature flag once verified in the
+// field.
+NET_EXPORT BASE_DECLARE_FEATURE(kCleanupLegacyNetworkAnonymizationKeys);
 
 }  // namespace net::features
 

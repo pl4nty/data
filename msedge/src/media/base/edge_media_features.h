@@ -219,66 +219,6 @@ COMPONENT_EXPORT(EDGE_MEDIA_FEATURES) bool IsEdgeWebView2TextureStreamEnabled();
 COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
 bool IsEdgeWebView2NoTabForScreenShareEnabled();
 
-#if BUILDFLAG(EDGE_ENABLE_LIVE_DUBBING)
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-bool IsTranslateVideoEnabled();
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kSkipLiveTranslateForAds);
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kTranslateVideoCaption);
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kTranslateVideo);
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-bool IsPerLanguageSTModelEnabled();
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kTranslateVideoPerLanguageSTModel);
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeSupportTranslateAttributeForVideo);
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kTranslateVideoTrackCPUUsage);
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kTranslateVideoEnglishToChinese);
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<int> kTranslateVideoSamplingIntervalForCPUUsage;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<int>
-    kTranslateVideoConfigAudioBufferMinCapacity;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<int>
-    kTranslateVideoConfigAudioBufferMaxCapacity;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<bool> kTranslateVideoConfigEnableLogging;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<std::string> kTranslateVideoPassKey;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<std::string> kTranslateVideoDomain;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<int> kTranslateVideoMemoryThreshold;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<int> kTranslateVideoCoresThreshold;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-extern const base::FeatureParam<int> kTranslateVideoMinAvailableMemoryThreshold;
-
-COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)
-BASE_DECLARE_FEATURE(kTranslateVideoCoachmark);
-#endif  // BUILDFLAG(EDGE_ENABLE_LIVE_DUBBING)
 
 // Native video scrubbing detection feature and params.
 COMPONENT_EXPORT(EDGE_MEDIA_FEATURES)

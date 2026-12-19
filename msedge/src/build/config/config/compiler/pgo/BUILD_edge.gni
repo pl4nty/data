@@ -62,6 +62,14 @@ template("edge_overlay_config_pgo_instrumentation_flags") {
         if (pgo_instrument_entry) {
           ldflags += [ "-Wl,-mllvm,-pgo-instrument-entry" ]
         }
+
+        # On macOS x64 (4 KiB pages), PGO counters can push the __DATA segment
+        # of the Edge Framework past 256 MiB (65,536 pages), overflowing the
+        # page index used by Mach-O chained fixups. Upstream does the same for
+        # coverage builds in //build/config/coverage/BUILD.gn.
+        if (current_cpu == "x64") {
+          ldflags += [ "-Wl,-no_fixup_chains" ]
+        }
       }
       if (pgo_instrument_entry) {
         cflags += [
@@ -322,6 +330,12 @@ template("edge_overlay_config_default_pgo_flags") {
         ]
         if (pgo_instrument_entry) {
           ldflags += [ "-Wl,-mllvm,-pgo-instrument-entry" ]
+        }
+
+        # See pgo_instrumentation_flags: avoid the Mach-O chained fixups
+        # 256 MiB __DATA limit on macOS x64.
+        if (current_cpu == "x64") {
+          ldflags += [ "-Wl,-no_fixup_chains" ]
         }
       } else if (is_android) {
         ldflags = [
