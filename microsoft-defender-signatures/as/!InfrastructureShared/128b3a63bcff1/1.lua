@@ -85,6 +85,12 @@ end
 if l_0_1 == "com.docker.backend.exe" or l_0_1 == "rogapp-xray.exe" or l_0_1 == "rogapp-sing-box.exe" or l_0_1 == "p-xray-p.exe" or l_0_1 == "cymulate.agent.executor.exe" then
   return mp.CLEAN
 end
+if l_0_1 == "telegram.exe" or l_0_1 == "ayugram.exe" or l_0_1 == "pomevahub.exe" or l_0_1 == "vpnserver_x64.exe" then
+  return mp.CLEAN
+end
+if l_0_1 == "happd.exe" or string.find(l_0_0, "\\warthunder\\", 1, true) or string.find(l_0_0, "\\war thunder\\", 1, true) then
+  return mp.CLEAN
+end
 local l_0_3 = bm.get_connection_string()
 local l_0_4
 if l_0_3 ~= nil then

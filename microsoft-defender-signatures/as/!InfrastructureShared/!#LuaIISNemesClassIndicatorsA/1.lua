@@ -14,7 +14,7 @@ if headerpage == nil then
   return mp.CLEAN
 end
 local l_0_2 = tostring(headerpage)
-local l_0_3 = string.match(l_0_2, "Public[ \t]+Class[ \t]+([%a_][%w_]*)[ \t]*\r?\n[ \t]*" .. "Inherits[ \t]+Global%.System%.Web%.UI%.Page")
+local l_0_3 = string.match(l_0_2, "Public[ \t]+Class[ \t]+([^ \t\r\n]+)[ \t]*\r?\n[ \t]*" .. "Inherits[ \t]+Global%.System%.Web%.UI%.Page")
 if not l_0_3 or #l_0_3 <= 140 then
   return mp.CLEAN
 end
@@ -34,17 +34,14 @@ for l_0_7 = 1, #l_0_3 do
 end
 local l_0_8 = string.lower(l_0_3)
 local l_0_9 = string.find(l_0_8, "__windows_winsxs", 1, true)
-local l_0_10 = string.find(l_0_8, "_x86_netfx4_aspnet_webadmin_", 1, true) or string.find(l_0_8, "_amd64_netfx4_aspnet_webadmin_", 1, true)
-local l_0_11 = string.find(l_0_8, "_error_aspx", 1, true)
-local l_0_12 = string.find(l_0_8, "_default_aspx", 1, true)
-local l_0_13 = string.find(l_0_8, "_if_", 1, true)
-local l_0_14 = string.find(l_0_8, "_end_sub_", 1, true)
-local l_0_15 = string.find(l_0_8, "_const_", 1, true)
-local l_0_16 = string.find(l_0_8, "_endif_", 1, true)
-local l_0_18 = l_0_13 and l_0_14 and l_0_13 < l_0_14
-local l_0_20 = l_0_15 and l_0_16 and l_0_15 < l_0_16
-local l_0_21 = string.find(l_0_8, "_shared_sub_new_", 1, true)
-local l_0_22 = string.find(l_0_8, "_shared_function_", 1, true)
+local l_0_10 = string.find(l_0_8, "_if_", 1, true)
+local l_0_11 = string.find(l_0_8, "_end_sub_", 1, true)
+local l_0_12 = string.find(l_0_8, "_const_", 1, true)
+local l_0_13 = string.find(l_0_8, "_endif_", 1, true)
+local l_0_15 = l_0_10 and l_0_11 and l_0_10 < l_0_11
+local l_0_17 = l_0_12 and l_0_13 and l_0_12 < l_0_13
+local l_0_18 = string.find(l_0_8, "_shared_sub_new_", 1, true)
+local l_0_19 = string.find(l_0_8, "_function_", 1, true)
 if 140 < #l_0_3 then
   mp.set_mpattribute("Lua:IISNemesClassLengthGT140.A")
 end
@@ -82,33 +79,24 @@ if l_0_9 then
   mp.set_mpattribute("Lua:IISNemesClassWindowsWinSxs.A")
 end
 if l_0_10 then
-  mp.set_mpattribute("Lua:IISNemesClassAspNetWebAdmin.A")
-end
-if l_0_11 then
-  mp.set_mpattribute("Lua:IISNemesClassErrorAspx.A")
-end
-if l_0_12 then
-  mp.set_mpattribute("Lua:IISNemesClassDefaultAspx.A")
-end
-if l_0_13 then
   mp.set_mpattribute("Lua:IISNemesClassVbIf.A")
 end
-if l_0_14 then
+if l_0_11 then
   mp.set_mpattribute("Lua:IISNemesClassVbEndSub.A")
 end
-if l_0_18 then
+if l_0_15 then
   mp.set_mpattribute("Lua:IISNemesClassVbIfEndSub.A")
 end
-if l_0_20 then
+if l_0_17 then
   mp.set_mpattribute("Lua:IISNemesClassVbConstEndIf.A")
 end
-if l_0_21 then
+if l_0_18 then
   mp.set_mpattribute("Lua:IISNemesClassVbSharedSubNew.A")
 end
-if l_0_22 then
-  mp.set_mpattribute("Lua:IISNemesClassVbSharedFunction.A")
+if l_0_19 then
+  mp.set_mpattribute("Lua:IISNemesClassVbFunction.A")
 end
-if l_0_9 or l_0_10 or l_0_11 or l_0_12 or l_0_13 or l_0_14 or l_0_20 or l_0_21 or l_0_22 then
+if l_0_9 or l_0_10 or l_0_11 or l_0_17 or l_0_18 or l_0_19 then
   return mp.INFECTED
 end
 return mp.CLEAN

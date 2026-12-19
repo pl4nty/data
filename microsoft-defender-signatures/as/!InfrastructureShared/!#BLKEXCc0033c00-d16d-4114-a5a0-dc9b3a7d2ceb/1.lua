@@ -141,6 +141,14 @@ if l_0_3 ~= nil and string.find(l_0_1, l_0_3, 1, true) ~= nil then
   if string.find(l_0_1, ":\\program files[^\\]*\\sophos\\endpoint defense\\sophosna.exe") ~= nil then
     return false
   end
+  if versioning.IsSampled(1000, false, true, true) == true then
+    if string.find(l_0_1, ":\\program files\\microsoft rdinfra\\stacksxs\\[%d%.]+\\rdpinit%.exe$") ~= nil then
+      return false
+    end
+    if string.find(l_0_1, ":\\program files\\microsoft rdinfra\\stacksxs\\[%d%.]+\\rdpshell%.exe$") ~= nil then
+      return false
+    end
+  end
 else
   if string.find(l_0_1, "\\appdata\\local\\microsoft\\onedrive\\standaloneupdater\\onedrivesetup.*%.exe") ~= nil then
     return false

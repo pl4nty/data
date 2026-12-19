@@ -52,5 +52,12 @@ if l_0_6 then
     return mp.CLEAN
   end
 end
+local l_0_8 = string.match(l_0_4, "^artx[%w][%w][%w][%w]%.(%a+)$")
+if l_0_8 == "post" or l_0_8 == "res" or l_0_8 == "tmp" or l_0_8 == "newcfg" then
+  local l_0_9 = l_0_0:sub(1, #l_0_0 - #l_0_4)
+  if l_0_9:find("\\temporary asp.net files\\", 1, true) or l_0_9:find("\\uploads\\", 1, true) or l_0_9:find("\\appdata\\local\\temp\\", 1, true) then
+    return mp.CLEAN
+  end
+end
 bm.add_related_string("ArtexArtifact", l_0_0, bm.RelatedStringBMReport)
 return mp.INFECTED

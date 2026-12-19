@@ -63,23 +63,27 @@ end
 if l_0_6(l_0_1) then
   return mp.CLEAN
 end
-local l_0_7, l_0_8 = pcall(mp.GetParentProcInfo)
-local l_0_9 = 0
-while l_0_7 and type(l_0_8) == "table" and l_0_9 < 8 do
-  local l_0_10 = string.lower(l_0_8.image_path or "")
-  local l_0_11 = string.match(l_0_10, "([^/]+)$") or l_0_10
-  if l_0_11 == "runc" or l_0_11 == "crun" or l_0_11 == "dockerd" or l_0_11 == "buildkitd" or l_0_11 == "conmon" or l_0_11 == "podman" or l_0_11 == "buildah" or string.find(l_0_11, "containerd-shim", 1, true) or l_0_6(l_0_10) then
+local l_0_7, l_0_8 = pcall(bm.get_current_process_startup_info)
+if l_0_7 and type(l_0_8) == "table" and l_0_6(l_0_8.command_line) then
+  return mp.CLEAN
+end
+local l_0_9, l_0_10 = pcall(mp.GetParentProcInfo)
+local l_0_11 = 0
+while l_0_9 and type(l_0_10) == "table" and l_0_11 < 8 do
+  local l_0_12 = string.lower(l_0_10.image_path or "")
+  local l_0_13 = string.match(l_0_12, "([^/]+)$") or l_0_12
+  if l_0_13 == "runc" or l_0_13 == "crun" or l_0_13 == "dockerd" or l_0_13 == "buildkitd" or l_0_13 == "conmon" or l_0_13 == "podman" or l_0_13 == "buildah" or string.find(l_0_13, "containerd-shim", 1, true) or l_0_6(l_0_12) then
     return mp.CLEAN
   end
-  if l_0_8.ppid == nil then
+  if l_0_10.ppid == nil then
     break
   end
-  local l_0_12, l_0_13 = pcall(mp.GetProcessCommandLine, l_0_8.ppid)
-  if l_0_12 and l_0_6(l_0_13) then
+  local l_0_14, l_0_15 = pcall(mp.GetProcessCommandLine, l_0_10.ppid)
+  if l_0_14 and l_0_6(l_0_15) then
     return mp.CLEAN
   end
-  l_0_7, l_0_8 = pcall(mp.GetParentProcInfo, l_0_8.ppid)
-  l_0_9 = l_0_9 + 1
+  l_0_9, l_0_10 = pcall(mp.GetParentProcInfo, l_0_10.ppid)
+  l_0_11 = l_0_11 + 1
 end
 TrackPidAndTechniqueBM("BM", "T1136.001", "Uid0DuplicateUser")
 add_parents()

@@ -21,9 +21,10 @@ local l_0_2 = {
   ["thunder.exe"] = true,
   ["steam.exe"] = true,
   ["zona.exe"] = true,
-  ["biglybt.exe"] = true
+  ["biglybt.exe"] = true,
+  ["ufiler.exe"] = true
 }
-if l_0_2[l_0_1] or string.find(l_0_1, "torrent", 1, true) or string.find(l_0_0, "\\workbuddy\\", 1, true) then
+if l_0_2[l_0_1] or string.find(l_0_1, "torrent", 1, true) or string.find(l_0_0, "\\workbuddy\\", 1, true) or string.find(l_0_0, "\\warthunder\\", 1, true) then
   return mp.CLEAN
 end
 return mp.INFECTED

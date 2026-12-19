@@ -85,5 +85,8 @@ end
 if l_0_1 == "brooklyngatewayservice.exe" or l_0_1 == "com.docker.backend.exe" then
   return mp.CLEAN
 end
+if l_0_1 == "tcpbridge.exe" or l_0_1 == "html5service.exe" then
+  return mp.CLEAN
+end
 bm.add_related_string("ArtexInfraTier", "T1-inbound", bm.RelatedStringBMReport)
 return mp.INFECTED

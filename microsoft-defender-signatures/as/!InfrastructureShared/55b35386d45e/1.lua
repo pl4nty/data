@@ -22,8 +22,23 @@ end
 if l_0_3 == nil or #l_0_3 < 4 or 64 < #l_0_3 then
   return mp.CLEAN
 end
-local l_0_5 = string.match(l_0_3, "^i%d%d%d+") or string.match(l_0_3, "^%a+_i%d%d%d+") or string.match(l_0_3, "^%a+_%a+_i%d%d%d+") or string.match(l_0_3, "^artx") or string.match(l_0_3, "^artex") or string.match(l_0_3, "^arx%d") or string.match(l_0_3, "^cmd%d%d%d%d+$")
+local l_0_5 = string.match(l_0_3, "^i%d%d%d+") or string.match(l_0_3, "^%a+_i%d%d%d+") or string.match(l_0_3, "^%a+_%a+_i%d%d%d+") or string.match(l_0_3, "^artx") or string.match(l_0_3, "^artex[%x_%-]") or string.match(l_0_3, "^arx%d") or string.match(l_0_3, "^cmd%d%d%d%d+$")
 if not l_0_5 then
+  return mp.CLEAN
+end
+if string.match(l_0_3, "^i%d%d%d$") then
+  return mp.CLEAN
+end
+if string.match(l_0_3, "^i%d+%a%a%a%a%a%a") then
+  return mp.CLEAN
+end
+if string.find(l_0_3, "_popup", 1, true) or string.find(l_0_3, "_edit_", 1, true) then
+  return mp.CLEAN
+end
+if string.match(l_0_3, "^artex%-%w*%-%a%a%a%a") then
+  return mp.CLEAN
+end
+if string.match(l_0_3, "^i%d+%-%d") or string.find(l_0_3, "~", 1, true) then
   return mp.CLEAN
 end
 bm.add_related_string("ArtexForkCompiledPage", l_0_3 .. "." .. l_0_4, bm.RelatedStringBMReport)

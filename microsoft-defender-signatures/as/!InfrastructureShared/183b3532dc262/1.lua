@@ -44,6 +44,16 @@ if l_0_4 == "php" then
   if l_0_7 and #l_0_7 == 26 then
     return mp.CLEAN
   end
+  if string.find(l_0_0, "\\cache\\ses\\", 1, true) then
+    return mp.CLEAN
+  end
+  if string.match(l_0_0, "\\logs\\%d%d%d%d\\%d%d\\i%d+%.php$") then
+    return mp.CLEAN
+  end
+  local l_0_8 = string.match(l_0_3, "([0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v][0-9a-v]*)")
+  if l_0_8 and #l_0_8 <= 28 and string.find(l_0_8, "[g-v]") then
+    return mp.CLEAN
+  end
 end
 if sysio.IsFileExists(l_0_0) then
   bm.add_related_file(l_0_0)

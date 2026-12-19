@@ -23,7 +23,9 @@ local l_0_2 = {
   ["vpnserver_x64.exe"] = true,
   ["sqlwriter.exe"] = true,
   system = true,
-  ["ntoskrnl.exe"] = true
+  ["ntoskrnl.exe"] = true,
+  ["tnslsnr.exe"] = true,
+  ["oracle.exe"] = true
 }
 if l_0_2[l_0_1] or string.match(l_0_1, "^tomcat%d*%.exe$") then
   return mp.CLEAN

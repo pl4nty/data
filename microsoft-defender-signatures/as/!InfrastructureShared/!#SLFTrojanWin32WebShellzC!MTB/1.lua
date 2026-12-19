@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: !#SLF:Trojan:Win32/WebShellz.C!MTB
 -- Type: 13
--- MpAttributes: ObMpAttributes
+-- MpAttributes: ALF:Backdoor:PHP/WebShell.ShellExec
 
 local l_0_0 = mp.get_contextdata(mp.CONTEXT_DATA_SCANREASON)
 if l_0_0 ~= mp.SCANREASON_ONMODIFIEDHANDLECLOSE then
