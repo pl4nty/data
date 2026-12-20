@@ -774,6 +774,7 @@
     "SVC_DeviceCheckin": {
         "FlightingV2": {
             "AutopilotTimeOutUserEsp": true,
+            "BlockAndroidUnknownTypeWorkplaceJoinReferenceId": true,
             "DeferMMPCEnrollmentDuringAPv2Provisioning": true,
             "DevicePlatformValidationMode": 2,
             "DisableAppProcessingForAfwDevices": true,
@@ -792,7 +793,10 @@
             "EnableZstdCompression": true,
             "ExtendedVolatileUris": true,
             "FilterEnrollmentPoliciesWithTypeEnrollmentForNgcPolicyActivity": true,
+            "GuardAndroidCheckinReferenceIdHistory": true,
             "HonorNewSessionForPreProvisionedEsp": true,
+            "IgnoreAndroidDAAzureADDeviceIdClaim": true,
+            "IgnoreAndroidWPAzureADDeviceIdClaim": true,
             "MMPCDeviceRecoveryHotfixRollout": true,
             "SkipAppInvCollectionInProcessPhase": true,
             "SkipCacheStorageWriteOnNoChange": true,
