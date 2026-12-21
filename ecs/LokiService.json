@@ -1752,6 +1752,7 @@
         "EnableMyAnalyticsPendingRSVPMeetingBatching": true,
         "EnableNeptune": true,
         "EnableNudgeApiForPendingRsvp": false,
+        "EnableOcpsCacheSummary": true,
         "EnableOofStatus": true,
         "EnableOrgChartDataProviderConcurrencyLimit": true,
         "EnableOrgExplorerPeopleInsightsFromPps": false,
