@@ -35,15 +35,17 @@ if l_0_0 ~= nil then
       local l_0_13 = sysio.GetFileSize(l_0_4)
       l_0_13 = 512 < l_0_13 and 512 or l_0_13
       local l_0_14 = tostring(sysio.ReadFile(l_0_4, 0, l_0_13))
-      local l_0_15, l_0_16 = MpCommon.StringRegExpSearch("(?i)(CodeBehind=\"|Inherits=\"|<%@ Register|CodeFile=\"|MasterPageFile=\"|WORKFLOW AUTOMATICALLY GENERATED SERVER CODE|UEditorHandler|PK\\x03\\x04)", l_0_14)
+      local l_0_15, l_0_16 = MpCommon.StringRegExpSearch("(?i)(#include file=\"|CodeBehind=\"|Inherits=\"|<%@ Register|CodeFile=\"|MasterPageFile=\"|WORKFLOW AUTOMATICALLY GENERATED SERVER CODE|UEditorHandler|PK\\x03\\x04)", l_0_14)
       if l_0_15 then
         return mp.CLEAN
       end
+      bm.trigger_sig("ImplantWebAppPath", l_0_4)
       local l_0_17 = string.match(l_0_4, "(.*\\)[^\\]+$")
       if l_0_17 then
         bm.add_related_string("webshellpaths", l_0_17, bm.RelatedStringBMReport)
       end
       mp.ReportLowfi(l_0_4, 3773540373)
+      bm.add_threat_file(l_0_4)
       return mp.INFECTED
     end
   end

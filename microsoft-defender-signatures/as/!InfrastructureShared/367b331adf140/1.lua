@@ -51,7 +51,7 @@ if l_0_4 and sysio.IsFileExists(l_0_4) then
     local l_0_14 = sysio.GetFileSize(l_0_4)
     l_0_14 = 512 < l_0_14 and 512 or l_0_14
     local l_0_15 = tostring(sysio.ReadFile(l_0_4, 0, l_0_14))
-    local l_0_16, l_0_17 = MpCommon.StringRegExpSearch("(?i)(CodeBehind=\"|Inherits=\"|<%@ Register|CodeFile=\"|MasterPageFile=\"|WORKFLOW AUTOMATICALLY GENERATED SERVER CODE|UEditorHandler|CKEditor)", l_0_15)
+    local l_0_16, l_0_17 = MpCommon.StringRegExpSearch("(?i)(#include file=\"|CodeBehind=\"|Inherits=\"|<%@ Register|CodeFile=\"|MasterPageFile=\"|WORKFLOW AUTOMATICALLY GENERATED SERVER CODE|UEditorHandler|CKEditor)", l_0_15)
     if l_0_16 then
       return mp.CLEAN
     end

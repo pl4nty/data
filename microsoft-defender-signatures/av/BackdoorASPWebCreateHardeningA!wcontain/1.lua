@@ -1,5 +1,4 @@
--- Threat: !InfrastructureShared
--- Name: !#SLF:Exploit:Script/ContainWebshellFolder.A
+-- Threat: Backdoor:ASP/WebCreateHardening.A!wcontain
 -- Type: 13
 -- Includes: LuaFuncHelper
 -- MpAttributes: RPF:TopLevelFile & MpNewlyCreatedHint & (Lua:ASPXExt | Lua:ASHXExt)

@@ -99,8 +99,14 @@ for l_0_17, l_0_18 in ipairs(l_0_12) do
         if string.find(l_0_27, "\\owa\\auth\\errorFE.aspx", 1, true) == nil and string.find(l_0_27, "\\ecp\\auth\\TimeoutLogout.aspx", 1, true) == nil then
           l_0_1(l_0_27)
           if checkFileLastWriteTime(l_0_27, 900) == false then
-            bm.trigger_sig("ImplantWebAppPath", l_0_27)
-            mp.ReportLowfi(l_0_27, 2037457591)
+            local l_0_28 = sysio.GetFileSize(l_0_27)
+            l_0_28 = 512 < l_0_28 and 512 or l_0_28
+            local l_0_29 = tostring(sysio.ReadFile(l_0_27, 0, l_0_28))
+            local l_0_30, l_0_31 = MpCommon.StringRegExpSearch("(?i)(#include file=\"|CodeBehind=\"|Inherits=\"|<%@ Register|CodeFile=\"|MasterPageFile=\"|WORKFLOW AUTOMATICALLY GENERATED SERVER CODE|UEditorHandler|CKEditor)", l_0_29)
+            if l_0_30 == false then
+              bm.trigger_sig("ImplantWebAppPath", l_0_27)
+              mp.ReportLowfi(l_0_27, 2037457591)
+            end
           end
         end
       end

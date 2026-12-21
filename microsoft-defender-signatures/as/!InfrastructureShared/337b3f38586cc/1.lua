@@ -1,5 +1,5 @@
 -- Threat: !InfrastructureShared
--- Name: 2f3b36f69cc88
+-- Name: 337b3f38586cc
 -- Type: 21
 
 local l_0_0, l_0_1
@@ -52,7 +52,7 @@ if l_0_7 and sysio.IsFileExists(l_0_7) then
     local l_0_17 = sysio.GetFileSize(l_0_7)
     l_0_17 = 512 < l_0_17 and 512 or l_0_17
     local l_0_18 = tostring(sysio.ReadFile(l_0_7, 0, l_0_17))
-    local l_0_19, l_0_20 = MpCommon.StringRegExpSearch("(?i)(CodeBehind=\"|Inherits=\"|<%@ Register|CodeFile=\"|MasterPageFile=\"|WORKFLOW AUTOMATICALLY GENERATED SERVER CODE|UEditorHandler)", l_0_18)
+    local l_0_19, l_0_20 = MpCommon.StringRegExpSearch("(?i)(#include file=\"|CodeBehind=\"|Inherits=\"|<%@ Register|CodeFile=\"|MasterPageFile=\"|WORKFLOW AUTOMATICALLY GENERATED SERVER CODE|UEditorHandler)", l_0_18)
     if l_0_19 then
       return mp.CLEAN
     end
@@ -62,6 +62,7 @@ if l_0_7 and sysio.IsFileExists(l_0_7) then
     end
     mp.ReportLowfi(l_0_7, 2714789737)
     bm.trigger_sig("ImplantWebAppPath", l_0_7)
+    bm.add_threat_file(l_0_7)
     return mp.INFECTED
   end
 end
