@@ -1,5 +1,4 @@
--- Threat: !InfrastructureShared
--- Name: !#SLF:Backdoor:ASP/IisNumberedPage.A
+-- Threat: Backdoor:ASP/IisNumberedPage.A
 -- Type: 13
 -- Includes: TechniqueTracker
 -- MpAttributes: RPF:TopLevelFile & MpNewlyCreatedHint & Lua:NewFileContextDataPresent & Lua:ASPXExt & SCPT:Artx_filename & SCPT:Artx_request & SCPT:Artx_response_redirectstandardoutput

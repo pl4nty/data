@@ -41,6 +41,12 @@ local function l_0_0(l_1_0, l_1_1)
     if l_1_6:find("^chmod %d+ /Library/Managed Installs/ConditionalItems%.plist$") then
       return true
     end
+    if l_1_6:find("^chmod 700 /Users/[^/]+/Onyx/pac$") or l_1_6:find("^chmod %+x /Users/[^/]+/Onyx/onyx%-install%.sh$") or l_1_6:find("^chmod 755 /private/tmp/onyx%-pac%." .. l_1_2 .. "$") then
+      return true
+    end
+    if l_1_6:find("^chmod 0700 /tmp/Nexthink/" .. string.rep("%x", 64) .. "$") then
+      return true
+    end
   elseif l_1_0:find("/[Pp]ython[%d%.]*$") then
     if l_1_1:find(" %-I " .. l_1_5 .. " %-%-pkg%-version [%d%.]+$") then
       return true
@@ -80,6 +86,9 @@ if this_sigattrlog[8].matched and this_sigattrlog[8].utf8p1 ~= nil and this_siga
   l_0_6 = this_sigattrlog[8].np2
 end
 if l_0_5 == nil or l_0_6 == nil then
+  return mp.CLEAN
+end
+if l_0_2 == "/usr/bin/perl" and l_0_5:find("^/private/tmp/macos%-cert%-audit%-%d+%-[%w_]+$", 1, false) or l_0_2 == "/bin/chmod" and l_0_5:find("^/private/tmp/onyx%-unified%-install%-[%d%-]+/onyx%-scanner$", 1, false) then
   return mp.CLEAN
 end
 
