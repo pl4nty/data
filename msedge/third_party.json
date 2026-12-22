@@ -1,8 +1,8 @@
 [
   {
     "name": "abseil-cpp",
-    "size": 2209870,
-    "file_count": 188
+    "size": 2238827,
+    "file_count": 189
   },
   {
     "name": "android_build_tools",
@@ -36,8 +36,8 @@
   },
   {
     "name": "angle",
-    "size": 9666100,
-    "file_count": 353
+    "size": 9757930,
+    "file_count": 359
   },
   {
     "name": "anonymous_tokens",
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 35033995,
-    "file_count": 4120
+    "size": 34812959,
+    "file_count": 4106
   },
   {
     "name": "boringssl",
@@ -96,8 +96,8 @@
   },
   {
     "name": "catapult",
-    "size": 4246349,
-    "file_count": 273
+    "size": 4241051,
+    "file_count": 267
   },
   {
     "name": "checkstyle",
@@ -106,8 +106,8 @@
   },
   {
     "name": "chromium-bidi",
-    "size": 112362,
-    "file_count": 13
+    "size": 137422,
+    "file_count": 15
   },
   {
     "name": "cld_3",
@@ -131,8 +131,8 @@
   },
   {
     "name": "coremltools",
-    "size": 265841,
-    "file_count": 36
+    "size": 272461,
+    "file_count": 37
   },
   {
     "name": "cpython3",
@@ -141,7 +141,7 @@
   },
   {
     "name": "crabbyavif",
-    "size": 55739,
+    "size": 55817,
     "file_count": 5
   },
   {
@@ -151,8 +151,8 @@
   },
   {
     "name": "dawn",
-    "size": 128631343,
-    "file_count": 19434
+    "size": 128633949,
+    "file_count": 19435
   },
   {
     "name": "dbus",
@@ -161,7 +161,7 @@
   },
   {
     "name": "depot_tools",
-    "size": 5518556,
+    "size": 5519273,
     "file_count": 64
   },
   {
@@ -171,7 +171,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 8905909,
+    "size": 8905968,
     "file_count": 56
   },
   {
@@ -206,7 +206,7 @@
   },
   {
     "name": "eigen3",
-    "size": 26926688,
+    "size": 26973581,
     "file_count": 2542
   },
   {
@@ -276,8 +276,8 @@
   },
   {
     "name": "glslang",
-    "size": 47336149,
-    "file_count": 3957
+    "size": 47341228,
+    "file_count": 3961
   },
   {
     "name": "googletest",
@@ -491,7 +491,7 @@
   },
   {
     "name": "llvm-build",
-    "size": 411021268,
+    "size": 411017684,
     "file_count": 387
   },
   {
@@ -506,17 +506,12 @@
   },
   {
     "name": "metrics_proto",
-    "size": 300185,
+    "size": 300841,
     "file_count": 45
   },
   {
-    "name": "microsoft_dlis_tokenizers",
-    "size": 1563,
-    "file_count": 8
-  },
-  {
     "name": "microsoft_pdf",
-    "size": 19865579,
+    "size": 19868139,
     "file_count": 19
   },
   {
@@ -586,8 +581,8 @@
   },
   {
     "name": "openscreen",
-    "size": 1119591,
-    "file_count": 286
+    "size": 1134700,
+    "file_count": 287
   },
   {
     "name": "openxr",
@@ -601,7 +596,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4973514,
+    "size": 4974791,
     "file_count": 649
   },
   {
@@ -656,7 +651,7 @@
   },
   {
     "name": "screen-ai",
-    "size": 5359541,
+    "size": 5335005,
     "file_count": 84
   },
   {
@@ -676,7 +671,7 @@
   },
   {
     "name": "skia",
-    "size": 3502104,
+    "size": 3502166,
     "file_count": 1222
   },
   {
@@ -706,7 +701,7 @@
   },
   {
     "name": "subresource-filter-ruleset",
-    "size": 184102,
+    "size": 184132,
     "file_count": 7
   },
   {
@@ -716,7 +711,7 @@
   },
   {
     "name": "test_fonts",
-    "size": 74923,
+    "size": 74934,
     "file_count": 13
   },
   {
@@ -761,7 +756,7 @@
   },
   {
     "name": "usb_ids",
-    "size": 734027,
+    "size": 733808,
     "file_count": 8
   },
   {
@@ -781,8 +776,8 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8127609,
-    "file_count": 214
+    "size": 8135037,
+    "file_count": 215
   },
   {
     "name": "vulkan_memory_allocator",
@@ -796,7 +791,7 @@
   },
   {
     "name": "webdriver",
-    "size": 455583,
+    "size": 459690,
     "file_count": 21
   },
   {

@@ -193,6 +193,8 @@ MEDIA_EXPORT BASE_DECLARE_FEATURE(kDocumentPictureInPictureReparenting);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kEnableRtcpReporting);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kEnableTabMuting);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kEncryptedMediaOcclusionTracking);
+MEDIA_EXPORT BASE_DECLARE_FEATURE(kEncryptedMediaWebAudioRestriction);
+MEDIA_EXPORT BASE_DECLARE_FEATURE(kExtendedAudioBitstreamValidation);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kExtendedVideoBitstreamValidation);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kExternalClearKeyForTesting);
 MEDIA_EXPORT extern const base::FeatureParam<std::string>
@@ -231,6 +233,7 @@ MEDIA_EXPORT BASE_DECLARE_FEATURE(kHeadlessCaptionEarlyStart);
 // Enable experimental headless captions.
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kHeadlessLiveCaption);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kHlsEnforceManifestMimeAndNosniff);
+MEDIA_EXPORT BASE_DECLARE_FEATURE(kHlsRestrictCrossOriginManifests);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kIamfWebAudioStreamLayout);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kInternalMediaSession);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kLiveCaption);
@@ -295,9 +298,11 @@ MEDIA_EXPORT BASE_DECLARE_FEATURE(kRenderMutedAudio);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kResolutionBasedDecoderPriority);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kResumeBackgroundVideo);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kRevokeMediaSourceObjectURLOnAttach);
+MEDIA_EXPORT BASE_DECLARE_FEATURE(kSodaOffMainThread);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kSodaXnnpackDelegate);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kSpeakerChangeDetection);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kSpecCompliantCanPlayThrough);
+MEDIA_EXPORT BASE_DECLARE_FEATURE(kSwitchRendererOnLateSetCdm);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kUnifiedAutoplay);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kUseAndroidOverlayForSecureOnly);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kUseFakeDeviceForMediaStream);
@@ -473,6 +478,8 @@ MEDIA_EXPORT BASE_DECLARE_FEATURE(kPreferV4L2VideoAcceleration);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kPulseaudioLoopbackForCast);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kPulseaudioLoopbackForScreenShare);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kVaapiIgnoreDriverChecks);
+MEDIA_EXPORT BASE_DECLARE_FEATURE(
+    kVaapiBlockDecodeVulnerableMesaGalliumDrivers);
 #endif  // BUILDFLAG(IS_LINUX)
 
 #if BUILDFLAG(IS_MAC)
