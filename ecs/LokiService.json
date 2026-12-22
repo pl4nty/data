@@ -251,6 +251,10 @@
         "miplabelsformsit": true
     },
     "LLMProxy": {
+        "ConsumerAllowedCountries": [
+            "US",
+            "CA"
+        ],
         "ConsumerMeteringScenarioBySku": "{\"FREE\":\"1edf4515-5db6-4f0b-b300-65079bfff4ab\",\"CFQ7TTC0TS2G\":\"93737c31-a5f8-4051-923b-191b44e67ecf\",\"CFQ7TTC0TS2G_Family\":\"04e53322-f8b3-468c-b277-b524b4d285d7\",\"CFQ7TTC125M7\":\"ef8774dd-aef9-492d-9e54-8c7fbbb13d65\",\"CFQ7TTC0MNTQ\":\"ef8774dd-aef9-492d-9e54-8c7fbbb13d65\",\"CFQ7TTBZZ8RD\":\"50a75b37-b542-4efd-a5c5-519ffbfaed59\"}",
         "ConsumerMeteringSkill": "LlmProxyConsumer",
         "ConsumerNeptuneBillingWorkflows": {
@@ -265,6 +269,7 @@
                 }
             }
         },
+        "EnableConsumerTrialRecheck": true,
         "EnableLlmProxyAgentObservability": true,
         "EnableLlmProxyApiVersionHeaderRequirement": true,
         "EnableLlmProxyAuto": true,
@@ -492,6 +497,9 @@
                 ]
             }
         ],
+        "EnforceConsumerCountryAllowlist": false,
+        "EnforceConsumerIpCountryAllowlist": true,
+        "EnforceConsumerTrialBlock": true,
         "KnownToolCallBuckets": {
             "categories": {
                 "app-building": "category-15",
@@ -863,20 +871,10 @@
                             "1ebad7d4-f51a-4417-9e56-254da564e6e1",
                             "02e5ef57-f407-41f6-a4cf-0df2f9aa5aca",
                             "2f745328-9df1-423f-ba6d-4935462b221b",
-                            "188e1d3f-2cf2-4dfa-8fa9-29049cf40167",
-                            "439a82ac-d7af-40bc-8aaf-795d1572f122",
-                            "a067db37-4795-433b-8053-8328a9f8d8d2",
                             "2195d8c4-867b-4553-a4dd-ef787bd78844",
-                            "bdf5b143-10a1-43f3-a21a-e14c9a3614d1",
                             "d5fd409b-9a91-47ab-9bb3-6ed7f16bc531",
-                            "76afcc53-9434-4189-a6d8-8536923c1747",
                             "8ac51d8b-3692-4733-9a5e-e006be8a1ba3",
-                            "c944e963-ebdf-4aec-ab0d-b19e47033d9b",
-                            "ac011ed9-1757-45a9-8cae-34deb09e5fba",
-                            "790e8684-888a-407a-9845-172f92fc8347",
-                            "1c0d9da0-329e-43c3-b03f-9eed751d40f2",
-                            "597b0535-41a2-4f07-ac70-e98f97883f9e",
-                            "7fe86a4f-786e-478c-8d6b-8ab79c4f9198"
+                            "ac011ed9-1757-45a9-8cae-34deb09e5fba"
                         ]
                     }
                 }
@@ -1753,6 +1751,7 @@
         "EnableNeptune": true,
         "EnableNudgeApiForPendingRsvp": false,
         "EnableOcpsCacheSummary": true,
+        "EnableOlsPft": true,
         "EnableOofStatus": true,
         "EnableOrgChartDataProviderConcurrencyLimit": true,
         "EnableOrgExplorerPeopleInsightsFromPps": false,

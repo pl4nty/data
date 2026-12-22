@@ -1248,11 +1248,6 @@
         "Use_LS_V3_Endpoint": true,
         "ValidateImageSizeForFrontline": true,
         "WaitOneHourForEachGetMetadataFailure": true,
-        "Windows365Client": {
-            "GUI": {
-                "EnableBootRetryReconnectUI": true
-            }
-        },
         "Windows_Download_IWP": true,
         "WorkspaceEnableOAIValidation": false,
         "enableAgenticPartnerQuery": true,

@@ -1047,6 +1047,7 @@
             "EnableAndroidPfxImportV2FlightingV2": true,
             "EnableAndroidScepV2FlightingV2": true,
             "EnableAppleVpnDeviceRouting": true,
+            "EnableCertV2ScepMigrationFlightingV2": true,
             "EnableConnectorHealthRead": true,
             "EnableConnectorHealthWrite": true,
             "EnableDeleteProfileInstanceEarlyReturn": true,
