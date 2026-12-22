@@ -1396,6 +1396,7 @@
             "EnableEarlyResponsesForInvokeBot": true,
             "EnableEarlySyntheticStepBeforeCallMetadata": true,
             "EnableEarlyThinkingStepFromBot": true,
+            "EnableExecutionAttributions": true,
             "EnableFetchCallConversationData": true,
             "EnableGcBotTeamsSDKForProactiveFlow": true,
             "EnableGcBotTeamsSDKForReactiveFlow": true,
