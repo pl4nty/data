@@ -27,11 +27,6 @@ local l_0_2, l_0_3 = string.gsub(l_0_0, "%[1,\n", "")
 if l_0_3 < 7000 then
   return mp.CLEAN
 end
-local l_0_4, l_0_5 = string.gsub(l_0_0, "%[", "")
-local l_0_6, l_0_7 = string.gsub(l_0_0, "%]", "")
-if l_0_5 <= l_0_7 then
-  return mp.CLEAN
-end
 nri.AddTelemetry(mp.bitor(nri.Telemetry_HOSTNAME, nri.Telemetry_PATH), {
   json_depth_fragments = tostring(l_0_3)
 })

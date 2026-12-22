@@ -1,5 +1,5 @@
 -- Threat: !InfrastructureShared
--- Name: 2c7880b6a0e8
+-- Name: 31789e2d0ccc
 -- Type: 21
 
 if peattributes.ismsil == true and peattributes.isexe == true then

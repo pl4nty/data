@@ -1,8 +1,8 @@
 -- Threat: !InfrastructureShared
--- Name: 11878eab4b3dd
+-- Name: 977841020e1a
 -- Type: 21
 
-if peattributes.isexe == true and pehdr.Machine == 34404 then
+if peattributes.isdll == true or peattributes.isexe == true then
   local l_0_0 = mp.GetCertificateInfo()
   for l_0_1, l_0_2 in pairs(l_0_0) do
     if l_0_2.Signers ~= nil then
