@@ -4,9 +4,9 @@
 -- MpAttributes: RPF:TopLevelFile & pea_isdll & pea_amd64_image & pea_hasexports & pea_no_security & MpTrustChecked & MpTrustCheck_NotDigitallySigned & !MpTrustCheck_CatalogSigned & !MpTrustCheck_TrustedViaCodeIntegrity & HSTR:SuspSection.A
 
 local l_0_0 = versioning.GetOrgID()
-local l_0_1 = 1000
+local l_0_1 = 10000
 if type(l_0_0) == "string" and l_0_0:lower() == "73284de8-51d8-4472-a3a4-7d73a30b7aef" then
-  l_0_1 = 10000
+  l_0_1 = 25000
 end
 if versioning.IsSampled(l_0_1, false, false, false) ~= true then
   return mp.CLEAN

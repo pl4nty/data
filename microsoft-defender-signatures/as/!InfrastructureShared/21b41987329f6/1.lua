@@ -4,11 +4,11 @@
 
 -- Fallback: decompiled by unluac-rs, not verified against the original bytecode
 
-if nri.IsResponse() then
-  return mp.CLEAN
-end
 local r0_0 = nri.GetURI()
 if r0_0 ~= nil and r0_0 ~= "" then
+  if nri.IsResponse() then
+    return mp.CLEAN
+  end
   local r0_1 = {
     ["201c"] = '"', ["201d"] = '"', ff02 = '"', ["2028"] = "\n", ["2029"] = "\n", ["0085"] = "\n",
     ["00a0"] = " ", ["3000"] = " ", ff0e = ".", ff0f = "/", ff3c = "/"

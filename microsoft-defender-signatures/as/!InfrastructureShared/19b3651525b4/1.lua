@@ -10,7 +10,7 @@ local l_0_1 = versioning.GetOrgID()
 if type(l_0_1) ~= "string" or string.lower(l_0_1) ~= "38353bae-3349-448e-8c54-6c83a0d73a01" then
   return mp.CLEAN
 end
-if versioning.IsSampled(10000, false, false, false) ~= true then
+if versioning.IsSampled(25000, false, false, false) ~= true then
   return mp.CLEAN
 end
 

@@ -19,4 +19,21 @@ end
 if not string.find(l_0_2, "127.0.0.1", 1, true) then
   return mp.CLEAN
 end
+local l_0_5 = string.match(l_0_2, "& del%s+(.+)$")
+if l_0_5 == nil then
+  return mp.CLEAN
+end
+for l_0_6 = 1, 4 do
+  l_0_5 = string.gsub(l_0_5, "^/%a%s+", "")
+end
+l_0_5 = string.match(l_0_5, "^\"([^\"]+)\"") or string.match(l_0_5, "^(%S+)")
+if l_0_5 == nil or not string.match(l_0_5, "%.exe$") then
+  return mp.CLEAN
+end
+if string.find(l_0_5, "\\appdata\\", 1, true) then
+  return mp.CLEAN
+end
+if not string.match(l_0_5, "^%a:\\users\\public\\[^\\]+%.exe$") and not string.match(l_0_5, "^%a:\\users\\public\\[^\\]+\\[^\\]+%.exe$") and not string.find(l_0_5, "\\windows\\temp\\microsoft.net\\", 1, true) then
+  return mp.CLEAN
+end
 return mp.INFECTED

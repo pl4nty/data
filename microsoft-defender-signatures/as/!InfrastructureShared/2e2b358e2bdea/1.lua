@@ -43,22 +43,32 @@ end
 local l_0_8 = l_0_2.ppid
 local l_0_9
 local l_0_10 = 1
+local l_0_11 = false
 while l_0_10 <= 4 and l_0_8 ~= nil and l_0_9 == nil do
-  local l_0_11, l_0_12 = pcall(mp.GetParentProcInfo, l_0_8)
-  if not l_0_11 or type(l_0_12) ~= "table" or type(l_0_12.image_path) ~= "string" then
+  local l_0_12, l_0_13 = pcall(mp.GetParentProcInfo, l_0_8)
+  if not l_0_12 or type(l_0_13) ~= "table" or type(l_0_13.image_path) ~= "string" then
     l_0_8 = nil
   else
-    local l_0_13 = string.match(string.lower(l_0_12.image_path), "([^\\]+)$") or ""
-    if l_0_1[l_0_13] or string.match(l_0_13, "^tomcat%d*%.exe$") then
-      l_0_9 = l_0_13
+    local l_0_14 = string.match(string.lower(l_0_13.image_path), "([^\\]+)$") or ""
+    if l_0_14 == "node.exe" or l_0_14 == "iisnode.exe" or l_0_14 == "dotnet.exe" then
+      l_0_11 = true
+    end
+    if l_0_1[l_0_14] or string.match(l_0_14, "^tomcat%d*%.exe$") then
+      l_0_9 = l_0_14
     else
-      l_0_8 = l_0_12.ppid
+      l_0_8 = l_0_13.ppid
     end
   end
   l_0_10 = l_0_10 + 1
 end
 if l_0_9 == nil then
   return mp.CLEAN
+end
+if l_0_11 and l_0_7 == "azure-msi-token" and string.match(l_0_5, "%$[%w_]+%s*=%s*invoke%-restmethod") then
+  local l_0_15 = string.find(l_0_5, ">", 1, true) or string.find(l_0_5, "write-output", 1, true) or string.find(l_0_5, "write-host", 1, true) or string.find(l_0_5, "echo ", 1, true) or string.find(l_0_5, "out-file", 1, true) or string.find(l_0_5, "set-content", 1, true) or string.find(l_0_5, "add-content", 1, true) or string.find(l_0_5, "-outfile", 1, true) or string.find(l_0_5, "-method post", 1, true) or string.find(l_0_5, "invoke-webrequest", 1, true) or string.find(l_0_5, "uploadstring", 1, true)
+  if not l_0_15 then
+    return mp.CLEAN
+  end
 end
 bm.add_related_string("ServerRoot", l_0_9, bm.RelatedStringBMReport)
 bm.add_related_string("SafeKillTarget", l_0_4, bm.RelatedStringBMReport)

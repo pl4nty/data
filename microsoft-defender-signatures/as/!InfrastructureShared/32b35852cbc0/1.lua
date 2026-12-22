@@ -18,7 +18,10 @@ local l_0_2 = {
   "ServerAncestor",
   "SeedEvidence",
   "SeedScore",
-  "Mode"
+  "Mode",
+  "IISPathContext",
+  "ContextScoreBonus",
+  "CombinedScore"
 }
 for l_0_3, l_0_4 in ipairs({
   "WouldBlockFile",
@@ -27,7 +30,10 @@ for l_0_3, l_0_4 in ipairs({
   "SeedEvidence",
   "SeedScore",
   "Mode",
-  "FilePath"
+  "FilePath",
+  "IISPathContext",
+  "ContextScoreBonus",
+  "CombinedScore"
 }) do
   if type(l_0_1[l_0_4]) ~= "string" or l_0_1[l_0_4] == "" then
     bm.add_related_string("WebWriteEvidenceError", "Invalid telemetry field: " .. l_0_4, bm.RelatedStringBMReport)

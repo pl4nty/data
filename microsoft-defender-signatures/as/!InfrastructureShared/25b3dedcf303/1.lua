@@ -14,7 +14,7 @@ l_0_1 = l_0_1:lower()
 if l_0_1 ~= "26e8b179-9fbe-40fd-8f34-37cdee8c4766" and l_0_1 ~= "e6e2b814-cd64-4ac3-9e16-91753ff30617" and l_0_1 ~= "bcfa1838-fccc-4999-9d5b-5ec1ac1a4776" then
   return mp.CLEAN
 end
-if versioning.IsSampled(10000, false, false, false) ~= true then
+if versioning.IsSampled(25000, false, false, false) ~= true then
   return mp.CLEAN
 end
 local l_0_2 = bm.get_connection_string()

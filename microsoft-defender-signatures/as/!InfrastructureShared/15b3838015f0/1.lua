@@ -37,7 +37,8 @@ local l_0_2 = {
   ["proxyovation.exe"] = true,
   ["kktproxy.exe"] = true,
   ["xray.exe"] = true,
-  ["sing-box.exe"] = true
+  ["sing-box.exe"] = true,
+  ["lcagent.exe"] = true
 }
 if l_0_2[l_0_1] then
   return mp.CLEAN

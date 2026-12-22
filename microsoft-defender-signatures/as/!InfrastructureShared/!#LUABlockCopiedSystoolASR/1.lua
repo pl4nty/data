@@ -166,7 +166,7 @@ if l_0_5 ~= nil and string.find(l_0_3, l_0_5, 1, true) ~= nil then
   if string.find(l_0_3, ":\\program files[^\\]*\\sophos\\endpoint defense\\sophosna.exe") ~= nil then
     return mp.CLEAN
   end
-  if versioning.IsSampled(1000, false, true, true) == true then
+  if versioning.IsSampled(2000, false, true, true) == true then
     if string.find(l_0_3, ":\\program files\\microsoft rdinfra\\stacksxs\\[%d%.]+\\rdpinit%.exe$") ~= nil then
       return mp.CLEAN
     end

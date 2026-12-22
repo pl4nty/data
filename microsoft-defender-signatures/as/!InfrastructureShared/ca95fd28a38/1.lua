@@ -6,9 +6,6 @@ local l_0_0 = nri.GetRawRequestBlob()
 if l_0_0 == nil then
   return mp.CLEAN
 end
-if string.len(l_0_0) < 28000 then
-  return mp.CLEAN
-end
 local l_0_1 = nri.GetHttpRequestHeader("Content-Type")
 if l_0_1 == nil then
   return mp.CLEAN

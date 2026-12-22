@@ -23,6 +23,9 @@ local l_0_5 = string.match(l_0_4, "^_?i(%d%d%d+)") or string.match(l_0_4, "^%a+_
 if l_0_5 == nil then
   return mp.CLEAN
 end
+if string.match(l_0_4, "^i[3-6]86") or string.match(l_0_3, "^mmasetup") or string.match(l_0_3, "^vc_redist") or string.find(l_0_2, "\\lenovo\\", 1, true) or string.find(l_0_2, "\\systemupdate\\", 1, true) then
+  return mp.CLEAN
+end
 local l_0_6 = false
 for l_0_7 in string.gmatch(l_0_3, "%d+") do
   if l_0_7 == l_0_5 then

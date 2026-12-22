@@ -75,6 +75,9 @@ for l_0_16 = 1, 4 do
     break
   end
   local l_0_18 = string.lower(l_0_17.image_path)
+  if string.find(l_0_18, "/.local/share/pi-node", 1, true) or string.find(l_0_18, "claude", 1, true) or string.find(l_0_18, "cursor", 1, true) or string.find(l_0_18, "/codex", 1, true) then
+    return mp.CLEAN
+  end
   for l_0_19, l_0_20 in ipairs(l_0_13) do
     if string.find(l_0_18, l_0_20, 1, true) then
       l_0_15 = l_0_18

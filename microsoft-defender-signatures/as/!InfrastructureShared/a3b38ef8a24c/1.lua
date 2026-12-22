@@ -28,6 +28,9 @@ if l_0_2 == "security" then
   end
 end
 local l_0_5 = {
+  bun = true,
+  uv = true,
+  deno = true,
   python = true,
   python3 = true,
   node = true,
@@ -45,6 +48,9 @@ if not l_0_7 and (string.match(l_0_1, "^/applications/[^/]+%.app/") or string.ma
   return mp.CLEAN
 end
 if l_0_2 == "xpcproxy" or l_0_2 == "launchd" then
+  return mp.CLEAN
+end
+if this_sigattrlog[2] and this_sigattrlog[2].matched and l_0_7 and (string.find(l_0_1, "/users/", 1, true) or string.find(l_0_1, "/opt/homebrew/", 1, true)) then
   return mp.CLEAN
 end
 local l_0_8 = ""

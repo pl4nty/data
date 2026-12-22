@@ -71,32 +71,39 @@ if type(r0_0) == "table" and type(r0_0.command_line) == "string" then
                 or string.find(r0_11, "\\music\\", 1, true)
                 or string.match(r0_11, "\\windows\\temp\\[^\\]+\\")
               if r0_17 then
-                local r0_18, r0_19, r0_20 = r0_0.ppid, nil, 1
-                while r0_20 <= 4 and r0_18 ~= nil and r0_19 == nil do
-                  local r0_21, r0_22 = pcall(mp.GetParentProcInfo, r0_18)
-                  if r0_21 and type(r0_22) == "table" and type(r0_22.image_path) == "string" then
-                    local r0_23 = string.lower(r0_22.image_path)
-                    if string.sub(r0_23, -17) == "\\inetsrv\\w3wp.exe" then
-                      r0_19 = "iis"
-                    elseif r0_20 == 1
-                      and (string.find(r0_23, "\\users\\public\\", 1, true)
-                        or string.find(r0_23, "\\music\\", 1, true)) then
-                      r0_19 = "dropfolder"
-                    else
-                      r0_18 = r0_22.ppid
-                    end
-                  else
-                    r0_18 = nil
-                  end
-                  r0_20 = r0_20 + 1
-                end
-                if r0_19 == nil then
+                local r0_18 = string.match(r0_2, '/tn%s+"([^"]+)"')
+                  or string.match(r0_2, "/tn%s+(%S+)")
+                if r0_18 == "tvinstallrestore"
+                  and string.find(r0_11, "\\temp\\teamviewer\\rollbacktemp\\teamviewer_.exe", 1,
+                    true) then
                   return mp.CLEAN
                 end
-                local r0_24 = string.match
-                r0_24 = r0_24(r0_11, "([^\\]+%.exe)") or "?"
-                bm.add_related_string("IISNemesTaskCreator", r0_19, bm.RelatedStringBMReport)
-                bm.add_related_string("IISNemesTaskTargetLeaf", r0_24, bm.RelatedStringBMReport)
+                local r0_19, r0_20, r0_21 = r0_0.ppid, nil, 1
+                while r0_21 <= 4 and r0_19 ~= nil and r0_20 == nil do
+                  local r0_22, r0_23 = pcall(mp.GetParentProcInfo, r0_19)
+                  if r0_22 and type(r0_23) == "table" and type(r0_23.image_path) == "string" then
+                    local r0_24 = string.lower(r0_23.image_path)
+                    if string.sub(r0_24, -17) == "\\inetsrv\\w3wp.exe" then
+                      r0_20 = "iis"
+                    elseif r0_21 == 1
+                      and (string.find(r0_24, "\\users\\public\\", 1, true)
+                        or string.find(r0_24, "\\music\\", 1, true)) then
+                      r0_20 = "dropfolder"
+                    else
+                      r0_19 = r0_23.ppid
+                    end
+                  else
+                    r0_19 = nil
+                  end
+                  r0_21 = r0_21 + 1
+                end
+                if r0_20 == nil then
+                  return mp.CLEAN
+                end
+                local r0_25 = string.match
+                r0_25 = r0_25(r0_11, "([^\\]+%.exe)") or "?"
+                bm.add_related_string("IISNemesTaskCreator", r0_20, bm.RelatedStringBMReport)
+                bm.add_related_string("IISNemesTaskTargetLeaf", r0_25, bm.RelatedStringBMReport)
                 TrackPidAndTechniqueBM("BM", "T1053.005", "IISNemesTaskPersist")
                 return mp.INFECTED
               end

@@ -91,13 +91,37 @@ end
 if l_0_1 == "happd.exe" or string.find(l_0_0, "\\warthunder\\", 1, true) or string.find(l_0_0, "\\war thunder\\", 1, true) then
   return mp.CLEAN
 end
-local l_0_3 = bm.get_connection_string()
-local l_0_4
-if l_0_3 ~= nil then
-  l_0_4 = string.match(l_0_3, "DestIp=([%d%.]+);")
+for l_0_3, l_0_4 in ipairs({
+  "crowdcrawler",
+  "bccrawler",
+  "nscore",
+  "dahuayunlian",
+  "qbittorrent",
+  "utorrent",
+  "transmission",
+  "\\kingsoft\\wps",
+  "wpsupdate",
+  "\\anthropicclaude\\",
+  "\\claude\\",
+  "nordsec",
+  "nordvpn",
+  "\\yandex\\",
+  "silverbullet"
+}) do
+  if string.find(l_0_0, l_0_4, 1, true) then
+    return mp.CLEAN
+  end
 end
-if l_0_4 ~= nil then
-  bm.add_related_string("ArtexInfraRemoteIp", l_0_4, bm.RelatedStringBMReport)
+if l_0_1 == "claude.exe" or l_0_1 == "browser.exe" or l_0_1 == "wps.exe" then
+  return mp.CLEAN
+end
+local l_0_5 = bm.get_connection_string()
+local l_0_6
+if l_0_5 ~= nil then
+  l_0_6 = string.match(l_0_5, "DestIp=([%d%.]+);")
+end
+if l_0_6 ~= nil then
+  bm.add_related_string("ArtexInfraRemoteIp", l_0_6, bm.RelatedStringBMReport)
 end
 bm.add_related_string("ArtexInfraTier", "T1-outbound", bm.RelatedStringBMReport)
 return mp.INFECTED

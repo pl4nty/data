@@ -18,6 +18,9 @@ local l_0_2 = string.lower(bm.get_imagepath() or "")
 if string.sub(l_0_2, -17) == "\\inetsrv\\w3wp.exe" then
   return mp.CLEAN
 end
+if string.match(l_0_2, "\\dotnet%.exe$") or string.find(l_0_2, "\\spm_log-backend\\", 1, true) then
+  return mp.CLEAN
+end
 local l_0_3 = false
 local l_0_4 = bm.get_current_process_startup_info()
 local l_0_5 = type(l_0_4) == "table" and l_0_4.ppid or nil

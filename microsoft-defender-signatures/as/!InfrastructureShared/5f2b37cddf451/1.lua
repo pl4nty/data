@@ -44,6 +44,7 @@ if r0_0 ~= nil and r0_0 ~= "" then
           if r0_10 ~= nil then
             bm.add_related_string("ArtexForkCmdIp", r0_10, bm.RelatedStringBMReport)
           end
+          bm.add_threat_file(r0_0)
           bm.add_related_file(r0_0)
           bm.add_related_string("ArtexForkTaskImage", r0_2, bm.RelatedStringBMReport)
           TrackPidAndTechniqueBM("BM", "T1059", "ArtexForkTaskExeLaunch")

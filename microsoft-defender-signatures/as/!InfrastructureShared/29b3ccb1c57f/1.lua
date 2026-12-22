@@ -12,6 +12,9 @@ if l_0_2 == nil then
   return mp.CLEAN
 end
 local l_0_3 = string.match(l_0_2, "([^\\]+)$") or l_0_2
+if string.match(l_0_3, "^artex%-llm") or string.match(l_0_3, "^artex worker autoscale") or string.match(l_0_3, "^artex%-ensure%-pagefile") then
+  return mp.CLEAN
+end
 if string.match(l_0_3, "^artex") or string.match(l_0_3, "^artx") or string.match(l_0_3, "^arx%d") or string.match(l_0_3, "^pm_i%d") then
   if l_0_2 == "artex server" or l_0_2 == "artextunnel" then
     local l_0_4 = bm.get_imagepath()

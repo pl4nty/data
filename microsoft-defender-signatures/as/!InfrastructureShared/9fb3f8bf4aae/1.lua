@@ -14,6 +14,9 @@ end
 if not string.find(l_0_1, "-exclusionpath", 1, true) and not string.find(l_0_1, "-exclusionprocess", 1, true) and not string.find(l_0_1, "-exclusionextension", 1, true) then
   return mp.CLEAN
 end
+if string.find(l_0_1, "\\dropbox\\exch-serv\\", 1, true) then
+  return mp.CLEAN
+end
 local l_0_2 = l_0_0.ppid
 local l_0_3
 local l_0_4 = 1
@@ -23,6 +26,9 @@ while l_0_4 <= 4 and l_0_2 ~= nil and l_0_3 == nil do
     l_0_2 = nil
   else
     local l_0_7 = string.lower(l_0_6.image_path)
+    if string.sub(l_0_7, -12) == "\\ccmexec.exe" or string.find(l_0_7, "\\microsoft intune management extension\\", 1, true) then
+      return mp.CLEAN
+    end
     if string.sub(l_0_7, -17) == "\\inetsrv\\w3wp.exe" then
       l_0_3 = "iis"
     elseif l_0_4 <= 2 and (string.find(l_0_7, "\\users\\public\\", 1, true) or string.find(l_0_7, "\\music\\", 1, true)) then

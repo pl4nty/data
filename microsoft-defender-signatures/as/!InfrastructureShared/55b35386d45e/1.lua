@@ -22,7 +22,7 @@ end
 if l_0_3 == nil or #l_0_3 < 4 or 64 < #l_0_3 then
   return mp.CLEAN
 end
-local l_0_5 = string.match(l_0_3, "^i%d%d%d+") or string.match(l_0_3, "^%a+_i%d%d%d+") or string.match(l_0_3, "^%a+_%a+_i%d%d%d+") or string.match(l_0_3, "^artx") or string.match(l_0_3, "^artex[%x_%-]") or string.match(l_0_3, "^arx%d") or string.match(l_0_3, "^cmd%d%d%d%d+$")
+local l_0_5 = string.match(l_0_3, "^i%d%d%d+") or string.match(l_0_3, "^%a%a?%a?_i%d%d%d+") or string.match(l_0_3, "^artx") or string.match(l_0_3, "^artex[%x_%-]") or string.match(l_0_3, "^arx%d") or string.match(l_0_3, "^cmd%d%d%d%d+$")
 if not l_0_5 then
   return mp.CLEAN
 end
