@@ -52,7 +52,7 @@
         "clientMinimumVersion": "6.2623.0",
         "collectorUrl": "https://us-mobile.events.data.microsoft.com/OneCollector/1.0/",
         "echoRequestsInterval": 15,
-        "isEUTenant": false,
+        "isEUTenant": true,
         "myAvatarsUrl": "https://substrate.office.com/imageb2/v1.0/me/avatars",
         "sessionsUrl": "https://sessions.mesh.cloud.microsoft",
         "signalRCustomization": 1,
@@ -874,7 +874,8 @@
         }
     },
     "MicrosoftTeamsVerticalsFLW": {
-        "TelemetryRegion": "US"
+        "TelemetryRegion": "US",
+        "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
     },
     "MicrosoftTeamsWebServer": {
         "RingSettings": {
@@ -1313,7 +1314,8 @@
         "enablePurchaseV2": true
     },
     "TeamsClientMwtPackages": {
-        "TelemetryRegion": "US"
+        "TelemetryRegion": "US",
+        "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
     },
     "TeamsCopilotAggregator": {
         "ConversationDataOptions": {
@@ -1609,6 +1611,12 @@
             "EnableDisplayNameCorrection": [
                 {
                     "Flight": "ChannelAgent.EnableDisplayNameCorrection",
+                    "IsEnabled": true
+                }
+            ],
+            "EnableDocGenOutputLanguageContract": [
+                {
+                    "Flight": "Microsoft.Teams.Augloop.GroupCopilot.EnableDocGenOutputLanguageContract",
                     "IsEnabled": true
                 }
             ],
