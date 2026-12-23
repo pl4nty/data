@@ -2846,6 +2846,113 @@ end
 
 EraseRollingQueue = L23_1
 
+function L23_1(A0_2, A1_2, A2_2, A3_2)
+  local L4_2, L5_2, L6_2, L7_2, L8_2, L9_2, L10_2, L11_2, L12_2, L13_2, L14_2, L15_2, L16_2, L17_2, L18_2, L19_2, L20_2, L21_2
+  L4_2 = type
+  L5_2 = A0_2
+  L4_2 = L4_2(L5_2)
+  if L4_2 == "string" then
+    L4_2 = type
+    L5_2 = A1_2
+    L4_2 = L4_2(L5_2)
+    if L4_2 == "table" then
+      goto lbl_13
+    end
+  end
+  L4_2 = nil
+  do return L4_2 end
+  ::lbl_13::
+  L4_2 = #A1_2
+  if L4_2 == 0 then
+    L5_2 = false
+    return L5_2
+  end
+  L5_2 = ipairs
+  L6_2 = A1_2
+  L5_2, L6_2, L7_2 = L5_2(L6_2)
+  for L8_2, L9_2 in L5_2, L6_2, L7_2 do
+    L10_2 = type
+    L11_2 = L9_2
+    L10_2 = L10_2(L11_2)
+    if L10_2 ~= "string" or L9_2 == "" then
+      L10_2 = nil
+      return L10_2
+    end
+  end
+  A2_2 = A2_2 ~= false
+  if A2_2 then
+    A3_2 = L4_2
+  else
+    if not A3_2 then
+      A3_2 = 1
+    end
+    L5_2 = type
+    L6_2 = A3_2
+    L5_2 = L5_2(L6_2)
+    if L5_2 == "number" and not (A3_2 < 1) then
+      L5_2 = A3_2 % 1
+      if not (L5_2 ~= 0 or L4_2 < A3_2) then
+        goto lbl_58
+      end
+    end
+    L5_2 = nil
+    return L5_2
+  end
+  ::lbl_58::
+  L5_2 = pcall
+  L6_2 = GetRollingQueueKeys
+  L7_2 = A0_2
+  L5_2, L6_2 = L5_2(L6_2, L7_2)
+  if L5_2 then
+    L7_2 = type
+    L8_2 = L6_2
+    L7_2 = L7_2(L8_2)
+    if L7_2 == "table" then
+      goto lbl_71
+    end
+  end
+  L7_2 = nil
+  do return L7_2 end
+  ::lbl_71::
+  L7_2 = ipairs
+  L8_2 = L6_2
+  L7_2, L8_2, L9_2 = L7_2(L8_2)
+  for L10_2, L11_2 in L7_2, L8_2, L9_2 do
+    L12_2 = type
+    L13_2 = L11_2
+    L12_2 = L12_2(L13_2)
+    if L12_2 == "string" then
+      L12_2 = 0
+      L13_2 = ipairs
+      L14_2 = A1_2
+      L13_2, L14_2, L15_2 = L13_2(L14_2)
+      for L16_2, L17_2 in L13_2, L14_2, L15_2 do
+        L18_2 = pcall
+        L19_2 = string
+        L19_2 = L19_2.find
+        L20_2 = L11_2
+        L21_2 = L17_2
+        L18_2, L19_2 = L18_2(L19_2, L20_2, L21_2)
+        if not L18_2 then
+          L20_2 = nil
+          return L20_2
+        end
+        if L19_2 ~= nil then
+          L12_2 = L12_2 + 1
+        end
+      end
+      if A3_2 <= L12_2 then
+        L13_2 = true
+        return L13_2
+      end
+    end
+  end
+  L7_2 = false
+  return L7_2
+end
+
+SearchInRollingQueueKeys = L23_1
+
 function L23_1(A0_2)
   local L1_2, L2_2, L3_2
   if A0_2 ~= nil then
@@ -8580,3 +8687,41 @@ function L40_1()
 end
 
 Infrastructure_IISAmsiRequestTargets = L40_1
+
+function L40_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2
+  L1_2 = type
+  L2_2 = A0_2
+  L1_2 = L1_2(L2_2)
+  if L1_2 ~= "string" then
+    L1_2 = nil
+    return L1_2
+  end
+  L1_2 = string
+  L1_2 = L1_2.gsub
+  L2_2 = A0_2
+  L3_2 = "%%[%w_]+%%"
+  
+  function L4_2(A0_3)
+    local L1_3, L2_3, L3_3, L4_3
+    L1_3 = pcall
+    L2_3 = mp
+    L2_3 = L2_3.ContextualExpandEnvironmentVariables
+    L3_3 = A0_3
+    L1_3, L2_3 = L1_3(L2_3, L3_3)
+    if L1_3 then
+      L3_3 = type
+      L4_3 = L2_3
+      L3_3 = L3_3(L4_3)
+      if L3_3 == "string" then
+        return L2_3
+      end
+    end
+    return A0_3
+  end
+  
+  L1_2 = L1_2(L2_2, L3_2, L4_2)
+  return L1_2
+end
+
+ExpandALLEnvironmentVariables = L40_1
