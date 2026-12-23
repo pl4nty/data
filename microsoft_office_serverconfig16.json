@@ -1,6 +1,6 @@
 <?xml version="1.0" ?><o:OfficeConfig xmlns:o="urn:schemas-microsoft-com:office:office">
   <o:services>
-    <!--Build: 16.0.20801.40127-->
+    <!--Build: 16.0.20809.40125-->
     <o:default>
       <o:ticket o:headerName="Authorization" o:headerValue="{}"/>
     </o:default>
@@ -509,6 +509,12 @@
     </o:service>
     <o:service o:name="NewOutlookCdnUrl">
       <o:url>https://res.public.onecdn.static.microsoft</o:url>
+    </o:service>
+    <o:service o:name="NewOutlookCommonAuthorityUrl">
+      <o:url>https://login.microsoftonline.com/common</o:url>
+    </o:service>
+    <o:service o:name="NewOutlookOrgAuthorityUrl">
+      <o:url>https://login.microsoftonline.com/common/oauth2/authorize</o:url>
     </o:service>
     <o:service o:name="OutlookWeatherMSN">
       <o:url>http://weather.service.msn.com/data.aspx</o:url>
@@ -1413,16 +1419,19 @@
       <o:url>https://onedrive.live.com/about/download/?windows10SyncClientInstalled=false</o:url>
     </o:service>
     <o:service o:name="PdfConvertWord">
-      <o:url>https://wordcs.officeapps.live.com/document/export/pdf</o:url>
+      <o:url>https://wordcs.svc.usercontent.microsoft/document/export/pdf</o:url>
     </o:service>
     <o:service o:name="DocxConvertWord">
-      <o:url>https://wordcs.officeapps.live.com/document/convert</o:url>
+      <o:url>https://wordcs.svc.usercontent.microsoft/document/convert</o:url>
     </o:service>
     <o:service o:name="PdfConvertExcel">
       <o:url>https://excelcs.officeapps.live.com/document/export/pdf</o:url>
     </o:service>
     <o:service o:name="PdfConvertPPT">
       <o:url>https://pptcs.officeapps.live.com/document/export/pdf</o:url>
+    </o:service>
+    <o:service o:name="PptConvertPPT">
+      <o:url>https://pptcs.svc.usercontent.microsoft/document/convert</o:url>
     </o:service>
     <o:service o:name="CreateModuleBaseCdnUrl">
       <o:url>https://res.public.onecdn.static.microsoft/designer/designerapp/create-module</o:url>
@@ -1601,9 +1610,6 @@
     </o:service>
     <o:service o:name="C2RDeltaAdvisoryUrl">
       <o:url>https://clients.config.office.net/c2r/v1.0/DeltaAdvisory</o:url>
-    </o:service>
-    <o:service o:name="AppServicesCatalog">
-      <o:url>https://titles.prod.mos.microsoft.com/catalog</o:url>
     </o:service>
     <o:service o:name="OneDriveConvergedMPCEndpoint" o:authentication="1">
       <o:url>https://my.microsoftpersonalcontent.com</o:url>
