@@ -28,13 +28,16 @@ if l_0_2 == nil or l_0_2 == "" then
 end
 local l_0_3 = false
 for l_0_4, l_0_5 in ipairs(l_0_2) do
-  if l_0_5.Path ~= nil and l_0_5.Path ~= "" and string.find(l_0_0, string.lower(l_0_5.Path), 1, true) then
-    l_0_3 = true
-    break
+  if l_0_5.Path ~= nil and l_0_5.Path ~= "" then
+    l_0_5.Path = MpCommon.ExpandEnvironmentVariables(l_0_5.Path)
+    if string.find(l_0_0, string.lower(l_0_5.Path), 1, true) then
+      l_0_3 = true
+      break
+    end
   end
 end
 if l_0_3 then
-  local l_0_6 = "ContainWebshellPath"
+  local l_0_6 = "Blocked_ContainWebshellPath"
   local l_0_7 = 3600
   AppendToRollingQueue(l_0_6, l_0_0, "1", l_0_7)
 end
