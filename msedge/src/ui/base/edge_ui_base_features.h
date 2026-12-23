@@ -305,7 +305,8 @@ BASE_DECLARE_FEATURE(kVisualRejuvVerticalTabs);
 // If activated, infobar will not split SidePane and toolbar. It will stay above
 // content. Also removes the separator line between sidebar and toolbar.
 COMPONENT_EXPORT(UI_BASE_FEATURES) BASE_DECLARE_FEATURE(kVisualRejuvSidePane);
-COMPONENT_EXPORT(UI_BASE_FEATURES) BASE_DECLARE_FEATURE(kVisualRejuvMica);
+COMPONENT_EXPORT(UI_BASE_FEATURES)
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kVisualRejuvMica);
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 extern bool IsVisualRejuvMicaEnabled();
 COMPONENT_EXPORT(UI_BASE_FEATURES)
@@ -424,13 +425,13 @@ extern void SetTouchModeEnabled(bool is_touch_ui);
 // Look and feel feature holdout feature group.
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FIRST_RUN_FEATURE(kFeatureGroupLookAndFeelHoldout);
+// If enabled, themes install more add ons link is rendered as dedicated row.
 COMPONENT_EXPORT(UI_BASE_FEATURES)
-extern bool IsEnabledFeatureGroupLookAndFeelHoldout(
-    const base::Feature& feature,
-    bool trigger_usage_on_check = false);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kSettingsThemesInstallAddOnsInRow);
+// Shows/hides the entry point of browserCustomizationHub in Ruby NTP.
 COMPONENT_EXPORT(UI_BASE_FEATURES)
-extern void TriggerUsageFeatureGroupLookAndFeelHoldout(
-    const base::Feature& feature);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(
+    kShowBrowserCustomizationHubEntryPointForRubyNtp);
 
 // Revisitation feature holdout feature group.
 BASE_DECLARE_FIRST_RUN_FEATURE(kFeatureGroupRevisitationHoldout);
@@ -497,7 +498,7 @@ BASE_DECLARE_FEATURE(kContainerizeVerticalTabContainer);
 
 // If enabled, the Phoenix Design for DevTools Container will be Shown.
 COMPONENT_EXPORT(UI_BASE_FEATURES)
-BASE_DECLARE_FEATURE(kContainerizeDevToolsContainer);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kContainerizeDevToolsContainer);
 
 // If enabled, containerization changes for Favbar
 // will be applied
@@ -515,7 +516,7 @@ enum class PhoenixFrameConnTabsColor : int {
 };
 
 COMPONENT_EXPORT(UI_BASE_FEATURES)
-BASE_DECLARE_FEATURE(kPhoenixEdgeFrameConnTabsColor);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kPhoenixEdgeFrameConnTabsColor);
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 extern PhoenixFrameConnTabsColor GetPhoenixFrameConnTabsColor();
 
@@ -561,7 +562,7 @@ COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FEATURE_TRIGGER(kColorThemeUserOnFirstCheckTrigger);
 
 COMPONENT_EXPORT(UI_BASE_FEATURES)
-BASE_DECLARE_FEATURE(kVisualRejuvConnectedTabs);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kVisualRejuvConnectedTabs);
 
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FEATURE(kVisualRejuvMicaForConnectedTabs);
