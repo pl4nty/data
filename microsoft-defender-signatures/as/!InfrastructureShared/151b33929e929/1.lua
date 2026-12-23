@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 151b33929e929
 -- Type: 21
--- Includes: LuaFuncHelper, BMLuaLib, AppomalyHelpers
+-- Includes: LuaFuncHelper, BMLuaLib, AppomalyHelpers, WebContainment
 
 local l_0_0 = bm.get_imagepath():lower()
 if not l_0_0 then
@@ -83,9 +83,11 @@ if versioning.IsSampled(100000, true, true, true) then
       local l_0_25 = {}
       l_0_25.ShellCodeName = l_0_7
       l_0_25.Key = l_0_18
+      l_0_25.WebFileEvents = Infrastructure_GetWebDropEvidence(l_0_23.ppid, {l_0_8})
       IncreaseProcessAnomalyScore(l_0_23.ppid, 5, l_0_24, "PFApp_Parent", l_0_25)
     end
     ReportAppomalyAIContext(5)
+    Infrastructure_ReportWebContainmentDirectoryContext({l_0_8}, 5)
     return mp.INFECTED
   end
 else
@@ -125,9 +127,11 @@ else
         local l_0_37 = {}
         l_0_37.ShellCodeName = l_0_7
         l_0_37.Key = l_0_32
+        l_0_37.WebFileEvents = Infrastructure_GetWebDropEvidence(l_0_35.ppid, {l_0_8})
         IncreaseProcessAnomalyScore(l_0_35.ppid, 5, l_0_36, "PFApp_Parent", l_0_37)
       end
       ReportAppomalyAIContext(5)
+      Infrastructure_ReportWebContainmentDirectoryContext({l_0_8}, 5)
       return mp.INFECTED
     else
       MpCommon.AnomalyEventUpdate(l_0_26, l_0_32, 1, 1)

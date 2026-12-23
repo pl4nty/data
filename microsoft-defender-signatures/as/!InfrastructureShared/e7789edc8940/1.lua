@@ -1,5 +1,5 @@
 -- Threat: !InfrastructureShared
--- Name: b57841a3474c
+-- Name: e7789edc8940
 -- Type: 21
 
 if mp.getfilesize() > 20480 then

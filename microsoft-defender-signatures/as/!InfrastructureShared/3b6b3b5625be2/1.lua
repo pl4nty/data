@@ -73,7 +73,7 @@ if type(l_0_16) ~= "string" or l_0_16 == "" then
 end
 local l_0_18 = false
 for l_0_19, l_0_20 in ipairs(l_0_6) do
-  if l_0_20.Queue == "AIBlocked" then
+  if l_0_20.Queue == "ServerContainmentDetectionSeeds" then
     l_0_18 = true
     break
   end
@@ -89,7 +89,7 @@ if not l_0_18 then
     IISPathContext = l_0_14,
     ContextScoreBonus = tostring(l_0_13.Bonus),
     CombinedScore = tostring(l_0_7 + l_0_13.Bonus),
-    Mode = "TelemetryOnly;WindowDays=3;SameDirectory=true;Event=BM_CreateFile"
+    Mode = "TelemetryOnly;WindowDays=1;SameDirectory=true;Event=BM_CreateFile"
   })
   if type(l_0_21) ~= "string" or l_0_21 == "" then
     bm.add_related_string("WebWriteEvidenceError", l_0_22 or "Failed to serialize lowfi payload", bm.RelatedStringBMReport)
@@ -106,6 +106,6 @@ bm.add_related_string("SeedScore", tostring(l_0_7), bm.RelatedStringBMReport)
 bm.add_related_string("IISPathContext", l_0_14, bm.RelatedStringBMReport)
 bm.add_related_string("ContextScoreBonus", tostring(l_0_13.Bonus), bm.RelatedStringBMReport)
 bm.add_related_string("CombinedScore", tostring(l_0_7 + l_0_13.Bonus), bm.RelatedStringBMReport)
-bm.add_related_string("Mode", "TelemetryOnly;WindowDays=3;SameDirectory=true;Event=BM_CreateFile", bm.RelatedStringBMReport)
+bm.add_related_string("Mode", "TelemetryOnly;WindowDays=1;SameDirectory=true;Event=BM_CreateFile", bm.RelatedStringBMReport)
 bm.add_related_file(l_0_3)
 return mp.INFECTED

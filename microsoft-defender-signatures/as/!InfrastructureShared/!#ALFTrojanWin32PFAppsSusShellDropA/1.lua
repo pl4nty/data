@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: !#ALF:Trojan:Win32/PFAppsSusShellDrop.A
 -- Type: 13
--- Includes: ResearchData, LuaFuncHelper, AppomalyHelpers, BMLuaLib
+-- Includes: ResearchData, LuaFuncHelper, AppomalyHelpers, BMLuaLib, WebContainment
 -- MpAttributes: CommonShellExt2 | CommonBatExt | Lua:TopLevelUnsigned | AGGR:UnSignedExecInArchive | AGGR:CommonBatExtInArchive | AGGR:CommonShellExtInArchive
 -- ProcessAttributes: PFAppTracked | inherit:PFAppTracked | PFApp_Parent | inherit:PFApp_Parent
 
@@ -138,6 +138,11 @@ local l_0_51, l_0_52
 if 10 <= l_0_15 then
   l_0_51 = "SuspFileDrop[" .. l_0_2:match("pid:(%d+)") .. "][" .. l_0_27 .. "][" .. l_0_23 .. "]"
   l_0_52 = l_0_15
+  local l_0_53
+  l_0_14.WebFileEvents, l_0_53 = Infrastructure_CaptureLuaWebDropEvidence(l_0_11, l_0_2, l_0_6)
+  if l_0_53 then
+    set_research_data("WebCorrelationError", l_0_53, false)
+  end
   IncreaseProcessAnomalyScore(l_0_2, l_0_52, l_0_51, l_0_9, l_0_14)
 elseif 0 < l_0_50 and 5 < l_0_15 then
   l_0_51 = "FileDrop[" .. l_0_2:match("pid:(%d+)") .. "][" .. l_0_27 .. "][" .. l_0_23 .. "]"
@@ -145,11 +150,11 @@ elseif 0 < l_0_50 and 5 < l_0_15 then
   IncreaseProcessAnomalyScore(l_0_2, l_0_52, l_0_51, l_0_9, l_0_14)
 end
 if l_0_14.AnomalousDirectory then
-  local l_0_53 = l_0_28
-  local l_0_54 = l_0_27
-  local l_0_55 = 1
-  local l_0_56 = "FileDropInSuspDirectory"
-  if hasSeenBefore(l_0_53, l_0_54, l_0_55, l_0_56) then
+  local l_0_54 = l_0_28
+  local l_0_55 = l_0_27
+  local l_0_56 = 1
+  local l_0_57 = "FileDropInSuspDirectory"
+  if hasSeenBefore(l_0_54, l_0_55, l_0_56, l_0_57) then
     return mp.CLEAN
   end
   l_0_51 = "SuspDirectoryDrop[" .. l_0_2:match("pid:(%d+)") .. "][" .. l_0_27 .. "]"
@@ -161,12 +166,12 @@ if l_0_51 then
   l_0_14.FilePath = l_0_0
   l_0_14.Parents = add_parents_mp()
   l_0_14.AIActivity = GetAppomalyAIContext(l_0_15)
-  local l_0_57, l_0_58 = safeJsonSerialize(l_0_14, 150, nil, true)
-  if l_0_57 then
-    MpCommon.BmTriggerSig(l_0_2, "LUA:PFAppsSusShellDrop", l_0_57)
+  local l_0_58, l_0_59 = safeJsonSerialize(l_0_14, 150, nil, true)
+  if l_0_58 then
+    MpCommon.BmTriggerSig(l_0_2, "LUA:PFAppsSusShellDrop", l_0_58)
     return mp.INFECTED
   else
-    set_research_data("Error", l_0_58, false)
+    set_research_data("Error", l_0_59, false)
     return mp.INFECTED
   end
 end

@@ -239,5 +239,30 @@ local l_0_21 = safeJsonSerialize(l_0_20)
 if not l_0_21 or 30720 <= #l_0_21 then
   return mp.CLEAN
 end
+local l_0_22 = {}
+for l_0_23 in pairs(l_0_20) do
+  table.insert(l_0_22, l_0_23)
+end
+table.sort(l_0_22)
+local l_0_24 = {}
+for l_0_25, l_0_26 in ipairs(l_0_22) do
+  table.insert(l_0_24, l_0_26)
+  table.insert(l_0_24, l_0_20[l_0_26])
+end
+local l_0_27 = safeJsonSerialize(l_0_24, 100)
+local l_0_28
+if l_0_27 then
+  local l_0_29, l_0_30 = pcall(crypto.Sha256Buffer, l_0_27, 0, #l_0_27)
+  if l_0_29 and type(l_0_30) == "string" and #l_0_30 == 64 then
+    l_0_28 = l_0_30
+  end
+end
+local l_0_31 = "CustomAgentDiscovery.Payload24h." .. l_0_2.sdk
+if l_0_28 and IsKeyInRollingQueue(l_0_31, l_0_28, true) then
+  return mp.CLEAN
+end
 bm.set_detection_string(l_0_21)
+if l_0_28 then
+  AppendToRollingQueue(l_0_31, l_0_28, 1, 86400, 100, 1)
+end
 return mp.INFECTED

@@ -10,19 +10,25 @@
 function Infrastructure_GetRecentAISeeds()
   local r1_0 = {}
   local r1_1 = 0
-  for r1_2, r1_3 in ipairs({ "AIBlocked", "AIDetectionAll" }) do
-    local r1_4 = GetRollingQueueAsHashTable(r1_3)
-    for r1_5, r1_6 in pairs(r1_4 or {}) do
-      if type(r1_6) == "string" then
-        local r1_7 = safeJsonDeserialize(r1_6)
-        if type(r1_7) == "table"
-          and type(r1_7.Score) == "number"
-          and type(r1_7.Attributes) == "table"
-          and next(r1_7.Attributes) then
-          r1_7.Queue = r1_3
-          r1_0[#r1_0 + 1] = r1_7
-          if r1_7.Score > r1_1 then
-            r1_1 = r1_7.Score
+  local r1_2 = MpCommon.GetCurrentTimeT()
+  for r1_3, r1_4 in ipairs({
+      "ServerContainmentDetectionSeeds", "ServerContainmentDetectionSeeds_Lowfi"
+    }) do
+    local r1_5 = GetRollingQueueAsHashTable(r1_4)
+    for r1_6, r1_7 in pairs(r1_5 or {}) do
+      if type(r1_7) == "string" then
+        local r1_8 = safeJsonDeserialize(r1_7)
+        if type(r1_8) == "table"
+          and type(r1_8.Score) == "number"
+          and type(r1_8.Attributes) == "table"
+          and next(r1_8.Attributes)
+          and type(r1_8.ObservedAt) == "number"
+          and r1_8.ObservedAt <= r1_2
+          and r1_2 - r1_8.ObservedAt < 86400 then
+          r1_8.Queue = r1_4
+          r1_0[#r1_0 + 1] = r1_8
+          if r1_8.Score > r1_1 then
+            r1_1 = r1_8.Score
           end
         end
       end
@@ -53,7 +59,7 @@ function GetAppomalyAIContext(p2_0)
     end
     local r2_7 = {
       Evidence = r2_4, TotalEvidenceCount = r2_2, EvidenceTruncated = r2_3 < r2_2, ScoreBonus = r2_1,
-      Scope = "Machine", WindowDays = 3
+      Scope = "Machine", WindowDays = 1
     }
     if type(p2_0) == "number" then
       r2_7.original_score = p2_0

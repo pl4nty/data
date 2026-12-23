@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 342b3d19b6f4a
 -- Type: 21
--- Includes: WebContainment, LuaFuncHelper, AppomalyHelpers
+-- Includes: WebContainment, LuaFuncHelper
 
 local l_0_0
 for l_0_1, l_0_2 in ipairs({
@@ -27,24 +27,23 @@ local l_0_4 = bm.get_imagepath()
 if not Infrastructure_IsWebServerProcess(l_0_4, l_0_3.ppid) then
   return mp.CLEAN
 end
-local l_0_5, l_0_6 = Infrastructure_GetRecentAISeeds()
+local l_0_5, l_0_6 = Infrastructure_GetServerContainmentProcessSeeds(l_0_3.ppid, 10800)
 if not next(l_0_5) then
   return mp.CLEAN
 end
-local l_0_7, l_0_8 = safeJsonSerialize(l_0_5, 200)
+local l_0_7 = safeJsonSerialize(l_0_5, 200)
 if type(l_0_7) ~= "string" or l_0_7 == "" then
-  bm.add_related_string("WebSpawnEvidenceError", l_0_8 or "Failed to serialize seed evidence", bm.RelatedStringBMReport)
   return mp.CLEAN
 end
-local l_0_9 = false
-for l_0_10, l_0_11 in ipairs(l_0_5) do
-  if l_0_11.Queue == "AIBlocked" then
-    l_0_9 = true
+local l_0_8 = false
+for l_0_9, l_0_10 in ipairs(l_0_5) do
+  if l_0_10.Queue == "ServerContainmentDetectionSeeds" then
+    l_0_8 = true
     break
   end
 end
-if not l_0_9 then
-  local l_0_12, l_0_13 = safeJsonSerialize({
+if not l_0_8 then
+  local l_0_11 = safeJsonSerialize({
     WouldBlockProcess = l_0_0.utf8p1,
     ChildCommandLine = l_0_0.utf8p2,
     Creator = l_0_4,
@@ -53,13 +52,12 @@ if not l_0_9 then
     ServerProcessId = l_0_3.ppid,
     SeedEvidence = l_0_7,
     SeedScore = tostring(l_0_6),
-    Mode = "TelemetryOnly;WindowDays=3;DirectChild=true;ChildShortlist=true;AnyAISeed=true;Event=BM_ProcessCreate"
+    Mode = "TelemetryOnly;WindowHours=3;DirectChild=true;ChildShortlist=true;SameProcessOrAncestor=true;Event=BM_ProcessCreate"
   })
-  if type(l_0_12) ~= "string" or l_0_12 == "" then
-    bm.add_related_string("WebSpawnEvidenceError", l_0_13 or "Failed to serialize lowfi payload", bm.RelatedStringBMReport)
+  if type(l_0_11) ~= "string" or l_0_11 == "" then
     return mp.CLEAN
   end
-  bm.trigger_sig("PostCompromiseWebSpawnLowfi", l_0_12)
+  bm.trigger_sig("PostCompromiseWebSpawnLowfi", l_0_11)
   return mp.CLEAN
 end
 bm.add_related_string("WouldBlockProcess", l_0_0.utf8p1, bm.RelatedStringBMReport)
@@ -72,5 +70,5 @@ bm.add_related_string("ServerAncestor", l_0_4, bm.RelatedStringBMReport)
 bm.add_related_string("ServerProcessId", l_0_3.ppid, bm.RelatedStringBMReport)
 bm.add_related_string("SeedEvidence", l_0_7, bm.RelatedStringBMReport)
 bm.add_related_string("SeedScore", tostring(l_0_6), bm.RelatedStringBMReport)
-bm.add_related_string("Mode", "TelemetryOnly;WindowDays=3;DirectChild=true;ChildShortlist=true;AnyAISeed=true;Event=BM_ProcessCreate", bm.RelatedStringBMReport)
+bm.add_related_string("Mode", "TelemetryOnly;WindowHours=3;DirectChild=true;ChildShortlist=true;SameProcessOrAncestor=true;Event=BM_ProcessCreate", bm.RelatedStringBMReport)
 return mp.INFECTED
