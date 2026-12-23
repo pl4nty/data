@@ -11,7 +11,7 @@
   },
   {
     "name": "android_deps",
-    "size": 1188887,
+    "size": 1189222,
     "file_count": 48
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9757930,
+    "size": 9760803,
     "file_count": 359
   },
   {
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 34812959,
-    "file_count": 4106
+    "size": 34839832,
+    "file_count": 4108
   },
   {
     "name": "boringssl",
@@ -171,7 +171,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 8905968,
+    "size": 8973368,
     "file_count": 56
   },
   {
@@ -281,8 +281,8 @@
   },
   {
     "name": "glslang",
-    "size": 47341228,
-    "file_count": 3961
+    "size": 47467842,
+    "file_count": 3971
   },
   {
     "name": "googletest",
@@ -406,8 +406,8 @@
   },
   {
     "name": "libc++",
-    "size": 12838207,
-    "file_count": 1839
+    "size": 12850897,
+    "file_count": 1840
   },
   {
     "name": "libc++abi",
@@ -601,7 +601,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4974791,
+    "size": 4998496,
     "file_count": 649
   },
   {
@@ -621,7 +621,7 @@
   },
   {
     "name": "protobuf",
-    "size": 2704510,
+    "size": 2705206,
     "file_count": 646
   },
   {
@@ -781,8 +781,8 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8135037,
-    "file_count": 215
+    "size": 8156413,
+    "file_count": 228
   },
   {
     "name": "vulkan_memory_allocator",
@@ -831,8 +831,8 @@
   },
   {
     "name": "wpt_tools",
-    "size": 212770,
-    "file_count": 13
+    "size": 213115,
+    "file_count": 11
   },
   {
     "name": "xnnpack",

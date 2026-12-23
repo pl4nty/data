@@ -188,10 +188,6 @@ COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
 BASE_DECLARE_FEATURE(kAllowSameOriginCredentialsWithDisableWebSecurity);
 
 COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
-BASE_DECLARE_FEATURE(kBrowsingTopics);
-
-
-COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
 BASE_DECLARE_FEATURE(kIncreaseCookieAccessCacheSize);
 
 COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
@@ -394,6 +390,11 @@ BASE_DECLARE_FEATURE(kBrowserInitiatedFileUploadValidation);
 // runner.
 COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
 BASE_DECLARE_FEATURE(kBindURLLoaderFactoryToHighPriorityTaskRunner);
+
+// When enabled, binds RestrictedCookieManager Mojo receivers to a high priority
+// task runner on the NetTaskScheduler thread.
+COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
+BASE_DECLARE_FEATURE(kBindRestrictedCookieManagerToHighPriorityTaskRunner);
 
 // When enabled, validates that ResourceRequest::isolated_world_origin matches
 // URLLoaderFactoryParams::isolated_world_origin_lock when
