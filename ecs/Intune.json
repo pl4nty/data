@@ -595,10 +595,12 @@
             "EnableRegisteredMtdPartnersJson": true,
             "EnableRiskScoreOptimization": true,
             "EnableSideCarPolicyResultEnqueueDedupe": true,
+            "EnableSoftwareComplianceAggregator": true,
             "EnableTenantComplianceQueryRollback": true,
             "EnableUserlessCcBccNotification": true,
             "EnableWritePartnerTenantItemDisplayName": true,
             "EnabledCustomComplianceForMacOS": true,
+            "EnforceSoftwareComplianceAggregator": true,
             "FallBackToPrimaryUserForComplianceCalculation": true,
             "IgnorePCWithDifferentAADDeviceId": true,
             "LocMsgScopeTagAuthZ": true,
@@ -834,6 +836,7 @@
             "EnableESimStatusForExplorer": true,
             "EnableESimStatusForMdq": true,
             "EnableLocalAiAgent": true,
+            "EnableSoftwareComplianceDataUpload": true,
             "EnableTenantInventoryData": true,
             "EnableWindowsRegistryKeyForExternalTableCreation": true
         }
@@ -1220,7 +1223,9 @@
             "EnableBYOCPartnerComplianceUX": true,
             "EnableComplianceScriptFileUpload": true,
             "EnableComplianceScriptMinuteCadenceInUX": true,
-            "EnableUXForCustomComplianceForMacOS": true
+            "EnablePolicyCompliancePolicyTypeColumn": true,
+            "EnableUXForCustomComplianceForMacOS": true,
+            "EnableWindowsSoftwareCompliancePolicyUX": true
         }
     },
     "UX_Core": {

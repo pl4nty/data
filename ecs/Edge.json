@@ -74,7 +74,7 @@
             "parameters": [
                 {
                     "name": "Browser Version",
-                    "value": "158.0.0000.00"
+                    "value": "159.0.0000.00"
                 }
             ]
         },
@@ -213,11 +213,6 @@
                     "name": "ukm2PopSample",
                     "value": "20"
                 }
-            ]
-        },
-        "advanceConsentCleanupForceful": {
-            "enableFeatures": [
-                "msAdvanceConsentForcefulCleanup"
             ]
         }
     },

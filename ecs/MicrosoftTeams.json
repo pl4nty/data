@@ -50,14 +50,14 @@
         "OcclusionBakeIn3P": 1,
         "catalogUrl": "https://catalog.mesh.cloud.microsoft/api",
         "clientMinimumVersion": "6.2623.0",
-        "collectorUrl": "https://us-mobile.events.data.microsoft.com/OneCollector/1.0/",
+        "collectorUrl": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
         "echoRequestsInterval": 15,
-        "isEUTenant": false,
+        "isEUTenant": true,
         "myAvatarsUrl": "https://substrate.office.com/imageb2/v1.0/me/avatars",
         "sessionsUrl": "https://sessions.mesh.cloud.microsoft",
         "signalRCustomization": 1,
         "signalREvent": 1,
-        "worldsUrl": "https://global.worlds.mesh.cloud.microsoft"
+        "worldsUrl": "https://eur.worlds.mesh.cloud.microsoft"
     },
     "M365HubConfiguration": {
         "m365HubConfiguration": {
@@ -874,7 +874,8 @@
         }
     },
     "MicrosoftTeamsVerticalsFLW": {
-        "TelemetryRegion": "US"
+        "TelemetryRegion": "EU",
+        "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
     },
     "MicrosoftTeamsWebServer": {
         "RingSettings": {
@@ -1313,7 +1314,8 @@
         "enablePurchaseV2": true
     },
     "TeamsClientMwtPackages": {
-        "TelemetryRegion": "US"
+        "TelemetryRegion": "EU",
+        "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
     },
     "TeamsCopilotAggregator": {
         "ConversationDataOptions": {
@@ -6914,6 +6916,37 @@
                         "87360ca9-d85f-45ac-a80c-cc8ded81a83f",
                         "ecb31953-eb27-4a36-b617-17bc48bab6d6",
                         "40e99777-c538-4a27-9c0c-8cca29d6c2fc"
+                    ]
+                },
+                {
+                    "Reason": "Pause Firmware ALL versions 176.15.0.200 for yealink MP52 E2/MP54 E2/MP55 E2/MP56 E2 and MP58 E2",
+                    "StartDate": "2026-12-22",
+                    "UpdateIds": [
+                        "eb7eca8b-9024-44b8-9261-1f3f5df6f5be",
+                        "c9ac3d03-2d3f-4815-a83a-1f7fc67680b0",
+                        "5a127e77-05fa-4533-9e0f-949cda40dfde",
+                        "07b3215a-7e09-4dee-bb1e-499c503da1ce",
+                        "59f8ff69-1ba5-4564-944c-38daf10c8e4c",
+                        "8e1a623f-44f4-4055-b975-16ea12d2f592",
+                        "6e72cd9f-8fde-4fdc-a944-449015333044",
+                        "274e6b99-2125-4492-843a-268e9dea0b8d",
+                        "ebcec154-d9da-4441-9566-8814a5a16d0c",
+                        "c2e138f6-82fa-4d03-8ea6-7bca07701f73",
+                        "32fb788d-c780-496e-87a4-b9e56066e89a",
+                        "810656e5-823e-487e-94b9-e37302c98cd0",
+                        "67ff7059-5861-4356-9003-a897bcdcc439",
+                        "086bf3df-5ea0-4f1d-b2f6-1766cd63db1e",
+                        "d75cce06-27aa-4c85-bfc9-f9830130825d",
+                        "57723694-a022-4d0d-b7e6-e09bfbf9fe41",
+                        "947c8e85-d081-4de9-b10d-546ad016c723",
+                        "33eee853-76ff-4480-9c4c-4d52646eca4e",
+                        "7a96cd6d-2597-4fd2-9928-2cb1ec3dfa55",
+                        "57d6d5cd-4499-4415-94a3-b4c79ff7def8",
+                        "69152d5a-b12b-4548-b00e-729eb077ac0e",
+                        "256176c4-5438-433f-bf87-858e39ba0c63",
+                        "59a20230-ed4b-46d2-b5e1-4ca43422e26c",
+                        "0ceb2c78-b549-4c03-a62f-0f21e1ffe89e",
+                        "f76bd73c-207e-4d7c-a4a9-7592ef6da9c2"
                     ]
                 }
             ]

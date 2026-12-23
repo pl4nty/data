@@ -874,7 +874,8 @@
                             "2195d8c4-867b-4553-a4dd-ef787bd78844",
                             "d5fd409b-9a91-47ab-9bb3-6ed7f16bc531",
                             "8ac51d8b-3692-4733-9a5e-e006be8a1ba3",
-                            "ac011ed9-1757-45a9-8cae-34deb09e5fba"
+                            "ac011ed9-1757-45a9-8cae-34deb09e5fba",
+                            "34c22465-9293-4f1d-bd76-53e386b0ff6f"
                         ]
                     }
                 }
@@ -3136,7 +3137,7 @@
         "searchux.sortHubSiteActivities": true,
         "searchux.substrateDiagnosticsLogging": true,
         "searchux.suggestionGroupStreamPolicy": "searchux.suggestionProvider.streamPolicy.eager",
-        "searchux.telemetryBoundary": "ROW",
+        "searchux.telemetryBoundary": "EU",
         "searchux.tenantFeedback": true,
         "searchux.tokenProviderURL": "https://outlook.office365.com/search",
         "searchux.updateCacheInBackground": true,

@@ -149,7 +149,7 @@
             "2603:1063::/38"
         ],
         "required": true,
-        "serviceArea": "MicrosoftTeams",
+        "serviceArea": "Skype",
         "serviceAreaDisplayName": "Microsoft Teams",
         "udpPorts": "3478,3479,3480,3481"
     },
@@ -169,7 +169,7 @@
             "2620:1ec:40::/42"
         ],
         "required": true,
-        "serviceArea": "MicrosoftTeams",
+        "serviceArea": "Skype",
         "serviceAreaDisplayName": "Microsoft Teams",
         "tcpPorts": "80,443",
         "udpPorts": "443",
@@ -186,7 +186,7 @@
         "expressRoute": false,
         "id": 16,
         "required": true,
-        "serviceArea": "MicrosoftTeams",
+        "serviceArea": "Skype",
         "serviceAreaDisplayName": "Microsoft Teams",
         "tcpPorts": "443",
         "urls": [
@@ -199,7 +199,7 @@
         "expressRoute": false,
         "id": 17,
         "required": true,
-        "serviceArea": "MicrosoftTeams",
+        "serviceArea": "Skype",
         "serviceAreaDisplayName": "Microsoft Teams",
         "tcpPorts": "443",
         "urls": [
@@ -212,7 +212,7 @@
         "id": 19,
         "notes": "For end user and customer owned device updates",
         "required": false,
-        "serviceArea": "MicrosoftTeams",
+        "serviceArea": "Skype",
         "serviceAreaDisplayName": "Microsoft Teams",
         "tcpPorts": "80,443",
         "urls": [
@@ -913,7 +913,7 @@
         "expressRoute": false,
         "id": 127,
         "required": true,
-        "serviceArea": "MicrosoftTeams",
+        "serviceArea": "Skype",
         "serviceAreaDisplayName": "Microsoft Teams",
         "tcpPorts": "80,443",
         "urls": [
