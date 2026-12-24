@@ -24,4 +24,5 @@ bm.add_related_string("CorrelationEvidence", l_0_4, bm.RelatedStringBMReport)
 if l_0_3.Drop then
   bm.add_related_file(l_0_3.Drop.FilePath)
 end
+bm.trigger_sig("PFAppWebSeedPageDropContain", l_0_0.utf8p2)
 return mp.INFECTED

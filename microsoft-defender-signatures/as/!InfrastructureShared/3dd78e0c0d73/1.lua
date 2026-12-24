@@ -1,0 +1,13 @@
+-- Threat: !InfrastructureShared
+-- Name: 3dd78e0c0d73
+-- Type: 21
+-- Includes: TechniqueTracker
+
+if not mp.get_mpattribute("MpCmdLineFoundB64") then
+  return mp.CLEAN
+end
+local l_0_0 = {"w3wp.exe"}
+if not IsProcNameInParentProcessTree("cmdhstr", l_0_0) then
+  return mp.CLEAN
+end
+return mp.INFECTED

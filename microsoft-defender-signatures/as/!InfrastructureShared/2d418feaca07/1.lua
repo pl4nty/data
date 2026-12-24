@@ -118,8 +118,9 @@ if r0_0 ~= nil and r0_1 ~= nil then
                     r0_32.hrr_cookie_extension_length = r0_28
                     r0_32.hrr_handshake_length = r0_15
                     r0_32.hrr_captured_response_bytes = #r0_10
-                    local r0_33 = #r0_11
-                    r0_33 = r0_33 >= r0_30
+                    local r0_33 = tostring
+                    local r0_34 = #r0_11 >= r0_30
+                    r0_33 = r0_33(r0_34)
                     r0_32.hrr_cookie_payload_complete = r0_33
                     r0_25 = r0_32
                     break

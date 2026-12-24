@@ -6,9 +6,7 @@
 if not mp.get_mpattribute("MpCmdLineFoundB64") then
   return mp.CLEAN
 end
-local l_0_0 = {
-  "sqlservr.exe"
-}
+local l_0_0 = {"w3p.exe"}
 if not IsProcNameInParentProcessTree("cmdhstr", l_0_0) then
   return mp.CLEAN
 end
