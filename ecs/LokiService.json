@@ -3137,7 +3137,7 @@
         "searchux.sortHubSiteActivities": true,
         "searchux.substrateDiagnosticsLogging": true,
         "searchux.suggestionGroupStreamPolicy": "searchux.suggestionProvider.streamPolicy.eager",
-        "searchux.telemetryBoundary": "ROW",
+        "searchux.telemetryBoundary": "EU",
         "searchux.tenantFeedback": true,
         "searchux.tokenProviderURL": "https://outlook.office365.com/search",
         "searchux.updateCacheInBackground": true,

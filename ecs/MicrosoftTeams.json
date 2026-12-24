@@ -50,14 +50,14 @@
         "OcclusionBakeIn3P": 1,
         "catalogUrl": "https://catalog.mesh.cloud.microsoft/api",
         "clientMinimumVersion": "6.2623.0",
-        "collectorUrl": "https://us-mobile.events.data.microsoft.com/OneCollector/1.0/",
+        "collectorUrl": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
         "echoRequestsInterval": 15,
         "isEUTenant": true,
         "myAvatarsUrl": "https://substrate.office.com/imageb2/v1.0/me/avatars",
         "sessionsUrl": "https://sessions.mesh.cloud.microsoft",
         "signalRCustomization": 1,
         "signalREvent": 1,
-        "worldsUrl": "https://global.worlds.mesh.cloud.microsoft"
+        "worldsUrl": "https://eur.worlds.mesh.cloud.microsoft"
     },
     "M365HubConfiguration": {
         "m365HubConfiguration": {
@@ -874,7 +874,7 @@
         }
     },
     "MicrosoftTeamsVerticalsFLW": {
-        "TelemetryRegion": "US",
+        "TelemetryRegion": "EU",
         "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
     },
     "MicrosoftTeamsWebServer": {
@@ -1314,7 +1314,7 @@
         "enablePurchaseV2": true
     },
     "TeamsClientMwtPackages": {
-        "TelemetryRegion": "US",
+        "TelemetryRegion": "EU",
         "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
     },
     "TeamsCopilotAggregator": {
@@ -3370,7 +3370,7 @@
         }
     },
     "TeamsGraphService": {
-        "buildVersion": "2026120401"
+        "buildVersion": "2026121101"
     },
     "TeamsInfoProtectionAuditService": {
         "rootSettingConfig": {
