@@ -37,7 +37,7 @@ for l_0_4, l_0_5 in ipairs(l_0_2) do
   end
 end
 if l_0_3 then
-  local l_0_6 = "Blocked_ContainWebshellPath"
+  local l_0_6 = "ContainWebshellPath"
   local l_0_7 = 3600
   AppendToRollingQueue(l_0_6, l_0_0, "1", l_0_7)
 end
