@@ -152467,6 +152467,13 @@
     "platform": "Windows x86"
   },
   {
+    "name": "Microsoft Edge/162.0.4484.0-NA/Linux x64/chromium.tar",
+    "product": "Microsoft Edge",
+    "release": "162.0.4484.0-NA",
+    "dependency": "chromium",
+    "platform": "Linux x64"
+  },
+  {
     "name": "Microsoft Edge/74.1.96.24/Windows x64/chromium.zip",
     "product": "Microsoft Edge",
     "release": "74.1.96.24",
