@@ -1,5 +1,103 @@
 [
     {
+        "created": "2026-12-24T00:00:52",
+        "description": "<p>Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system.</p>\n<p>Existing error page functionality, offline behavior, and enterprise policies remain unchanged.</p>",
+        "id": 583239,
+        "locale": null,
+        "modified": "2026-12-24T00:00:52",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Edge"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Edge"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Edge: Modernized network error pages"
+    },
+    {
+        "created": "2026-12-23T23:59:08",
+        "description": "<p>Power Automate will automatically recover desktop flows after unexpected failures, helping preserve work in progress and minimize the loss of unsaved changes. Makers can quickly resume their work without having to recreate changes made before the failure.</p>",
+        "id": 580473,
+        "locale": null,
+        "modified": "2026-12-23T23:59:08",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Power Automate"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Power Automate"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Power Automate: Auto-recovery of desktop flows"
+    },
+    {
         "created": "2026-12-23T00:15:15",
         "description": "<p>Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes.</p>\n<p>AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits.</p>",
         "id": 583886,
@@ -104695,61 +104793,6 @@
     },
     {
         "created": "2025-12-12T23:00:26",
-        "description": "Security admins with Defender for Office 365 Plan 1 and above can block external users from sending messages, calls, meetings invitation over Microsoft Teams via the Tenant Allow Block List in Microsoft Defender portal. Updated January 28, 2026: We are pausing rollout at this time as we address an ongoing issue. We apologize for any inconvenience. ",
-        "id": 542189,
-        "locale": null,
-        "modified": "2026-02-24T00:15:57",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "February CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Defender for Office 365"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Defender for Office 365"
-                },
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Defender for Office 365: Admins can block external users in Microsoft Teams from Defender Portal"
-    },
-    {
-        "created": "2025-12-12T23:00:26",
         "description": "Language under Settings > Privacy, search, and services > Cookies will be clarified to better describe the choices users have in managing third-party cookies.",
         "id": 541832,
         "locale": null,
@@ -108047,61 +108090,6 @@
             ]
         },
         "title": "Microsoft Copilot (Microsoft 365): Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data"
-    },
-    {
-        "created": "2025-11-19T00:15:24",
-        "description": "Microsoft Teams will soon increase the bandwidth when Network Device Interface (NDI) is used with Teams meetings, webinars, or town halls. When an NDI feed is subscribed within the meeting, the bandwidth will automatically increase without the need to pin or spotlight select users for prioritization. Customers can experience up to 8 distinct 1080p NDI streams based on network conditions.",
-        "id": 529854,
-        "locale": null,
-        "modified": "2026-02-24T00:15:57",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Mac"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: Network Device Interface (NDI) bandwidth increase"
     },
     {
         "created": "2025-11-19T00:15:24",
@@ -116925,12 +116913,12 @@
         "description": "<p>Use the new PAYGO consumption-based meter to pay for your extra SharePoint storage needs. This reduces the operational overhead associated with purchasing extra storage packs and more seamlessly integrates with Microsoft 365 Archive.</p>",
         "id": 506743,
         "locale": null,
-        "modified": "2026-10-27T23:05:02",
+        "modified": "2026-12-23T23:59:36",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "June CY2026",
         "publicRoadmapStatus": "Include this month",
-        "status": "In development",
+        "status": "Rolling out",
         "tags": [
             {
                 "tagName": "Worldwide (Standard Multi-Tenant)"
@@ -117023,67 +117011,6 @@
             ]
         },
         "title": "Microsoft 365 Admin Center: Authoritative content management for Microsoft 365 Copilot Search"
-    },
-    {
-        "created": "2025-09-24T23:15:27",
-        "description": "Bring the apps your team relies on\u2014tabs, bots, and message extensions\u2014directly into Shared Channels in Microsoft Teams. This update lets channel owners add apps to a specific shared channel, so everyone collaborating there (including invited collaborators from other teams or organizations, subject to admin policy) can work in one place without switching contexts.",
-        "id": 505791,
-        "locale": null,
-        "modified": "2026-02-24T00:15:57",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Mac"
-            },
-            {
-                "tagName": "Microsoft Teams"
-            },
-            {
-                "tagName": "General Availability"
-            },
-            {
-                "tagName": "Targeted Release"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                },
-                {
-                    "tagName": "Mac"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Teams"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                },
-                {
-                    "tagName": "Targeted Release"
-                }
-            ]
-        },
-        "title": "Microsoft Teams: Apps in Shared Channels for Microsoft Teams"
     },
     {
         "created": "2025-09-24T23:15:27",
@@ -134012,61 +133939,6 @@
             ]
         },
         "title": "Outlook: Copilot Pages \u2013 View, edit & share in Outlook Mobile"
-    },
-    {
-        "created": "2025-02-19T00:00:11",
-        "description": "We will be adding declarative agents support for agents in Copilot Chat in Outlook. This roadmap item tracks availability in classic Outlook for Windows.",
-        "id": 481559,
-        "locale": null,
-        "modified": "2026-02-24T00:15:57",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "January CY2026",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Desktop"
-            },
-            {
-                "tagName": "Outlook"
-            },
-            {
-                "tagName": "Microsoft Copilot (Microsoft 365)"
-            },
-            {
-                "tagName": "Current Channel"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Desktop"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Outlook"
-                },
-                {
-                    "tagName": "Microsoft Copilot (Microsoft 365)"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "Current Channel"
-                }
-            ]
-        },
-        "title": "Outlook: Agents for Microsoft 365 Copilot available in Copilot Chat in classic Outlook for Windows"
     },
     {
         "created": "2025-02-19T00:00:11",
