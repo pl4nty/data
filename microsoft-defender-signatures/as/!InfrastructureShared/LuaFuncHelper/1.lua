@@ -8272,13 +8272,38 @@ function L39_1(A0_2)
       L6_2 = L2_2
       L7_2 = -3
       L5_2 = L5_2(L6_2, L7_2)
+      if L5_2 ~= "/.." then
+        L5_2 = string
+        L5_2 = L5_2.match
+        L6_2 = string
+        L6_2 = L6_2.gsub
+        L7_2 = L3_2
+        L8_2 = "\\"
+        L9_2 = "/"
+        L6_2 = L6_2(L7_2, L8_2, L9_2)
+        L7_2 = "^/%.%.[/?]"
+        L5_2 = L5_2(L6_2, L7_2)
+        if L5_2 then
+          L4_2.probe_only = true
+        end
+      end
+    end
+  end
+  if L1_2 then
+    L5_2 = L4_2.has_token
+    if L5_2 then
+      L5_2 = string
+      L5_2 = L5_2.sub
+      L6_2 = L2_2
+      L7_2 = -3
+      L5_2 = L5_2(L6_2, L7_2)
       if L5_2 == "/.." then
-        goto lbl_126
+        goto lbl_151
       end
     end
   end
   do return L4_2 end
-  ::lbl_126::
+  ::lbl_151::
   L4_2.base_trigger = true
   L5_2 = L38_1
   L6_2 = L2_2
@@ -8442,6 +8467,26 @@ function L39_1(A0_2)
   if L2_2 then
     L4_2 = #L2_2
     if L4_2 <= 16 then
+      L4_2 = L34_1
+      L5_2 = L3_2
+      return L4_2(L5_2)
+    end
+  end
+  L4_2 = string
+  L4_2 = L4_2.find
+  L5_2 = A0_2
+  L6_2 = "\r\n"
+  L7_2 = 1
+  L8_2 = true
+  L4_2 = L4_2(L5_2, L6_2, L7_2, L8_2)
+  if L4_2 then
+    L4_2 = string
+    L4_2 = L4_2.match
+    L5_2 = L1_2
+    L6_2 = "^[Gg][Ee][Tt](/[^%s]+)$"
+    L4_2 = L4_2(L5_2, L6_2)
+    L3_2 = L4_2
+    if L3_2 then
       L4_2 = L34_1
       L5_2 = L3_2
       return L4_2(L5_2)
@@ -8725,3 +8770,1418 @@ function L40_1(A0_2)
 end
 
 ExpandALLEnvironmentVariables = L40_1
+
+function L40_1(A0_2)
+  local L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2, L9_2, L10_2, L11_2
+  L1_2 = type
+  L2_2 = A0_2
+  L1_2 = L1_2(L2_2)
+  if L1_2 == "string" then
+    L1_2 = #A0_2
+    if not (262144 < L1_2) then
+      goto lbl_11
+    end
+  end
+  L1_2 = false
+  do return L1_2 end
+  ::lbl_11::
+  L1_2 = string
+  L1_2 = L1_2.find
+  L2_2 = A0_2
+  L3_2 = "\"[ \t]*,[ \t]*%d+[a-z]*[ \t]*%)[ \t]*[\r\n]+[ \t]*#if[ \t]+[%a_][%w_]*[ \t]*=[ \t]*0%f[^%w_]"
+  L1_2, L2_2 = L1_2(L2_2, L3_2)
+  if not L2_2 then
+    L3_2 = false
+    return L3_2
+  end
+  L3_2 = string
+  L3_2 = L3_2.sub
+  L4_2 = A0_2
+  L5_2 = L2_2 + 1
+  L6_2 = L2_2 + 4096
+  L3_2 = L3_2(L4_2, L5_2, L6_2)
+  L4_2 = string
+  L4_2 = L4_2.find
+  L5_2 = L3_2
+  L6_2 = "^%s*end%s+sub%f[^%w_]"
+  L4_2, L5_2 = L4_2(L5_2, L6_2)
+  L6_2 = L5_2 or L6_2
+  if L5_2 then
+    L6_2 = string
+    L6_2 = L6_2.find
+    L7_2 = L3_2
+    L8_2 = "shared%s+sub%s+new"
+    L9_2 = L5_2 + 1
+    L6_2 = L6_2(L7_2, L8_2, L9_2)
+  end
+  if not L6_2 then
+    L7_2 = false
+    return L7_2
+  end
+  L7_2 = string
+  L7_2 = L7_2.sub
+  L8_2 = L3_2
+  L9_2 = L6_2
+  L7_2 = L7_2(L8_2, L9_2)
+  L3_2 = L7_2
+  L7_2 = string
+  L7_2 = L7_2.find
+  L8_2 = L3_2
+  L9_2 = "httpcontext.current"
+  L10_2 = 1
+  L11_2 = true
+  L7_2 = L7_2(L8_2, L9_2, L10_2, L11_2)
+  L7_2 = L7_2 ~= nil
+  return L7_2
+end
+
+Infrastructure_IISCompilerPrefixAttempt = L40_1
+
+function L40_1()
+  local L0_2, L1_2, L2_2, L3_2, L4_2, L5_2, L6_2, L7_2, L8_2, L9_2, L10_2, L11_2, L12_2, L13_2, L14_2, L15_2, L16_2, L17_2, L18_2, L19_2, L20_2, L21_2, L22_2, L23_2, L24_2, L25_2, L26_2, L27_2, L28_2, L29_2, L30_2, L31_2, L32_2, L33_2, L34_2, L35_2, L36_2, L37_2, L38_2, L39_2, L40_2, L41_2, L42_2, L43_2
+  L0_2 = mp
+  L0_2 = L0_2.get_contextdata
+  L1_2 = mp
+  L1_2 = L1_2.CONTEXT_DATA_SCANREASON
+  L0_2 = L0_2(L1_2)
+  L1_2 = mp
+  L1_2 = L1_2.SCANREASON_AMSI
+  if L0_2 ~= L1_2 then
+    L0_2 = mp
+    L0_2 = L0_2.CLEAN
+    return L0_2
+  end
+  L0_2 = mp
+  L0_2 = L0_2.get_mpattribute
+  L1_2 = "MpIsSkypeAmsiScan"
+  L0_2 = L0_2(L1_2)
+  L1_2 = mp
+  L1_2 = L1_2.get_mpattribute
+  L2_2 = "MpIsExchangeAmsiScan"
+  L1_2 = L1_2(L2_2)
+  if not L1_2 then
+    L1_2 = mp
+    L1_2 = L1_2.get_mpattribute
+    L2_2 = "MpIsSharePointAmsiScan"
+    L1_2 = L1_2(L2_2)
+    if not L1_2 and not L0_2 then
+      L1_2 = mp
+      L1_2 = L1_2.CLEAN
+      return L1_2
+    end
+  end
+  
+  function L1_2(A0_3)
+    local L1_3, L2_3, L3_3
+    L1_3 = type
+    L2_3 = A0_3
+    L1_3 = L1_3(L2_3)
+    if L1_3 == "string" then
+      L1_3 = #A0_3
+      if not (131072 < L1_3) then
+        goto lbl_11
+      end
+    end
+    L1_3 = nil
+    do return L1_3 end
+    ::lbl_11::
+    L1_3 = string
+    L1_3 = L1_3.lower
+    L2_3 = A0_3
+    L1_3 = L1_3(L2_3)
+    A0_3 = L1_3
+    L1_3 = string
+    L1_3 = L1_3.match
+    L2_3 = A0_3
+    L3_3 = "^(/[^\r\n%z]*)$"
+    L1_3 = L1_3(L2_3, L3_3)
+    if not L1_3 then
+      L1_3 = string
+      L1_3 = L1_3.match
+      L2_3 = A0_3
+      L3_3 = "^https?://[^/?#%s]+(/[^\r\n%z#]*)$"
+      L1_3 = L1_3(L2_3, L3_3)
+    end
+    return L1_3
+  end
+  
+  function L2_2(A0_3)
+    local L1_3, L2_3, L3_3, L4_3, L5_3, L6_3
+    L1_3 = string
+    L1_3 = L1_3.sub
+    L2_3 = A0_3
+    L3_3 = 1
+    L4_3 = 1
+    L1_3 = L1_3(L2_3, L3_3, L4_3)
+    if L1_3 ~= "u" then
+      L1_3 = string
+      L1_3 = L1_3.sub
+      L2_3 = A0_3
+      L3_3 = 1
+      L4_3 = 1
+      L1_3 = L1_3(L2_3, L3_3, L4_3)
+      if L1_3 ~= "U" then
+        L1_3 = string
+        L1_3 = L1_3.char
+        L2_3 = tonumber
+        L3_3 = string
+        L3_3 = L3_3.sub
+        L4_3 = A0_3
+        L5_3 = 1
+        L6_3 = 2
+        L3_3 = L3_3(L4_3, L5_3, L6_3)
+        L4_3 = 16
+        L2_3, L3_3, L4_3, L5_3, L6_3 = L2_3(L3_3, L4_3)
+        L1_3 = L1_3(L2_3, L3_3, L4_3, L5_3, L6_3)
+        L2_3 = string
+        L2_3 = L2_3.sub
+        L3_3 = A0_3
+        L4_3 = 3
+        L2_3 = L2_3(L3_3, L4_3)
+        L1_3 = L1_3 .. L2_3
+        return L1_3
+      end
+    end
+    L1_3 = #A0_3
+    if L1_3 ~= 5 then
+      L1_3 = "%"
+      L2_3 = A0_3
+      L1_3 = L1_3 .. L2_3
+      return L1_3
+    end
+    L1_3 = tonumber
+    L2_3 = string
+    L2_3 = L2_3.sub
+    L3_3 = A0_3
+    L4_3 = 2
+    L2_3 = L2_3(L3_3, L4_3)
+    L3_3 = 16
+    L1_3 = L1_3(L2_3, L3_3)
+    if L1_3 < 128 then
+      L2_3 = string
+      L2_3 = L2_3.char
+      L3_3 = L1_3
+      return L2_3(L3_3)
+    end
+    if L1_3 < 2048 then
+      L2_3 = string
+      L2_3 = L2_3.char
+      L3_3 = L1_3 % 64
+      L3_3 = L1_3 - L3_3
+      L3_3 = L3_3 / 64
+      L3_3 = 192 + L3_3
+      L4_3 = L1_3 % 64
+      L4_3 = 128 + L4_3
+      return L2_3(L3_3, L4_3)
+    end
+    if 55296 <= L1_3 and L1_3 <= 57343 then
+      L2_3 = "%"
+      L3_3 = A0_3
+      L2_3 = L2_3 .. L3_3
+      return L2_3
+    end
+    L2_3 = string
+    L2_3 = L2_3.char
+    L3_3 = L1_3 % 4096
+    L3_3 = L1_3 - L3_3
+    L3_3 = L3_3 / 4096
+    L3_3 = 224 + L3_3
+    L4_3 = L1_3 % 64
+    L4_3 = L1_3 - L4_3
+    L4_3 = L4_3 / 64
+    L4_3 = L4_3 % 64
+    L4_3 = 128 + L4_3
+    L5_3 = L1_3 % 64
+    L5_3 = 128 + L5_3
+    return L2_3(L3_3, L4_3, L5_3)
+  end
+  
+  function L3_2(A0_3)
+    local L1_3, L2_3, L3_3, L4_3, L5_3, L6_3, L7_3, L8_3
+    L1_3 = 1
+    L2_3 = 2
+    L3_3 = 1
+    for L4_3 = L1_3, L2_3, L3_3 do
+      L5_3 = string
+      L5_3 = L5_3.gsub
+      L6_3 = A0_3
+      L7_3 = "%%([uU]?%x%x%x?%x?)"
+      L8_3 = L2_2
+      L5_3 = L5_3(L6_3, L7_3, L8_3)
+      A0_3 = L5_3
+    end
+    L1_3 = string
+    L1_3 = L1_3.lower
+    L2_3 = A0_3
+    return L1_3(L2_3)
+  end
+  
+  function L4_2(A0_3)
+    local L1_3, L2_3, L3_3
+    L1_3 = string
+    L1_3 = L1_3.find
+    L2_3 = A0_3
+    L3_3 = "[\128-\255]"
+    L1_3 = L1_3(L2_3, L3_3)
+    if not L1_3 then
+      L1_3 = #A0_3
+      return L1_3
+    end
+    L1_3 = pcall
+    L2_3 = mp
+    L2_3 = L2_3.utf8to16
+    L3_3 = A0_3
+    L1_3, L2_3 = L1_3(L2_3, L3_3)
+    if L1_3 and L2_3 ~= nil then
+      L3_3 = #L2_3
+      if not (L3_3 < 2) then
+        L3_3 = #L2_3
+        L3_3 = L3_3 % 2
+        if L3_3 == 0 then
+          goto lbl_28
+        end
+      end
+    end
+    L3_3 = nil
+    do return L3_3 end
+    ::lbl_28::
+    L3_3 = #L2_3
+    L3_3 = L3_3 / 2
+    L3_3 = L3_3 - 1
+    return L3_3
+  end
+  
+  function L5_2(A0_3)
+    local L1_3, L2_3, L3_3, L4_3, L5_3, L6_3, L7_3, L8_3, L9_3, L10_3, L11_3, L12_3, L13_3, L14_3, L15_3, L16_3
+    L1_3 = string
+    L1_3 = L1_3.find
+    L2_3 = A0_3
+    L3_3 = "?"
+    L4_3 = 1
+    L5_3 = true
+    L1_3 = L1_3(L2_3, L3_3, L4_3, L5_3)
+    if L1_3 then
+      L2_3 = string
+      L2_3 = L2_3.sub
+      L3_3 = A0_3
+      L4_3 = 1
+      L5_3 = L1_3 - 1
+      L2_3 = L2_3(L3_3, L4_3, L5_3)
+      if L2_3 then
+        goto lbl_19
+      end
+    end
+    L2_3 = A0_3
+    ::lbl_19::
+    if L1_3 then
+      L3_3 = string
+      L3_3 = L3_3.sub
+      L4_3 = A0_3
+      L5_3 = L1_3 + 1
+      L3_3 = L3_3(L4_3, L5_3)
+      if L3_3 then
+        goto lbl_29
+      end
+    end
+    L3_3 = ""
+    ::lbl_29::
+    L4_3 = string
+    L4_3 = L4_3.gsub
+    L5_3 = L3_2
+    L6_3 = L2_3
+    L5_3 = L5_3(L6_3)
+    L6_3 = "\\"
+    L7_3 = "/"
+    L4_3 = L4_3(L5_3, L6_3, L7_3)
+    L2_3 = L4_3
+    L4_3 = L3_2
+    L5_3 = L3_3
+    L4_3 = L4_3(L5_3)
+    L3_3 = L4_3
+    L4_3 = string
+    L4_3 = L4_3.find
+    L5_3 = L2_3
+    L6_3 = "%.aspx/"
+    L4_3 = L4_3(L5_3, L6_3)
+    if not L4_3 then
+      L4_3 = string
+      L4_3 = L4_3.find
+      L5_3 = L2_3
+      L6_3 = "%.aspx$"
+      L4_3 = L4_3(L5_3, L6_3)
+    end
+    L5_3 = string
+    L5_3 = L5_3.find
+    L6_3 = L2_3
+    L7_3 = "/%.%.%.[%. \t]*/"
+    L5_3 = L5_3(L6_3, L7_3)
+    L6_3 = L2_3
+    L7_3 = {}
+    L7_3["\226\128\156"] = "\""
+    L7_3["\226\128\157"] = "\""
+    L7_3["\239\188\130"] = "\""
+    L7_3["\239\188\140"] = ","
+    L7_3["\239\188\136"] = "("
+    L7_3["\239\188\137"] = ")"
+    L7_3["\194\133"] = "\n"
+    L7_3["\226\128\168"] = "\n"
+    L7_3["\226\128\169"] = "\n"
+    L8_3 = pairs
+    L9_3 = L7_3
+    L8_3, L9_3, L10_3 = L8_3(L9_3)
+    for L11_3, L12_3 in L8_3, L9_3, L10_3 do
+      L13_3 = string
+      L13_3 = L13_3.gsub
+      L14_3 = L6_3
+      L15_3 = L11_3
+      L16_3 = L12_3
+      L13_3 = L13_3(L14_3, L15_3, L16_3)
+      L6_3 = L13_3
+    end
+    L8_3 = string
+    L8_3 = L8_3.gsub
+    L9_3 = L6_3
+    L10_3 = "\239\188([\144-\153])"
+    
+    function L11_3(A0_4)
+      local L1_4, L2_4, L3_4
+      L1_4 = string
+      L1_4 = L1_4.char
+      L2_4 = string
+      L2_4 = L2_4.byte
+      L3_4 = A0_4
+      L2_4 = L2_4(L3_4)
+      L2_4 = L2_4 - 144
+      L2_4 = L2_4 + 48
+      return L1_4(L2_4)
+    end
+    
+    L8_3 = L8_3(L9_3, L10_3, L11_3)
+    L6_3 = L8_3
+    if not L4_3 then
+      L8_3 = Infrastructure_IISCompilerPrefixAttempt
+      L9_3 = L6_3
+      L8_3 = L8_3(L9_3)
+      if L8_3 then
+        L8_3 = mp
+        L8_3 = L8_3.set_mpattribute
+        L9_3 = "Lua:IISMemLeak.CompilerPrefixAttempt"
+        L8_3(L9_3)
+      end
+    end
+    if L4_3 then
+      L8_3 = string
+      L8_3 = L8_3.find
+      L9_3 = L6_3
+      L10_3 = "\"[ \t]*,[ \t]*%d+[a-z]*[ \t]*%)[ \t]*[\r\n%z]"
+      L8_3 = L8_3(L9_3, L10_3)
+      if L8_3 then
+        if L5_3 then
+          L8_3 = "VbSourceBreakout"
+          return L8_3
+        end
+        L8_3 = string
+        L8_3 = L8_3.find
+        L9_3 = L6_3
+        L10_3 = "shared%s+sub%s+new"
+        L8_3 = L8_3(L9_3, L10_3)
+        if not L8_3 then
+          L8_3 = string
+          L8_3 = L8_3.find
+          L9_3 = L6_3
+          L10_3 = "system.net.dns.gethostaddresses"
+          L11_3 = 1
+          L12_3 = true
+          L8_3 = L8_3(L9_3, L10_3, L11_3, L12_3)
+          if not L8_3 then
+            goto lbl_132
+          end
+        end
+        L8_3 = "VbInlineSourceBreakout"
+        return L8_3
+      end
+    end
+    ::lbl_132::
+    if L4_3 and L5_3 then
+      L8_3 = string
+      L8_3 = L8_3.find
+      L9_3 = L6_3
+      L10_3 = "\"[ \t]*[\r\n]"
+      L8_3 = L8_3(L9_3, L10_3)
+      if L8_3 then
+        L8_3 = string
+        L8_3 = L8_3.find
+        L9_3 = L6_3
+        L10_3 = "#line%s+%d+%s+\""
+        L8_3 = L8_3(L9_3, L10_3)
+        if L8_3 then
+          L8_3 = string
+          L8_3 = L8_3.find
+          L9_3 = L6_3
+          L10_3 = "httpcontext.current"
+          L11_3 = 1
+          L12_3 = true
+          L8_3 = L8_3(L9_3, L10_3, L11_3, L12_3)
+          if not L8_3 then
+            L8_3 = string
+            L8_3 = L8_3.find
+            L9_3 = L6_3
+            L10_3 = "system.diagnostics.process"
+            L11_3 = 1
+            L12_3 = true
+            L8_3 = L8_3(L9_3, L10_3, L11_3, L12_3)
+            if not L8_3 then
+              goto lbl_170
+            end
+          end
+          L8_3 = "CSharpSourceBreakout"
+          return L8_3
+        end
+      end
+    end
+    ::lbl_170::
+    if L1_3 then
+      L6_3 = string
+      L6_3 = L6_3.sub
+      L7_3 = L2_3
+      L8_3 = -3
+      L6_3 = L6_3(L7_3, L8_3)
+      if L6_3 == "/.." then
+        L6_3 = false
+        L7_3 = string
+        L7_3 = L7_3.gmatch
+        L8_3 = L2_3
+        L9_3 = "[^/]+"
+        L7_3, L8_3, L9_3 = L7_3(L8_3, L9_3)
+        for L10_3 in L7_3, L8_3, L9_3 do
+          L11_3 = string
+          L11_3 = L11_3.match
+          L12_3 = L10_3
+          L13_3 = "^%b()$"
+          L11_3 = L11_3(L12_3, L13_3)
+          if L11_3 then
+            L11_3 = 2
+            while true do
+              L12_3 = #L10_3
+              if not (L11_3 < L12_3) then
+                break
+              end
+              L12_3 = string
+              L12_3 = L12_3.find
+              L13_3 = L10_3
+              L14_3 = "%a%b()"
+              L15_3 = L11_3
+              L12_3, L13_3 = L12_3(L13_3, L14_3, L15_3)
+              if L12_3 ~= L11_3 then
+                break
+              end
+              L14_3 = #L10_3
+              if L13_3 >= L14_3 then
+                break
+              end
+              L11_3 = L13_3 + 1
+            end
+            L12_3 = #L10_3
+            if L11_3 == L12_3 then
+              L6_3 = true
+              break
+            end
+          end
+        end
+        if L6_3 then
+          L7_3 = string
+          L7_3 = L7_3.gsub
+          L8_3 = L3_3
+          L9_3 = "\\"
+          L10_3 = "/"
+          L7_3 = L7_3(L8_3, L9_3, L10_3)
+          L8_3 = string
+          L8_3 = L8_3.find
+          L9_3 = L7_3
+          L10_3 = "/%.%.+[/?:]"
+          L8_3 = L8_3(L9_3, L10_3)
+          if not L8_3 then
+            L8_3 = string
+            L8_3 = L8_3.find
+            L9_3 = L7_3
+            L10_3 = "/%.%.+$"
+            L8_3 = L8_3(L9_3, L10_3)
+            if not L8_3 then
+              goto lbl_253
+            end
+          end
+          L8_3 = string
+          L8_3 = L8_3.find
+          L9_3 = L7_3
+          L10_3 = "webresource.axd?"
+          L11_3 = 1
+          L12_3 = true
+          L8_3 = L8_3(L9_3, L10_3, L11_3, L12_3)
+          if L8_3 then
+            L8_3 = "FormsAuthBypass"
+            return L8_3
+          end
+          L8_3 = "PathQueryTraversal"
+          do return L8_3 end
+          ::lbl_253::
+          L8_3 = L4_2
+          L9_3 = L3_3
+          L8_3 = L8_3(L9_3)
+          if L8_3 and 65536 <= L8_3 then
+            L9_3 = "PathQueryOversize"
+            return L9_3
+          end
+          L9_3 = string
+          L9_3 = L9_3.match
+          L10_3 = L2_3
+          L11_3 = "/([^/]+)/%.%.$"
+          L9_3 = L9_3(L10_3, L11_3)
+          if L9_3 then
+            L10_3 = L4_2
+            L11_3 = L9_3
+            L10_3 = L10_3(L11_3)
+            if L10_3 and L8_3 and L8_3 < L10_3 then
+              L11_3 = "PathQueryOob"
+              return L11_3
+            end
+          end
+        end
+      end
+    end
+    if L4_3 and L5_3 and 240 < L5_3 then
+      L6_3 = "LegacyLongPathTraversal"
+      return L6_3
+    end
+    L6_3 = nil
+    return L6_3
+  end
+  
+  function L6_2(A0_3)
+    local L1_3, L2_3, L3_3, L4_3, L5_3, L6_3, L7_3, L8_3, L9_3, L10_3
+    L1_3 = Infrastructure_IISQueryDetails
+    L2_3 = A0_3
+    L1_3 = L1_3(L2_3)
+    L2_3 = type
+    L3_3 = L1_3.query
+    L2_3 = L2_3(L3_3)
+    if L2_3 ~= "string" then
+      L2_3 = nil
+      return L2_3
+    end
+    L2_3 = string
+    L2_3 = L2_3.find
+    L3_3 = L1_3.query
+    L4_3 = "\\(wiz%-asm%-%l+)"
+    L2_3, L3_3, L4_3 = L2_3(L3_3, L4_3)
+    if L4_3 then
+      L5_3 = #L4_3
+      if not (L5_3 < 16) then
+        L5_3 = #L4_3
+        if not (40 < L5_3) then
+          goto lbl_26
+        end
+      end
+    end
+    L5_3 = nil
+    do return L5_3 end
+    ::lbl_26::
+    L5_3 = string
+    L5_3 = L5_3.sub
+    L6_3 = L1_3.query
+    L7_3 = L3_3 + 1
+    L8_3 = L3_3 + 1
+    L5_3 = L5_3(L6_3, L7_3, L8_3)
+    if L5_3 ~= "" and L5_3 ~= "&" then
+      L6_3 = nil
+      return L6_3
+    end
+    L6_3 = string
+    L6_3 = L6_3.find
+    L7_3 = L1_3.query
+    L8_3 = "\\wiz-asm-"
+    L9_3 = L3_3 + 1
+    L10_3 = true
+    L6_3 = L6_3(L7_3, L8_3, L9_3, L10_3)
+    if L6_3 then
+      L6_3 = nil
+      return L6_3
+    end
+    return L4_3
+  end
+  
+  L7_2 = pcall
+  L8_2 = mp
+  L8_2 = L8_2.get_contextdata
+  L9_2 = mp
+  L9_2 = L9_2.CONTEXT_DATA_AMSI_CONTENTNAME
+  L7_2, L8_2 = L7_2(L8_2, L9_2)
+  L9_2 = mp
+  L9_2 = L9_2.get_mpattribute
+  L10_2 = "MpIsExchangeAmsiBodyScan"
+  L9_2 = L9_2(L10_2)
+  L10_2 = nil
+  L11_2 = nil
+  L12_2 = nil
+  L13_2 = nil
+  L14_2 = nil
+  L15_2 = nil
+  if L0_2 and L7_2 then
+    L16_2 = type
+    L17_2 = L8_2
+    L16_2 = L16_2(L17_2)
+    if L16_2 == "string" then
+      L16_2 = #L8_2
+      if L16_2 <= 131072 then
+        L16_2 = string
+        L16_2 = L16_2.match
+        L17_2 = string
+        L17_2 = L17_2.lower
+        L18_2 = L8_2
+        L17_2 = L17_2(L18_2)
+        L18_2 = ";headernames:([^;]*);cookienames:"
+        L16_2 = L16_2(L17_2, L18_2)
+        L17_2 = {}
+        L18_2 = false
+        L19_2 = false
+        L20_2 = string
+        L20_2 = L20_2.gmatch
+        L21_2 = L16_2 or L21_2
+        if not L16_2 then
+          L21_2 = ""
+        end
+        L22_2 = "[^,]+"
+        L20_2, L21_2, L22_2 = L20_2(L21_2, L22_2)
+        for L23_2 in L20_2, L21_2, L22_2 do
+          L24_2 = #L17_2
+          if not (64 <= L24_2) then
+            L24_2 = string
+            L24_2 = L24_2.match
+            L25_2 = L23_2
+            L26_2 = "^[!#$%%&'*+%.%^_`|~%w%-]+$"
+            L24_2 = L24_2(L25_2, L26_2)
+            if L24_2 then
+              goto lbl_97
+            end
+          end
+          L18_2 = true
+          do break end
+          ::lbl_97::
+          L24_2 = #L17_2
+          L24_2 = L24_2 + 1
+          L17_2[L24_2] = L23_2
+        end
+        L20_2 = ipairs
+        L21_2 = L17_2
+        L20_2, L21_2, L22_2 = L20_2(L21_2)
+        for L23_2, L24_2 in L20_2, L21_2, L22_2 do
+          if L23_2 == 1 then
+            L13_2 = L24_2
+          end
+          if L24_2 == "transfer-encoding" then
+            L18_2 = true
+          end
+          if L24_2 == "content-length" then
+            if L19_2 then
+              L18_2 = true
+            end
+            L25_2 = true
+            L26_2 = L23_2 + 1
+            L11_2 = L17_2[L26_2]
+            L19_2 = L25_2
+          end
+          if L24_2 == "x-original-url" or L24_2 == "x-rewrite-url" or L24_2 == "urlscan-original-url" then
+            if L10_2 then
+              L18_2 = true
+            end
+            L25_2 = L24_2
+            L26_2 = L23_2 + 1
+            L12_2 = L17_2[L26_2]
+            L10_2 = L25_2
+          end
+          if L24_2 == "referer" then
+            if L14_2 then
+              L18_2 = true
+            end
+            L25_2 = true
+            L26_2 = L23_2 + 1
+            L15_2 = L17_2[L26_2]
+            L14_2 = L25_2
+          end
+        end
+        if L18_2 then
+          L10_2 = nil
+        end
+      end
+    end
+  end
+  L16_2 = nil
+  if L7_2 then
+    L17_2 = type
+    L18_2 = L8_2
+    L17_2 = L17_2(L18_2)
+    if L17_2 == "string" then
+      L17_2 = string
+      L17_2 = L17_2.lower
+      L18_2 = string
+      L18_2 = L18_2.sub
+      L19_2 = L8_2
+      L20_2 = 1
+      L21_2 = 12
+      L18_2, L19_2, L20_2, L21_2, L22_2, L23_2, L24_2, L25_2, L26_2, L27_2, L28_2, L29_2, L30_2, L31_2, L32_2, L33_2, L34_2, L35_2, L36_2, L37_2, L38_2, L39_2, L40_2, L41_2, L42_2, L43_2 = L18_2(L19_2, L20_2, L21_2)
+      L17_2 = L17_2(L18_2, L19_2, L20_2, L21_2, L22_2, L23_2, L24_2, L25_2, L26_2, L27_2, L28_2, L29_2, L30_2, L31_2, L32_2, L33_2, L34_2, L35_2, L36_2, L37_2, L38_2, L39_2, L40_2, L41_2, L42_2, L43_2)
+      if L17_2 == "bodycontent;" then
+        L9_2 = true
+        L17_2 = string
+        L17_2 = L17_2.sub
+        L18_2 = L8_2
+        L19_2 = 13
+        L17_2 = L17_2(L18_2, L19_2)
+        L8_2 = L17_2
+      end
+      L17_2 = #L8_2
+      if L17_2 <= 131072 then
+        L17_2 = string
+        L17_2 = L17_2.lower
+        L18_2 = string
+        L18_2 = L18_2.sub
+        L19_2 = L8_2
+        L20_2 = 1
+        L21_2 = 8
+        L18_2, L19_2, L20_2, L21_2, L22_2, L23_2, L24_2, L25_2, L26_2, L27_2, L28_2, L29_2, L30_2, L31_2, L32_2, L33_2, L34_2, L35_2, L36_2, L37_2, L38_2, L39_2, L40_2, L41_2, L42_2, L43_2 = L18_2(L19_2, L20_2, L21_2)
+        L17_2 = L17_2(L18_2, L19_2, L20_2, L21_2, L22_2, L23_2, L24_2, L25_2, L26_2, L27_2, L28_2, L29_2, L30_2, L31_2, L32_2, L33_2, L34_2, L35_2, L36_2, L37_2, L38_2, L39_2, L40_2, L41_2, L42_2, L43_2)
+        if L17_2 == "urlpath:" then
+          L17_2 = string
+          L17_2 = L17_2.match
+          L18_2 = L8_2
+          L19_2 = "^[^:]+:([^;]*)"
+          L17_2 = L17_2(L18_2, L19_2)
+          L8_2 = L17_2
+        end
+        L17_2 = L1_2
+        L18_2 = L8_2
+        L17_2 = L17_2(L18_2)
+        L16_2 = L17_2
+      end
+    end
+  end
+  L17_2 = L16_2 or L17_2
+  if L16_2 then
+    L17_2 = L5_2
+    L18_2 = L16_2
+    L17_2 = L17_2(L18_2)
+  end
+  if not L17_2 and not L9_2 then
+    L18_2 = mp
+    L18_2 = L18_2.getfilesize
+    L18_2 = L18_2()
+    L19_2 = type
+    L20_2 = L18_2
+    L19_2 = L19_2(L20_2)
+    if L19_2 == "number" and 0 < L18_2 then
+      L19_2 = L18_2
+      if 262144 < L19_2 then
+        L19_2 = 262144
+      end
+      L20_2 = mp
+      L20_2 = L20_2.readprotection
+      L21_2 = false
+      L20_2(L21_2)
+      L20_2 = mp
+      L20_2 = L20_2.readfile
+      L21_2 = 0
+      L22_2 = L19_2
+      L20_2 = L20_2(L21_2, L22_2)
+      L21_2 = mp
+      L21_2 = L21_2.readprotection
+      L22_2 = true
+      L21_2(L22_2)
+      if L20_2 ~= nil then
+        L21_2 = tostring
+        L22_2 = L20_2
+        L21_2 = L21_2(L22_2)
+        L20_2 = L21_2
+        L21_2 = string
+        L21_2 = L21_2.sub
+        L22_2 = L20_2
+        L23_2 = 1
+        L24_2 = 2
+        L21_2 = L21_2(L22_2, L23_2, L24_2)
+        if L21_2 ~= "\255\254" then
+          L21_2 = string
+          L21_2 = L21_2.byte
+          L22_2 = L20_2
+          L23_2 = 2
+          L21_2 = L21_2(L22_2, L23_2)
+          if L21_2 ~= 0 then
+            goto lbl_306
+          end
+          L21_2 = string
+          L21_2 = L21_2.byte
+          L22_2 = L20_2
+          L23_2 = 4
+          L21_2 = L21_2(L22_2, L23_2)
+          if L21_2 ~= 0 then
+            goto lbl_306
+          end
+        end
+        L21_2 = string
+        L21_2 = L21_2.sub
+        L22_2 = L20_2
+        L23_2 = 1
+        L24_2 = 2
+        L21_2 = L21_2(L22_2, L23_2, L24_2)
+        if L21_2 == "\255\254" then
+          L21_2 = string
+          L21_2 = L21_2.sub
+          L22_2 = L20_2
+          L23_2 = 3
+          L21_2 = L21_2(L22_2, L23_2)
+          L20_2 = L21_2
+        end
+        L21_2 = #L20_2
+        L21_2 = L21_2 % 2
+        if L21_2 ~= 0 then
+          L21_2 = mp
+          L21_2 = L21_2.CLEAN
+          return L21_2
+        end
+        L21_2 = string
+        L21_2 = L21_2.sub
+        L22_2 = L20_2
+        L23_2 = -2
+        L21_2 = L21_2(L22_2, L23_2)
+        if L21_2 ~= "\000\000" then
+          L21_2 = L20_2
+          L22_2 = "\000\000"
+          L20_2 = L21_2 .. L22_2
+        end
+        L21_2 = pcall
+        L22_2 = mp
+        L22_2 = L22_2.utf16to8
+        L23_2 = L20_2
+        L21_2, L22_2 = L21_2(L22_2, L23_2)
+        if not L21_2 or L22_2 == nil then
+          L23_2 = mp
+          L23_2 = L23_2.CLEAN
+          return L23_2
+        end
+        L20_2 = L22_2
+        ::lbl_306::
+        if L0_2 then
+          L21_2 = string
+          L21_2 = L21_2.gsub
+          L22_2 = L20_2
+          L23_2 = "%z+$"
+          L24_2 = ""
+          L21_2 = L21_2(L22_2, L23_2, L24_2)
+          L20_2 = L21_2
+        end
+        L21_2 = string
+        L21_2 = L21_2.match
+        L22_2 = L20_2
+        L23_2 = "^[^\r\n]*"
+        L21_2 = L21_2(L22_2, L23_2)
+        L22_2 = string
+        L22_2 = L22_2.match
+        L23_2 = L21_2
+        L24_2 = "^(%a+) ([^%s]+) HTTP/1%.[01]$"
+        L22_2, L23_2 = L22_2(L23_2, L24_2)
+        L24_2 = nil
+        L25_2 = nil
+        L26_2 = nil
+        L27_2 = string
+        L27_2 = L27_2.find
+        L28_2 = string
+        L28_2 = L28_2.lower
+        L29_2 = L20_2
+        L28_2 = L28_2(L29_2)
+        L29_2 = "wiz-asm-"
+        L30_2 = 1
+        L31_2 = true
+        L27_2 = L27_2(L28_2, L29_2, L30_2, L31_2)
+        if L27_2 then
+          L27_2 = ipairs
+          L28_2 = Infrastructure_IISAmsiRequestTargets
+          L28_2, L29_2, L30_2, L31_2, L32_2, L33_2, L34_2, L35_2, L36_2, L37_2, L38_2, L39_2, L40_2, L41_2, L42_2, L43_2 = L28_2()
+          L27_2, L28_2, L29_2 = L27_2(L28_2, L29_2, L30_2, L31_2, L32_2, L33_2, L34_2, L35_2, L36_2, L37_2, L38_2, L39_2, L40_2, L41_2, L42_2, L43_2)
+          for L30_2, L31_2 in L27_2, L28_2, L29_2 do
+            L32_2 = L6_2
+            L33_2 = L31_2
+            L32_2 = L32_2(L33_2)
+            if L32_2 then
+              if L25_2 and L32_2 ~= L25_2 then
+                L26_2 = true
+              end
+              L25_2 = L32_2
+            end
+          end
+        end
+        L27_2 = L23_2 ~= nil
+        if not L23_2 then
+          L28_2 = mp
+          L28_2 = L28_2.get_mpattribute
+          L29_2 = "MpIsSharePointAmsiScan"
+          L28_2 = L28_2(L29_2)
+          if L28_2 then
+            L28_2 = string
+            L28_2 = L28_2.match
+            L29_2 = L20_2
+            L30_2 = "^[Ss][Pp][Aa][Mm][Ss][Ii]_[Rr][Ll]:[ \t]*%a+[ \t]+()"
+            L28_2 = L28_2(L29_2, L30_2)
+            if L28_2 then
+              L29_2 = string
+              L29_2 = L29_2.find
+              L30_2 = L20_2
+              L31_2 = "[ \t\r\n]+[Ss][Pp][Aa][Mm][Ss][Ii]_[Hh][Dd]:"
+              L32_2 = L28_2
+              L29_2 = L29_2(L30_2, L31_2, L32_2)
+              if L29_2 then
+                L30_2 = string
+                L30_2 = L30_2.sub
+                L31_2 = L20_2
+                L32_2 = L28_2
+                L33_2 = L29_2 - 1
+                L30_2 = L30_2(L31_2, L32_2, L33_2)
+                L23_2 = L30_2
+                L30_2 = string
+                L30_2 = L30_2.find
+                L31_2 = L20_2
+                L32_2 = ":"
+                L33_2 = L29_2
+                L34_2 = true
+                L30_2 = L30_2(L31_2, L32_2, L33_2, L34_2)
+                L31_2 = string
+                L31_2 = L31_2.find
+                L32_2 = L20_2
+                L33_2 = "[ \t\r\n]+[Ss][Pp][Aa][Mm][Ss][Ii]_[Bb][Dd]:"
+                L34_2 = L30_2 + 1
+                L31_2 = L31_2(L32_2, L33_2, L34_2)
+                if L31_2 then
+                  L32_2 = string
+                  L32_2 = L32_2.sub
+                  L33_2 = L20_2
+                  L34_2 = L30_2 + 1
+                  L35_2 = L31_2 - 1
+                  L32_2 = L32_2(L33_2, L34_2, L35_2)
+                  L24_2 = L32_2
+                end
+              end
+            end
+          end
+        end
+        if not L23_2 then
+          L28_2 = string
+          L28_2 = L28_2.match
+          L29_2 = L21_2
+          L30_2 = "^(%a+)%("
+          L28_2 = L28_2(L29_2, L30_2)
+          L22_2 = L28_2
+          if L22_2 then
+            L28_2 = #L22_2
+            if L28_2 <= 16 then
+              L28_2 = string
+              L28_2 = L28_2.find
+              L29_2 = L21_2
+              L30_2 = "%)[ \t]*[!#$%%&'*+%.%^_`|~%w%-]+:"
+              L31_2 = #L22_2
+              L31_2 = L31_2 + 2
+              L28_2 = L28_2(L29_2, L30_2, L31_2)
+              if L28_2 then
+                L29_2 = string
+                L29_2 = L29_2.sub
+                L30_2 = L21_2
+                L31_2 = #L22_2
+                L31_2 = L31_2 + 2
+                L32_2 = L28_2 - 1
+                L29_2 = L29_2(L30_2, L31_2, L32_2)
+                L23_2 = L29_2
+              else
+                L29_2 = string
+                L29_2 = L29_2.sub
+                L30_2 = L21_2
+                L31_2 = -1
+                L29_2 = L29_2(L30_2, L31_2)
+                if L29_2 == ")" then
+                  L29_2 = #L20_2
+                  L30_2 = #L21_2
+                  if L29_2 == L30_2 then
+                    L29_2 = string
+                    L29_2 = L29_2.sub
+                    L30_2 = L21_2
+                    L31_2 = #L22_2
+                    L31_2 = L31_2 + 2
+                    L32_2 = -2
+                    L29_2 = L29_2(L30_2, L31_2, L32_2)
+                    L23_2 = L29_2
+                  end
+                end
+              end
+            end
+          end
+        end
+        L28_2 = L1_2
+        L29_2 = L23_2
+        L28_2 = L28_2(L29_2)
+        L16_2 = L28_2
+        L17_2 = L16_2 or L17_2
+        if L16_2 then
+          L28_2 = L5_2
+          L29_2 = L16_2
+          L28_2 = L28_2(L29_2)
+          L17_2 = L28_2
+        end
+        if not L17_2 then
+          if not L24_2 then
+            if not L27_2 and not L22_2 then
+              L28_2 = string
+              L28_2 = L28_2.match
+              L29_2 = L21_2
+              L30_2 = "^%u+/"
+              L28_2 = L28_2(L29_2, L30_2)
+              if not L28_2 then
+                goto lbl_512
+              end
+            end
+            L28_2 = string
+            L28_2 = L28_2.find
+            L29_2 = L20_2
+            L30_2 = "\r\n"
+            L31_2 = 1
+            L32_2 = true
+            L28_2 = L28_2(L29_2, L30_2, L31_2, L32_2)
+            if L28_2 then
+              L29_2 = string
+              L29_2 = L29_2.find
+              L30_2 = L20_2
+              L31_2 = "\r\n\r\n"
+              L32_2 = L28_2
+              L33_2 = true
+              L29_2 = L29_2(L30_2, L31_2, L32_2, L33_2)
+              L30_2 = string
+              L30_2 = L30_2.sub
+              L31_2 = L20_2
+              L32_2 = L28_2 + 2
+              L33_2 = L29_2 or L33_2
+              if L29_2 then
+                L33_2 = L29_2 - 1
+              end
+              L30_2 = L30_2(L31_2, L32_2, L33_2)
+              L24_2 = L30_2
+            end
+          end
+          ::lbl_512::
+          if not L24_2 and L10_2 and L11_2 then
+            L28_2 = string
+            L28_2 = L28_2.match
+            L29_2 = L20_2
+            L30_2 = "^[Gg][Ee][Tt]/"
+            L28_2 = L28_2(L29_2, L30_2)
+            if L28_2 then
+              L28_2 = string
+              L28_2 = L28_2.find
+              L29_2 = L20_2
+              L30_2 = "[\r\n%z]"
+              L28_2 = L28_2(L29_2, L30_2)
+              if not L28_2 then
+                L28_2 = string
+                L28_2 = L28_2.lower
+                L29_2 = L20_2
+                L28_2 = L28_2(L29_2)
+                L29_2 = string
+                L29_2 = L29_2.find
+                L30_2 = L28_2
+                L31_2 = "content%-length:[ \t]*(%d+)"
+                L29_2, L30_2, L31_2 = L29_2(L30_2, L31_2)
+                L32_2 = L11_2
+                L33_2 = ":"
+                L32_2 = L32_2 .. L33_2
+                
+                function L33_2(A0_3, A1_3)
+                  local L2_3, L3_3, L4_3, L5_3, L6_3, L7_3, L8_3, L9_3, L10_3, L11_3, L12_3
+                  L2_3 = string
+                  L2_3 = L2_3.find
+                  L3_3 = L28_2
+                  L4_3 = A0_3
+                  L5_3 = ":"
+                  L4_3 = L4_3 .. L5_3
+                  L5_3 = 1
+                  L6_3 = true
+                  L2_3, L3_3 = L2_3(L3_3, L4_3, L5_3, L6_3)
+                  if L2_3 then
+                    L4_3 = string
+                    L4_3 = L4_3.find
+                    L5_3 = L28_2
+                    L6_3 = A0_3
+                    L7_3 = ":"
+                    L6_3 = L6_3 .. L7_3
+                    L7_3 = L3_3 + 1
+                    L8_3 = true
+                    L4_3 = L4_3(L5_3, L6_3, L7_3, L8_3)
+                    if not L4_3 then
+                      goto lbl_25
+                    end
+                  end
+                  L4_3 = nil
+                  do return L4_3 end
+                  ::lbl_25::
+                  L4_3 = L20_2
+                  L4_3 = #L4_3
+                  if A1_3 then
+                    L5_3 = A1_3
+                    L6_3 = ":"
+                    L5_3 = L5_3 .. L6_3
+                    L6_3 = string
+                    L6_3 = L6_3.find
+                    L7_3 = L28_2
+                    L8_3 = L5_3
+                    L9_3 = L3_3 + 1
+                    L10_3 = true
+                    L6_3, L7_3 = L6_3(L7_3, L8_3, L9_3, L10_3)
+                    if L6_3 then
+                      L8_3 = string
+                      L8_3 = L8_3.find
+                      L9_3 = L28_2
+                      L10_3 = L5_3
+                      L11_3 = 1
+                      L12_3 = true
+                      L8_3 = L8_3(L9_3, L10_3, L11_3, L12_3)
+                      if L8_3 == L6_3 then
+                        L8_3 = string
+                        L8_3 = L8_3.find
+                        L9_3 = L28_2
+                        L10_3 = L5_3
+                        L11_3 = L7_3 + 1
+                        L12_3 = true
+                        L8_3 = L8_3(L9_3, L10_3, L11_3, L12_3)
+                        if not L8_3 then
+                          goto lbl_61
+                        end
+                      end
+                    end
+                    L8_3 = nil
+                    do return L8_3 end
+                    ::lbl_61::
+                    L4_3 = L6_3 - 1
+                  end
+                  if L3_3 >= L4_3 then
+                    L5_3 = nil
+                    return L5_3
+                  end
+                  L5_3 = string
+                  L5_3 = L5_3.sub
+                  L6_3 = L20_2
+                  L7_3 = L3_3 + 1
+                  L8_3 = L4_3
+                  return L5_3(L6_3, L7_3, L8_3)
+                end
+                
+                if L31_2 == "0" then
+                  L34_2 = string
+                  L34_2 = L34_2.sub
+                  L35_2 = L28_2
+                  L36_2 = L30_2 + 1
+                  L37_2 = #L32_2
+                  L37_2 = L30_2 + L37_2
+                  L34_2 = L34_2(L35_2, L36_2, L37_2)
+                  if L34_2 == L32_2 then
+                    L34_2 = string
+                    L34_2 = L34_2.find
+                    L35_2 = L28_2
+                    L36_2 = "content-length:"
+                    L37_2 = L30_2 + 1
+                    L38_2 = true
+                    L34_2 = L34_2(L35_2, L36_2, L37_2, L38_2)
+                    if not L34_2 then
+                      L34_2 = L33_2
+                      L35_2 = L10_2
+                      L36_2 = L12_2
+                      L34_2 = L34_2(L35_2, L36_2)
+                      if L34_2 then
+                        L35_2 = L10_2
+                        L36_2 = ":"
+                        L37_2 = L34_2
+                        L24_2 = L35_2 .. L36_2 .. L37_2
+                        if L14_2 and L13_2 then
+                          L35_2 = L33_2
+                          L36_2 = "referer"
+                          L37_2 = L15_2
+                          L35_2 = L35_2(L36_2, L37_2)
+                          L36_2 = string
+                          L36_2 = L36_2.find
+                          L37_2 = L28_2
+                          L38_2 = L13_2
+                          L39_2 = ":"
+                          L38_2 = L38_2 .. L39_2
+                          L39_2 = 1
+                          L40_2 = true
+                          L36_2, L37_2 = L36_2(L37_2, L38_2, L39_2, L40_2)
+                          if L35_2 and L36_2 then
+                            L38_2 = string
+                            L38_2 = L38_2.find
+                            L39_2 = L28_2
+                            L40_2 = L13_2
+                            L41_2 = ":"
+                            L40_2 = L40_2 .. L41_2
+                            L41_2 = L37_2 + 1
+                            L42_2 = true
+                            L38_2 = L38_2(L39_2, L40_2, L41_2, L42_2)
+                            if not L38_2 then
+                              L38_2 = L1_2
+                              L39_2 = string
+                              L39_2 = L39_2.sub
+                              L40_2 = L20_2
+                              L41_2 = 4
+                              L42_2 = L36_2 - 1
+                              L39_2, L40_2, L41_2, L42_2, L43_2 = L39_2(L40_2, L41_2, L42_2)
+                              L38_2 = L38_2(L39_2, L40_2, L41_2, L42_2, L43_2)
+                              L39_2 = L38_2 or L39_2
+                              if L38_2 then
+                                L39_2 = L6_2
+                                L40_2 = L38_2
+                                L39_2 = L39_2(L40_2)
+                              end
+                              if L39_2 then
+                                if L25_2 and L39_2 ~= L25_2 then
+                                  L26_2 = true
+                                end
+                                L25_2 = L39_2
+                              end
+                              L40_2 = "referer:"
+                              L41_2 = L35_2
+                              L42_2 = "\r\n"
+                              L43_2 = L24_2
+                              L24_2 = L40_2 .. L41_2 .. L42_2 .. L43_2
+                            end
+                          end
+                        end
+                      end
+                    end
+                  end
+                end
+              end
+            end
+          end
+          if L24_2 then
+            L28_2 = nil
+            L29_2 = nil
+            L30_2 = nil
+            L31_2 = string
+            L31_2 = L31_2.gmatch
+            L32_2 = L24_2
+            L33_2 = "[^\r\n]+"
+            L31_2, L32_2, L33_2 = L31_2(L32_2, L33_2)
+            for L34_2 in L31_2, L32_2, L33_2 do
+              L35_2 = string
+              L35_2 = L35_2.match
+              L36_2 = L34_2
+              L37_2 = "^[ \t]*([%w%-]+):[ \t]*(.-)[ \t]*$"
+              L35_2, L36_2 = L35_2(L36_2, L37_2)
+              if L35_2 then
+                L37_2 = string
+                L37_2 = L37_2.lower
+                L38_2 = L35_2
+                L37_2 = L37_2(L38_2)
+                L35_2 = L37_2
+                if L35_2 == "referer" then
+                  if L29_2 then
+                    L30_2 = true
+                  end
+                  L29_2 = true
+                  L37_2 = L1_2
+                  L38_2 = L36_2
+                  L37_2 = L37_2(L38_2)
+                  L28_2 = L37_2
+                end
+                if L35_2 == "x-original-url" or L35_2 == "x-rewrite-url" or L35_2 == "urlscan-original-url" then
+                  L37_2 = L1_2
+                  L38_2 = L36_2
+                  L37_2 = L37_2(L38_2)
+                  L38_2 = L37_2 or L38_2
+                  if L37_2 then
+                    L38_2 = L5_2
+                    L39_2 = L37_2
+                    L38_2 = L38_2(L39_2)
+                  end
+                  L39_2 = L37_2 or L39_2
+                  if L37_2 then
+                    L39_2 = Infrastructure_IISQueryDetails
+                    L40_2 = L37_2
+                    L39_2 = L39_2(L40_2)
+                  end
+                  if L39_2 then
+                    L40_2 = L39_2.base_trigger
+                    if not L40_2 then
+                      L40_2 = L39_2.probe_only
+                      if not L40_2 then
+                        goto lbl_698
+                      end
+                    end
+                    L40_2 = mp
+                    L40_2 = L40_2.set_mpattribute
+                    L41_2 = "Lua:IISMemLeak.RewriteHeaderAttempt"
+                    L40_2(L41_2)
+                  end
+                  ::lbl_698::
+                  if L38_2 == "VbSourceBreakout" or L38_2 == "VbInlineSourceBreakout" or L38_2 == "CSharpSourceBreakout" then
+                    L40_2 = "Header"
+                    L41_2 = L38_2
+                    L17_2 = L40_2 .. L41_2
+                    break
+                  end
+                end
+              end
+            end
+            if not L17_2 and L25_2 and not L26_2 and L28_2 and not L30_2 then
+              L31_2 = L6_2
+              L32_2 = L28_2
+              L31_2 = L31_2(L32_2)
+              if L31_2 == L25_2 then
+                L31_2 = Infrastructure_IISQueryDetails
+                L32_2 = L28_2
+                L31_2 = L31_2(L32_2)
+                L31_2 = L31_2.base_trigger
+                if L31_2 then
+                  L31_2 = mp
+                  L31_2 = L31_2.set_mpattribute
+                  L32_2 = "Lua:IISMemLeak.ScannerFollowupAttempt"
+                  L31_2(L32_2)
+                end
+              end
+            end
+          end
+        end
+      end
+    end
+  end
+  if not L17_2 then
+    L18_2 = mp
+    L18_2 = L18_2.CLEAN
+    return L18_2
+  end
+  if L0_2 then
+    L18_2 = {}
+    L18_2.VbSourceBreakout = true
+    L18_2.VbInlineSourceBreakout = true
+    L18_2.CSharpSourceBreakout = true
+    L18_2.HeaderVbSourceBreakout = true
+    L18_2.HeaderVbInlineSourceBreakout = true
+    L18_2.HeaderCSharpSourceBreakout = true
+    L19_2 = L18_2[L17_2]
+    if not L19_2 then
+      L19_2 = mp
+      L19_2 = L19_2.CLEAN
+      return L19_2
+    end
+  end
+  L18_2 = mp
+  L18_2 = L18_2.set_mpattribute
+  L19_2 = "Lua:NemesIISRequest."
+  L20_2 = L17_2
+  L19_2 = L19_2 .. L20_2
+  L18_2(L19_2)
+  L18_2 = mp
+  L18_2 = L18_2.INFECTED
+  return L18_2
+end
+
+Infrastructure_NemesIISRequestVerdict = L40_1
