@@ -1001,6 +1001,8 @@
             "EnableCertReplacementBackgroundTask": true,
             "EnforceExpiredCertificateChainValidation": true,
             "EnforceExpiredUdaCertificateValidation": true,
+            "EnforceForwardingPeerTlsCertificateValidation": true,
+            "RefreshUserTokenAuthorizationClaimsOnRenewal": true,
             "ValidateAadDeviceTokenTenantForActAsUda": true
         }
     },

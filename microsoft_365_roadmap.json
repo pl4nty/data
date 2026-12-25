@@ -118337,73 +118337,6 @@
         "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Improve discovery of Champion connector prompts for Users"
     },
     {
-        "created": "2025-09-11T23:15:41",
-        "description": "We are modernizing the AIR platform for increased scalability and speed of AIR investigations to deliver the user submission playbook faster including quicker verdicts and faster resolutions.\n",
-        "id": 503108,
-        "locale": null,
-        "modified": "2026-02-24T16:30:56",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "October CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "GCC"
-            },
-            {
-                "tagName": "GCC High"
-            },
-            {
-                "tagName": "DoD"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Defender for Office 365"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                },
-                {
-                    "tagName": "GCC"
-                },
-                {
-                    "tagName": "GCC High"
-                },
-                {
-                    "tagName": "DoD"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Defender for Office 365"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Defender for Office 365: Automated Investigation & Response (AIR) Platform Modernization \u2013 User Submission Playbook"
-    },
-    {
         "created": "2025-09-10T23:15:44",
         "description": "This feature will allow admins to specify a limited set of sites to exclude from web grounding in M365 Copilot and Copilot Chat #copilotcontrolsystem",
         "id": 503144,
@@ -118719,55 +118652,6 @@
             ]
         },
         "title": "Microsoft Teams: Enhanced Copilot chat summary"
-    },
-    {
-        "created": "2025-09-09T23:15:14",
-        "description": "We are introducing Advanced Agentic AI grading system integrated into the native MDO submission analysis and response workflow. This integration allows for prompt, detailed verdicts with natural language explanations when customers report phishing messages to Microsoft.",
-        "id": 503112,
-        "locale": null,
-        "modified": "2026-02-24T16:30:56",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "November CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Defender for Office 365"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Defender for Office 365"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Defender for Office 365: Agentic AI Phish Submission Analysis & Response"
     },
     {
         "created": "2025-09-09T23:15:14",
@@ -119677,55 +119561,6 @@
             ]
         },
         "title": "Microsoft 365: Backup Activity Logs"
-    },
-    {
-        "created": "2025-09-03T23:00:02",
-        "description": "We are expanding the auto-remediation capabilities in Automated Investigations and Response (AIR) to fully automate the remediation of malicious similarity clusters. Earlier this year, we introduced auto-remediation for malicious URL and file clusters. Building on that foundation, this enhancement enables AIR to automatically approve all pending remediation actions it generates\u2014eliminating the need for manual intervention and streamlining the response process for SOC teams. This advancement significantly reduces response time and operational overhead, allowing security teams to focus on higher-priority threats.",
-        "id": 502528,
-        "locale": null,
-        "modified": "2026-02-24T16:30:56",
-        "moreInfoLink": null,
-        "publicDisclosureAvailabilityDate": "December CY2025",
-        "publicPreviewDate": "",
-        "publicRoadmapStatus": "Include this month",
-        "status": "Launched",
-        "tags": [
-            {
-                "tagName": "Worldwide (Standard Multi-Tenant)"
-            },
-            {
-                "tagName": "Web"
-            },
-            {
-                "tagName": "Microsoft Defender for Office 365"
-            },
-            {
-                "tagName": "General Availability"
-            }
-        ],
-        "tagsContainer": {
-            "cloudInstances": [
-                {
-                    "tagName": "Worldwide (Standard Multi-Tenant)"
-                }
-            ],
-            "platforms": [
-                {
-                    "tagName": "Web"
-                }
-            ],
-            "products": [
-                {
-                    "tagName": "Microsoft Defender for Office 365"
-                }
-            ],
-            "releasePhase": [
-                {
-                    "tagName": "General Availability"
-                }
-            ]
-        },
-        "title": "Microsoft Defender for Office 365: Auto-Remediation of Malicious Similarity Clusters in AIR"
     },
     {
         "created": "2025-09-03T23:00:02",

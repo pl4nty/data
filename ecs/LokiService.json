@@ -269,6 +269,8 @@
                 }
             }
         },
+        "DisableLlmProxyFailureBreakerCountReset": false,
+        "DisableLlmProxyFailureBreakerLocalFallback": false,
         "EnableConsumerTrialRecheck": true,
         "EnableLlmProxyAgentObservability": true,
         "EnableLlmProxyApiVersionHeaderRequirement": true,
@@ -279,6 +281,7 @@
         "EnableLlmProxyConsumerServing": true,
         "EnableLlmProxyEnterpriseQuota": true,
         "EnableLlmProxyEnterpriseUsage": true,
+        "EnableLlmProxyFailureBreakerIgnoredRetryAfterCounting": false,
         "EnableLlmProxyForConsumerUsers": true,
         "EnableLlmProxyForEnterpriseUsers": true,
         "EnableLlmProxyGeographyFallback": true,
@@ -931,6 +934,14 @@
                 }
             ]
         },
+        "LlmProxyFailureBreakerArmedRules": [],
+        "LlmProxyFailureBreakerBucketSeconds": 300,
+        "LlmProxyFailureBreakerMode": "Throttle",
+        "LlmProxyFailureBreakerPenaltySeconds": 900,
+        "LlmProxyFailureBreakerStoreTimeoutMilliseconds": 50,
+        "LlmProxyFailureBreakerSuspendedRules": [],
+        "LlmProxyFailureBreakerUserThreshold": 60,
+        "LlmProxyFailureBreakerWindowSeconds": 3600,
         "LlmProxyInferenceSourcePolicy": {
             "applicationLocation": "Copilot.M365.CodeTab",
             "enabled": true,
@@ -3137,7 +3148,7 @@
         "searchux.sortHubSiteActivities": true,
         "searchux.substrateDiagnosticsLogging": true,
         "searchux.suggestionGroupStreamPolicy": "searchux.suggestionProvider.streamPolicy.eager",
-        "searchux.telemetryBoundary": "EU",
+        "searchux.telemetryBoundary": "ROW",
         "searchux.tenantFeedback": true,
         "searchux.tokenProviderURL": "https://outlook.office365.com/search",
         "searchux.updateCacheInBackground": true,

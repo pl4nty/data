@@ -69,6 +69,7 @@
         "ClientAgent_CPC_Cogs_ResumeFailureEventCollection": true,
         "ClientAgent_CPC_Connectivity_EnableBootFileIntegrityCheck": true,
         "ClientAgent_CPC_Connectivity_EnableCloudPCOSServicesPlugin": true,
+        "ClientAgent_CPC_Connectivity_EnableRegularCriticalHealthCheck": true,
         "ClientAgent_CPC_DDR_EnableBCDRConfigAncResetPassword": true,
         "ClientAgent_CPC_DDR_EnableBCDRConfigCheckPlugin": true,
         "ClientAgent_CPC_DDR_EnableEndpointConnectivityCheck": true,
