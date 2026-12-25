@@ -31,20 +31,18 @@ if l_0_2 <= l_0_6 then
       l_0_10 = MpCommon.GetProcessAttributeValue(l_0_9, "inherit:AIDiscovery:Cpe")
     end
   end
-  if l_0_7 ~= nil then
-    local l_0_11 = {
-      AgentSessionId = l_0_7,
-      LastMessage = MpCommon.Base64Encode(l_0_1),
-      Framework = tostring(l_0_8 or ""),
-      CPEId = tostring(l_0_10 or ""),
-      EnableInPortal = true
-    }
-    local l_0_12 = safeJsonSerialize(l_0_11)
-    if l_0_9 then
-      MpCommon.BmTriggerSig(l_0_9, "AIPromptInjectML_MLDetect_A", l_0_12)
-    end
-    mp.SetDetectionString(l_0_12)
+  local l_0_11 = {
+    AgentSessionId = l_0_7,
+    LastMessage = MpCommon.Base64Encode(l_0_1),
+    Framework = tostring(l_0_8 or ""),
+    CPEId = tostring(l_0_10 or ""),
+    EnableInPortal = true
+  }
+  local l_0_12 = safeJsonSerialize(l_0_11)
+  if l_0_9 then
+    MpCommon.BmTriggerSig(l_0_9, "AIPromptInjectML_MLDetect_A", l_0_12)
   end
+  mp.SetDetectionString(l_0_12)
   local l_0_13 = versioning.GetOrgID()
   if l_0_13 ~= nil and l_0_13 ~= "" then
     l_0_13 = string.lower(l_0_13)

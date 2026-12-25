@@ -68,33 +68,37 @@ local l_0_13 = {
   "/redis-server"
 }
 local l_0_14 = l_0_0.ppid
-local l_0_15
-for l_0_16 = 1, 4 do
-  local l_0_17 = mp.GetParentProcInfo(l_0_14)
-  if l_0_17 == nil or l_0_17.image_path == nil then
+local l_0_15, l_0_16
+for l_0_17 = 1, 4 do
+  local l_0_18 = mp.GetParentProcInfo(l_0_14)
+  if l_0_18 == nil or l_0_18.image_path == nil then
     break
   end
-  local l_0_18 = string.lower(l_0_17.image_path)
-  if string.find(l_0_18, "/.local/share/pi-node", 1, true) or string.find(l_0_18, "claude", 1, true) or string.find(l_0_18, "cursor", 1, true) or string.find(l_0_18, "/codex", 1, true) then
+  local l_0_19 = string.lower(l_0_18.image_path)
+  if string.find(l_0_19, "/.local/share/pi-node", 1, true) or string.find(l_0_19, "claude", 1, true) or string.find(l_0_19, "cursor", 1, true) or string.find(l_0_19, "/codex", 1, true) then
     return mp.CLEAN
   end
-  for l_0_19, l_0_20 in ipairs(l_0_13) do
-    if string.find(l_0_18, l_0_20, 1, true) then
-      l_0_15 = l_0_18
+  for l_0_20, l_0_21 in ipairs(l_0_13) do
+    if string.find(l_0_19, l_0_21, 1, true) then
+      l_0_15 = l_0_19
+      l_0_16 = l_0_18.ppid
       break
     end
   end
-  if l_0_15 ~= nil or l_0_17.ppid == nil then
+  if l_0_15 ~= nil or l_0_18.ppid == nil then
     break
   end
-  l_0_14 = l_0_17.ppid
+  l_0_14 = l_0_18.ppid
 end
 if l_0_15 == nil then
   return mp.CLEAN
 end
-local l_0_21 = string.match(l_0_1, "(%d+%.%d+%.%d+%.%d+)")
-if l_0_21 ~= nil then
-  bm.add_related_string("ArtexForkCmdIp", l_0_21, bm.RelatedStringBMReport)
+if l_0_16 then
+  TrackPidAndTechniqueBM(l_0_16, "AIToolkit", "ArtexScriptNameExec")
+end
+local l_0_22 = string.match(l_0_1, "(%d+%.%d+%.%d+%.%d+)")
+if l_0_22 ~= nil then
+  bm.add_related_string("ArtexForkCmdIp", l_0_22, bm.RelatedStringBMReport)
 end
 bm.add_related_string("ArtexForkTaskScript", l_0_6, bm.RelatedStringBMReport)
 bm.add_related_string("ArtexForkServiceParent", l_0_15, bm.RelatedStringBMReport)

@@ -45,8 +45,9 @@ local l_0_7 = string.match(l_0_4, "^/dev/shm/artx%d+_") or string.match(l_0_4, "
 if not l_0_7 then
   return mp.CLEAN
 end
+local l_0_8
 if string.match(l_0_4, "^/tmp/i%d%d%d+/") or string.match(l_0_4, "^/dev/shm/i%d%d%d+/") then
-  local l_0_8 = {
+  local l_0_9 = {
     java = true,
     ["php-fpm"] = true,
     php = true,
@@ -62,7 +63,7 @@ if string.match(l_0_4, "^/tmp/i%d%d%d+/") or string.match(l_0_4, "^/dev/shm/i%d%
     gunicorn = true,
     uwsgi = true
   }
-  local l_0_9 = {
+  local l_0_10 = {
     "/copilot",
     "/claude",
     "/codex",
@@ -73,31 +74,35 @@ if string.match(l_0_4, "^/tmp/i%d%d%d+/") or string.match(l_0_4, "^/dev/shm/i%d%
     "/opencode",
     "/aider"
   }
-  local l_0_10 = false
-  local l_0_11, l_0_12 = pcall(mp.GetParentProcInfo)
-  local l_0_13 = 0
-  while l_0_11 and type(l_0_12) == "table" and l_0_13 < 8 do
-    local l_0_14 = string.lower(l_0_12.image_path or "")
-    for l_0_15, l_0_16 in ipairs(l_0_9) do
-      if string.find(l_0_14, l_0_16, 1, true) then
+  local l_0_11 = false
+  local l_0_12, l_0_13 = pcall(mp.GetParentProcInfo)
+  local l_0_14 = 0
+  while l_0_12 and type(l_0_13) == "table" and l_0_14 < 8 do
+    local l_0_15 = string.lower(l_0_13.image_path or "")
+    for l_0_16, l_0_17 in ipairs(l_0_10) do
+      if string.find(l_0_15, l_0_17, 1, true) then
         return mp.CLEAN
       end
     end
-    local l_0_17 = string.match(l_0_14, "([^/]+)$") or l_0_14
-    l_0_17 = string.gsub(l_0_17, "[%d%.]+$", "")
-    if l_0_8[l_0_17] then
-      l_0_10 = true
+    local l_0_18 = string.match(l_0_15, "([^/]+)$") or l_0_15
+    l_0_18 = string.gsub(l_0_18, "[%d%.]+$", "")
+    if l_0_9[l_0_18] then
+      l_0_11 = true
+      l_0_8 = l_0_13.ppid
       break
     end
-    if l_0_12.ppid == nil then
+    if l_0_13.ppid == nil then
       break
     end
-    l_0_11, l_0_12 = pcall(mp.GetParentProcInfo, l_0_12.ppid)
-    l_0_13 = l_0_13 + 1
+    l_0_12, l_0_13 = pcall(mp.GetParentProcInfo, l_0_13.ppid)
+    l_0_14 = l_0_14 + 1
   end
-  if not l_0_10 then
+  if not l_0_11 then
     return mp.CLEAN
   end
+end
+if l_0_8 then
+  TrackPidAndTechniqueBM(l_0_8, "AIToolkit", "ArtexScriptNameCreateShell")
 end
 TrackPidAndTechniqueBM("BM", "T1074.001", "ArtexShmTaskFileB")
 add_parents()

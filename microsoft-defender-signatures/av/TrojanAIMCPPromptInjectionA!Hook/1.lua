@@ -36,13 +36,11 @@ if r0_0 ~= nil and r0_0 == mp.SCANREASON_NET_PROMPTSTREAM then
           r0_9 = MpCommon.GetProcessAttributeValue(r0_7, "inherit:AIDiscovery:Cpe")
         end
       end
-      if r0_3 ~= nil then
-        local r0_10 = {
-          AgentSessionId = r0_3, LastMessage = r0_5, CPEId = r0_8 or "",
-          Framework = tostring(r0_6 or ""), EnableInPortal = true
-        }
-        mp.SetDetectionString(safeJsonSerialize(r0_10))
-      end
+      local r0_10 = {
+        AgentSessionId = r0_3, LastMessage = r0_5, CPEId = r0_8 or "",
+        Framework = tostring(r0_6 or ""), EnableInPortal = true
+      }
+      mp.SetDetectionString(safeJsonSerialize(r0_10))
       return mp.INFECTED
     end
     return mp.CLEAN
