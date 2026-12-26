@@ -282,52 +282,57 @@ function Infrastructure_MatchServerContainmentWebDrop(p10_0, p10_1, p10_2)
   local r10_0, r10_1
   local r10_2 = r0_1(p10_0)
   if r10_2 then
-    if r0_0(r10_2:match("%.([%w]+)$")) then
+    local r10_3 = r10_2:match("%.([%w]+)$")
+    if r0_0(r10_3) then
       if type(p10_1) == "string" and p10_1:match("^pid:%d+,ProcessStart:%d+$") then
         p10_2 = p10_2 == nil and 3600 or p10_2
-        local r10_3, r10_4 = Infrastructure_QueryServerContainmentDetectionSeeds({
+        local r10_4, r10_5 = Infrastructure_QueryServerContainmentDetectionSeeds({
             WindowSeconds = p10_2, ProcessId = p10_1
           })
-        if r10_4 then
-          return false, {}, r10_4
+        if r10_5 then
+          return false, {}, r10_5
         end
-        local r10_5 = r10_2:match("^(.*\\)[^\\]+$")
-        local r10_6 = {}
-        for r10_7, r10_8 in ipairs(r10_3) do
-          local r10_9, r10_10, r10_11 = ipairs(r10_8.Attributes)
+        local r10_6 = r10_2:match("^(.*\\)[^\\]+$")
+        local r10_7 = {}
+        for r10_8, r10_9 in ipairs(r10_4) do
+          local r10_10, r10_11, r10_12 = ipairs(r10_9.Attributes)
           r10_0, r10_1 = false, false
-          for r10_12, r10_13 in r10_9, r10_10, r10_11 do
-            if type(r10_13) == "table"
-              and r10_13.Kind == "Detection"
-              and type(r10_13.Name) == "string" then
+          for r10_13, r10_14 in r10_10, r10_11, r10_12 do
+            if type(r10_14) == "table"
+              and r10_14.Kind == "Detection"
+              and type(r10_14.Name) == "string" then
               r10_0 = true
-              local r10_14 = r10_13.Name
-              r10_14 = r10_14:lower()
-              r10_14 = r10_14:gsub("^!?#", "")
-              if r10_14:match("^bm:threat:") or r0_2(r10_14):match("^behavior[:/]") then
+              local r10_15 = r10_14.Name
+              r10_15 = r10_15:lower()
+              r10_15 = r10_15:gsub("^!?#", "")
+              local r10_16 = r10_9.DirectoryEligible
+              r10_16 = r10_16 ~= true
+                and (r10_9.FilePath == nil or r10_14.PathRole == "ProcessOnly")
+              if r10_16 and (r10_15:match("^bm:threat:") or r0_2(r10_15):match("^behavior[:/]")) then
                 r10_1 = true
               end
             end
           end
-          r10_9 = {}
-          r10_10 = r0_1(r10_8.FilePath)
+          r10_10 = {}
+          r10_11 = r0_1(r10_9.FilePath)
           if r10_0
-            and r10_8.DirectoryEligible == true
-            and r10_10
-            and r10_10:match("^(.*\\)[^\\]+$") == r10_5 then
-            r10_9[#r10_9 + 1] = "SameDirectoryAndProcess"
+            and r10_9.DirectoryEligible == true
+            and r10_11
+            and r10_11:match("^(.*\\)[^\\]+$") == r10_6
+            and r10_11:match("%.([%w]+)$") == r10_3 then
+            r10_10[#r10_10 + 1] = "SameDirectoryAndProcess"
           end
           if r10_1 then
-            r10_9[#r10_9 + 1] = "BehavioralDetectionAndProcess"
+            r10_10[#r10_10 + 1] = "BehavioralDetectionAndProcess"
           end
-          if next(r10_9) then
-            r10_6[#r10_6 + 1] = { Reasons = r10_9, Seed = r10_8 }
+          if next(r10_10) then
+            r10_7[#r10_7 + 1] = { Reasons = r10_10, Seed = r10_9 }
           end
         end
-        if next(r10_6) then
+        if next(r10_7) then
           return true, {
-            WindowSeconds = p10_2, WouldBlockFile = r10_2, Directory = r10_5, ProcessId = p10_1,
-            SeedEvidence = r10_6
+            WindowSeconds = p10_2, WouldBlockFile = r10_2, Directory = r10_6, ProcessId = p10_1,
+            SeedEvidence = r10_7
           }
         end
         return false, {}
@@ -945,178 +950,217 @@ function Infrastructure_MatchWebSeedPageDrop(p27_0, p27_1)
   return false, {}, "Expected an absolute dropped-file path"
 end
 
-function Infrastructure_CorrelateWebContainment(p28_0)
-  if type(p28_0) == "table" and type(p28_0.Reason) == "table" then
-    local r28_0 = MpCommon.GetCurrentTimeT()
-    local r28_1 = {}
-    local r28_2 = {}
-    local r28_3 = {}
-    local r28_4 = {}
-    for r28_5, r28_6 in pairs(p28_0.Reason) do
-      if type(r28_5) == "string"
-        and type(r28_6) == "table"
-        and type(r28_6.TimeStamp) == "number"
-        and r28_6.TimeStamp <= r28_0
-        and r28_0 - r28_6.TimeStamp < 1800 then
-        if r28_5:match("^AnomalousFileNameDrop%[")
-          or r28_5:match("^AnomalousFileDropExploratoryCmd%[")
-          or r28_5:match("^SuspFileDrop%[") then
-          local r28_7 = r28_5:match("^(%w+)%[")
-          for r28_8, r28_9 in ipairs(type(r28_6.WebFileEvents) == "table" and r28_6.WebFileEvents
+function Infrastructure_MatchWebSeedDropExec(p28_0, p28_1, p28_2)
+  local r28_0 = r0_1(p28_0)
+  if r28_0 then
+    if r0_0(r28_0:match("%.([%w]+)$")) then
+      for r28_1, r28_2 in ipairs({ p28_1 or false, p28_2 or false }) do
+        if type(r28_2) ~= "string" or not r28_2:match("^pid:%d+,ProcessStart:%d+$") then
+          return false, {}, "Expected full dropper and IIS worker process-instance IDs"
+        end
+      end
+      local r28_3, r28_4 = Infrastructure_QueryServerContainmentDetectionSeeds({
+          WindowSeconds = 1800
+        })
+      if r28_4 then
+        return false, {}, r28_4
+      end
+      local r28_5 = {}
+      for r28_6, r28_7 in ipairs(r28_3) do
+        if r28_7.ProcessId == p28_1 or r28_7.ProcessId == p28_2 then
+          for r28_8, r28_9 in ipairs(r28_7.Attributes) do
+            if type(r28_9) == "table" and type(r28_9.Name) == "string" and r28_9.Kind == "Detection" then
+              r28_5[#r28_5 + 1] = { Reason = "ConcreteDetectionAndProcess", Seed = r28_7 }
+              break
+            end
+          end
+        end
+      end
+      if next(r28_5) then
+        return true, {
+          WindowSeconds = 1800, WouldBlockFile = r28_0, Directory = r28_0:match("^(.*\\)[^\\]+$"),
+          ProcessId = p28_1, WorkerProcessId = p28_2, SeedEvidence = r28_5
+        }
+      end
+      return false, {}
+    end
+    return false, {}
+  end
+  return false, {}, "Expected an absolute dropped-file path"
+end
+
+function Infrastructure_CorrelateWebContainment(p29_0)
+  if type(p29_0) == "table" and type(p29_0.Reason) == "table" then
+    local r29_0 = MpCommon.GetCurrentTimeT()
+    local r29_1 = {}
+    local r29_2 = {}
+    local r29_3 = {}
+    local r29_4 = {}
+    for r29_5, r29_6 in pairs(p29_0.Reason) do
+      if type(r29_5) == "string"
+        and type(r29_6) == "table"
+        and type(r29_6.TimeStamp) == "number"
+        and r29_6.TimeStamp <= r29_0
+        and r29_0 - r29_6.TimeStamp < 1800 then
+        if r29_5:match("^AnomalousFileNameDrop%[")
+          or r29_5:match("^AnomalousFileDropExploratoryCmd%[")
+          or r29_5:match("^SuspFileDrop%[") then
+          local r29_7 = r29_5:match("^(%w+)%[")
+          for r29_8, r29_9 in ipairs(type(r29_6.WebFileEvents) == "table" and r29_6.WebFileEvents
               or {}) do
-            if #r28_1 < 400
-              and type(r28_9) == "table"
-              and type(r28_9.ObservedAt) == "number"
-              and r28_9.ObservedAt <= r28_6.TimeStamp
-              and r28_0 - r28_9.ObservedAt < 1800
-              and type(r28_9.Worker) == "table"
-              and type(r28_9.EventId) == "string"
-              and r28_9.EventId ~= ""
-              and r0_4(r28_9.Worker.ProcessId) then
-              local r28_10 = r0_1(r28_9.FilePath)
-              local r28_11 = r28_10 and r28_10:match("^(.*\\)[^\\]+$")
-              if r28_7 == "SuspFileDrop" then
-                local r28_12 = type(r28_6.Directory)
-                r28_12 = r28_12 == "string"
-                  and type(r28_6.FileName) == "string"
-                  and not r28_6.FileName:find("[/\\]")
-                  and r0_1(r28_6.Directory .. "\\" .. r28_6.FileName)
-                local r28_13 = r28_5:match("^SuspFileDrop%[(%d+)%]")
-                if not (r28_12
-                  and r28_12 == r28_10
-                  and r0_4(r28_9.ProcessId)
-                  and r28_9.ProcessId:match("^pid:(%d+),") == r28_13) then
-                  r28_10 = nil
+            if #r29_1 < 400
+              and type(r29_9) == "table"
+              and type(r29_9.ObservedAt) == "number"
+              and r29_9.ObservedAt <= r29_6.TimeStamp
+              and r29_0 - r29_9.ObservedAt < 1800
+              and type(r29_9.Worker) == "table"
+              and type(r29_9.EventId) == "string"
+              and r29_9.EventId ~= ""
+              and r0_4(r29_9.Worker.ProcessId) then
+              local r29_10 = r0_1(r29_9.FilePath)
+              local r29_11 = r29_10 and r29_10:match("^(.*\\)[^\\]+$")
+              if r29_7 == "SuspFileDrop" then
+                local r29_12 = type(r29_6.Directory)
+                r29_12 = r29_12 == "string"
+                  and type(r29_6.FileName) == "string"
+                  and not r29_6.FileName:find("[/\\]")
+                  and r0_1(r29_6.Directory .. "\\" .. r29_6.FileName)
+                local r29_13 = r29_5:match("^SuspFileDrop%[(%d+)%]")
+                if not (r29_12
+                  and r29_12 == r29_10
+                  and r0_4(r29_9.ProcessId)
+                  and r29_9.ProcessId:match("^pid:(%d+),") == r29_13) then
+                  r29_10 = nil
                 end
-                r28_10, r28_11 = r28_10, r28_6.Directory
+                r29_10, r29_11 = r29_10, r29_6.Directory
               end
-              if r28_10 and r0_0(r28_10:match("%.([%w]+)$")) then
-                r28_1[#r28_1 + 1] = {
-                  Reason = r28_5, Kind = r28_7, Directory = r28_11, TimeStamp = r28_9.ObservedAt,
-                  ProcessId = r28_9.ProcessId, FilePath = r28_10, Worker = r28_9.Worker,
-                  EventId = r28_9.EventId, Source = r28_9.Source, ProcessPath = r28_9.ProcessPath,
-                  Parents = r28_9.Parents
+              if r29_10 and r0_0(r29_10:match("%.([%w]+)$")) then
+                r29_1[#r29_1 + 1] = {
+                  Reason = r29_5, Kind = r29_7, Directory = r29_11, TimeStamp = r29_9.ObservedAt,
+                  ProcessId = r29_9.ProcessId, FilePath = r29_10, Worker = r29_9.Worker,
+                  EventId = r29_9.EventId, Source = r29_9.Source, ProcessPath = r29_9.ProcessPath,
+                  Parents = r29_9.Parents
                 }
               end
             end
           end
-        elseif r28_5:match("^SuspDownload%[") or r28_5:match("^Base64Cmd_child%[") then
-          local r28_14 = r28_6.CmdGradingInfo or r28_6.Base64GradingInfo
-          local r28_15 = r0_7(r28_14)
-          if r28_15 and #r28_2 < 20 and r0_4(r28_6.Pid) then
-            local r28_16 = r0_6({
-                ProcessId = r28_6.Pid, ProcessPath = r28_6.ProcessName, Parents = r28_6.Parents
+        elseif r29_5:match("^SuspDownload%[") or r29_5:match("^Base64Cmd_child%[") then
+          local r29_14 = r29_6.CmdGradingInfo or r29_6.Base64GradingInfo
+          local r29_15 = r0_7(r29_14)
+          if r29_15 and #r29_2 < 20 and r0_4(r29_6.Pid) then
+            local r29_16 = r0_6({
+                ProcessId = r29_6.Pid, ProcessPath = r29_6.ProcessName, Parents = r29_6.Parents
               })
-            if not r28_16 then
-              local r28_17 = nil
-              r28_16, r28_17 = r0_5(r28_6.Pid, r28_6.ProcessName)
-              if r28_17 then
-                r28_4[#r28_4 + 1] = r28_17
+            if not r29_16 then
+              local r29_17 = nil
+              r29_16, r29_17 = r0_5(r29_6.Pid, r29_6.ProcessName)
+              if r29_17 then
+                r29_4[#r29_4 + 1] = r29_17
               end
             end
-            if r28_16 then
-              r28_2[#r28_2 + 1] = {
-                Reason = r28_5, TimeStamp = r28_6.TimeStamp, ProcessId = r28_6.Pid, Worker = r28_16,
-                Capabilities = r28_15
+            if r29_16 then
+              r29_2[#r29_2 + 1] = {
+                Reason = r29_5, TimeStamp = r29_6.TimeStamp, ProcessId = r29_6.Pid, Worker = r29_16,
+                Capabilities = r29_15
               }
             end
           end
         end
       end
     end
-    if not next(r28_1) and not next(r28_2) then
-      return false, r28_3, r28_4
+    if not next(r29_1) and not next(r29_2) then
+      return false, r29_3, r29_4
     end
-    table.sort(r28_1,
-      function(p29_0, p29_1)
-        if p29_0.TimeStamp == p29_1.TimeStamp then
-          local r29_0 = p29_0.EventId .. p29_0.FilePath .. p29_0.Reason < p29_1.EventId
-            .. p29_1.FilePath .. p29_1.Reason
-          return r29_0
-        end
-        local r29_1 = p29_0.TimeStamp > p29_1.TimeStamp
-        return r29_1
-      end)
-    while #r28_1 > 20 do
-      table.remove(r28_1)
-    end
-    table.sort(r28_2,
+    table.sort(r29_1,
       function(p30_0, p30_1)
         if p30_0.TimeStamp == p30_1.TimeStamp then
-          return p30_0.Reason < p30_1.Reason
+          local r30_0 = p30_0.EventId .. p30_0.FilePath .. p30_0.Reason < p30_1.EventId
+            .. p30_1.FilePath .. p30_1.Reason
+          return r30_0
         end
-        local r30_0 = p30_0.TimeStamp > p30_1.TimeStamp
-        return r30_0
+        local r30_1 = p30_0.TimeStamp > p30_1.TimeStamp
+        return r30_1
       end)
-    local r28_18 = {}
+    while #r29_1 > 20 do
+      table.remove(r29_1)
+    end
+    table.sort(r29_2,
+      function(p31_0, p31_1)
+        if p31_0.TimeStamp == p31_1.TimeStamp then
+          return p31_0.Reason < p31_1.Reason
+        end
+        local r31_0 = p31_0.TimeStamp > p31_1.TimeStamp
+        return r31_0
+      end)
+    local r29_18 = {}
 
-    local function r28_19(p31_0, p31_1, p31_2, p31_3, p31_4)
-      if r28_18[p31_0] then
+    local function r29_19(p32_0, p32_1, p32_2, p32_3, p32_4)
+      if r29_18[p32_0] then
         return
       end
-      local r31_0 = p31_0 .. "|" .. p31_2.ProcessId .. "|" .. tostring(p31_1.ObservedAt) .. "|"
-        .. (p31_1.FilePath or p31_1.ProcessId or "") .. "|"
-        .. (p31_3 and p31_3.EventId .. "|" .. p31_3.FilePath or "") .. "|"
-        .. (p31_4 and p31_4.Reason .. tostring(p31_4.TimeStamp) or "")
-      if GetRollingQueueKeyValue("PFAppWebSeedCorrelations", r31_0) then
-        r28_18[p31_0] = true
+      local r32_0 = p32_0 .. "|" .. p32_2.ProcessId .. "|" .. tostring(p32_1.ObservedAt) .. "|"
+        .. (p32_1.FilePath or p32_1.ProcessId or "") .. "|"
+        .. (p32_3 and p32_3.EventId .. "|" .. p32_3.FilePath or "") .. "|"
+        .. (p32_4 and p32_4.Reason .. tostring(p32_4.TimeStamp) or "")
+      if GetRollingQueueKeyValue("PFAppWebSeedCorrelations", r32_0) then
+        r29_18[p32_0] = true
         return
       end
-      local r31_1 = r28_3
-      local r31_2 = #r28_3 + 1
-      local r31_3 = {
-        DedupKey = r31_0, Pattern = p31_0, Mode = "TelemetryOnly", WindowSeconds = 1800,
-        Worker = p31_2
+      local r32_1 = r29_3
+      local r32_2 = #r29_3 + 1
+      local r32_3 = {
+        DedupKey = r32_0, Pattern = p32_0, Mode = "TelemetryOnly", WindowSeconds = 1800,
+        Worker = p32_2
       }
-      if p31_0 == "PageDrop" and p31_1 then
-        local r31_4 = p31_1
+      if p32_0 == "PageDrop" and p32_1 then
+        local r32_4 = p32_1
       else
-        local r31_4 = {
-          Queue = p31_1.Queue, Attributes = p31_1.Attributes, FilePath = p31_1.FilePath,
-          ObservedAt = p31_1.ObservedAt, ProcessId = p31_1.ProcessId
+        local r32_4 = {
+          Queue = p32_1.Queue, Attributes = p32_1.Attributes, FilePath = p32_1.FilePath,
+          ObservedAt = p32_1.ObservedAt, ProcessId = p32_1.ProcessId
         }
       end
-      r31_3.Seed = r31_4
-      r31_3.Drop = p31_3
-      r31_3.Command = p31_4
-      r31_1[r31_2] = r31_3
-      r28_18[p31_0] = true
+      r32_3.Seed = r32_4
+      r32_3.Drop = p32_3
+      r32_3.Command = p32_4
+      r32_1[r32_2] = r32_3
+      r29_18[p32_0] = true
     end
 
-    local r28_20 = {}
-    for r28_21, r28_22 in ipairs(r28_1) do
-      if (r28_22.Kind == "AnomalousFileNameDrop" or r28_22.Kind == "SuspFileDrop")
-        and not r28_18.PageDrop then
-        local r28_23 = r0_6(r28_22.Worker)
-        if r28_23 then
-          local r28_24 = r28_22.FilePath:match("^(.*\\)[^\\]+$")
-          local r28_25 = r28_22.Kind == "SuspFileDrop" and r28_22.ProcessId or nil
-          local r28_26 = r28_24 .. "|" .. (r28_25 or "")
-          local r28_27 = r28_20[r28_26]
-          if not r28_27 then
-            local r28_28 = nil
-            r28_27, r28_28 = Infrastructure_QueryServerContainmentDetectionSeeds({
-                Directory = r28_22.Directory, ProcessId = r28_25, WindowSeconds = 1800,
+    local r29_20 = {}
+    for r29_21, r29_22 in ipairs(r29_1) do
+      if (r29_22.Kind == "AnomalousFileNameDrop" or r29_22.Kind == "SuspFileDrop")
+        and not r29_18.PageDrop then
+        local r29_23 = r0_6(r29_22.Worker)
+        if r29_23 then
+          local r29_24 = r29_22.FilePath:match("^(.*\\)[^\\]+$")
+          local r29_25 = r29_22.Kind == "SuspFileDrop" and r29_22.ProcessId or nil
+          local r29_26 = r29_24 .. "|" .. (r29_25 or "")
+          local r29_27 = r29_20[r29_26]
+          if not r29_27 then
+            local r29_28 = nil
+            r29_27, r29_28 = Infrastructure_QueryServerContainmentDetectionSeeds({
+                Directory = r29_22.Directory, ProcessId = r29_25, WindowSeconds = 1800,
                 DirectoryEligible = true
               })
-            r28_20[r28_26] = r28_27
-            if r28_28 then
-              r28_4[#r28_4 + 1] = r28_28
+            r29_20[r29_26] = r29_27
+            if r29_28 then
+              r29_4[#r29_4 + 1] = r29_28
             end
           end
-          for r28_29, r28_30 in ipairs(r28_27) do
-            local r28_31 = r0_1(r28_30.FilePath)
-            local r28_32 = r0_6(r28_30)
-            if r0_4(r28_30.ProcessId)
-              and r28_31
-              and r28_31 ~= r28_22.FilePath
-              and r0_0(r28_31:match("%.([%w]+)$"))
-              and r28_32
-              and r28_32.ProcessId == r28_23.ProcessId
-              and r28_30.ObservedAt <= r28_22.TimeStamp
-              and r0_9(r28_30) then
-              r28_19("PageDrop", r28_30, r28_23, r28_22)
-              if r28_18.PageDrop then
+          for r29_29, r29_30 in ipairs(r29_27) do
+            local r29_31 = r0_1(r29_30.FilePath)
+            local r29_32 = r0_6(r29_30)
+            if r0_4(r29_30.ProcessId)
+              and r29_31
+              and r29_31 ~= r29_22.FilePath
+              and r0_0(r29_31:match("%.([%w]+)$"))
+              and r29_32
+              and r29_32.ProcessId == r29_23.ProcessId
+              and r29_30.ObservedAt <= r29_22.TimeStamp
+              and r0_9(r29_30) then
+              r29_19("PageDrop", r29_30, r29_23, r29_22)
+              if r29_18.PageDrop then
                 break
               end
             end
@@ -1124,107 +1168,107 @@ function Infrastructure_CorrelateWebContainment(p28_0)
         end
       end
     end
-    if next(r28_2) then
-      local r28_33 = Infrastructure_GetRecentAISeeds()
-      table.sort(r28_33,
-        function(p32_0, p32_1)
-          if p32_0.ObservedAt == p32_1.ObservedAt then
-            local r32_0 = p32_0.Queue
-            local r32_1 = tostring
-            local r32_2 = p32_0.FilePath or p32_0.ProcessId or ""
-            r32_1 = r32_1(r32_2)
-            r32_0 = r32_0 .. r32_1
-            r32_1 = p32_1.Queue
-            local r32_3 = tostring
-            local r32_4 = p32_1.FilePath or p32_1.ProcessId or ""
-            r32_1 = r32_1 .. r32_3(r32_4)
-            r32_0 = r32_0 < r32_1
-            return r32_0
+    if next(r29_2) then
+      local r29_33 = Infrastructure_GetRecentAISeeds()
+      table.sort(r29_33,
+        function(p33_0, p33_1)
+          if p33_0.ObservedAt == p33_1.ObservedAt then
+            local r33_0 = p33_0.Queue
+            local r33_1 = tostring
+            local r33_2 = p33_0.FilePath or p33_0.ProcessId or ""
+            r33_1 = r33_1(r33_2)
+            r33_0 = r33_0 .. r33_1
+            r33_1 = p33_1.Queue
+            local r33_3 = tostring
+            local r33_4 = p33_1.FilePath or p33_1.ProcessId or ""
+            r33_1 = r33_1 .. r33_3(r33_4)
+            r33_0 = r33_0 < r33_1
+            return r33_0
           end
-          local r32_5 = p32_0.ObservedAt > p32_1.ObservedAt
-          return r32_5
+          local r33_5 = p33_0.ObservedAt > p33_1.ObservedAt
+          return r33_5
         end)
-      for r28_34, r28_35 in ipairs(r28_33) do
-        if r28_0 - r28_35.ObservedAt < 1800
-          and r0_4(r28_35.ProcessId)
-          and (r28_35.FilePath == nil or type(r28_35.FilePath) == "string")
-          and r0_8(r28_35) then
-          local r28_36 = r0_6(r28_35)
-          if r28_36 then
-            local r28_37 = r0_1(r28_35.FilePath)
-            local r28_38 = r28_37 and r28_37:match("^(.*\\)[^\\]+$")
-            local r28_39 = nil
-            for r28_40, r28_41 in ipairs(r28_2) do
-              if r28_41.Worker.ProcessId == r28_36.ProcessId
-                and r28_35.ObservedAt <= r28_41.TimeStamp
-                and r28_35.ProcessId ~= r28_41.ProcessId then
-                r28_39 = r28_41
+      for r29_34, r29_35 in ipairs(r29_33) do
+        if r29_0 - r29_35.ObservedAt < 1800
+          and r0_4(r29_35.ProcessId)
+          and (r29_35.FilePath == nil or type(r29_35.FilePath) == "string")
+          and r0_8(r29_35) then
+          local r29_36 = r0_6(r29_35)
+          if r29_36 then
+            local r29_37 = r0_1(r29_35.FilePath)
+            local r29_38 = r29_37 and r29_37:match("^(.*\\)[^\\]+$")
+            local r29_39 = nil
+            for r29_40, r29_41 in ipairs(r29_2) do
+              if r29_41.Worker.ProcessId == r29_36.ProcessId
+                and r29_35.ObservedAt <= r29_41.TimeStamp
+                and r29_35.ProcessId ~= r29_41.ProcessId then
+                r29_39 = r29_41
                 break
               end
             end
-            for r28_42, r28_43 in ipairs(r28_1) do
-              if r28_43.Kind ~= "SuspFileDrop"
-                and r28_35.DirectoryEligible == true
-                and r28_38
-                and r28_43.FilePath ~= r28_37
-                and r28_43.FilePath:match("^(.*\\)[^\\]+$") == r28_38
-                and r28_43.Worker.ProcessId == r28_36.ProcessId
-                and r28_35.ObservedAt <= r28_43.TimeStamp
-                and r28_39 then
-                if r28_35.Queue ~= "ServerContainmentDetectionSeeds"
-                  or r28_43.Kind ~= "AnomalousFileDropExploratoryCmd" then
-                  if r28_35.Queue == "ServerContainmentDetectionSeeds_Lowfi" then
-                    r28_19("LowfiChain", r28_35, r28_36, r28_43, r28_39)
+            for r29_42, r29_43 in ipairs(r29_1) do
+              if r29_43.Kind ~= "SuspFileDrop"
+                and r29_35.DirectoryEligible == true
+                and r29_38
+                and r29_43.FilePath ~= r29_37
+                and r29_43.FilePath:match("^(.*\\)[^\\]+$") == r29_38
+                and r29_43.Worker.ProcessId == r29_36.ProcessId
+                and r29_35.ObservedAt <= r29_43.TimeStamp
+                and r29_39 then
+                if r29_35.Queue ~= "ServerContainmentDetectionSeeds"
+                  or r29_43.Kind ~= "AnomalousFileDropExploratoryCmd" then
+                  if r29_35.Queue == "ServerContainmentDetectionSeeds_Lowfi" then
+                    r29_19("LowfiChain", r29_35, r29_36, r29_43, r29_39)
                   end
                 else
-                  r28_19("DropExec", r28_35, r28_36, r28_43, r28_39)
+                  r29_19("DropExec", r29_35, r29_36, r29_43, r29_39)
                 end
               end
             end
-            if r28_35.Queue == "ServerContainmentDetectionSeeds" and r28_39 then
-              r28_19("WorkerExec", r28_35, r28_36, nil, r28_39)
+            if r29_35.Queue == "ServerContainmentDetectionSeeds" and r29_39 then
+              r29_19("WorkerExec", r29_35, r29_36, nil, r29_39)
             end
           end
         end
       end
-      return next(r28_3) ~= nil, r28_3, r28_4
+      return next(r29_3) ~= nil, r29_3, r29_4
     end
-    return next(r28_3) ~= nil, r28_3, r28_4
+    return next(r29_3) ~= nil, r29_3, r29_4
   end
   return false, {}, { "Invalid multi-step profile" }
 end
 
-function Infrastructure_ValidateWebCorrelation(p33_0, p33_1)
-  local r33_0 = type(p33_1) == "string" and safeJsonDeserialize(p33_1)
-  if type(r33_0) == "table"
-    and type(r33_0.AdditionalInfo) == "string"
-    and type(safeJsonDeserialize(r33_0.AdditionalInfo)) == "table" then
-    local r33_1 = r33_0.Correlation
-    local r33_2 = p33_0 == "PageDrop"
-      or p33_0 == "DropExec"
-      or p33_0 == "WorkerExec"
-      or p33_0 == "LowfiChain"
-    if r33_2
-      and type(r33_1) == "table"
-      and r33_1.Pattern == p33_0
-      and r33_1.Mode == "TelemetryOnly"
-      and r33_1.WindowSeconds == 1800
-      and type(r33_1.Worker) == "table"
-      and r0_4(r33_1.Worker.ProcessId)
-      and type(r33_1.Seed) == "table"
-      and type(r33_1.Seed.ObservedAt) == "number"
-      and type(r33_1.Seed.Attributes) == "table"
-      and next(r33_1.Seed.Attributes)
-      and (p33_0 ~= "LowfiChain" or r33_1.Seed.Queue == "ServerContainmentDetectionSeeds_Lowfi")
-      and (p33_0 == "LowfiChain" or r33_1.Seed.Queue == "ServerContainmentDetectionSeeds")
-      and (p33_0 == "WorkerExec" or type(r33_1.Drop) == "table")
-      and (r33_1.Drop == nil
-        or type(r33_1.Drop) == "table"
-          and type(r33_1.Drop.FilePath) == "string"
-          and r33_1.Drop.FilePath ~= "")
-      and (p33_0 == "PageDrop" or type(r33_1.Command) == "table")
-      and (r33_1.Command == nil or type(r33_1.Command) == "table") then
-      return true, r33_0
+function Infrastructure_ValidateWebCorrelation(p34_0, p34_1)
+  local r34_0 = type(p34_1) == "string" and safeJsonDeserialize(p34_1)
+  if type(r34_0) == "table"
+    and type(r34_0.AdditionalInfo) == "string"
+    and type(safeJsonDeserialize(r34_0.AdditionalInfo)) == "table" then
+    local r34_1 = r34_0.Correlation
+    local r34_2 = p34_0 == "PageDrop"
+      or p34_0 == "DropExec"
+      or p34_0 == "WorkerExec"
+      or p34_0 == "LowfiChain"
+    if r34_2
+      and type(r34_1) == "table"
+      and r34_1.Pattern == p34_0
+      and r34_1.Mode == "TelemetryOnly"
+      and r34_1.WindowSeconds == 1800
+      and type(r34_1.Worker) == "table"
+      and r0_4(r34_1.Worker.ProcessId)
+      and type(r34_1.Seed) == "table"
+      and type(r34_1.Seed.ObservedAt) == "number"
+      and type(r34_1.Seed.Attributes) == "table"
+      and next(r34_1.Seed.Attributes)
+      and (p34_0 ~= "LowfiChain" or r34_1.Seed.Queue == "ServerContainmentDetectionSeeds_Lowfi")
+      and (p34_0 == "LowfiChain" or r34_1.Seed.Queue == "ServerContainmentDetectionSeeds")
+      and (p34_0 == "WorkerExec" or type(r34_1.Drop) == "table")
+      and (r34_1.Drop == nil
+        or type(r34_1.Drop) == "table"
+          and type(r34_1.Drop.FilePath) == "string"
+          and r34_1.Drop.FilePath ~= "")
+      and (p34_0 == "PageDrop" or type(r34_1.Command) == "table")
+      and (r34_1.Command == nil or type(r34_1.Command) == "table") then
+      return true, r34_0
     end
     return false, {}, "Invalid correlation payload"
   end

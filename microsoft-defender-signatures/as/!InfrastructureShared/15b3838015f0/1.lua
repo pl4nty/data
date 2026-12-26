@@ -63,12 +63,15 @@ for l_0_3, l_0_4 in ipairs({
   end
 end
 local l_0_5 = versioning.GetOrgID()
-local l_0_6 = 25000
+local l_0_6 = 0
 if type(l_0_5) == "string" then
   l_0_5 = l_0_5:lower()
   if l_0_5 == "26e8b179-9fbe-40fd-8f34-37cdee8c4766" or l_0_5 == "e6e2b814-cd64-4ac3-9e16-91753ff30617" or l_0_5 == "bcfa1838-fccc-4999-9d5b-5ec1ac1a4776" then
     l_0_6 = 100000
   end
+end
+if l_0_6 <= 0 then
+  return mp.CLEAN
 end
 if versioning.IsSampled(l_0_6, false, false, false) ~= true then
   return mp.CLEAN
