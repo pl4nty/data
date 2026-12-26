@@ -1,12 +1,12 @@
 -- Threat: !InfrastructureShared
--- Name: 8b41a4da0b12
+-- Name: a341cda76f47
 -- Type: 21
 
 -- Fallback: decompiled by unluac-rs, not verified against the original bytecode
 
 local r0_0
-if this_sigattrlog[3].matched then
-  r0_0 = this_sigattrlog[3].utf8p1
+if this_sigattrlog[4].matched then
+  r0_0 = this_sigattrlog[4].utf8p1
 end
 if r0_0 == nil then
   return mp.CLEAN
