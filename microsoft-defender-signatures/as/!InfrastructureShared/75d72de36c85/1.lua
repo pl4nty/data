@@ -1,5 +1,5 @@
 -- Threat: !InfrastructureShared
--- Name: 59d7ede06387
+-- Name: 75d72de36c85
 -- Type: 21
 -- Includes: BMLuaLib, TechniqueTracker
 
@@ -15,17 +15,14 @@ local l_0_3 = {
   ["/httpd"] = true,
   ["/apache2"] = true,
   ["/nginx"] = true,
-  ["/node"] = true,
   ["/tomcat"] = true,
   ["/redis-server"] = true,
   ["/freeswitch"] = true,
   ["/jspawnhelper"] = true,
-  ["/sshd"] = true,
   ["/disp+work"] = true,
   ["/forkhelper"] = true,
   ["/frankenphp"] = true,
-  ["/php-cgi"] = true,
-  ["/runc"] = true
+  ["/php-cgi"] = true
 }
 local l_0_4 = string.match(string.lower(l_0_0.image_path), "(/[^/]+)$")
 if l_0_4 ~= nil and (l_0_3[l_0_4] or string.find(l_0_4, "/php-fpm", 1, true)) then
@@ -42,7 +39,7 @@ else
   end
 end
 if l_0_1 and l_0_2 then
-  if IsTacticObservedForPid(l_0_2, "AIAttackToolkit") then
+  if IsTechniqueObservedForPid(l_0_2, "AIAttackToolkit") then
     return mp.CLEAN
   end
   local l_0_7 = 3600

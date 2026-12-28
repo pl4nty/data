@@ -50,17 +50,14 @@ if l_0_10 and 0 < #l_0_10 then
         ["/httpd"] = true,
         ["/apache2"] = true,
         ["/nginx"] = true,
-        ["/node"] = true,
         ["/tomcat"] = true,
         ["/redis-server"] = true,
         ["/freeswitch"] = true,
         ["/jspawnhelper"] = true,
-        ["/sshd"] = true,
         ["/disp+work"] = true,
         ["/forkhelper"] = true,
         ["/frankenphp"] = true,
-        ["/php-cgi"] = true,
-        ["/runc"] = true
+        ["/php-cgi"] = true
       }
       local l_0_15 = string.match(string.lower(l_0_11.image_path), "(/[^/]+)$")
       if l_0_15 ~= nil and (l_0_14[l_0_15] or string.find(l_0_15, "/php-fpm", 1, true)) then
@@ -76,7 +73,7 @@ if l_0_10 and 0 < #l_0_10 then
           end
         end
       end
-      if l_0_12 and l_0_13 and not IsTacticObservedForPid(l_0_13, "AIAttackToolkit") then
+      if l_0_12 and l_0_13 and not IsTechniqueObservedForPid(l_0_13, "AIAttackToolkit") then
         local l_0_18 = 3600
         TrackPidAndTechnique(l_0_13, "AIAttackToolkit", "echomark", l_0_18)
       end
