@@ -840,11 +840,6 @@ NET_EXPORT BASE_DECLARE_FEATURE(kReportingApiCorsOriginHeader);
 // helps prevent excessively large reports json stringification.
 NET_EXPORT BASE_DECLARE_FEATURE(kExcludeLargeBodyReports);
 
-// Enables the Related Website Partition API, allowing members of a Related
-// Website Set to access partitioned non-cookie storage. See
-// https://github.com/explainers-by-googlers/related-website-partition-api.
-NET_EXPORT BASE_DECLARE_FEATURE(kRelatedWebsitePartitionAPI);
-
 #if BUILDFLAG(MICROSOFT_EDGE_BRANDING)
 // Edge's replacement for `kRustBrotliInNet`, which Edge builds ignore. If
 // enabled, //net decodes brotli with the Rust `brotli-decompressor` crate
@@ -853,7 +848,6 @@ NET_EXPORT BASE_DECLARE_FEATURE(kRelatedWebsitePartitionAPI);
 // `use_rust_brotli_decoder` in //net/BUILD.gn).
 NET_EXPORT BASE_DECLARE_FEATURE(kRustBrotliNet);
 #endif  // BUILDFLAG(MICROSOFT_EDGE_BRANDING)
-
 #if BUILDFLAG(IS_ANDROID)
 // If enabled, Android OS's certificate verification (CertVerifyProcAndroid) is
 // done using the certificate transparency aware API.
@@ -1047,6 +1041,12 @@ NET_EXPORT extern const base::FeatureParam<bool>
     kLogicalClearHttpCacheUserVisiblePriority;
 NET_EXPORT BASE_DECLARE_FEATURE_PARAM(int, kLogicalClearHttpCacheMaxFilters);
 
+// If enabled, logical HTTP cache clearing dooms matching active entries in
+// HttpCache::AddInvalidationFilter() and caps end_time consistently for both
+// the in-memory filter and background physical deletion.
+NET_EXPORT BASE_DECLARE_FEATURE(
+    kLogicalClearHttpCacheDoomActiveEntriesAndCapEndTime);
+
 // If enabled, SPDY sessions will be synchronously drained when the underlying
 // transport socket is detected to be disconnected in GetRemoteEndpoint().
 NET_EXPORT BASE_DECLARE_FEATURE(
@@ -1067,10 +1067,6 @@ NET_EXPORT BASE_DECLARE_FEATURE(kEnableErrorCodePropagationForPreconnect);
 // If enabled, TransportClientSocketPool can retry stalled connections.
 // See crbug.com/481934003 to track efforts to disable this by default.
 NET_EXPORT BASE_DECLARE_FEATURE(kPermitTcpSocketPoolConnectBackupJobs);
-
-// If enabled, examine why a network operation was blocked due to local network
-// permission.
-NET_EXPORT BASE_DECLARE_FEATURE(kLocalNetworkPermissionCheck);
 
 #if BUILDFLAG(IS_ANDROID)
 // If enabled, calls `android_getnetworkblockedreason()` via NDK weak-symbol
@@ -1357,6 +1353,16 @@ NET_EXPORT BASE_DECLARE_FEATURE(kAsyncCloseUDPSocket);
 // TODO(crbug.com/594266604): Clean up this feature flag once verified in the
 // field.
 NET_EXPORT BASE_DECLARE_FEATURE(kCleanupLegacyNetworkAnonymizationKeys);
+
+#if !BUILDFLAG(IS_WIN)
+// When enabled, the portable NTLM implementation (`HttpAuthNtlmMechanism` /
+// `net/ntlm`) ignores `HttpAuthPreferences::NtlmV2Enabled() == false` and
+// always uses NTLMv2, disabling NTLMv1. OS-delegated NTLM on Windows (SSPI) and
+// via GSSAPI is unaffected.
+// TODO(crbug.com/41456621): Enable by default, then remove this flag and the
+// NTLMv1 implementation once NTLMv1 deprecation is complete.
+NET_EXPORT BASE_DECLARE_FEATURE(kDisableNtlmV1);
+#endif  // !BUILDFLAG(IS_WIN)
 
 }  // namespace net::features
 

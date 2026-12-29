@@ -62,8 +62,6 @@ MEDIA_EXPORT extern const char kCastStreamingForceDisableHardwareVp9[];
 MEDIA_EXPORT extern const char kCastStreamingForceEnableHardwareAv1[];
 MEDIA_EXPORT extern const char kCastStreamingForceEnableHardwareH264[];
 MEDIA_EXPORT extern const char kCastStreamingForceEnableHardwareHevc[];
-MEDIA_EXPORT extern const char kCastStreamingForceEnableHardwareVp8[];
-MEDIA_EXPORT extern const char kCastStreamingForceEnableHardwareVp9[];
 MEDIA_EXPORT extern const char kClearKeyCdmPathForTesting[];
 MEDIA_EXPORT extern const char kDisableAcceleratedMjpegDecode[];
 MEDIA_EXPORT extern const char kDisableAudioInput[];
@@ -146,17 +144,13 @@ class AudioParameters;
 // All features in alphabetical order. The features should be documented
 // alongside the definition of their values in the .cc file.
 
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kAVDColorSpaceChanges);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kAudioFocusDuckFlash);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kAudioRendererMixerImmediatePause);
 MEDIA_EXPORT extern const base::FeatureParam<base::TimeDelta>
     kAudioRendererMixerImmediatePauseDelay;
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kAutoPictureInPictureOnWindowOccluded);
-// Enables showing auto picture-in-picture permission details in page info.
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kAutoPictureInPicturePageInfoDetails);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kAutoPictureInPictureSurveys);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kAutoplayDisableSettings);
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kAutoplayPoliciesAndroid);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(
     kBrowserInitiatedAutomaticPictureInPictureDryRun);
 // NOTE: callers should always use the free functions in
@@ -169,18 +163,11 @@ MEDIA_EXPORT BASE_DECLARE_FEATURE(kCastStreamingMaxVideoBitrate);
 MEDIA_EXPORT extern const base::FeatureParam<int>
     kCastStreamingMaxVideoBitrateMbps;
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kCastStreamingPerformanceOverlay);
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kCastStreamingVp8);
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kCastStreamingVp9);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kCastVideoEncoderFrameDrop);
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kCdmHostVerification);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kCdmProcessPriorityElevation);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kCdmThreadPriorityElevation);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kCdmVp8Support);
-MEDIA_EXPORT BASE_DECLARE_FEATURE(
-    kClearPipCachedBoundsWhenPermissionPromptVisible);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kCoarseWallClockTimeSource);
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kContextMenuCopyVideoFrame);
-MEDIA_EXPORT BASE_DECLARE_FEATURE(kContextMenuSaveVideoFrameAs);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kContextMenuSearchForVideoFrame);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kD3D11VideoDecoderUseSharedHandle);
 MEDIA_EXPORT BASE_DECLARE_FEATURE(kDedicatedMediaServiceThread);

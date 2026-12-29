@@ -11,7 +11,7 @@
   },
   {
     "name": "android_deps",
-    "size": 1189222,
+    "size": 1195698,
     "file_count": 48
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9760803,
+    "size": 9780957,
     "file_count": 359
   },
   {
@@ -76,8 +76,8 @@
   },
   {
     "name": "blink",
-    "size": 34839832,
-    "file_count": 4108
+    "size": 34834831,
+    "file_count": 4109
   },
   {
     "name": "boringssl",
@@ -125,6 +125,11 @@
     "file_count": 4
   },
   {
+    "name": "com_google_audio_tools",
+    "size": 5450,
+    "file_count": 10
+  },
+  {
     "name": "content_analysis_sdk",
     "size": 8511,
     "file_count": 6
@@ -151,8 +156,8 @@
   },
   {
     "name": "dawn",
-    "size": 128633949,
-    "file_count": 19435
+    "size": 128702791,
+    "file_count": 19450
   },
   {
     "name": "dbus",
@@ -171,7 +176,7 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 8973368,
+    "size": 8982313,
     "file_count": 56
   },
   {
@@ -206,8 +211,8 @@
   },
   {
     "name": "eigen3",
-    "size": 26973581,
-    "file_count": 2542
+    "size": 27578342,
+    "file_count": 2572
   },
   {
     "name": "embeddinggemma",
@@ -246,8 +251,8 @@
   },
   {
     "name": "ffmpeg",
-    "size": 101811021,
-    "file_count": 11907
+    "size": 101816724,
+    "file_count": 11909
   },
   {
     "name": "flac",
@@ -276,13 +281,13 @@
   },
   {
     "name": "glib",
-    "size": 53690395,
+    "size": 53729364,
     "file_count": 2421
   },
   {
     "name": "glslang",
-    "size": 47467842,
-    "file_count": 3971
+    "size": 47535374,
+    "file_count": 3983
   },
   {
     "name": "googletest",
@@ -336,7 +341,7 @@
   },
   {
     "name": "iamf_tools",
-    "size": 54650,
+    "size": 57220,
     "file_count": 5
   },
   {
@@ -356,7 +361,7 @@
   },
   {
     "name": "inspector_protocol",
-    "size": 57549,
+    "size": 58318,
     "file_count": 12
   },
   {
@@ -386,8 +391,8 @@
   },
   {
     "name": "jsoncpp",
-    "size": 2769,
-    "file_count": 3
+    "size": 4987,
+    "file_count": 6
   },
   {
     "name": "kotlinc",
@@ -406,8 +411,8 @@
   },
   {
     "name": "libc++",
-    "size": 12850897,
-    "file_count": 1840
+    "size": 12849308,
+    "file_count": 1841
   },
   {
     "name": "libc++abi",
@@ -491,12 +496,12 @@
   },
   {
     "name": "litert",
-    "size": 141088,
-    "file_count": 43
+    "size": 143051,
+    "file_count": 48
   },
   {
     "name": "llvm-build",
-    "size": 411017684,
+    "size": 411009022,
     "file_count": 387
   },
   {
@@ -506,8 +511,8 @@
   },
   {
     "name": "mediapipe",
-    "size": 662586,
-    "file_count": 331
+    "size": 657874,
+    "file_count": 322
   },
   {
     "name": "metrics_proto",
@@ -516,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19916267,
+    "size": 19951595,
     "file_count": 19
   },
   {
@@ -566,8 +571,8 @@
   },
   {
     "name": "omnibox_proto",
-    "size": 95235,
-    "file_count": 38
+    "size": 95818,
+    "file_count": 37
   },
   {
     "name": "oneds_sdk",
@@ -601,7 +606,7 @@
   },
   {
     "name": "perfetto",
-    "size": 4998496,
+    "size": 5004785,
     "file_count": 649
   },
   {
@@ -621,7 +626,7 @@
   },
   {
     "name": "protobuf",
-    "size": 2705206,
+    "size": 2708115,
     "file_count": 646
   },
   {
@@ -701,7 +706,7 @@
   },
   {
     "name": "sqlite",
-    "size": 562620,
+    "size": 562811,
     "file_count": 11
   },
   {
@@ -721,8 +726,8 @@
   },
   {
     "name": "tflite",
-    "size": 2012390,
-    "file_count": 572
+    "size": 2033336,
+    "file_count": 590
   },
   {
     "name": "tflite_support",
@@ -751,7 +756,7 @@
   },
   {
     "name": "undocked_copilot",
-    "size": 9431232,
+    "size": 9317560,
     "file_count": 55
   },
   {
@@ -766,7 +771,7 @@
   },
   {
     "name": "vulkan-headers",
-    "size": 1566423,
+    "size": 1566459,
     "file_count": 24
   },
   {
@@ -776,12 +781,12 @@
   },
   {
     "name": "vulkan-utility-libraries",
-    "size": 2864913,
+    "size": 2864999,
     "file_count": 11
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8156413,
+    "size": 8133172,
     "file_count": 228
   },
   {

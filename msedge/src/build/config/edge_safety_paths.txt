@@ -64,6 +64,7 @@ $../../
 +chrome/browser/copilot_app/telemetry/native_auth_event_names.cc
 +chrome/browser/copilot_app/telemetry/notification_permission_features.h
 +chrome/browser/copilot_app/telemetry/notification_permission_features.cc
++chrome/browser/ui/color/native_chrome_color_mixer.cc
 +chrome/installer/copilot_app/
 
 # --- Default deny (substring layer) ---

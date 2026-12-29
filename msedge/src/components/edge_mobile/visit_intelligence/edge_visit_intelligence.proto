@@ -4,11 +4,16 @@
 
 syntax = "proto3";
 
-package edge_on_device_summary.proto;
+package edge_visit_intelligence.proto;
 
 option optimize_for = LITE_RUNTIME;
 
-message EdgeOnDeviceSummaryPayload {
+// Legacy v1/v2 payload kept for v2 -> v3 migration.
+message LegacyEdgeVisitIntelligencePayload {
   string title = 1;
   string summary = 2;
+}
+
+message EdgePageSummaryPayload {
+  string summary = 1;
 }

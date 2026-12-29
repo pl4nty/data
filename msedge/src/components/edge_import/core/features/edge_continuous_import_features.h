@@ -416,10 +416,6 @@ BASE_DECLARE_FEATURE_TRIGGER(kOpenTabsFallbackConsumerNewTab);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE_TRIGGER(kOpenTabsFallbackConsumerNewTabNoImport);
 
-// Feature flag for open tabs perf optimization
-COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kCIOpenTabsPerfOptimization);
-
 // Feature flag for copilot mode check for open tabs
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE(kSkipCIOpenTabsImportInCopilotMode);
@@ -429,6 +425,12 @@ BASE_DECLARE_FEATURE(kSkipCIOpenTabsImportInCopilotMode);
 // browser window added.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE_TRIGGER(kCIOpenTabsActivatedBrowserAdded);
+
+// Trigger fired for a CI active user whose Chrome usage is greater than
+// `kChromeNetworkThresholdToEnableOpenTabs`, open tabs CI enabled and CI
+// started on launch.
+COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
+BASE_DECLARE_FEATURE_TRIGGER(kCIOpenTabsActivatedOnLaunch);
 
 // Trigger fired for a CI active user whose Chrome usage is greater than
 // `kChromeNetworkThresholdToEnableOpenTabs` and a visible

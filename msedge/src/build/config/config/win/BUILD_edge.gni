@@ -101,11 +101,14 @@ template("edge_overlay_group_all") {
   #
   # Do not add a DLL here if a *sandboxed* child process may need it after
   # sandbox lockdown. A lowered token cannot map a new image, so a delay load
-  # that first resolves post-lockdown fails. Upstream keeps crypt32, dwrite,
-  # winmm and ws2_32 out of the child DLL for exactly this reason (see
+  # that first resolves post-lockdown fails. Upstream keeps crypt32, dwrite and
+  # ws2_32 out of the child DLL for exactly this reason (see
   # `:delayloads_not_for_child_dll`): chrome.dll imports them statically so the
   # loader maps them before LowerToken(). Edge matches that, which is why those
-  # entries are deliberately absent below.
+  # entries are deliberately absent below. winmm is delay loaded for every
+  # binary by `:delayloads_except_dbghelp`; chrome.dll relies on
+  # `//build/win:apisethelper` so timeGetTime/timeBeginPeriod/timeEndPeriod bind
+  # to API sets instead of winmm.dll.
   config("delayloads_for_chrome_dll") {
     ldflags = [
       "/DELAYLOAD:advapi32.dll",
