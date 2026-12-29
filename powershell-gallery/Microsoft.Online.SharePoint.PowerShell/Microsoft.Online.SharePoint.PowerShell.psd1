@@ -10,7 +10,7 @@
 # Script module or binary module file associated with this manifest
 RootModule = 'Microsoft.Online.SharePoint.PowerShell.dll'
 # Version number of this module.
-ModuleVersion = '16.0.27911.12001'
+ModuleVersion = '16.0.28009.12000'
 # ID used to uniquely identify this module
 GUID = 'adedde5f-e77b-4682-ab3d-a4cb4ff79b83'
 
