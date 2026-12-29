@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 11fd7293fc736
 -- Type: 21
--- Includes: ResearchData, LuaFuncHelper, BMLuaLib, TechniqueTracker
+-- Includes: ResearchData, LuaFuncHelper, BMLuaLib
 
 local l_0_0 = mp.GetScannedPPID()
 local l_0_1 = mp.GetProcessCommandLine(l_0_0)
@@ -42,9 +42,8 @@ if l_0_10 and 0 < #l_0_10 then
   if string.match(l_0_10, "echo [\"']?[%-%=][%-%=][%-%=]?%s?[%a_ ]+%s?[%-%=][%-%=][%-%=]?[\"']?;") or string.match(l_0_10, "echo [\"']?[%-%=][%-%=][%-%=]?%s?[%a_ ]+[\"']?;") then
     local l_0_11 = mp.GetParentProcInfo()
     if not isnull(l_0_11) and not isnull(l_0_11.image_path) and not isnull(l_0_11.ppid) then
-      local l_0_12 = false
-      local l_0_13
-      local l_0_14 = {
+      local l_0_12
+      local l_0_13 = {
         ["/java"] = true,
         ["/postgres"] = true,
         ["/httpd"] = true,
@@ -59,23 +58,22 @@ if l_0_10 and 0 < #l_0_10 then
         ["/frankenphp"] = true,
         ["/php-cgi"] = true
       }
-      local l_0_15 = string.match(string.lower(l_0_11.image_path), "(/[^/]+)$")
-      if l_0_15 ~= nil and (l_0_14[l_0_15] or string.find(l_0_15, "/php-fpm", 1, true)) then
-        l_0_12 = true
-        l_0_13 = l_0_11.ppid
+      local l_0_14 = string.match(string.lower(l_0_11.image_path), "(/[^/]+)$")
+      if l_0_14 ~= nil and (l_0_13[l_0_14] or string.find(l_0_14, "/php-fpm", 1, true)) then
+        l_0_12 = l_0_14
       else
-        local l_0_16 = mp.GetParentProcInfo(l_0_11.ppid)
-        if not isnull(l_0_16) and not isnull(l_0_16.image_path) and not isnull(l_0_16.ppid) then
-          local l_0_17 = string.match(string.lower(l_0_16.image_path), "(/[^/]+)$")
-          if l_0_17 ~= nil and (l_0_14[l_0_17] or string.find(l_0_17, "/php-fpm", 1, true)) then
-            l_0_12 = true
-            l_0_13 = l_0_16.ppid
+        local l_0_15 = mp.GetParentProcInfo(l_0_11.ppid)
+        if not isnull(l_0_15) and not isnull(l_0_15.image_path) then
+          local l_0_16 = string.match(string.lower(l_0_15.image_path), "(/[^/]+)$")
+          if l_0_16 ~= nil and (l_0_13[l_0_16] or string.find(l_0_16, "/php-fpm", 1, true)) then
+            l_0_12 = l_0_16
           end
         end
       end
-      if l_0_12 and l_0_13 and not IsTechniqueObservedForPid(l_0_13, "AIAttackToolkit") then
-        local l_0_18 = 3600
-        TrackPidAndTechnique(l_0_13, "AIAttackToolkit", "echomark", l_0_18)
+      if l_0_12 and GetRollingQueue("AIAttackToolkitXplat") == nil then
+        local l_0_17 = "AIAttackToolkitXplat"
+        local l_0_18 = 7200
+        AppendToRollingQueue(l_0_17, l_0_12, "LinuxShieldingEnabled", l_0_18)
       end
     end
   end
