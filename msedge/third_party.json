@@ -36,7 +36,7 @@
   },
   {
     "name": "angle",
-    "size": 9780957,
+    "size": 9781415,
     "file_count": 359
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "name": "blink",
-    "size": 34834831,
+    "size": 34840458,
     "file_count": 4109
   },
   {
@@ -211,8 +211,8 @@
   },
   {
     "name": "eigen3",
-    "size": 27578342,
-    "file_count": 2572
+    "size": 28381495,
+    "file_count": 2603
   },
   {
     "name": "embeddinggemma",
@@ -246,8 +246,8 @@
   },
   {
     "name": "federated_compute",
-    "size": 461230,
-    "file_count": 160
+    "size": 465600,
+    "file_count": 162
   },
   {
     "name": "ffmpeg",
@@ -286,8 +286,8 @@
   },
   {
     "name": "glslang",
-    "size": 47535374,
-    "file_count": 3983
+    "size": 47537997,
+    "file_count": 3985
   },
   {
     "name": "googletest",
@@ -401,7 +401,7 @@
   },
   {
     "name": "lens_server_proto",
-    "size": 77017,
+    "size": 77131,
     "file_count": 47
   },
   {
@@ -411,7 +411,7 @@
   },
   {
     "name": "libc++",
-    "size": 12849308,
+    "size": 12849349,
     "file_count": 1841
   },
   {
@@ -501,7 +501,7 @@
   },
   {
     "name": "llvm-build",
-    "size": 411009022,
+    "size": 411025918,
     "file_count": 387
   },
   {
@@ -521,7 +521,7 @@
   },
   {
     "name": "microsoft_pdf",
-    "size": 19958251,
+    "size": 19954155,
     "file_count": 19
   },
   {
@@ -571,7 +571,7 @@
   },
   {
     "name": "omnibox_proto",
-    "size": 95818,
+    "size": 95255,
     "file_count": 37
   },
   {
@@ -606,7 +606,7 @@
   },
   {
     "name": "perfetto",
-    "size": 5004785,
+    "size": 5006837,
     "file_count": 649
   },
   {
@@ -786,8 +786,8 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 8133172,
-    "file_count": 228
+    "size": 7931916,
+    "file_count": 224
   },
   {
     "name": "vulkan_memory_allocator",
