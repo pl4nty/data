@@ -25,6 +25,7 @@
                 "TlsInspectionCheck": true
             },
             "ConnectWithPolicyTimeout": true,
+            "EnableActivityHint": false,
             "EnableCrashRecoveryRetryPolicy": true,
             "EnableHealthChecks": false,
             "EnableMultiCloudPcSelector": true,
@@ -1743,6 +1744,9 @@
         "usage": true,
         "user": true,
         "windows365client": {
+            "App": {
+                "EnableActivityHint": true
+            },
             "Aspen": {
                 "enableHealthCheckAvdDiagnostics": true,
                 "enableNativeClientUserBrandingSettings": true
