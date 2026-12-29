@@ -1,9 +1,9 @@
 -- Threat: !InfrastructureShared
--- Name: 487881773389
+-- Name: 3a7814bed465
 -- Type: 21
 
-if peattributes.isexe == true and peattributes.amd64_image == true then
-  local l_0_0 = mp.GetCertificateInfo()
+local l_0_0 = mp.GetCertificateInfo()
+if peattributes.isdll then
   for l_0_1, l_0_2 in pairs(l_0_0) do
     if l_0_2.Signers ~= nil then
       return mp.CLEAN
