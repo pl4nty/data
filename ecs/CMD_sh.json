@@ -1594,7 +1594,7 @@
         "RMSEnableCoLocatedDesiredStateUpdateScan": true,
         "RMSEnableCoLocatedDesiredStateUpdates": true,
         "RMSEnableConcernKeyedDesiredStateToken": true,
-        "RMSEnableFastGPDataRetention": false,
+        "RMSEnableFastGPDataRetention": true,
         "RMSEnablePowerStatusEventInsideDevice": true,
         "RMSEnableResolveInconsistentCloudPCsWithTypeMissingAssignment": true,
         "RMSEnableResolveInconsistentCloudPCsWithTypeMissingUser": true,

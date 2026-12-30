@@ -1,5 +1,158 @@
 [
     {
+        "created": "2026-12-30T00:00:14",
+        "description": "<p>Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks.</p>\n<p>This helps teams reduce manual effort, act sooner, and keep work moving.</p>",
+        "id": 583883,
+        "locale": null,
+        "modified": "2026-12-30T00:00:14",
+        "moreInfoLink": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+        "publicDisclosureAvailabilityDate": "February CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "GCC High"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Microsoft Copilot Studio"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "GCC High"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Copilot Studio"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Copilot Studio: Agent triggers for GCCHigh"
+    },
+    {
+        "created": "2026-12-29T23:57:37",
+        "description": "<p>Enhance real-time streaming analytics with additional performance metrics and aggregated business unit insights to help supervisors monitor contact center operations more effectively. Key enhancements include:</p>\n<ul>\n<li>Additional performance metrics: Monitor Average Handle Time (AHT), Representative Transfer Rate, and Representative Occupancy to gain deeper insights into handling efficiency, transfers, and representative workload.</li>\n<li>Business unit-level aggregation: View aggregated performance metrics across business units in the Queue view to better understand operational performance at the business unit level.</li>\n</ul>",
+        "id": 582810,
+        "locale": null,
+        "modified": "2026-12-29T23:57:37",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "December CY2026",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Web"
+            },
+            {
+                "tagName": "Dynamics 365 Contact Center"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Web"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Dynamics 365 Contact Center"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Dynamics 365 Contact Center: Unlock deeper insights with additional metrics and reporting capabilities in real time streaming analytics"
+    },
+    {
+        "created": "2026-12-29T23:57:24",
+        "description": "<p>Microsoft Edge is updating the downloads experience on Windows and macOS.</p>\n<p>When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to \u2018Open', 'Save as', or 'Save\u2019.</p>\n<p>Today, Edge can show a pop-up when a download starts, but it doesn\u2019t show one when downloads finish. This update adds a pop-up that briefly opens the Downloads menu when downloads finish. The existing start pop-up remains available. In Settings &gt; Downloads, users can turn either pop-up on or off independently.</p>\n<p>Users can now \u2018undo' removing an item from the downloads list. Existing download policies continue to apply.</p>",
+        "id": 582961,
+        "locale": null,
+        "modified": "2026-12-29T23:57:24",
+        "moreInfoLink": null,
+        "publicDisclosureAvailabilityDate": "January CY2027",
+        "publicPreviewDate": "",
+        "publicRoadmapStatus": "Include this month",
+        "status": "In development",
+        "tags": [
+            {
+                "tagName": "Worldwide (Standard Multi-Tenant)"
+            },
+            {
+                "tagName": "Desktop"
+            },
+            {
+                "tagName": "Mac"
+            },
+            {
+                "tagName": "Microsoft Edge"
+            },
+            {
+                "tagName": "General Availability"
+            }
+        ],
+        "tagsContainer": {
+            "cloudInstances": [
+                {
+                    "tagName": "Worldwide (Standard Multi-Tenant)"
+                }
+            ],
+            "platforms": [
+                {
+                    "tagName": "Desktop"
+                },
+                {
+                    "tagName": "Mac"
+                }
+            ],
+            "products": [
+                {
+                    "tagName": "Microsoft Edge"
+                }
+            ],
+            "releasePhase": [
+                {
+                    "tagName": "General Availability"
+                }
+            ]
+        },
+        "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal"
+    },
+    {
         "created": "2026-12-29T00:15:13",
         "description": "<p>Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.</p>\n<ul>\n<li>Share from the workflows page or the designer.</li>\n<li>Review the connections the workflow uses and their permissions before sharing.</li>\n<li>See who the workflow is shared with when reopening Share.</li>\n<li>Co-owners can edit and run the workflow.</li>\n</ul>",
         "id": 583881,
@@ -26268,10 +26421,10 @@
     },
     {
         "created": "2026-10-23T23:10:38",
-        "description": "<p>Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments while meeting their applicable compliance and data-boundary requirements.</p>\n<p>Admins and makers enable and configure row summaries for users in their model-driven apps.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>",
+        "description": "<p>Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments while meeting their applicable compliance and data-boundary requirements.</p>\n<p>Admins and makers enable and configure row summaries for users in their model-driven apps.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2701.2</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>",
         "id": 576279,
         "locale": null,
-        "modified": "2026-12-11T23:02:19",
+        "modified": "2026-12-29T23:57:56",
         "moreInfoLink": null,
         "publicDisclosureAvailabilityDate": "January CY2027",
         "publicPreviewDate": "",
@@ -27758,12 +27911,12 @@
     },
     {
         "created": "2026-10-23T21:59:27",
-        "description": "<p>Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience.</p>\n<p>This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity.</p>\n<p>Model availability through GitHub may evolve over time, and requests made through this connection consume the maker\u2019s GitHub credits.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
+        "description": "<p>Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience.</p>\n<p>This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity.</p>\n<p>Model availability through GitHub may evolve over time, and requests made through this connection consume the maker\u2019s GitHub credits.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2612.2</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
         "id": 576285,
         "locale": null,
-        "modified": "2026-11-19T23:44:17",
+        "modified": "2026-12-29T23:57:46",
         "moreInfoLink": "https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages",
-        "publicDisclosureAvailabilityDate": "March CY2027",
+        "publicDisclosureAvailabilityDate": "February CY2027",
         "publicPreviewDate": "December CY2026",
         "publicRoadmapStatus": "Include this month",
         "status": "In development",
