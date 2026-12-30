@@ -282,19 +282,26 @@ class LOGICALLY_CONST EdgeFeature : public Feature {
 template <EdgeFeatureKind Kind>
 class LOGICALLY_CONST TypedEdgeFeatureWithHoldoutBase;
 
-// Opt-in `EdgeFeature` extension for features that carry a `holdout_` pointer.
+// Returns the holdout feature of an Edge feature with holdout. The getter is a
+// function local to the defining module rather than a `const Feature*`, since
+// the address of a holdout exported from another component (`dllimport` in
+// Windows component builds) is not a constant expression and therefore cannot
+// be stored in a `constinit` feature.
+using EdgeHoldoutGetter = const Feature* (*)();
+
+// Opt-in `EdgeFeature` extension for features that carry a holdout getter.
 // Keeping pointer-sized metadata on a subclass (gated by `traits.has_holdout`)
 // rather than in `EdgeHeader` / `EdgeFeature` avoids inflating `EdgeFeature`
 // instances that do not use holdouts.
 //
 // Memory layout on 64-bit (40 B in .data):
 //   +0              +16            +24           +28   +32
-//   +---------------+--------------+-------------+-----+-------------------+
-//   | Feature (16B) | header_ (8B) | edge_state_ | pad | holdout_ (8B ptr) |
-//   +---------------+--------------+-------------+-----+-------------------+
+//   +---------------+--------------+-------------+-----+----------------------+
+//   | Feature (16B) | header_ (8B) | edge_state_ | pad | holdout_getter_ (8B) |
+//   +---------------+--------------+-------------+-----+----------------------+
 class LOGICALLY_CONST EdgeFeatureWithHoldoutBase : public EdgeFeature {
  public:
-  constexpr const Feature* holdout() const { return holdout_; }
+  const Feature* holdout() const { return holdout_getter_(); }
 
  private:
   template <EdgeFeatureKind Kind>
@@ -303,16 +310,20 @@ class LOGICALLY_CONST EdgeFeatureWithHoldoutBase : public EdgeFeature {
   constexpr EdgeFeatureWithHoldoutBase(const char* feature_name,
                                        FeatureState feature_default_state,
                                        EdgeFeatureKind kind,
-                                       const Feature* holdout_feature,
+                                       EdgeHoldoutGetter holdout_getter,
                                        FeatureMacroHandshake handshake)
       : EdgeFeature(feature_name,
                     feature_default_state,
-                    {.kind = kind, .has_holdout = holdout_feature != nullptr},
+                    {.kind = kind, .has_holdout = holdout_getter != nullptr},
                     handshake),
-        holdout_(holdout_feature) {}
+        holdout_getter_(holdout_getter) {}
 
-  RAW_PTR_EXCLUSION const Feature* const holdout_;
+  const EdgeHoldoutGetter holdout_getter_;
 };
+
+static_assert(sizeof(void*) != 8 || sizeof(EdgeFeatureWithHoldoutBase) == 40,
+              "Update the documented 64-bit layout if "
+              "EdgeFeatureWithHoldoutBase changes.");
 
 // Shared base for holdout feature types. New holdout feature types
 // should inherit from this and `using`-inherit its constructors.
@@ -322,14 +333,26 @@ class LOGICALLY_CONST TypedEdgeFeatureWithHoldoutBase
  public:
   constexpr TypedEdgeFeatureWithHoldoutBase(const char* feature_name,
                                             FeatureState feature_default_state,
-                                            const Feature* holdout_feature,
+                                            EdgeHoldoutGetter holdout_getter,
                                             FeatureMacroHandshake handshake)
       : EdgeFeatureWithHoldoutBase(feature_name,
                                    feature_default_state,
                                    Kind,
-                                   holdout_feature,
+                                   holdout_getter,
                                    handshake) {}
 };
+
+// Validates the holdout passed to the `*_WITH_HOLDOUT` macros.
+constexpr const Feature* CheckedEdgeHoldout(const Feature* holdout) {
+  return holdout;
+}
+
+// Experiment triggers record usage but don't control feature state. Use a
+// regular `BASE_FEATURE` for the holdout.
+const Feature* CheckedEdgeHoldout(const EdgeTrigger*) = delete;
+
+// If there is no holdout, use the corresponding macro without `_WITH_HOLDOUT`.
+const Feature* CheckedEdgeHoldout(std::nullptr_t) = delete;
 
 // Edge features are passed to `FeatureList` as `const Feature&` and inspected
 // without RTTI or virtual dispatch (`EdgeFeature::GetTraits` uses fixed byte
@@ -573,6 +596,12 @@ class DynamicFeature final : public Feature {
           __VA_OPT__(, ) __VA_ARGS__,                                         \
       base::internal::MakeEdgeMacroHandshake<base::Type>())
 
+// Wraps `holdout` in a module-local getter; see `EdgeHoldoutGetter`.
+#define BASE_EDGE_FEATURE_INTERNAL_HOLDOUT_GETTER(holdout) \
+  +[]() -> const ::base::Feature* {                        \
+    return ::base::internal::CheckedEdgeHoldout(holdout);  \
+  }
+
 // The same as `BASE_DECLARE_FEATURE()` but such feature is also declared to be
 // part of a feature group holdout.
 //
@@ -609,10 +638,11 @@ class DynamicFeature final : public Feature {
 //
 // Features should *not* be defined in header files; do not use this macro in
 // header files.
-#define BASE_FEATURE_WITH_HOLDOUT(feature, default_state, holdout)            \
-  BASE_EDGE_FEATURE_INTERNAL_DEFINE(EdgeFeatureWithHoldout, feature,          \
-                                    BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
-                                    default_state, holdout)
+#define BASE_FEATURE_WITH_HOLDOUT(feature, default_state, holdout) \
+  BASE_EDGE_FEATURE_INTERNAL_DEFINE(                               \
+      EdgeFeatureWithHoldout, feature,                             \
+      BASE_EDGE_FEATURE_INTERNAL_NAME(feature), default_state,     \
+      BASE_EDGE_FEATURE_INTERNAL_HOLDOUT_GETTER(holdout))
 
 // The same as `BASE_DECLARE_FEATURE()` but such feature is only applicable to
 // copilot app and can only be enabled or triggered on copilot app.
@@ -747,10 +777,11 @@ class DynamicFeature final : public Feature {
 //
 //   BASE_RUNTIME_FEATURE_WITH_HOLDOUT(kMyFeature,
 //       base::FEATURE_DISABLED_BY_DEFAULT, &kHoldoutFeature);
-#define BASE_RUNTIME_FEATURE_WITH_HOLDOUT(feature, default_state, holdout)    \
-  BASE_EDGE_FEATURE_INTERNAL_DEFINE(EdgeRuntimeFeatureWithHoldout, feature,   \
-                                    BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
-                                    default_state, holdout)
+#define BASE_RUNTIME_FEATURE_WITH_HOLDOUT(feature, default_state, holdout) \
+  BASE_EDGE_FEATURE_INTERNAL_DEFINE(                                       \
+      EdgeRuntimeFeatureWithHoldout, feature,                              \
+      BASE_EDGE_FEATURE_INTERNAL_NAME(feature), default_state,             \
+      BASE_EDGE_FEATURE_INTERNAL_HOLDOUT_GETTER(holdout))
 
 // The first run features are non-runtime features, which are expected to
 // participate in the first run session trials. The trials for the first run
@@ -859,10 +890,11 @@ class DynamicFeature final : public Feature {
 //
 // Features should *not* be defined in header files; do not use this macro in
 // header files.
-#define BASE_FIRST_RUN_FEATURE_WITH_HOLDOUT(feature, default_state, holdout)  \
-  BASE_EDGE_FEATURE_INTERNAL_DEFINE(EdgeFirstRunFeatureWithHoldout, feature,  \
-                                    BASE_EDGE_FEATURE_INTERNAL_NAME(feature), \
-                                    default_state, holdout)
+#define BASE_FIRST_RUN_FEATURE_WITH_HOLDOUT(feature, default_state, holdout) \
+  BASE_EDGE_FEATURE_INTERNAL_DEFINE(                                         \
+      EdgeFirstRunFeatureWithHoldout, feature,                               \
+      BASE_EDGE_FEATURE_INTERNAL_NAME(feature), default_state,               \
+      BASE_EDGE_FEATURE_INTERNAL_HOLDOUT_GETTER(holdout))
 
 // Recommended macros for declaring and defining features triggers.
 //

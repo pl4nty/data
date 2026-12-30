@@ -17,30 +17,6 @@ namespace edge_continuous_import {
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 bool ShouldComputeRecommendations();
 
-// Holdback group trigerring / check for features that need to be a part of
-// holdback experiment. This API should be used only for CI activation
-// experiments.
-COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-bool IsContinuousMigrationGroupFeatureEnabled(
-    const base::Feature& feature,
-    bool trigger_usage_on_check = false);
-
-COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-void TriggerUsageIfContinuousMigrationGroupEnabled(
-    const base::Feature& feature);
-
-// Holdout API to check both holdouts
-// (kEdgeContinuousMigrationEngagementExperience and
-// kEdgeContinuousMigrationExperience) for CI Engagement Experience.
-COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-bool IsContinuousMigrationEngagementExperienceEnabled(
-    const base::Feature& feature,
-    bool trigger_usage_on_check = false);
-
-COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-void TriggerUsageIfContinuousMigrationEngagementExperienceEnabled(
-    const base::Feature& feature);
-
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 bool IsBrowsingMixEnabled(bool trigger_flag);
 
@@ -59,11 +35,11 @@ BASE_DECLARE_FEATURE(kEdgeContinuousCookiesImport);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE(kEdgeContinuousPasswordImport);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeOneTimeColorThemesImport);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kmsEdgeOneTimeColorThemesImport);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeContinuousThemesImport);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kmsEdgeContinuousThemesImport);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeExtensionThemesImport);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kEdgeExtensionThemesImport);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE(kEdgeContinuousMigrationLogging);
 // shopping campaign
@@ -101,10 +77,6 @@ BASE_DECLARE_FEATURE(kContinuousImportUndoPasswords);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE(kEdgeContinuousImportWindowsRecommendations);
 
-// CI - Hold Back Group which will be controlled via ECS. By default
-// it's enabled for all users.
-COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeContinuousMigrationExperience);
 // Enables local CI TAM (total addressable market) utility-history signal
 // collection: identifying profiles that could be brought into Continuous
 // Import but are not reachable by today's targeting. This feature never
@@ -169,11 +141,6 @@ BASE_DECLARE_FEATURE_TRIGGER(kPaymentsImportStarted);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE_TRIGGER(kDiscoveredPaymentsForImport);
 
-// CI Engagement - Holdback group which will be controlled via ECS. By default
-// it's enabled for all users
-COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeContinuousMigrationEngagementExperience);
-
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE(kContinuousMigrationConsentInSCOOBE);
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
@@ -207,10 +174,10 @@ BASE_DECLARE_FEATURE(kVisibleCIAutoLaunchOnUnlock);
 
 // Flag to allow CI to start in suppressed autolaunch sessions.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kStartCIInAutolaunchSuppression);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kmsStartCIInAutolaunchSuppression);
 
 // Keep alive duration (seconds) for CI-active suppressed autolaunch sessions.
-// Configurable via ECS through `kStartCIInAutolaunchSuppression`.
+// Configurable via ECS through `kmsStartCIInAutolaunchSuppression`.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 extern const base::FeatureParam<int>
     kStartCIInAutolaunchSuppressionKeepAliveDurationInSeconds;
@@ -219,7 +186,8 @@ extern const base::FeatureParam<int>
 // after autolaunch suppression is confirmed (post -> cancel -> re-post at
 // USER_BLOCKING). Disabling it falls back to a single BEST_EFFORT post.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kUpgradeCIAutoImportPriorityInAutolaunchSuppression);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(
+    kUpgradeCIAutoImportPriorityInAutolaunchSuppression);
 
 // Pins the autolaunch-suppression keep-alive to a fixed process lifetime, so
 // both arms of the Equal holdout experiment hold the process equally long while
@@ -299,7 +267,7 @@ BASE_DECLARE_FEATURE_TRIGGER(kTriggerAdvanceConsentUser);
 // Trigger fired when a color theme is found in the source browser during
 // import.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE_TRIGGER(kUserColorThemeDetectedOnThemesImport);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kmsUserColorThemeDetectedOnThemesImport);
 
 // Uploading diagnostic data for browser network usage.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
@@ -372,14 +340,14 @@ BASE_DECLARE_FEATURE(kContinuousImportGenerateKeywordSearchTerms);
 // Feature to show imported history keyword search terms in zero input
 // suggestions
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kContinuousImportUseSearchTermsInZeroInput);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kContinuousImportUseSearchTermsInZeroInput);
 
 // Feature flag that, when enabled, expands the audience for CI-imported
 // keyword search terms in Omnibox Query Formulation (QF) by bypassing the
 // high-confidence Chrome-PB-user check and the visible-autolaunch-session
 // check in ShouldFetchImportedKeywordSearchTermsForUser().
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kContinuousImportExpandQFAudience);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kContinuousImportExpandQFAudience);
 
 // Feature to observe visible browser launch for CI
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
@@ -450,7 +418,8 @@ BASE_DECLARE_FEATURE_TRIGGER(kCIActiveUserOnFirstBrowserAdded);
 
 // Triggered fired for Themes import with datatype selection
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE_TRIGGER(kEdgeContinuousThemesImportWithDatatypeSelection);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(
+    kmsEdgeContinuousThemesImportWithDatatypeSelection);
 
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
 BASE_DECLARE_FEATURE(kEnableCIFromAnaheim);
@@ -504,18 +473,18 @@ BASE_DECLARE_COPILOT_FEATURE(kAnaheimCookieImport);
 // encryption rollout (~Aug 2024). Overrides the CI timestamp to re-import
 // missed rows.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeCIPasswordsImportRecovery);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kEdgeCIPasswordsImportRecovery);
 
 // One-time recovery import for payments broken during Chrome's App-Bound
 // encryption rollout (~Aug 2024).
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeCIPaymentsImportRecovery);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kEdgeCIPaymentsImportRecovery);
 
 // Enables CI recovery for the configured Aster usage range in addition to the
 // per-item recovery flags' >=90% gate. Participates in the Equal Refreshed
 // engagement holdout.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kEdgeCIRecoveryImportExpandedAsterUsage);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kEdgeCIRecoveryImportExpandedAsterUsage);
 
 // Inclusive lower and exclusive upper bounds for the expanded usage range.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
@@ -528,7 +497,7 @@ extern const base::FeatureParam<int>
 // Feature flag for on-device fallback tabs when open tabs import fails.
 // Uses cached top sites or queries Chrome's History DB for recent sites.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)
-BASE_DECLARE_FEATURE(kCIOpenTabsImportFailureFallback);
+BASE_DECLARE_FEATURE_WITH_HOLDOUT(kCIOpenTabsImportFailureFallback);
 
 // Variant values for kCIOpenTabsImportFailureFallback.
 COMPONENT_EXPORT(EDGE_IMPORT_FEATURES)

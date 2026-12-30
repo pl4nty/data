@@ -453,18 +453,8 @@ extern bool IsEnabledFeatureGroupEdgeMTHoldout(
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 extern void TriggerUsageFeatureGroupEdgeMTHoldout(const base::Feature& feature);
 
-// Refreshed Equal holdout which will be controlled via CT. By default
-// it's enabled for all users
 COMPONENT_EXPORT(UI_BASE_FEATURES)
-BASE_DECLARE_FIRST_RUN_FEATURE(kEdgeEqualRefreshedExperience);
-COMPONENT_EXPORT(UI_BASE_FEATURES)
-bool IsRefreshedLightningExperienceEnabled(const base::Feature& feature,
-                                           bool trigger_usage_on_check = false);
-COMPONENT_EXPORT(UI_BASE_FEATURES)
-void TriggerUsageIfRefreshedLightningExperienceEnabled(
-    const base::Feature& feature);
-COMPONENT_EXPORT(UI_BASE_FEATURES)
-bool IsRefreshedLightningHoldoutEnabled(bool trigger_usage_on_check = false);
+BASE_DECLARE_FIRST_RUN_FEATURE(kFeatureGroupHoldoutEqual);
 
 // EdgeENPDyn Holdout Feature Flags and Triggers.
 BASE_DECLARE_FIRST_RUN_FEATURE(kFeatureGroupEdgeENPDynHoldout);
