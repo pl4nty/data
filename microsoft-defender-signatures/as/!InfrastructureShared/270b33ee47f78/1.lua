@@ -14,6 +14,9 @@ end
 if string.find(l_0_1, " -s -nologo", 1, true) or string.find(l_0_1, " -version 5.1 -s ", 1, true) or string.find(l_0_1, "azd auth", 1, true) or string.find(l_0_1, "java -jar", 1, true) then
   return mp.CLEAN
 end
+if string.find(l_0_1, "az account get-access-token", 1, true) and not string.find(l_0_1, "[&|<>]") then
+  return mp.CLEAN
+end
 local l_0_2 = string.lower(bm.get_imagepath() or "")
 local l_0_3 = string.match(l_0_2, "([^\\]+)$") or ""
 local l_0_4 = {

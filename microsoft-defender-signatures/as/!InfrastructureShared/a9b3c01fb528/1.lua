@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: a9b3c01fb528
 -- Type: 21
--- Includes: BMLuaLib, TechniqueTracker
+-- Includes: TechniqueTracker
 
 local l_0_0 = bm.get_imagepath()
 if l_0_0 == nil or l_0_0 == "" then
@@ -9,6 +9,9 @@ if l_0_0 == nil or l_0_0 == "" then
 end
 local l_0_1 = string.lower(l_0_0)
 if string.sub(l_0_1, -4) ~= ".exe" then
+  return mp.CLEAN
+end
+if string.find(l_0_1, "\\programdata\\microsoft\\windows defender\\", 1, true) or string.find(l_0_1, "\\programdata\\microsoft\\windows defender advanced threat protection\\", 1, true) then
   return mp.CLEAN
 end
 local l_0_2, l_0_3 = string.match(l_0_1, "^(.*)\\([^\\]+)$")
@@ -36,8 +39,8 @@ end
 if not l_0_6 then
   return mp.CLEAN
 end
+bm.add_threat_file(l_0_0)
 bm.add_related_file(l_0_0)
 bm.add_related_string("ArtexForkWorkspaceId", l_0_5, bm.RelatedStringBMReport)
 TrackPidAndTechniqueBM("BM", "T1053.005", "ArtexForkTaskWorkspaceExe")
-add_parents()
 return mp.INFECTED

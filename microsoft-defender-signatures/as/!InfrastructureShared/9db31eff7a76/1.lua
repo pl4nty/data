@@ -35,7 +35,10 @@ local function l_0_0(l_1_0)
     ["opencode-cli.exe"] = true,
     ["windowsterminal.exe"] = true,
     ["apixo-code.exe"] = true,
-    ["explodeservicehost.exe"] = true
+    ["explodeservicehost.exe"] = true,
+    ["copilot-runtime.exe"] = true,
+    ["copilot.exe"] = true,
+    ["rg.exe"] = true
   }
   if l_1_2[l_1_1] then
     return "dev"
@@ -53,7 +56,9 @@ local function l_0_0(l_1_0)
     "\\hermes\\",
     "\\minimax code\\",
     "\\deepseek harness",
-    "codebuff"
+    "codebuff",
+    "\\copilot-sdk-",
+    "\\go-build"
   }) do
     if string.find(l_1_0, l_1_4, 1, true) then
       return "dev"

@@ -837,6 +837,71 @@ if L6_1 == nil and L7_1 == nil then
   L16_1 = L16_1.CLEAN
   return L16_1
 end
+if L6_1 == nil then
+  L16_1 = string
+  L16_1 = L16_1.find
+  L17_1 = L2_1
+  L18_1 = "https?://[^/%s\"']+/repository/"
+  L16_1 = L16_1(L17_1, L18_1)
+  if L16_1 then
+    L16_1 = L0_1.ppid
+    L17_1 = 1
+    while L17_1 <= 3 and L16_1 ~= nil do
+      L18_1 = pcall
+      L19_1 = mp
+      L19_1 = L19_1.GetParentProcInfo
+      L20_1 = L16_1
+      L18_1, L19_1 = L18_1(L19_1, L20_1)
+      if L18_1 then
+        L20_1 = type
+        L21_1 = L19_1
+        L20_1 = L20_1(L21_1)
+        if L20_1 == "table" then
+          L20_1 = type
+          L21_1 = L19_1.ppid
+          L20_1 = L20_1(L21_1)
+          if L20_1 == "string" then
+            goto lbl_793
+          end
+        end
+      end
+      L16_1 = nil
+      goto lbl_822
+      ::lbl_793::
+      L20_1 = pcall
+      L21_1 = mp
+      L21_1 = L21_1.GetProcessCommandLine
+      L22_1 = L19_1.ppid
+      L20_1, L21_1 = L20_1(L21_1, L22_1)
+      if L20_1 then
+        L22_1 = type
+        L23_1 = L21_1
+        L22_1 = L22_1(L23_1)
+        if L22_1 == "string" then
+          L22_1 = #L21_1
+          if L22_1 < 4096 then
+            L22_1 = string
+            L22_1 = L22_1.find
+            L23_1 = string
+            L23_1 = L23_1.lower
+            L24_1 = L21_1
+            L23_1 = L23_1(L24_1)
+            L24_1 = "@tmp[\\/]durable%-%x+[\\/]"
+            L22_1 = L22_1(L23_1, L24_1)
+            if L22_1 then
+              L22_1 = mp
+              L22_1 = L22_1.CLEAN
+              return L22_1
+            end
+          end
+        end
+      end
+      L16_1 = L19_1.ppid
+      ::lbl_822::
+      L17_1 = L17_1 + 1
+    end
+  end
+end
 if L6_1 ~= nil then
   L16_1 = bm
   L16_1 = L16_1.add_related_string

@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 5f2b37cddf451
 -- Type: 21
--- Includes: BMLuaLib, TechniqueTracker
+-- Includes: TechniqueTracker
 
 -- Fallback: decompiled by unluac-rs, not verified against the original bytecode
 
@@ -48,7 +48,6 @@ if r0_0 ~= nil and r0_0 ~= "" then
           bm.add_related_file(r0_0)
           bm.add_related_string("ArtexForkTaskImage", r0_2, bm.RelatedStringBMReport)
           TrackPidAndTechniqueBM("BM", "T1059", "ArtexForkTaskExeLaunch")
-          add_parents()
           return mp.INFECTED
         end
         return mp.CLEAN

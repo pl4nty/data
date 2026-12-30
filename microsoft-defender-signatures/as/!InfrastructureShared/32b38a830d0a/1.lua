@@ -14,19 +14,22 @@ if not string.match(r0_0, "\\system32\\dns%.exe$")
     and r0_1 ~= "unbound.exe"
     and r0_1 ~= "warp-svc.exe"
     and not string.find(r0_0, "\\windnsplugin\\", 1, true) then
-    if r0_1 == "svchost.exe" then
-      local r0_2 = bm.get_current_process_startup_info()
-      local r0_3 = type(r0_2)
-      r0_3 = r0_3 == "table"
-        and type(r0_2.command_line) == "string"
-        and string.lower(r0_2.command_line)
-        or ""
-      if string.find(r0_3, "dnscache", 1, true) or string.find(r0_3, "networkservice", 1, true) then
-        return mp.CLEAN
+    if r0_1 ~= "infatica_agent.exe" and r0_1 ~= "host-switch.exe" then
+      if r0_1 == "svchost.exe" then
+        local r0_2 = bm.get_current_process_startup_info()
+        local r0_3 = type(r0_2)
+        r0_3 = r0_3 == "table"
+          and type(r0_2.command_line) == "string"
+          and string.lower(r0_2.command_line)
+          or ""
+        if string.find(r0_3, "dnscache", 1, true) or string.find(r0_3, "networkservice", 1, true) then
+          return mp.CLEAN
+        end
       end
+      bm.add_related_string("ArtexInfraDnsSet", "named", bm.RelatedStringBMReport)
+      return mp.INFECTED
     end
-    bm.add_related_string("ArtexInfraDnsSet", "named", bm.RelatedStringBMReport)
-    return mp.INFECTED
+    return mp.CLEAN
   end
   return mp.CLEAN
 end

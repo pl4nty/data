@@ -13,6 +13,9 @@ local l_0_5 = l_0_3 == "microsoft.office.editor.servicefabric.contextspeller.ser
 if not (not (l_0_5 and l_0_2:match("^s:\\svcfab\\_app\\")) or l_0_2:find("\\..\\", 1, true)) or l_0_2 == "c:\\app\\nerclassificationgrpcentrypoint.exe" or l_0_2 == "c:\\app\\entrypoint.express.exe" then
   return mp.CLEAN
 end
+if l_0_3 == "webcached.exe" or l_0_3 == "jstack.exe" or l_0_3 == "monitorw.exe" then
+  return mp.CLEAN
+end
 if l_0_2:find("\\svcfab\\_app\\", 1, true) or l_0_2:match("^\\device\\vhdharddisk{[^}]+}\\app\\") ~= nil then
   return mp.CLEAN
 end

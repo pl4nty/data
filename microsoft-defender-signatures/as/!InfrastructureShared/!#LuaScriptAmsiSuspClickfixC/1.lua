@@ -35,7 +35,7 @@ if l_0_3 == nil then
   return mp.CLEAN
 end
 l_0_3 = string.lower(tostring(l_0_3))
-if IsKeyInRollingQueue("IsTerminalFixCMD", l_0_3, true) then
+if IsKeyInRollingQueue("IsClickFixCMD", l_0_3, true) or IsKeyInRollingQueue("IsClickFixCMD_Malicious", l_0_3, true) then
   mp.set_mpattribute("Lua:AmsiSuspClickfixTerminalFixCMD")
 end
 return mp.CLEAN

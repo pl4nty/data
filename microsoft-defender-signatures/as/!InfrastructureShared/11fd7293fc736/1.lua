@@ -42,8 +42,8 @@ if l_0_10 and 0 < #l_0_10 then
   if string.match(l_0_10, "echo [\"']?[%-%=][%-%=][%-%=]?%s?[%a_ ]+%s?[%-%=][%-%=][%-%=]?[\"']?;") or string.match(l_0_10, "echo [\"']?[%-%=][%-%=][%-%=]?%s?[%a_ ]+[\"']?;") then
     local l_0_11 = mp.GetParentProcInfo()
     if not isnull(l_0_11) and not isnull(l_0_11.image_path) and not isnull(l_0_11.ppid) then
-      local l_0_12
-      local l_0_13 = {
+      local l_0_12, l_0_13
+      local l_0_14 = {
         ["/java"] = true,
         ["/postgres"] = true,
         ["/httpd"] = true,
@@ -52,34 +52,35 @@ if l_0_10 and 0 < #l_0_10 then
         ["/tomcat"] = true,
         ["/redis-server"] = true,
         ["/freeswitch"] = true,
-        ["/jspawnhelper"] = true,
         ["/disp+work"] = true,
         ["/forkhelper"] = true,
         ["/frankenphp"] = true,
         ["/php-cgi"] = true
       }
-      local l_0_14 = string.match(string.lower(l_0_11.image_path), "(/[^/]+)$")
-      if l_0_14 ~= nil and (l_0_13[l_0_14] or string.find(l_0_14, "/php-fpm", 1, true)) then
-        l_0_12 = l_0_14
+      local l_0_15 = string.match(string.lower(l_0_11.image_path), "(/[^/]+)$")
+      if l_0_15 ~= nil and (l_0_14[l_0_15] or string.find(l_0_15, "/php-fpm", 1, true)) then
+        l_0_12 = l_0_15
+        l_0_13 = l_0_11.image_path
       else
-        local l_0_15 = mp.GetParentProcInfo(l_0_11.ppid)
-        if not isnull(l_0_15) and not isnull(l_0_15.image_path) then
-          local l_0_16 = string.match(string.lower(l_0_15.image_path), "(/[^/]+)$")
-          if l_0_16 ~= nil and (l_0_13[l_0_16] or string.find(l_0_16, "/php-fpm", 1, true)) then
-            l_0_12 = l_0_16
+        local l_0_16 = mp.GetParentProcInfo(l_0_11.ppid)
+        if not isnull(l_0_16) and not isnull(l_0_16.image_path) then
+          local l_0_17 = string.match(string.lower(l_0_16.image_path), "(/[^/]+)$")
+          if l_0_17 ~= nil and (l_0_14[l_0_17] or string.find(l_0_17, "/php-fpm", 1, true)) then
+            l_0_12 = l_0_17
+            l_0_13 = l_0_16.image_path
           end
         end
       end
-      if l_0_12 and GetRollingQueue("AIAttackToolkitXplat") == nil then
-        local l_0_17 = "AIAttackToolkitXplat"
-        local l_0_18 = 7200
-        AppendToRollingQueue(l_0_17, l_0_12, "LinuxShieldingEnabled", l_0_18)
+      if l_0_12 and l_0_13 and (l_0_12 ~= "/java" or not string.find(l_0_13, "/home/", 1, true)) and GetRollingQueue("AIAttackToolkitXplat") == nil then
+        local l_0_18 = "AIAttackToolkitXplat"
+        local l_0_19 = 7200
+        AppendToRollingQueue(l_0_18, l_0_12, "LinuxShieldingEnabled", l_0_19)
       end
     end
   end
-  local l_0_19 = math_min(#l_0_10, 1024)
-  local l_0_20 = string.sub(l_0_10, 1, l_0_19)
-  set_research_data("DecodedPayload", l_0_20, false)
+  local l_0_20 = math_min(#l_0_10, 1024)
+  local l_0_21 = string.sub(l_0_10, 1, l_0_20)
+  set_research_data("DecodedPayload", l_0_21, false)
   set_research_data("PayloadSize", tostring(#l_0_10), false)
 end
 return mp.INFECTED

@@ -56,6 +56,24 @@ local l_0_10 = string.match(l_0_9, "^artx%d%d+") or string.match(l_0_9, "^arx%d%
 if not l_0_10 then
   return mp.CLEAN
 end
+if string.find(l_0_6, "microsoft\\office\\", 1, true) then
+  local l_0_11 = bm.get_current_process_startup_info()
+  local l_0_12 = type(l_0_11) == "table" and l_0_11.ppid or nil
+  local l_0_13 = 1
+  while l_0_13 <= 2 and l_0_12 ~= nil do
+    local l_0_14, l_0_15 = pcall(mp.GetParentProcInfo, l_0_12)
+    if not l_0_14 or type(l_0_15) ~= "table" or type(l_0_15.image_path) ~= "string" then
+      l_0_12 = nil
+    else
+      local l_0_16 = string.lower(l_0_15.image_path)
+      if string.find(l_0_16, "\\program files\\common files\\microsoft shared\\clicktorun\\officeclicktorun.exe", 1, true) or string.match(l_0_16, "\\program files\\microsoft office\\root\\.+\\integrator%.exe$") or string.match(l_0_16, "\\program files %(x86%)\\microsoft office\\root\\.+\\integrator%.exe$") then
+        return mp.CLEAN
+      end
+      l_0_12 = l_0_15.ppid
+    end
+    l_0_13 = l_0_13 + 1
+  end
+end
 bm.add_related_string("ArtexTaskName", l_0_6, bm.RelatedStringBMReport)
 bm.add_related_string("SafeKillTarget", l_0_2, bm.RelatedStringBMReport)
 return mp.INFECTED

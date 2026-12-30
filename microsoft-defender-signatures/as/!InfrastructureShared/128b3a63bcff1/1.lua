@@ -115,13 +115,28 @@ end
 if l_0_1 == "claude.exe" or l_0_1 == "browser.exe" or l_0_1 == "wps.exe" then
   return mp.CLEAN
 end
-local l_0_5 = bm.get_connection_string()
-local l_0_6
-if l_0_5 ~= nil then
-  l_0_6 = string.match(l_0_5, "DestIp=([%d%.]+);")
+for l_0_5, l_0_6 in ipairs({
+  "\\smartpss",
+  "\\dss\\dss server\\",
+  "\\ldplayer",
+  "\\mumuvmmvbox\\",
+  "\\mumuplayer",
+  "\\stremio"
+}) do
+  if string.find(l_0_0, l_0_6, 1, true) then
+    return mp.CLEAN
+  end
 end
-if l_0_6 ~= nil then
-  bm.add_related_string("ArtexInfraRemoteIp", l_0_6, bm.RelatedStringBMReport)
+if l_0_1 == "vms_pcps.exe" or l_0_1 == "stremio.exe" or l_0_1 == "stremio-runtime.exe" then
+  return mp.CLEAN
+end
+local l_0_7 = bm.get_connection_string()
+local l_0_8
+if l_0_7 ~= nil then
+  l_0_8 = string.match(l_0_7, "DestIp=([%d%.]+);")
+end
+if l_0_8 ~= nil then
+  bm.add_related_string("ArtexInfraRemoteIp", l_0_8, bm.RelatedStringBMReport)
 end
 bm.add_related_string("ArtexInfraTier", "T1-outbound", bm.RelatedStringBMReport)
 return mp.INFECTED

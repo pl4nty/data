@@ -1,7 +1,7 @@
 -- Threat: !InfrastructureShared
 -- Name: 59b3cd21ceec
 -- Type: 21
--- Includes: BMLuaLib, TechniqueTracker
+-- Includes: TechniqueTracker
 
 -- Fallback: decompiled by unluac-rs, not verified against the original bytecode
 
@@ -105,8 +105,17 @@ if r0_6 then
   if r0_19 then
     TrackPidAndTechniqueBM(r0_19, "AIToolkit", "ArtexScriptNameCreate")
   end
-  TrackPidAndTechniqueBM("BM", "T1074.001", "ArtexShmTaskFile")
-  add_parents()
-  return mp.INFECTED
+  local r0_36 = {
+    sh = true, bash = true, dash = true, ash = true, zsh = true, ksh = true, busybox = true,
+    curl = true, wget = true, base64 = true, cat = true, tee = true, cp = true, mv = true, dd = true
+  }
+  local r0_37, r0_38 = pcall(bm.get_imagepath)
+  local r0_39 = r0_37 and type(r0_38) == "string" and string.match(string.lower(r0_38), "([^/]+)$")
+    or ""
+  if r0_36[r0_39] then
+    TrackPidAndTechniqueBM("BM", "T1074.001", "ArtexShmTaskFile")
+    return mp.INFECTED
+  end
+  return mp.CLEAN
 end
 return mp.CLEAN
