@@ -86,7 +86,7 @@ if string.find(l_0_3, "\\msiexec.exe", 1, true) then
     ":\\\\",
     "\225\181\150\225\181\131",
     "\226\156\148\239\184\143",
-    "%.vercel%.app/%w+%.msi%s+/qn"
+    "%.vercel%.app[\\/]%w+%.msi%s+/q"
   })
   l_0_6 = l_0_6 + 1
 end

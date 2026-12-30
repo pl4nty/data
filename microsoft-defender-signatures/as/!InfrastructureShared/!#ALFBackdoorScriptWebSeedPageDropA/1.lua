@@ -40,4 +40,8 @@ if type(l_0_9) ~= "string" or l_0_9 == "" then
 end
 set_research_data("DetectionType", l_0_8, false)
 set_research_data("Evidence", MpCommon.Base64Encode(l_0_9), false)
+local l_0_10 = mp.get_contextdata(mp.CONTEXT_DATA_PROCESS_PPID)
+if l_0_10 then
+  MpCommon.BmTriggerSig(l_0_10, "ServerContainmentWebDropRD", l_0_9)
+end
 return mp.INFECTED

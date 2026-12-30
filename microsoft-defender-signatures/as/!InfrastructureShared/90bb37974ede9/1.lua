@@ -89,55 +89,63 @@ if l_0_9 then
   end
 end
 local l_0_23 = false
-for l_0_24, l_0_25 in ipairs(l_0_6) do
-  if l_0_25.Queue == "ServerContainmentDetectionSeeds" then
-    local l_0_27 = type(l_0_25.ProcessPath) == "string" and l_0_25.ProcessPath:lower():match("([^\\]+)$")
-    local l_0_28 = l_0_25.FilePath:lower():match("%.([%w]+)$")
-    if l_0_27 == l_0_16 and l_0_28 == l_0_4 and l_0_17 >= l_0_25.ObservedAt and l_0_17 - l_0_25.ObservedAt < 10800 and l_0_18[l_0_25.ProcessId] then
+local l_0_24 = {}
+local l_0_25 = 0
+for l_0_26, l_0_27 in ipairs(l_0_6) do
+  if l_0_27.Queue == "ServerContainmentDetectionSeeds" then
+    local l_0_29 = type(l_0_27.ProcessPath) == "string" and l_0_27.ProcessPath:lower():match("([^\\]+)$")
+    local l_0_30 = l_0_27.FilePath:lower():match("%.([%w]+)$")
+    if l_0_29 == l_0_16 and l_0_30 == l_0_4 and l_0_17 >= l_0_27.ObservedAt and l_0_17 - l_0_27.ObservedAt < 10800 and l_0_18[l_0_27.ProcessId] then
       l_0_23 = true
-      break
+      l_0_24[#l_0_24 + 1] = l_0_27
+      if l_0_25 < l_0_27.Score then
+        l_0_25 = l_0_27.Score
+      end
     end
   end
 end
 if l_0_9 and not l_0_23 then
   return mp.CLEAN
 end
-local l_0_29 = Infrastructure_GetIISWebWriteContext(l_0_8, l_0_14, l_0_15)
-local l_0_30 = l_0_29 and l_0_29.Bonus or 0
-local l_0_31 = l_0_29 and safeJsonSerialize(l_0_29)
-local l_0_32 = safeJsonSerialize(l_0_6, 200)
-if not l_0_32 or l_0_32 == "" then
+if l_0_23 then
+  l_0_6, l_0_7 = l_0_24, l_0_25
+end
+local l_0_31 = Infrastructure_GetIISWebWriteContext(l_0_8, l_0_14, l_0_15)
+local l_0_32 = l_0_31 and l_0_31.Bonus or 0
+local l_0_33 = l_0_31 and safeJsonSerialize(l_0_31)
+local l_0_34 = safeJsonSerialize(l_0_6, 200)
+if not l_0_34 or l_0_34 == "" then
   return mp.CLEAN
 end
 if not l_0_23 then
-  local l_0_33 = safeJsonSerialize({
+  local l_0_35 = safeJsonSerialize({
     FilePath = l_0_3,
     WouldBlockFile = l_0_8,
     Writer = l_0_13,
     ServerAncestor = l_0_14,
-    SeedEvidence = l_0_32,
+    SeedEvidence = l_0_34,
     SeedScore = tostring(l_0_7),
-    IISPathContext = l_0_31,
-    ContextScoreBonus = tostring(l_0_30),
-    CombinedScore = tostring(l_0_7 + l_0_30),
+    IISPathContext = l_0_33,
+    ContextScoreBonus = tostring(l_0_32),
+    CombinedScore = tostring(l_0_7 + l_0_32),
     Mode = "TelemetryOnly;WindowDays=1;SameDirectory=true;Event=BM_CreateFile"
   })
-  if not l_0_33 or l_0_33 == "" then
+  if not l_0_35 or l_0_35 == "" then
     return mp.CLEAN
   end
-  bm.trigger_sig("PostCompromiseWebWriteLowfi", l_0_33)
+  bm.trigger_sig("PostCompromiseWebWriteLowfi", l_0_35)
   return mp.CLEAN
 end
 bm.add_related_string("WouldBlockFile", l_0_8, bm.RelatedStringBMReport)
 bm.add_related_string("Writer", l_0_13, bm.RelatedStringBMReport)
 bm.add_related_string("ServerAncestor", l_0_14, bm.RelatedStringBMReport)
-bm.add_related_string("SeedEvidence", l_0_32, bm.RelatedStringBMReport)
+bm.add_related_string("SeedEvidence", l_0_34, bm.RelatedStringBMReport)
 bm.add_related_string("SeedScore", tostring(l_0_7), bm.RelatedStringBMReport)
-if l_0_31 and l_0_31 ~= "" then
-  bm.add_related_string("IISPathContext", l_0_31, bm.RelatedStringBMReport)
+if l_0_33 and l_0_33 ~= "" then
+  bm.add_related_string("IISPathContext", l_0_33, bm.RelatedStringBMReport)
 end
-bm.add_related_string("ContextScoreBonus", tostring(l_0_30), bm.RelatedStringBMReport)
-bm.add_related_string("CombinedScore", tostring(l_0_7 + l_0_30), bm.RelatedStringBMReport)
+bm.add_related_string("ContextScoreBonus", tostring(l_0_32), bm.RelatedStringBMReport)
+bm.add_related_string("CombinedScore", tostring(l_0_7 + l_0_32), bm.RelatedStringBMReport)
 bm.add_related_string("Mode", "TelemetryOnly;WindowHours=3;SameDirectory=true;SameWriterImage=true;SameProcessOrAncestor=true;SameExtension=true;Event=BM_CreateFile", bm.RelatedStringBMReport)
 bm.add_related_file(l_0_3)
 return mp.INFECTED
