@@ -541,6 +541,7 @@
         "EnableCommonProxySSRFAndDisposeFixes": true,
         "EnableCompassAgent": true,
         "EnableCompassAgentOnlineEvaluation": true,
+        "EnableCompassAgentTenantLevelThrottling": true,
         "EnableConfigurationAffectedPoolsInEnvironmentHealthUX": false,
         "EnableConnectedDevices": true,
         "EnableConnectionConfigurationOfViewDataTableQueryV2": true,

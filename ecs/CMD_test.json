@@ -1777,6 +1777,7 @@
         "Product_Name": "Windows App",
         "RASEnableFailoverInProgressStatus": true,
         "RASEnableGetSessionHostFromWvdMgmt": true,
+        "RASEnableGetSessionHostV2FromWvdMgmt": true,
         "RASEnablePatchCloudPcPowerState": true,
         "RASEnablePatchWorkspacePowerState": true,
         "RASHandleAbuseTenant": true,
