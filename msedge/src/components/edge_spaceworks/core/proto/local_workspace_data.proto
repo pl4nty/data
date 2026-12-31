@@ -16,4 +16,8 @@ message LocalWorkspaceData {
 
   // The immutable Copilot conversation ID represented by this Spacework.
   optional string copilot_conversation_id = 2;
+
+  // Whose Copilot conversation tabs these are, as a hash of the account. Unset
+  // if that was not known when they were saved.
+  optional string copilot_account_fingerprint = 3;
 }
