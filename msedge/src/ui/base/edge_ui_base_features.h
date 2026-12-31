@@ -456,16 +456,6 @@ extern void TriggerUsageFeatureGroupEdgeMTHoldout(const base::Feature& feature);
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FIRST_RUN_FEATURE(kFeatureGroupHoldoutEqual);
 
-// EdgeENPDyn Holdout Feature Flags and Triggers.
-BASE_DECLARE_FIRST_RUN_FEATURE(kFeatureGroupEdgeENPDynHoldout);
-COMPONENT_EXPORT(UI_BASE_FEATURES)
-extern bool IsEnabledFeatureGroupEdgeENPDynHoldout(
-    const base::Feature& feature,
-    bool trigger_usage_on_check = false);
-COMPONENT_EXPORT(UI_BASE_FEATURES)
-extern void TriggerUsageFeatureGroupEdgeENPDynHoldout(
-    const base::Feature& feature);
-
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FEATURE(kAppLayerForCentralContainer);
 

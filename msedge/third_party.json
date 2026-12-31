@@ -1,7 +1,7 @@
 [
   {
     "name": "abseil-cpp",
-    "size": 2238827,
+    "size": 2227224,
     "file_count": 189
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "name": "blink",
-    "size": 34848409,
+    "size": 34851844,
     "file_count": 4109
   },
   {
@@ -176,8 +176,8 @@
   },
   {
     "name": "devtools-frontend",
-    "size": 8982313,
-    "file_count": 56
+    "size": 9000205,
+    "file_count": 57
   },
   {
     "name": "dom_distiller_js",
@@ -211,7 +211,7 @@
   },
   {
     "name": "eigen3",
-    "size": 28566828,
+    "size": 28602844,
     "file_count": 2605
   },
   {
@@ -606,7 +606,7 @@
   },
   {
     "name": "perfetto",
-    "size": 5006837,
+    "size": 5007039,
     "file_count": 649
   },
   {
@@ -786,7 +786,7 @@
   },
   {
     "name": "vulkan-validation-layers",
-    "size": 7931916,
+    "size": 7932147,
     "file_count": 224
   },
   {
