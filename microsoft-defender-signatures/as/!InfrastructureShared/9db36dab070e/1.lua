@@ -12,32 +12,48 @@ local function l_0_0(l_1_0)
   if 255 < l_1_1 or 255 < l_1_2 or 255 < l_1_3 or 255 < l_1_4 then
     return nil
   end
-  return l_1_1
+  return l_1_1, l_1_2
 end
 
-local l_0_1 = this_sigattrlog[3]
-if not (l_0_1 ~= nil and l_0_1.matched) or l_0_1.utf8p2 == nil then
+local function l_0_1(l_2_0, l_2_1)
+  if l_2_0 == 0 or l_2_0 == 127 or l_2_0 == 10 then
+    return true
+  end
+  if l_2_0 == 192 and l_2_1 == 168 then
+    return true
+  end
+  if l_2_0 == 172 and 16 <= l_2_1 and l_2_1 <= 31 then
+    return true
+  end
+  if l_2_0 == 169 and l_2_1 == 254 then
+    return true
+  end
+  return false
+end
+
+local l_0_2 = this_sigattrlog[3]
+if not (l_0_2 ~= nil and l_0_2.matched) or l_0_2.utf8p2 == nil then
   return mp.CLEAN
 end
-local l_0_2 = l_0_1.utf8p2:lower() .. " "
-if not l_0_2:find("sh -c", 1, true) then
+local l_0_3 = l_0_2.utf8p2:lower() .. " "
+if not l_0_3:find("sh -c", 1, true) then
   return mp.CLEAN
 end
-if not l_0_2:find("|%s?sh[%s\"';)&|]") and not l_0_2:find("|%s?bash[%s\"';)&|]") then
+if not l_0_3:find("|%s?sh[%s\"';)&|]") and not l_0_3:find("|%s?bash[%s\"';)&|]") then
   return mp.CLEAN
 end
-if l_0_2:find("https", 1, true) then
+if l_0_3:find("https", 1, true) then
   return mp.CLEAN
 end
-local l_0_3 = false
-for l_0_4 in l_0_2:gmatch("http://([^/%s:\"'?#|;)]+)") do
-  local l_0_5 = l_0_0(l_0_4)
-  if l_0_5 ~= nil and l_0_5 ~= 127 and l_0_5 ~= 0 then
-    l_0_3 = true
+local l_0_4 = false
+for l_0_5 in l_0_3:gmatch("http://([^/%s:\"'?#|;)]+)") do
+  local l_0_6, l_0_7 = l_0_0(l_0_5)
+  if l_0_6 ~= nil and not l_0_1(l_0_6, l_0_7) then
+    l_0_4 = true
     break
   end
 end
-if not l_0_3 then
+if not l_0_4 then
   return mp.CLEAN
 end
 return mp.INFECTED

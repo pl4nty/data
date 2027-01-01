@@ -16,6 +16,12 @@ l_0_1 = l_0_1 .. "/"
 if string.find(l_0_1, "/system/", 1, true) == 1 or string.find(l_0_1, "/bin/", 1, true) == 1 or string.find(l_0_1, "/sbin/", 1, true) == 1 or string.find(l_0_1, "/library/apple/", 1, true) == 1 or string.find(l_0_1, "/usr/", 1, true) == 1 and string.find(l_0_1, "/usr/local/", 1, true) ~= 1 or string.find(l_0_1, "/private/var/db/com.apple.xpc.roleaccountd.staging", 1, true) == 1 or string.find(l_0_1, "/applications/xcode", 1, true) == 1 or string.find(l_0_1, "/library/developer/commandlinetools/", 1, true) == 1 then
   return mp.CLEAN
 end
+if string.find(l_0_2, ".dmg", -4, true) or string.find(l_0_2, ".pkg", -4, true) or string.find(l_0_2, ".zip", -4, true) then
+  return mp.CLEAN
+end
+if string.find(l_0_2, "com.apple.webkit.", 1, true) == 1 and string.find(l_0_1, "/webkit%-%d+/", 1, false) and string.find(l_0_1, ".xpc/contents/macos/", 1, true) then
+  return mp.CLEAN
+end
 local l_0_3 = {
   launchd = true,
   windowserver = true,
