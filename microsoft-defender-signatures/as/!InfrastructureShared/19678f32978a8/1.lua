@@ -1,5 +1,5 @@
 -- Threat: !InfrastructureShared
--- Name: d8784cf97e03
+-- Name: 19678f32978a8
 -- Type: 21
 
 if peattributes.ismsil == true and mp.get_mpattribute("BM_UnsignedDll") then

@@ -2,13 +2,10 @@
 -- Name: 191785dda21b0
 -- Type: 21
 
-if peattributes.is_process then
+if mp.getfilesize() > 20480 then
   return mp.CLEAN
 end
-local l_0_0 = mp.GetCertificateInfo()
-for l_0_1, l_0_2 in pairs(l_0_0) do
-  if l_0_2.Signers ~= nil then
-    return mp.CLEAN
-  end
+if peattributes.ismsil then
+  return mp.INFECTED
 end
-return mp.INFECTED
+return mp.CLEAN
