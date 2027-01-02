@@ -50,14 +50,14 @@
         "OcclusionBakeIn3P": 1,
         "catalogUrl": "https://catalog.mesh.cloud.microsoft/api",
         "clientMinimumVersion": "6.2623.0",
-        "collectorUrl": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+        "collectorUrl": "https://us-mobile.events.data.microsoft.com/OneCollector/1.0/",
         "echoRequestsInterval": 15,
-        "isEUTenant": true,
+        "isEUTenant": false,
         "myAvatarsUrl": "https://substrate.office.com/imageb2/v1.0/me/avatars",
         "sessionsUrl": "https://sessions.mesh.cloud.microsoft",
         "signalRCustomization": 1,
         "signalREvent": 1,
-        "worldsUrl": "https://eur.worlds.mesh.cloud.microsoft"
+        "worldsUrl": "https://global.worlds.mesh.cloud.microsoft"
     },
     "M365HubConfiguration": {
         "m365HubConfiguration": {
@@ -874,8 +874,7 @@
         }
     },
     "MicrosoftTeamsVerticalsFLW": {
-        "TelemetryRegion": "EU",
-        "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
+        "TelemetryRegion": "US"
     },
     "MicrosoftTeamsWebServer": {
         "RingSettings": {
@@ -1314,8 +1313,7 @@
         "enablePurchaseV2": true
     },
     "TeamsClientMwtPackages": {
-        "TelemetryRegion": "EU",
-        "TelemetryUrl": "https://eu-teams.events.data.microsoft.com/OneCollector/1.0/"
+        "TelemetryRegion": "US"
     },
     "TeamsCopilotAggregator": {
         "ConversationDataOptions": {
